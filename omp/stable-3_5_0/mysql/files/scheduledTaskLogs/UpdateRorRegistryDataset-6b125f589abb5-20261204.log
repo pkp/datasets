@@ -1,4 +1,0 @@
-[2026-12-04 06:36:08] http://localhost
-[2026-12-04 06:36:08] [Notice] Task process started.
-[2026-12-04 06:36:53] [Error] cURL error 28: Operation timed out after 30002 milliseconds with 0 bytes received (see https://curl.haxx.se/libcurl/c/libcurl-errors.html) for https://zenodo.org/api/records/24378467
-[2026-12-04 06:36:53] [Notice] Task process stopped.
