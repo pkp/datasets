@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict MIgEJGrZ3kG9XVPtt0WQ55JwwUSzhzCreuf8yFNm4VA6ixUt6la9Eps0qaMYYAr
+\restrict rfUx2Zu00J683lg05tiz7NqDsiSDv5VvOQgTMmnOu2vC8Mp7EVVc0bhmalgxhKz
 
 -- Dumped from database version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
 -- Dumped by pg_dump version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
@@ -7100,9 +7100,9 @@ COPY public.dois (doi_id, context_id, doi, status) FROM stdin;
 --
 
 COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, stage_id, round, editor_id, decision, date_decided) FROM stdin;
-1	4	\N	5	\N	3	8	2026-12-05 14:19:05
-2	4	\N	5	\N	3	16	2026-12-05 14:19:08
-3	4	\N	5	\N	3	8	2026-12-05 14:19:10
+1	4	\N	5	\N	3	8	2026-12-06 14:24:43
+2	4	\N	5	\N	3	16	2026-12-06 14:24:46
+3	4	\N	5	\N	3	8	2026-12-06 14:24:48
 \.
 
 
@@ -7111,70 +7111,70 @@ COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, st
 --
 
 COPY public.email_log (log_id, assoc_type, assoc_id, sender_id, date_sent, event_type, from_address, recipients, cc_recipients, bcc_recipients, subject, body) FROM stdin;
-1	1048585	1	0	2026-12-05 14:17:27	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/1">The influence of lactation on the quantity and quality of cashmere production</a><br />Carlo Corino</p><p><b>Abstract</b></p>The effects of pressed beet pulp silage (PBPS) replacing barley for 10% and 20% (DM basis) were studied on heavy pigs fed dairy whey-diluted diets. 60 Hypor pigs (average initial weight of 28 kg), 30 barrows and 30 gilts, were homogeneously allocated to three exper- imental groups: T1 (control) in which pigs were fed a traditional sweet whey- diluted diet (the ratio between whey and dry matter was 4.5/1); T2 in which PBPS replaced barley for 10% (DM basis) during a first period (from the beginning to the 133rd day of trial) and thereafter for 20% (DM basis); T3 in which PBPS replaced barley for 20% (DM basis) throughout the experimental period. In diets T2 and T3 feed was dairy whey-diluted as in group T1. No significant (P&gt;0.05) differences were observed concerning growth parameters (ADG and FCR). Pigs on diets contain- ing PBPS showed significantly higher (P&lt;0.05) percentages of lean cuts and lower percentages of fat cuts. On the whole, ham weight losses during seasoning were moderate but significantly (P&lt;0.05) more marked for PBPS-fed pigs as a prob- able consequence of their lower adiposity degree. Fatty acid composition of ham fat was unaffected by diets. With regard to m. Semimembranosus colour, pigs receiving PBPS showed lower (P&lt;0.05) "L", "a" and "Chroma" values. From an economical point of view it can be concluded that the use of PBPS (partially replacing barley) and dairy whey in heavy pig production could be of particular interest in areas where both these by products are readily available.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/1">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-2	1048585	1	0	2026-12-05 14:17:27	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/1">The influence of lactation on the quantity and quality of cashmere production</a><br />Carlo Corino</p><p><b>Abstract</b></p>The effects of pressed beet pulp silage (PBPS) replacing barley for 10% and 20% (DM basis) were studied on heavy pigs fed dairy whey-diluted diets. 60 Hypor pigs (average initial weight of 28 kg), 30 barrows and 30 gilts, were homogeneously allocated to three exper- imental groups: T1 (control) in which pigs were fed a traditional sweet whey- diluted diet (the ratio between whey and dry matter was 4.5/1); T2 in which PBPS replaced barley for 10% (DM basis) during a first period (from the beginning to the 133rd day of trial) and thereafter for 20% (DM basis); T3 in which PBPS replaced barley for 20% (DM basis) throughout the experimental period. In diets T2 and T3 feed was dairy whey-diluted as in group T1. No significant (P&gt;0.05) differences were observed concerning growth parameters (ADG and FCR). Pigs on diets contain- ing PBPS showed significantly higher (P&lt;0.05) percentages of lean cuts and lower percentages of fat cuts. On the whole, ham weight losses during seasoning were moderate but significantly (P&lt;0.05) more marked for PBPS-fed pigs as a prob- able consequence of their lower adiposity degree. Fatty acid composition of ham fat was unaffected by diets. With regard to m. Semimembranosus colour, pigs receiving PBPS showed lower (P&lt;0.05) "L", "a" and "Chroma" values. From an economical point of view it can be concluded that the use of PBPS (partially replacing barley) and dairy whey in heavy pig production could be of particular interest in areas where both these by products are readily available.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/1">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-3	1048585	1	0	2026-12-05 14:17:27	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Carlo Corino" <ccorino@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Carlo Corino,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The influence of lactation on the quantity and quality of cashmere production, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/1</p><p>If you have been logged out, you can login again with the username ccorino.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-4	1048585	2	0	2026-12-05 14:18:08	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence</a><br />Catherine Kwantes, Urho Kekkonen</p><p><b>Abstract</b></p><p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/2">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-27	1048585	7	0	2026-12-05 14:20:10	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank van Laerhoven" <fvanlaerhoven@mailinator.com>			Submission Acknowledgement	<p>Dear Frank van Laerhoven,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Elinor Ostrom, provided the following details:</p><p>Developing efficacy beliefs in the classroom<br>Elinor Ostrom, Indiana University<br>Frank van Laerhoven, Indiana University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-5	1048585	2	0	2026-12-05 14:18:08	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence</a><br />Catherine Kwantes, Urho Kekkonen</p><p><b>Abstract</b></p><p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/2">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-6	1048585	2	0	2026-12-05 14:18:09	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Catherine Kwantes,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/2</p><p>If you have been logged out, you can login again with the username ckwantes.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/2">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-7	1048585	2	0	2026-12-05 14:18:09	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Urho Kekkonen" <notanemailukk@mailinator.com>			Submission Acknowledgement	<p>Dear Urho Kekkonen,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Catherine Kwantes, provided the following details:</p><p>The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence<br>Catherine Kwantes, University of Windsor<br>Urho Kekkonen, </p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-8	1048585	3	0	2026-12-05 14:18:29	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice</a><br />Craig Montgomerie, Mark Irvine</p><p><b>Abstract</b></p>The integration of technology into the classroom is a major issue in education today. Many national and provincial initiatives specify the technology skills that students must demonstrate at each grade level. The Government of the Province of Alberta in Canada, has mandated the implementation of a new curriculum which began in September of 2000, called Information and Communication Technology. This curriculum is infused within core courses and specifies what students are “expected to know, be able to do, and be like with respect to technology” (Alberta Learning, 2000). Since teachers are required to implement this new curriculum, school jurisdictions are turning to professional development strategies and hiring standards to upgrade teachers’ computer skills to meet this goal. This paper summarizes the results of a telephone survey administered to all public school jurisdictions in the Province of Alberta with a 100% response rate. We examined the computer skills that school jurisdictions require of newly hired teachers, and the support strategies employed for currently employed teachers.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/3">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-9	1048585	3	0	2026-12-05 14:18:29	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice</a><br />Craig Montgomerie, Mark Irvine</p><p><b>Abstract</b></p>The integration of technology into the classroom is a major issue in education today. Many national and provincial initiatives specify the technology skills that students must demonstrate at each grade level. The Government of the Province of Alberta in Canada, has mandated the implementation of a new curriculum which began in September of 2000, called Information and Communication Technology. This curriculum is infused within core courses and specifies what students are “expected to know, be able to do, and be like with respect to technology” (Alberta Learning, 2000). Since teachers are required to implement this new curriculum, school jurisdictions are turning to professional development strategies and hiring standards to upgrade teachers’ computer skills to meet this goal. This paper summarizes the results of a telephone survey administered to all public school jurisdictions in the Province of Alberta with a 100% response rate. We examined the computer skills that school jurisdictions require of newly hired teachers, and the support strategies employed for currently employed teachers.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/3">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-10	1048585	3	0	2026-12-05 14:18:29	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Craig Montgomerie" <cmontgomerie@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Craig Montgomerie,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/3</p><p>If you have been logged out, you can login again with the username cmontgomerie.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/3">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-11	1048585	3	0	2026-12-05 14:18:29	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Mark Irvine" <mirvine@mailinator.com>			Submission Acknowledgement	<p>Dear Mark Irvine,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Craig Montgomerie, provided the following details:</p><p>Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice<br>Craig Montgomerie, University of Alberta<br>Mark Irvine, University of Victoria</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-12	1048585	4	0	2026-12-05 14:19:01	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/4">Genetic transformation of forest trees</a><br />Diaga Diouf</p><p><b>Abstract</b></p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/4">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-13	1048585	4	0	2026-12-05 14:19:01	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/4">Genetic transformation of forest trees</a><br />Diaga Diouf</p><p><b>Abstract</b></p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/4">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-14	1048585	4	0	2026-12-05 14:19:01	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Diaga Diouf,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Genetic transformation of forest trees, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/4</p><p>If you have been logged out, you can login again with the username ddiouf.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-15	1048585	4	3	2026-12-05 14:19:05	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, Genetic transformation of forest trees, the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-16	1048585	4	3	2026-12-05 14:19:08	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			We have reversed the decision to decline your submission	<p>Dear Diaga Diouf,</p>\n<p>The decision to decline your submission, Genetic transformation of forest trees, has been reversed. \nA moderator will look further at your submission before deciding whether to decline \nor post the submission.</p>\n<p>Occasionally, a decision to decline a submission will be recorded accidentally in \nour system and must be reverted. I apologize for any confusion this may have caused.</p>\n<p>We will contact you if we need any further assistance.</p>\n<p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>\n
-17	1048585	4	3	2026-12-05 14:19:10	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, Genetic transformation of forest trees, the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-18	1048585	5	0	2026-12-05 14:19:26	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement</a><br />Dana Phillips</p><p><b>Abstract</b></p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/5">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-19	1048585	5	0	2026-12-05 14:19:26	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement</a><br />Dana Phillips</p><p><b>Abstract</b></p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/5">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-20	1048585	5	0	2026-12-05 14:19:26	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Dana Phillips,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/5</p><p>If you have been logged out, you can login again with the username dphillips.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-21	1048585	6	0	2026-12-05 14:19:51	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/6">Developing efficacy beliefs in the classroom</a><br />Domatilia Sokoloff</p><p><b>Abstract</b></p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/6">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-28	1048585	8	0	2026-12-05 14:20:29	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Hansen & Pinto: Reason Reclaimed</a><br />Fabio Paglieri</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/8">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-22	1048585	6	0	2026-12-05 14:19:51	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/6">Developing efficacy beliefs in the classroom</a><br />Domatilia Sokoloff</p><p><b>Abstract</b></p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/6">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-23	1048585	6	0	2026-12-05 14:19:51	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Domatilia Sokoloff" <dsokoloff@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Domatilia Sokoloff,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/6</p><p>If you have been logged out, you can login again with the username dsokoloff.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/6">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-24	1048585	7	0	2026-12-05 14:20:10	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/7">Developing efficacy beliefs in the classroom</a><br />Elinor Ostrom, Frank van Laerhoven</p><p><b>Abstract</b></p>The study of the commons has expe- rienced substantial growth and development over the past decades.1 Distinguished scholars in many disciplines had long studied how specific resources were managed or mismanaged at particular times and places (Coward 1980; De los Reyes 1980; MacKenzie 1979; Wittfogel 1957), but researchers who studied specific commons before the mid-1980s were, however, less likely than their contemporary colleagues to be well informed about the work of scholars in other disciplines, about other sec- tors in their own region of interest, or in other regions of the world.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/7">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-25	1048585	7	0	2026-12-05 14:20:10	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/7">Developing efficacy beliefs in the classroom</a><br />Elinor Ostrom, Frank van Laerhoven</p><p><b>Abstract</b></p>The study of the commons has expe- rienced substantial growth and development over the past decades.1 Distinguished scholars in many disciplines had long studied how specific resources were managed or mismanaged at particular times and places (Coward 1980; De los Reyes 1980; MacKenzie 1979; Wittfogel 1957), but researchers who studied specific commons before the mid-1980s were, however, less likely than their contemporary colleagues to be well informed about the work of scholars in other disciplines, about other sec- tors in their own region of interest, or in other regions of the world.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/7">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-26	1048585	7	0	2026-12-05 14:20:10	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Elinor Ostrom" <eostrom@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Elinor Ostrom,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/7</p><p>If you have been logged out, you can login again with the username eostrom.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-29	1048585	8	0	2026-12-05 14:20:29	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Hansen & Pinto: Reason Reclaimed</a><br />Fabio Paglieri</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/8">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-30	1048585	8	0	2026-12-05 14:20:29	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Fabio Paglieri,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hansen & Pinto: Reason Reclaimed, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/8</p><p>If you have been logged out, you can login again with the username fpaglieri.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/8">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-31	1048585	9	0	2026-12-05 14:20:48	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/9">Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence</a><br />John Mwandenga</p><p><b>Abstract</b></p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/9">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-32	1048585	9	0	2026-12-05 14:20:48	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/9">Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence</a><br />John Mwandenga</p><p><b>Abstract</b></p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/9">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-33	1048585	9	0	2026-12-05 14:20:48	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Mwandenga" <jmwandenga@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Mwandenga,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/9</p><p>If you have been logged out, you can login again with the username jmwandenga.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/9">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-43	1048585	12	0	2026-12-05 14:21:45	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Leo Christopher" <lchristopher@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Leo Christopher,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Sodium butyrate improves growth performance of weaned piglets during the first period after weaning, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/12</p><p>If you have been logged out, you can login again with the username lchristopher.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/12">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-34	1048585	10	0	2026-12-05 14:21:06	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Condensing Water Availability Models to Focus on Specific Water Management Systems</a><br />John Novak</p><p><b>Abstract</b></p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/10">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-35	1048585	10	0	2026-12-05 14:21:06	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Condensing Water Availability Models to Focus on Specific Water Management Systems</a><br />John Novak</p><p><b>Abstract</b></p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/10">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-36	1048585	10	0	2026-12-05 14:21:07	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Novak" <jnovak@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Novak,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Condensing Water Availability Models to Focus on Specific Water Management Systems, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/10</p><p>If you have been logged out, you can login again with the username jnovak.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/10">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-37	1048585	11	0	2026-12-05 14:21:25	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Learning Sustainable Design through Service</a><br />Karim Al-Khafaji, Margaret Morse</p><p><b>Abstract</b></p>Environmental sustainability and sustainable development principles are vital topics that engineering education has largely failed to address. Service-learning, which integrates social service into an academic setting, is an emerging tool that can be leveraged to teach sustainable design to future engineers. We present a model of using service-learning to teach sustainable design based on the experiences of the Stanford chapter of Engineers for a Sustainable World. The model involves the identification of projects and partner organizations, a student led, project-based design course, and internships coordinated with partner organizations. The model has been very successful, although limitations and challenges exist. These are discussed along with future directions for expanding the model.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-44	1048585	13	0	2026-12-05 14:22:03	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions</a><br />Lise Kumiega</p><p><b>Abstract</b></p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-45	1048585	13	0	2026-12-05 14:22:03	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions</a><br />Lise Kumiega</p><p><b>Abstract</b></p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-64	1048585	19	0	2026-12-05 14:23:58	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Zita Woods,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Finocchiaro: Arguments About Arguments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/19</p><p>If you have been logged out, you can login again with the username zwoods.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/19">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-38	1048585	11	0	2026-12-05 14:21:25	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Learning Sustainable Design through Service</a><br />Karim Al-Khafaji, Margaret Morse</p><p><b>Abstract</b></p>Environmental sustainability and sustainable development principles are vital topics that engineering education has largely failed to address. Service-learning, which integrates social service into an academic setting, is an emerging tool that can be leveraged to teach sustainable design to future engineers. We present a model of using service-learning to teach sustainable design based on the experiences of the Stanford chapter of Engineers for a Sustainable World. The model involves the identification of projects and partner organizations, a student led, project-based design course, and internships coordinated with partner organizations. The model has been very successful, although limitations and challenges exist. These are discussed along with future directions for expanding the model.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-39	1048585	11	0	2026-12-05 14:21:26	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Karim Al-Khafaji" <kalkhafaji@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Karim Al-Khafaji,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Learning Sustainable Design through Service, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/11</p><p>If you have been logged out, you can login again with the username kalkhafaji.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-40	1048585	11	0	2026-12-05 14:21:26	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Margaret Morse" <mmorse@mailinator.com>			Submission Acknowledgement	<p>Dear Margaret Morse,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Karim Al-Khafaji, provided the following details:</p><p>Learning Sustainable Design through Service<br>Karim Al-Khafaji, Stanford University<br>Margaret Morse, Stanford University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-41	1048585	12	0	2026-12-05 14:21:44	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Sodium butyrate improves growth performance of weaned piglets during the first period after weaning</a><br />Leo Christopher</p><p><b>Abstract</b></p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/12">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-42	1048585	12	0	2026-12-05 14:21:44	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Sodium butyrate improves growth performance of weaned piglets during the first period after weaning</a><br />Leo Christopher</p><p><b>Abstract</b></p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/12">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-46	1048585	13	0	2026-12-05 14:22:03	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Lise Kumiega,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/13</p><p>If you have been logged out, you can login again with the username lkumiega.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-47	1048585	14	0	2026-12-05 14:22:22	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/14">Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua</a><br />Patricia Daniel</p><p><b>Abstract</b></p>One of the challenges still to be met in the 21st century is that of genuinely embracing diversity. How can education help to overcome the barriers that continue to exist between people on the basis of language, culture and gender? This case study takes the Atlantic Coast of Nicaragua as an example of a multilingual/multiethnic region and examines how the community university URACCAN is contributing to the development of interculturality. It describes participatory research that was carried out with university staff and students with the intention of defining an intercultural curriculum and appropriate strategies for delivering such. One model used as a basis for discussions was the Model for Community Understanding from the Wales Curriculum Council, which emphasises the belonging of the individual to different communities or cultures at the same time. Factors supporting the development of an intercultural curriculum include the university’s close involvement with the ethnic communities it serves. However, ethno-linguistic power relations within the region and the country as a whole, still militate against egalitarianism within the university. The research highlights the importance of participatory pedagogy as the basis for promoting interculturality and achieving lasting social transformation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/14">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-48	1048585	14	0	2026-12-05 14:22:22	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/14">Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua</a><br />Patricia Daniel</p><p><b>Abstract</b></p>One of the challenges still to be met in the 21st century is that of genuinely embracing diversity. How can education help to overcome the barriers that continue to exist between people on the basis of language, culture and gender? This case study takes the Atlantic Coast of Nicaragua as an example of a multilingual/multiethnic region and examines how the community university URACCAN is contributing to the development of interculturality. It describes participatory research that was carried out with university staff and students with the intention of defining an intercultural curriculum and appropriate strategies for delivering such. One model used as a basis for discussions was the Model for Community Understanding from the Wales Curriculum Council, which emphasises the belonging of the individual to different communities or cultures at the same time. Factors supporting the development of an intercultural curriculum include the university’s close involvement with the ethnic communities it serves. However, ethno-linguistic power relations within the region and the country as a whole, still militate against egalitarianism within the university. The research highlights the importance of participatory pedagogy as the basis for promoting interculturality and achieving lasting social transformation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/14">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-49	1048585	14	0	2026-12-05 14:22:23	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Patricia Daniel" <pdaniel@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Patricia Daniel,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/14</p><p>If you have been logged out, you can login again with the username pdaniel.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-50	1048585	15	0	2026-12-05 14:22:42	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Yam diseases and its management in Nigeria</a><br />Rana Baiyewu</p><p><b>Abstract</b></p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/15">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-51	1048585	15	0	2026-12-05 14:22:42	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Yam diseases and its management in Nigeria</a><br />Rana Baiyewu</p><p><b>Abstract</b></p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/15">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-52	1048585	15	0	2026-12-05 14:22:42	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rana Baiyewu,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Yam diseases and its management in Nigeria, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/15</p><p>If you have been logged out, you can login again with the username rbaiyewu.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/15">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-53	1048585	16	0	2026-12-05 14:23:01	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat</a><br />Rosanna Rossi</p><p><b>Abstract</b></p>Aim of this research is to provide a general situation of cattle slaughtered in Cameroon, as a representative example for the Central African Sub-region. The quality and safety of beef from the abattoir of Yaoundé, the largest in Cameroon, were considered. From January 2009 to March 2012, the pre-slaughter conditions and characteristics of 1953 cattle carcasses were recorded, as well as the pH of m. longissimus thoracis 24 h after slaughter. From these carcasses, 60 were selected to represent the bulls slaughtered. The quality parameters and composition of m. longissimus thoracis were carried out. The origin of most of the cattle was the Guinea High Savannah (74.6%), and transhumance was the common production system (75.5%). Gudali (45.6%), White Fulani (33.3%) and Red Mbororo (20.3%) breeds were predominant. Carcass weight was affected by rearing system and cattle category, and it markedly varied during year. Considering meat quality, the fat content was low (1.2%) and similar between breeds, moreover Gudali showed the toughest meat. Of the cows slaughtered, 27% were pregnant and the most common abnormal conditions encountered were ectoparasites, fatigue, lameness, fungal-like skin lesions, enlarged lymph nodes, respiratory distress, nodular lesions. More than 20% of the carcasses had some organs condemned, mainly for liver flukes (5.17%), and 1.0% of them were completely condemned due to tuberculosis, that also affected 3.28% of lungs. These data could aid authorities draw up programmes with the aim to strengthen cattle production, improve beef supply, control and prevent the observed diseases, and promote the regional trade.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/16">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-54	1048585	16	0	2026-12-05 14:23:01	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat</a><br />Rosanna Rossi</p><p><b>Abstract</b></p>Aim of this research is to provide a general situation of cattle slaughtered in Cameroon, as a representative example for the Central African Sub-region. The quality and safety of beef from the abattoir of Yaoundé, the largest in Cameroon, were considered. From January 2009 to March 2012, the pre-slaughter conditions and characteristics of 1953 cattle carcasses were recorded, as well as the pH of m. longissimus thoracis 24 h after slaughter. From these carcasses, 60 were selected to represent the bulls slaughtered. The quality parameters and composition of m. longissimus thoracis were carried out. The origin of most of the cattle was the Guinea High Savannah (74.6%), and transhumance was the common production system (75.5%). Gudali (45.6%), White Fulani (33.3%) and Red Mbororo (20.3%) breeds were predominant. Carcass weight was affected by rearing system and cattle category, and it markedly varied during year. Considering meat quality, the fat content was low (1.2%) and similar between breeds, moreover Gudali showed the toughest meat. Of the cows slaughtered, 27% were pregnant and the most common abnormal conditions encountered were ectoparasites, fatigue, lameness, fungal-like skin lesions, enlarged lymph nodes, respiratory distress, nodular lesions. More than 20% of the carcasses had some organs condemned, mainly for liver flukes (5.17%), and 1.0% of them were completely condemned due to tuberculosis, that also affected 3.28% of lungs. These data could aid authorities draw up programmes with the aim to strengthen cattle production, improve beef supply, control and prevent the observed diseases, and promote the regional trade.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/16">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-55	1048585	16	0	2026-12-05 14:23:01	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rosanna Rossi" <rrossi@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rosanna Rossi,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/16</p><p>If you have been logged out, you can login again with the username rrossi.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/16">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-56	1048585	17	0	2026-12-05 14:23:20	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran</a><br />Vajiheh Karbasizaed</p><p><b>Abstract</b></p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/17">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-57	1048585	17	0	2026-12-05 14:23:20	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran</a><br />Vajiheh Karbasizaed</p><p><b>Abstract</b></p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/17">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-58	1048585	17	0	2026-12-05 14:23:20	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Vajiheh Karbasizaed,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/17</p><p>If you have been logged out, you can login again with the username vkarbasizaed.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/17">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-59	1048585	18	0	2026-12-05 14:23:39	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/18">Self-Organization in Multi-Level Institutions in Networked Environments</a><br />Valerie Williamson</p><p><b>Abstract</b></p>We compare a setting where actors individually decide whom to sanction with a setting where sanctions are only implemented when actors collectively agree that a certain actor should be sanctioned. Collective sanctioning decisions are problematic due to the difficulty of reaching consensus. However, when a decision is made collectively, perverse sanctioning (e.g. punishing high contributors) by individual actors is ruled out. Therefore, collective sanctioning decisions are likely to be in the interest of the whole group.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/18">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-60	1048585	18	0	2026-12-05 14:23:39	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/18">Self-Organization in Multi-Level Institutions in Networked Environments</a><br />Valerie Williamson</p><p><b>Abstract</b></p>We compare a setting where actors individually decide whom to sanction with a setting where sanctions are only implemented when actors collectively agree that a certain actor should be sanctioned. Collective sanctioning decisions are problematic due to the difficulty of reaching consensus. However, when a decision is made collectively, perverse sanctioning (e.g. punishing high contributors) by individual actors is ruled out. Therefore, collective sanctioning decisions are likely to be in the interest of the whole group.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/18">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-61	1048585	18	0	2026-12-05 14:23:39	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Valerie Williamson,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Self-Organization in Multi-Level Institutions in Networked Environments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/18</p><p>If you have been logged out, you can login again with the username vwilliamson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/18">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-62	1048585	19	0	2026-12-05 14:23:58	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/19">Finocchiaro: Arguments About Arguments</a><br />Zita Woods</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/19">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-63	1048585	19	0	2026-12-05 14:23:58	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/19">Finocchiaro: Arguments About Arguments</a><br />Zita Woods</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/19">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+1	1048585	1	0	2026-12-06 14:23:05	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/1">The influence of lactation on the quantity and quality of cashmere production</a><br />Carlo Corino</p><p><b>Abstract</b></p>The effects of pressed beet pulp silage (PBPS) replacing barley for 10% and 20% (DM basis) were studied on heavy pigs fed dairy whey-diluted diets. 60 Hypor pigs (average initial weight of 28 kg), 30 barrows and 30 gilts, were homogeneously allocated to three exper- imental groups: T1 (control) in which pigs were fed a traditional sweet whey- diluted diet (the ratio between whey and dry matter was 4.5/1); T2 in which PBPS replaced barley for 10% (DM basis) during a first period (from the beginning to the 133rd day of trial) and thereafter for 20% (DM basis); T3 in which PBPS replaced barley for 20% (DM basis) throughout the experimental period. In diets T2 and T3 feed was dairy whey-diluted as in group T1. No significant (P&gt;0.05) differences were observed concerning growth parameters (ADG and FCR). Pigs on diets contain- ing PBPS showed significantly higher (P&lt;0.05) percentages of lean cuts and lower percentages of fat cuts. On the whole, ham weight losses during seasoning were moderate but significantly (P&lt;0.05) more marked for PBPS-fed pigs as a prob- able consequence of their lower adiposity degree. Fatty acid composition of ham fat was unaffected by diets. With regard to m. Semimembranosus colour, pigs receiving PBPS showed lower (P&lt;0.05) "L", "a" and "Chroma" values. From an economical point of view it can be concluded that the use of PBPS (partially replacing barley) and dairy whey in heavy pig production could be of particular interest in areas where both these by products are readily available.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/1">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+2	1048585	1	0	2026-12-06 14:23:05	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/1">The influence of lactation on the quantity and quality of cashmere production</a><br />Carlo Corino</p><p><b>Abstract</b></p>The effects of pressed beet pulp silage (PBPS) replacing barley for 10% and 20% (DM basis) were studied on heavy pigs fed dairy whey-diluted diets. 60 Hypor pigs (average initial weight of 28 kg), 30 barrows and 30 gilts, were homogeneously allocated to three exper- imental groups: T1 (control) in which pigs were fed a traditional sweet whey- diluted diet (the ratio between whey and dry matter was 4.5/1); T2 in which PBPS replaced barley for 10% (DM basis) during a first period (from the beginning to the 133rd day of trial) and thereafter for 20% (DM basis); T3 in which PBPS replaced barley for 20% (DM basis) throughout the experimental period. In diets T2 and T3 feed was dairy whey-diluted as in group T1. No significant (P&gt;0.05) differences were observed concerning growth parameters (ADG and FCR). Pigs on diets contain- ing PBPS showed significantly higher (P&lt;0.05) percentages of lean cuts and lower percentages of fat cuts. On the whole, ham weight losses during seasoning were moderate but significantly (P&lt;0.05) more marked for PBPS-fed pigs as a prob- able consequence of their lower adiposity degree. Fatty acid composition of ham fat was unaffected by diets. With regard to m. Semimembranosus colour, pigs receiving PBPS showed lower (P&lt;0.05) "L", "a" and "Chroma" values. From an economical point of view it can be concluded that the use of PBPS (partially replacing barley) and dairy whey in heavy pig production could be of particular interest in areas where both these by products are readily available.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/1">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+3	1048585	1	0	2026-12-06 14:23:05	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Carlo Corino" <ccorino@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Carlo Corino,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The influence of lactation on the quantity and quality of cashmere production, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/1</p><p>If you have been logged out, you can login again with the username ccorino.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+4	1048585	2	0	2026-12-06 14:23:46	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence</a><br />Catherine Kwantes, Urho Kekkonen</p><p><b>Abstract</b></p><p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/2">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+27	1048585	7	0	2026-12-06 14:25:49	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank van Laerhoven" <fvanlaerhoven@mailinator.com>			Submission Acknowledgement	<p>Dear Frank van Laerhoven,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Elinor Ostrom, provided the following details:</p><p>Developing efficacy beliefs in the classroom<br>Elinor Ostrom, Indiana University<br>Frank van Laerhoven, Indiana University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+5	1048585	2	0	2026-12-06 14:23:46	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence</a><br />Catherine Kwantes, Urho Kekkonen</p><p><b>Abstract</b></p><p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/2">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+6	1048585	2	0	2026-12-06 14:23:46	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Catherine Kwantes,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/2</p><p>If you have been logged out, you can login again with the username ckwantes.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/2">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+7	1048585	2	0	2026-12-06 14:23:46	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Urho Kekkonen" <notanemailukk@mailinator.com>			Submission Acknowledgement	<p>Dear Urho Kekkonen,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Catherine Kwantes, provided the following details:</p><p>The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence<br>Catherine Kwantes, University of Windsor<br>Urho Kekkonen, </p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+8	1048585	3	0	2026-12-06 14:24:06	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice</a><br />Craig Montgomerie, Mark Irvine</p><p><b>Abstract</b></p>The integration of technology into the classroom is a major issue in education today. Many national and provincial initiatives specify the technology skills that students must demonstrate at each grade level. The Government of the Province of Alberta in Canada, has mandated the implementation of a new curriculum which began in September of 2000, called Information and Communication Technology. This curriculum is infused within core courses and specifies what students are “expected to know, be able to do, and be like with respect to technology” (Alberta Learning, 2000). Since teachers are required to implement this new curriculum, school jurisdictions are turning to professional development strategies and hiring standards to upgrade teachers’ computer skills to meet this goal. This paper summarizes the results of a telephone survey administered to all public school jurisdictions in the Province of Alberta with a 100% response rate. We examined the computer skills that school jurisdictions require of newly hired teachers, and the support strategies employed for currently employed teachers.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/3">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+9	1048585	3	0	2026-12-06 14:24:07	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice</a><br />Craig Montgomerie, Mark Irvine</p><p><b>Abstract</b></p>The integration of technology into the classroom is a major issue in education today. Many national and provincial initiatives specify the technology skills that students must demonstrate at each grade level. The Government of the Province of Alberta in Canada, has mandated the implementation of a new curriculum which began in September of 2000, called Information and Communication Technology. This curriculum is infused within core courses and specifies what students are “expected to know, be able to do, and be like with respect to technology” (Alberta Learning, 2000). Since teachers are required to implement this new curriculum, school jurisdictions are turning to professional development strategies and hiring standards to upgrade teachers’ computer skills to meet this goal. This paper summarizes the results of a telephone survey administered to all public school jurisdictions in the Province of Alberta with a 100% response rate. We examined the computer skills that school jurisdictions require of newly hired teachers, and the support strategies employed for currently employed teachers.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/3">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+10	1048585	3	0	2026-12-06 14:24:07	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Craig Montgomerie" <cmontgomerie@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Craig Montgomerie,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/3</p><p>If you have been logged out, you can login again with the username cmontgomerie.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/3">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+11	1048585	3	0	2026-12-06 14:24:07	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Mark Irvine" <mirvine@mailinator.com>			Submission Acknowledgement	<p>Dear Mark Irvine,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Craig Montgomerie, provided the following details:</p><p>Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice<br>Craig Montgomerie, University of Alberta<br>Mark Irvine, University of Victoria</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+12	1048585	4	0	2026-12-06 14:24:39	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/4">Genetic transformation of forest trees</a><br />Diaga Diouf</p><p><b>Abstract</b></p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/4">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+13	1048585	4	0	2026-12-06 14:24:39	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/4">Genetic transformation of forest trees</a><br />Diaga Diouf</p><p><b>Abstract</b></p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/4">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+14	1048585	4	0	2026-12-06 14:24:39	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Diaga Diouf,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Genetic transformation of forest trees, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/4</p><p>If you have been logged out, you can login again with the username ddiouf.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+15	1048585	4	3	2026-12-06 14:24:43	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, Genetic transformation of forest trees, the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+16	1048585	4	3	2026-12-06 14:24:46	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			We have reversed the decision to decline your submission	<p>Dear Diaga Diouf,</p>\n<p>The decision to decline your submission, Genetic transformation of forest trees, has been reversed. \nA moderator will look further at your submission before deciding whether to decline \nor post the submission.</p>\n<p>Occasionally, a decision to decline a submission will be recorded accidentally in \nour system and must be reverted. I apologize for any confusion this may have caused.</p>\n<p>We will contact you if we need any further assistance.</p>\n<p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>\n
+17	1048585	4	3	2026-12-06 14:24:48	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, Genetic transformation of forest trees, the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+18	1048585	5	0	2026-12-06 14:25:04	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement</a><br />Dana Phillips</p><p><b>Abstract</b></p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/5">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+19	1048585	5	0	2026-12-06 14:25:04	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement</a><br />Dana Phillips</p><p><b>Abstract</b></p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/5">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+20	1048585	5	0	2026-12-06 14:25:05	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Dana Phillips,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/5</p><p>If you have been logged out, you can login again with the username dphillips.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+21	1048585	6	0	2026-12-06 14:25:29	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/6">Developing efficacy beliefs in the classroom</a><br />Domatilia Sokoloff</p><p><b>Abstract</b></p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/6">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+28	1048585	8	0	2026-12-06 14:26:07	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Hansen & Pinto: Reason Reclaimed</a><br />Fabio Paglieri</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/8">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+22	1048585	6	0	2026-12-06 14:25:29	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/6">Developing efficacy beliefs in the classroom</a><br />Domatilia Sokoloff</p><p><b>Abstract</b></p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/6">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+23	1048585	6	0	2026-12-06 14:25:29	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Domatilia Sokoloff" <dsokoloff@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Domatilia Sokoloff,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/6</p><p>If you have been logged out, you can login again with the username dsokoloff.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/6">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+24	1048585	7	0	2026-12-06 14:25:49	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/7">Developing efficacy beliefs in the classroom</a><br />Elinor Ostrom, Frank van Laerhoven</p><p><b>Abstract</b></p>The study of the commons has expe- rienced substantial growth and development over the past decades.1 Distinguished scholars in many disciplines had long studied how specific resources were managed or mismanaged at particular times and places (Coward 1980; De los Reyes 1980; MacKenzie 1979; Wittfogel 1957), but researchers who studied specific commons before the mid-1980s were, however, less likely than their contemporary colleagues to be well informed about the work of scholars in other disciplines, about other sec- tors in their own region of interest, or in other regions of the world.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/7">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+25	1048585	7	0	2026-12-06 14:25:49	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/7">Developing efficacy beliefs in the classroom</a><br />Elinor Ostrom, Frank van Laerhoven</p><p><b>Abstract</b></p>The study of the commons has expe- rienced substantial growth and development over the past decades.1 Distinguished scholars in many disciplines had long studied how specific resources were managed or mismanaged at particular times and places (Coward 1980; De los Reyes 1980; MacKenzie 1979; Wittfogel 1957), but researchers who studied specific commons before the mid-1980s were, however, less likely than their contemporary colleagues to be well informed about the work of scholars in other disciplines, about other sec- tors in their own region of interest, or in other regions of the world.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/7">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+26	1048585	7	0	2026-12-06 14:25:49	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Elinor Ostrom" <eostrom@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Elinor Ostrom,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/7</p><p>If you have been logged out, you can login again with the username eostrom.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+29	1048585	8	0	2026-12-06 14:26:08	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Hansen & Pinto: Reason Reclaimed</a><br />Fabio Paglieri</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/8">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+30	1048585	8	0	2026-12-06 14:26:08	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Fabio Paglieri,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hansen & Pinto: Reason Reclaimed, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/8</p><p>If you have been logged out, you can login again with the username fpaglieri.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/8">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+31	1048585	9	0	2026-12-06 14:26:27	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/9">Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence</a><br />John Mwandenga</p><p><b>Abstract</b></p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/9">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+32	1048585	9	0	2026-12-06 14:26:27	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/9">Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence</a><br />John Mwandenga</p><p><b>Abstract</b></p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/9">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+33	1048585	9	0	2026-12-06 14:26:27	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Mwandenga" <jmwandenga@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Mwandenga,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/9</p><p>If you have been logged out, you can login again with the username jmwandenga.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/9">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+43	1048585	12	0	2026-12-06 14:27:25	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Leo Christopher" <lchristopher@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Leo Christopher,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Sodium butyrate improves growth performance of weaned piglets during the first period after weaning, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/12</p><p>If you have been logged out, you can login again with the username lchristopher.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/12">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+34	1048585	10	0	2026-12-06 14:26:46	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Condensing Water Availability Models to Focus on Specific Water Management Systems</a><br />John Novak</p><p><b>Abstract</b></p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/10">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+35	1048585	10	0	2026-12-06 14:26:46	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Condensing Water Availability Models to Focus on Specific Water Management Systems</a><br />John Novak</p><p><b>Abstract</b></p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/10">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+36	1048585	10	0	2026-12-06 14:26:46	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Novak" <jnovak@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Novak,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Condensing Water Availability Models to Focus on Specific Water Management Systems, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/10</p><p>If you have been logged out, you can login again with the username jnovak.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/10">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+37	1048585	11	0	2026-12-06 14:27:05	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Learning Sustainable Design through Service</a><br />Karim Al-Khafaji, Margaret Morse</p><p><b>Abstract</b></p>Environmental sustainability and sustainable development principles are vital topics that engineering education has largely failed to address. Service-learning, which integrates social service into an academic setting, is an emerging tool that can be leveraged to teach sustainable design to future engineers. We present a model of using service-learning to teach sustainable design based on the experiences of the Stanford chapter of Engineers for a Sustainable World. The model involves the identification of projects and partner organizations, a student led, project-based design course, and internships coordinated with partner organizations. The model has been very successful, although limitations and challenges exist. These are discussed along with future directions for expanding the model.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+44	1048585	13	0	2026-12-06 14:27:44	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions</a><br />Lise Kumiega</p><p><b>Abstract</b></p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+45	1048585	13	0	2026-12-06 14:27:44	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions</a><br />Lise Kumiega</p><p><b>Abstract</b></p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+64	1048585	19	0	2026-12-06 14:29:42	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Zita Woods,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Finocchiaro: Arguments About Arguments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/19</p><p>If you have been logged out, you can login again with the username zwoods.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/19">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+38	1048585	11	0	2026-12-06 14:27:05	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Learning Sustainable Design through Service</a><br />Karim Al-Khafaji, Margaret Morse</p><p><b>Abstract</b></p>Environmental sustainability and sustainable development principles are vital topics that engineering education has largely failed to address. Service-learning, which integrates social service into an academic setting, is an emerging tool that can be leveraged to teach sustainable design to future engineers. We present a model of using service-learning to teach sustainable design based on the experiences of the Stanford chapter of Engineers for a Sustainable World. The model involves the identification of projects and partner organizations, a student led, project-based design course, and internships coordinated with partner organizations. The model has been very successful, although limitations and challenges exist. These are discussed along with future directions for expanding the model.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+39	1048585	11	0	2026-12-06 14:27:05	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Karim Al-Khafaji" <kalkhafaji@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Karim Al-Khafaji,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Learning Sustainable Design through Service, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/11</p><p>If you have been logged out, you can login again with the username kalkhafaji.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+40	1048585	11	0	2026-12-06 14:27:05	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Margaret Morse" <mmorse@mailinator.com>			Submission Acknowledgement	<p>Dear Margaret Morse,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Karim Al-Khafaji, provided the following details:</p><p>Learning Sustainable Design through Service<br>Karim Al-Khafaji, Stanford University<br>Margaret Morse, Stanford University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+41	1048585	12	0	2026-12-06 14:27:25	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Sodium butyrate improves growth performance of weaned piglets during the first period after weaning</a><br />Leo Christopher</p><p><b>Abstract</b></p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/12">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+42	1048585	12	0	2026-12-06 14:27:25	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Sodium butyrate improves growth performance of weaned piglets during the first period after weaning</a><br />Leo Christopher</p><p><b>Abstract</b></p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/12">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+46	1048585	13	0	2026-12-06 14:27:44	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Lise Kumiega,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/13</p><p>If you have been logged out, you can login again with the username lkumiega.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+47	1048585	14	0	2026-12-06 14:28:03	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/14">Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua</a><br />Patricia Daniel</p><p><b>Abstract</b></p>One of the challenges still to be met in the 21st century is that of genuinely embracing diversity. How can education help to overcome the barriers that continue to exist between people on the basis of language, culture and gender? This case study takes the Atlantic Coast of Nicaragua as an example of a multilingual/multiethnic region and examines how the community university URACCAN is contributing to the development of interculturality. It describes participatory research that was carried out with university staff and students with the intention of defining an intercultural curriculum and appropriate strategies for delivering such. One model used as a basis for discussions was the Model for Community Understanding from the Wales Curriculum Council, which emphasises the belonging of the individual to different communities or cultures at the same time. Factors supporting the development of an intercultural curriculum include the university’s close involvement with the ethnic communities it serves. However, ethno-linguistic power relations within the region and the country as a whole, still militate against egalitarianism within the university. The research highlights the importance of participatory pedagogy as the basis for promoting interculturality and achieving lasting social transformation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/14">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+48	1048585	14	0	2026-12-06 14:28:03	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/14">Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua</a><br />Patricia Daniel</p><p><b>Abstract</b></p>One of the challenges still to be met in the 21st century is that of genuinely embracing diversity. How can education help to overcome the barriers that continue to exist between people on the basis of language, culture and gender? This case study takes the Atlantic Coast of Nicaragua as an example of a multilingual/multiethnic region and examines how the community university URACCAN is contributing to the development of interculturality. It describes participatory research that was carried out with university staff and students with the intention of defining an intercultural curriculum and appropriate strategies for delivering such. One model used as a basis for discussions was the Model for Community Understanding from the Wales Curriculum Council, which emphasises the belonging of the individual to different communities or cultures at the same time. Factors supporting the development of an intercultural curriculum include the university’s close involvement with the ethnic communities it serves. However, ethno-linguistic power relations within the region and the country as a whole, still militate against egalitarianism within the university. The research highlights the importance of participatory pedagogy as the basis for promoting interculturality and achieving lasting social transformation.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/14">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+49	1048585	14	0	2026-12-06 14:28:03	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Patricia Daniel" <pdaniel@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Patricia Daniel,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/14</p><p>If you have been logged out, you can login again with the username pdaniel.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+50	1048585	15	0	2026-12-06 14:28:23	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Yam diseases and its management in Nigeria</a><br />Rana Baiyewu</p><p><b>Abstract</b></p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/15">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+51	1048585	15	0	2026-12-06 14:28:23	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Yam diseases and its management in Nigeria</a><br />Rana Baiyewu</p><p><b>Abstract</b></p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/15">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+52	1048585	15	0	2026-12-06 14:28:23	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rana Baiyewu,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Yam diseases and its management in Nigeria, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/15</p><p>If you have been logged out, you can login again with the username rbaiyewu.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/15">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+53	1048585	16	0	2026-12-06 14:28:43	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat</a><br />Rosanna Rossi</p><p><b>Abstract</b></p>Aim of this research is to provide a general situation of cattle slaughtered in Cameroon, as a representative example for the Central African Sub-region. The quality and safety of beef from the abattoir of Yaoundé, the largest in Cameroon, were considered. From January 2009 to March 2012, the pre-slaughter conditions and characteristics of 1953 cattle carcasses were recorded, as well as the pH of m. longissimus thoracis 24 h after slaughter. From these carcasses, 60 were selected to represent the bulls slaughtered. The quality parameters and composition of m. longissimus thoracis were carried out. The origin of most of the cattle was the Guinea High Savannah (74.6%), and transhumance was the common production system (75.5%). Gudali (45.6%), White Fulani (33.3%) and Red Mbororo (20.3%) breeds were predominant. Carcass weight was affected by rearing system and cattle category, and it markedly varied during year. Considering meat quality, the fat content was low (1.2%) and similar between breeds, moreover Gudali showed the toughest meat. Of the cows slaughtered, 27% were pregnant and the most common abnormal conditions encountered were ectoparasites, fatigue, lameness, fungal-like skin lesions, enlarged lymph nodes, respiratory distress, nodular lesions. More than 20% of the carcasses had some organs condemned, mainly for liver flukes (5.17%), and 1.0% of them were completely condemned due to tuberculosis, that also affected 3.28% of lungs. These data could aid authorities draw up programmes with the aim to strengthen cattle production, improve beef supply, control and prevent the observed diseases, and promote the regional trade.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/16">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+54	1048585	16	0	2026-12-06 14:28:43	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat</a><br />Rosanna Rossi</p><p><b>Abstract</b></p>Aim of this research is to provide a general situation of cattle slaughtered in Cameroon, as a representative example for the Central African Sub-region. The quality and safety of beef from the abattoir of Yaoundé, the largest in Cameroon, were considered. From January 2009 to March 2012, the pre-slaughter conditions and characteristics of 1953 cattle carcasses were recorded, as well as the pH of m. longissimus thoracis 24 h after slaughter. From these carcasses, 60 were selected to represent the bulls slaughtered. The quality parameters and composition of m. longissimus thoracis were carried out. The origin of most of the cattle was the Guinea High Savannah (74.6%), and transhumance was the common production system (75.5%). Gudali (45.6%), White Fulani (33.3%) and Red Mbororo (20.3%) breeds were predominant. Carcass weight was affected by rearing system and cattle category, and it markedly varied during year. Considering meat quality, the fat content was low (1.2%) and similar between breeds, moreover Gudali showed the toughest meat. Of the cows slaughtered, 27% were pregnant and the most common abnormal conditions encountered were ectoparasites, fatigue, lameness, fungal-like skin lesions, enlarged lymph nodes, respiratory distress, nodular lesions. More than 20% of the carcasses had some organs condemned, mainly for liver flukes (5.17%), and 1.0% of them were completely condemned due to tuberculosis, that also affected 3.28% of lungs. These data could aid authorities draw up programmes with the aim to strengthen cattle production, improve beef supply, control and prevent the observed diseases, and promote the regional trade.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/16">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+55	1048585	16	0	2026-12-06 14:28:43	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rosanna Rossi" <rrossi@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rosanna Rossi,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/16</p><p>If you have been logged out, you can login again with the username rrossi.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/16">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+56	1048585	17	0	2026-12-06 14:29:02	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran</a><br />Vajiheh Karbasizaed</p><p><b>Abstract</b></p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/17">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+57	1048585	17	0	2026-12-06 14:29:02	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran</a><br />Vajiheh Karbasizaed</p><p><b>Abstract</b></p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/17">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+58	1048585	17	0	2026-12-06 14:29:02	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Vajiheh Karbasizaed,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/17</p><p>If you have been logged out, you can login again with the username vkarbasizaed.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/17">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+59	1048585	18	0	2026-12-06 14:29:22	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/18">Self-Organization in Multi-Level Institutions in Networked Environments</a><br />Valerie Williamson</p><p><b>Abstract</b></p>We compare a setting where actors individually decide whom to sanction with a setting where sanctions are only implemented when actors collectively agree that a certain actor should be sanctioned. Collective sanctioning decisions are problematic due to the difficulty of reaching consensus. However, when a decision is made collectively, perverse sanctioning (e.g. punishing high contributors) by individual actors is ruled out. Therefore, collective sanctioning decisions are likely to be in the interest of the whole group.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/18">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+60	1048585	18	0	2026-12-06 14:29:22	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/18">Self-Organization in Multi-Level Institutions in Networked Environments</a><br />Valerie Williamson</p><p><b>Abstract</b></p>We compare a setting where actors individually decide whom to sanction with a setting where sanctions are only implemented when actors collectively agree that a certain actor should be sanctioned. Collective sanctioning decisions are problematic due to the difficulty of reaching consensus. However, when a decision is made collectively, perverse sanctioning (e.g. punishing high contributors) by individual actors is ruled out. Therefore, collective sanctioning decisions are likely to be in the interest of the whole group.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/18">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+61	1048585	18	0	2026-12-06 14:29:22	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Valerie Williamson,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Self-Organization in Multi-Level Institutions in Networked Environments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/18</p><p>If you have been logged out, you can login again with the username vwilliamson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/18">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+62	1048585	19	0	2026-12-06 14:29:42	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear David Buskins,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/19">Finocchiaro: Arguments About Arguments</a><br />Zita Woods</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/19">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+63	1048585	19	0	2026-12-06 14:29:42	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Stephanie Berardo" <sberardo@mailinator.com>			You have been assigned as a moderator on a submission to Public Knowledge Preprint Server	<p>Dear Stephanie Berardo,</p><p>The following preprint has been assigned to you to see through the screening process in your role as Moderator.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/19">Finocchiaro: Arguments About Arguments</a><br />Zita Woods</p><p><b>Abstract</b></p>None.<p>Please login to <a href="http://localhost/index.php/publicknowledge/workflow/access/19">view the preprint</a>. Use the Discussions section to contact the author if you have any questions. Please post the preprint once you are satisfied that it meets all requirements.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
 \.
 
 
@@ -7322,152 +7322,152 @@ COPY public.email_templates_settings (email_template_setting_id, email_id, local
 --
 
 COPY public.event_log (log_id, assoc_type, assoc_id, user_id, date_logged, event_type, message, is_translated) FROM stdin;
-1	1048585	1	7	2026-12-05 14:17:16	268435458	submission.event.general.metadataUpdated	f
-2	1048585	1	7	2026-12-05 14:17:16	268435458	submission.event.general.metadataUpdated	f
-3	515	1	7	2026-12-05 14:17:25	1342177281	submission.event.fileUploaded	f
-4	1048585	1	7	2026-12-05 14:17:25	1342177288	submission.event.fileRevised	f
-5	515	1	7	2026-12-05 14:17:27	1342177296	submission.event.fileEdited	f
-6	1048585	1	7	2026-12-05 14:17:27	268435457	submission.event.submissionSubmitted	f
-7	1048585	2	8	2026-12-05 14:17:34	268435458	submission.event.general.metadataUpdated	f
-8	1048585	2	8	2026-12-05 14:17:34	268435458	submission.event.general.metadataUpdated	f
-9	1048585	2	8	2026-12-05 14:17:48	268435458	submission.event.general.metadataUpdated	f
-10	515	2	8	2026-12-05 14:17:55	1342177281	submission.event.fileUploaded	f
-11	1048585	2	8	2026-12-05 14:17:55	1342177288	submission.event.fileRevised	f
-12	515	2	8	2026-12-05 14:17:58	1342177296	submission.event.fileEdited	f
-13	1048585	2	8	2026-12-05 14:18:08	268435457	submission.event.submissionSubmitted	f
-14	1048585	2	3	2026-12-05 14:18:13	268435462	publication.event.published	f
-15	1048585	3	9	2026-12-05 14:18:18	268435458	submission.event.general.metadataUpdated	f
-16	1048585	3	9	2026-12-05 14:18:18	268435458	submission.event.general.metadataUpdated	f
-17	515	3	9	2026-12-05 14:18:26	1342177281	submission.event.fileUploaded	f
-18	1048585	3	9	2026-12-05 14:18:26	1342177288	submission.event.fileRevised	f
-19	515	3	9	2026-12-05 14:18:28	1342177296	submission.event.fileEdited	f
-20	1048585	3	9	2026-12-05 14:18:29	268435457	submission.event.submissionSubmitted	f
-21	1048585	3	3	2026-12-05 14:18:32	268435462	publication.event.published	f
-22	1048585	3	3	2026-12-05 14:18:36	268435463	publication.event.unpublished	f
-23	1048585	3	3	2026-12-05 14:18:37	268435458	submission.event.general.metadataUpdated	f
-24	1048585	3	3	2026-12-05 14:18:39	268435462	publication.event.published	f
-25	1048585	3	3	2026-12-05 14:18:42	268435458	submission.event.general.metadataUpdated	f
-26	1048585	3	3	2026-12-05 14:18:42	268435464	publication.event.versionCreated	f
-27	515	4	3	2026-12-05 14:18:42	1342177281	submission.event.fileUploaded	f
-28	1048585	3	3	2026-12-05 14:18:42	1342177288	submission.event.fileRevised	f
-29	1048585	3	3	2026-12-05 14:18:43	268435458	submission.event.general.metadataUpdated	f
-30	1048585	3	3	2026-12-05 14:18:46	268435462	publication.event.versionPublished	f
-31	1048585	4	10	2026-12-05 14:18:50	268435458	submission.event.general.metadataUpdated	f
-32	1048585	4	10	2026-12-05 14:18:50	268435458	submission.event.general.metadataUpdated	f
-33	515	5	10	2026-12-05 14:18:58	1342177281	submission.event.fileUploaded	f
-34	1048585	4	10	2026-12-05 14:18:58	1342177288	submission.event.fileRevised	f
-35	515	5	10	2026-12-05 14:19:00	1342177296	submission.event.fileEdited	f
-36	1048585	4	10	2026-12-05 14:19:01	268435457	submission.event.submissionSubmitted	f
-37	1048585	4	3	2026-12-05 14:19:05	805306371	editor.submission.decision.decline.log	f
-38	1048585	4	3	2026-12-05 14:19:08	805306371	editor.submission.decision.revertDecline.log	f
-39	1048585	4	3	2026-12-05 14:19:10	805306371	editor.submission.decision.decline.log	f
-40	1048585	5	11	2026-12-05 14:19:15	268435458	submission.event.general.metadataUpdated	f
-41	1048585	5	11	2026-12-05 14:19:15	268435458	submission.event.general.metadataUpdated	f
-42	515	6	11	2026-12-05 14:19:24	1342177281	submission.event.fileUploaded	f
-43	1048585	5	11	2026-12-05 14:19:24	1342177288	submission.event.fileRevised	f
-44	515	6	11	2026-12-05 14:19:26	1342177296	submission.event.fileEdited	f
-45	1048585	5	11	2026-12-05 14:19:26	268435457	submission.event.submissionSubmitted	f
-46	1048585	5	3	2026-12-05 14:19:30	268435462	publication.event.published	f
-47	1048585	5	3	2026-12-05 14:19:32	268435463	publication.event.unpublished	f
-48	1048585	5	3	2026-12-05 14:19:36	268435462	publication.event.published	f
-49	1048585	6	12	2026-12-05 14:19:40	268435458	submission.event.general.metadataUpdated	f
-50	1048585	6	12	2026-12-05 14:19:40	268435458	submission.event.general.metadataUpdated	f
-51	515	7	12	2026-12-05 14:19:49	1342177281	submission.event.fileUploaded	f
-52	1048585	6	12	2026-12-05 14:19:49	1342177288	submission.event.fileRevised	f
-53	515	7	12	2026-12-05 14:19:51	1342177296	submission.event.fileEdited	f
-54	1048585	6	12	2026-12-05 14:19:51	268435457	submission.event.submissionSubmitted	f
-55	1048585	6	3	2026-12-05 14:19:54	268435462	publication.event.published	f
-56	1048585	7	13	2026-12-05 14:19:59	268435458	submission.event.general.metadataUpdated	f
-57	1048585	7	13	2026-12-05 14:19:59	268435458	submission.event.general.metadataUpdated	f
-58	515	8	13	2026-12-05 14:20:07	1342177281	submission.event.fileUploaded	f
-59	1048585	7	13	2026-12-05 14:20:07	1342177288	submission.event.fileRevised	f
-60	515	8	13	2026-12-05 14:20:10	1342177296	submission.event.fileEdited	f
-61	1048585	7	13	2026-12-05 14:20:10	268435457	submission.event.submissionSubmitted	f
-62	1048585	7	3	2026-12-05 14:20:13	268435462	publication.event.published	f
-63	1048585	8	14	2026-12-05 14:20:18	268435458	submission.event.general.metadataUpdated	f
-64	1048585	8	14	2026-12-05 14:20:18	268435458	submission.event.general.metadataUpdated	f
-65	515	9	14	2026-12-05 14:20:26	1342177281	submission.event.fileUploaded	f
-66	1048585	8	14	2026-12-05 14:20:26	1342177288	submission.event.fileRevised	f
-67	515	9	14	2026-12-05 14:20:28	1342177296	submission.event.fileEdited	f
-68	1048585	8	14	2026-12-05 14:20:29	268435457	submission.event.submissionSubmitted	f
-69	1048585	8	3	2026-12-05 14:20:32	268435462	publication.event.published	f
-70	1048585	9	15	2026-12-05 14:20:37	268435458	submission.event.general.metadataUpdated	f
-71	1048585	9	15	2026-12-05 14:20:37	268435458	submission.event.general.metadataUpdated	f
-72	515	10	15	2026-12-05 14:20:45	1342177281	submission.event.fileUploaded	f
-73	1048585	9	15	2026-12-05 14:20:45	1342177288	submission.event.fileRevised	f
-74	515	10	15	2026-12-05 14:20:47	1342177296	submission.event.fileEdited	f
-75	1048585	9	15	2026-12-05 14:20:48	268435457	submission.event.submissionSubmitted	f
-76	1048585	9	3	2026-12-05 14:20:51	268435462	publication.event.published	f
-77	1048585	10	16	2026-12-05 14:20:55	268435458	submission.event.general.metadataUpdated	f
-78	1048585	10	16	2026-12-05 14:20:55	268435458	submission.event.general.metadataUpdated	f
-79	515	11	16	2026-12-05 14:21:04	1342177281	submission.event.fileUploaded	f
-80	1048585	10	16	2026-12-05 14:21:04	1342177288	submission.event.fileRevised	f
-81	515	11	16	2026-12-05 14:21:06	1342177296	submission.event.fileEdited	f
-82	1048585	10	16	2026-12-05 14:21:06	268435457	submission.event.submissionSubmitted	f
-83	1048585	10	3	2026-12-05 14:21:10	268435462	publication.event.published	f
-84	1048585	11	17	2026-12-05 14:21:14	268435458	submission.event.general.metadataUpdated	f
-85	1048585	11	17	2026-12-05 14:21:14	268435458	submission.event.general.metadataUpdated	f
-86	515	12	17	2026-12-05 14:21:23	1342177281	submission.event.fileUploaded	f
-87	1048585	11	17	2026-12-05 14:21:23	1342177288	submission.event.fileRevised	f
-88	515	12	17	2026-12-05 14:21:25	1342177296	submission.event.fileEdited	f
-89	1048585	11	17	2026-12-05 14:21:25	268435457	submission.event.submissionSubmitted	f
-90	1048585	11	3	2026-12-05 14:21:29	268435462	publication.event.published	f
-91	1048585	12	18	2026-12-05 14:21:33	268435458	submission.event.general.metadataUpdated	f
-92	1048585	12	18	2026-12-05 14:21:33	268435458	submission.event.general.metadataUpdated	f
-93	515	13	18	2026-12-05 14:21:42	1342177281	submission.event.fileUploaded	f
-94	1048585	12	18	2026-12-05 14:21:42	1342177288	submission.event.fileRevised	f
-95	515	13	18	2026-12-05 14:21:44	1342177296	submission.event.fileEdited	f
-96	1048585	12	18	2026-12-05 14:21:44	268435457	submission.event.submissionSubmitted	f
-97	1048585	12	3	2026-12-05 14:21:48	268435462	publication.event.published	f
-98	1048585	13	19	2026-12-05 14:21:52	268435458	submission.event.general.metadataUpdated	f
-99	1048585	13	19	2026-12-05 14:21:52	268435458	submission.event.general.metadataUpdated	f
-100	515	14	19	2026-12-05 14:22:01	1342177281	submission.event.fileUploaded	f
-101	1048585	13	19	2026-12-05 14:22:01	1342177288	submission.event.fileRevised	f
-102	515	14	19	2026-12-05 14:22:03	1342177296	submission.event.fileEdited	f
-103	1048585	13	19	2026-12-05 14:22:03	268435457	submission.event.submissionSubmitted	f
-104	1048585	13	3	2026-12-05 14:22:07	268435462	publication.event.published	f
-105	1048585	14	20	2026-12-05 14:22:11	268435458	submission.event.general.metadataUpdated	f
-106	1048585	14	20	2026-12-05 14:22:11	268435458	submission.event.general.metadataUpdated	f
-107	515	15	20	2026-12-05 14:22:20	1342177281	submission.event.fileUploaded	f
-108	1048585	14	20	2026-12-05 14:22:20	1342177288	submission.event.fileRevised	f
-109	515	15	20	2026-12-05 14:22:22	1342177296	submission.event.fileEdited	f
-110	1048585	14	20	2026-12-05 14:22:22	268435457	submission.event.submissionSubmitted	f
-111	1048585	14	3	2026-12-05 14:22:26	268435462	publication.event.published	f
-112	1048585	15	21	2026-12-05 14:22:30	268435458	submission.event.general.metadataUpdated	f
-113	1048585	15	21	2026-12-05 14:22:31	268435458	submission.event.general.metadataUpdated	f
-114	515	16	21	2026-12-05 14:22:39	1342177281	submission.event.fileUploaded	f
-115	1048585	15	21	2026-12-05 14:22:39	1342177288	submission.event.fileRevised	f
-116	515	16	21	2026-12-05 14:22:41	1342177296	submission.event.fileEdited	f
-117	1048585	15	21	2026-12-05 14:22:42	268435457	submission.event.submissionSubmitted	f
-118	1048585	15	3	2026-12-05 14:22:45	268435462	publication.event.published	f
-119	1048585	16	22	2026-12-05 14:22:50	268435458	submission.event.general.metadataUpdated	f
-120	1048585	16	22	2026-12-05 14:22:50	268435458	submission.event.general.metadataUpdated	f
-121	515	17	22	2026-12-05 14:22:58	1342177281	submission.event.fileUploaded	f
-122	1048585	16	22	2026-12-05 14:22:58	1342177288	submission.event.fileRevised	f
-123	515	17	22	2026-12-05 14:23:00	1342177296	submission.event.fileEdited	f
-124	1048585	16	22	2026-12-05 14:23:01	268435457	submission.event.submissionSubmitted	f
-125	1048585	16	3	2026-12-05 14:23:04	268435462	publication.event.published	f
-126	1048585	17	23	2026-12-05 14:23:09	268435458	submission.event.general.metadataUpdated	f
-127	1048585	17	23	2026-12-05 14:23:09	268435458	submission.event.general.metadataUpdated	f
-128	515	18	23	2026-12-05 14:23:17	1342177281	submission.event.fileUploaded	f
-129	1048585	17	23	2026-12-05 14:23:17	1342177288	submission.event.fileRevised	f
-130	515	18	23	2026-12-05 14:23:19	1342177296	submission.event.fileEdited	f
-131	1048585	17	23	2026-12-05 14:23:20	268435457	submission.event.submissionSubmitted	f
-132	1048585	17	3	2026-12-05 14:23:23	268435462	publication.event.published	f
-133	1048585	18	24	2026-12-05 14:23:28	268435458	submission.event.general.metadataUpdated	f
-134	1048585	18	24	2026-12-05 14:23:28	268435458	submission.event.general.metadataUpdated	f
-135	515	19	24	2026-12-05 14:23:36	1342177281	submission.event.fileUploaded	f
-136	1048585	18	24	2026-12-05 14:23:36	1342177288	submission.event.fileRevised	f
-137	515	19	24	2026-12-05 14:23:38	1342177296	submission.event.fileEdited	f
-138	1048585	18	24	2026-12-05 14:23:39	268435457	submission.event.submissionSubmitted	f
-139	1048585	18	3	2026-12-05 14:23:42	268435462	publication.event.published	f
-140	1048585	19	25	2026-12-05 14:23:47	268435458	submission.event.general.metadataUpdated	f
-141	1048585	19	25	2026-12-05 14:23:47	268435458	submission.event.general.metadataUpdated	f
-142	515	20	25	2026-12-05 14:23:55	1342177281	submission.event.fileUploaded	f
-143	1048585	19	25	2026-12-05 14:23:55	1342177288	submission.event.fileRevised	f
-144	515	20	25	2026-12-05 14:23:57	1342177296	submission.event.fileEdited	f
-145	1048585	19	25	2026-12-05 14:23:58	268435457	submission.event.submissionSubmitted	f
-146	1048585	19	3	2026-12-05 14:24:01	268435462	publication.event.published	f
+1	1048585	1	7	2026-12-06 14:22:54	268435458	submission.event.general.metadataUpdated	f
+2	1048585	1	7	2026-12-06 14:22:54	268435458	submission.event.general.metadataUpdated	f
+3	515	1	7	2026-12-06 14:23:02	1342177281	submission.event.fileUploaded	f
+4	1048585	1	7	2026-12-06 14:23:02	1342177288	submission.event.fileRevised	f
+5	515	1	7	2026-12-06 14:23:05	1342177296	submission.event.fileEdited	f
+6	1048585	1	7	2026-12-06 14:23:05	268435457	submission.event.submissionSubmitted	f
+7	1048585	2	8	2026-12-06 14:23:11	268435458	submission.event.general.metadataUpdated	f
+8	1048585	2	8	2026-12-06 14:23:11	268435458	submission.event.general.metadataUpdated	f
+9	1048585	2	8	2026-12-06 14:23:26	268435458	submission.event.general.metadataUpdated	f
+10	515	2	8	2026-12-06 14:23:33	1342177281	submission.event.fileUploaded	f
+11	1048585	2	8	2026-12-06 14:23:33	1342177288	submission.event.fileRevised	f
+12	515	2	8	2026-12-06 14:23:35	1342177296	submission.event.fileEdited	f
+13	1048585	2	8	2026-12-06 14:23:46	268435457	submission.event.submissionSubmitted	f
+14	1048585	2	3	2026-12-06 14:23:50	268435462	publication.event.published	f
+15	1048585	3	9	2026-12-06 14:23:55	268435458	submission.event.general.metadataUpdated	f
+16	1048585	3	9	2026-12-06 14:23:55	268435458	submission.event.general.metadataUpdated	f
+17	515	3	9	2026-12-06 14:24:04	1342177281	submission.event.fileUploaded	f
+18	1048585	3	9	2026-12-06 14:24:04	1342177288	submission.event.fileRevised	f
+19	515	3	9	2026-12-06 14:24:06	1342177296	submission.event.fileEdited	f
+20	1048585	3	9	2026-12-06 14:24:06	268435457	submission.event.submissionSubmitted	f
+21	1048585	3	3	2026-12-06 14:24:10	268435462	publication.event.published	f
+22	1048585	3	3	2026-12-06 14:24:13	268435463	publication.event.unpublished	f
+23	1048585	3	3	2026-12-06 14:24:15	268435458	submission.event.general.metadataUpdated	f
+24	1048585	3	3	2026-12-06 14:24:17	268435462	publication.event.published	f
+25	1048585	3	3	2026-12-06 14:24:19	268435458	submission.event.general.metadataUpdated	f
+26	1048585	3	3	2026-12-06 14:24:19	268435464	publication.event.versionCreated	f
+27	515	4	3	2026-12-06 14:24:19	1342177281	submission.event.fileUploaded	f
+28	1048585	3	3	2026-12-06 14:24:19	1342177288	submission.event.fileRevised	f
+29	1048585	3	3	2026-12-06 14:24:21	268435458	submission.event.general.metadataUpdated	f
+30	1048585	3	3	2026-12-06 14:24:23	268435462	publication.event.versionPublished	f
+31	1048585	4	10	2026-12-06 14:24:27	268435458	submission.event.general.metadataUpdated	f
+32	1048585	4	10	2026-12-06 14:24:28	268435458	submission.event.general.metadataUpdated	f
+33	515	5	10	2026-12-06 14:24:36	1342177281	submission.event.fileUploaded	f
+34	1048585	4	10	2026-12-06 14:24:36	1342177288	submission.event.fileRevised	f
+35	515	5	10	2026-12-06 14:24:38	1342177296	submission.event.fileEdited	f
+36	1048585	4	10	2026-12-06 14:24:38	268435457	submission.event.submissionSubmitted	f
+37	1048585	4	3	2026-12-06 14:24:43	805306371	editor.submission.decision.decline.log	f
+38	1048585	4	3	2026-12-06 14:24:46	805306371	editor.submission.decision.revertDecline.log	f
+39	1048585	4	3	2026-12-06 14:24:48	805306371	editor.submission.decision.decline.log	f
+40	1048585	5	11	2026-12-06 14:24:53	268435458	submission.event.general.metadataUpdated	f
+41	1048585	5	11	2026-12-06 14:24:53	268435458	submission.event.general.metadataUpdated	f
+42	515	6	11	2026-12-06 14:25:02	1342177281	submission.event.fileUploaded	f
+43	1048585	5	11	2026-12-06 14:25:02	1342177288	submission.event.fileRevised	f
+44	515	6	11	2026-12-06 14:25:04	1342177296	submission.event.fileEdited	f
+45	1048585	5	11	2026-12-06 14:25:04	268435457	submission.event.submissionSubmitted	f
+46	1048585	5	3	2026-12-06 14:25:08	268435462	publication.event.published	f
+47	1048585	5	3	2026-12-06 14:25:10	268435463	publication.event.unpublished	f
+48	1048585	5	3	2026-12-06 14:25:14	268435462	publication.event.published	f
+49	1048585	6	12	2026-12-06 14:25:18	268435458	submission.event.general.metadataUpdated	f
+50	1048585	6	12	2026-12-06 14:25:18	268435458	submission.event.general.metadataUpdated	f
+51	515	7	12	2026-12-06 14:25:27	1342177281	submission.event.fileUploaded	f
+52	1048585	6	12	2026-12-06 14:25:27	1342177288	submission.event.fileRevised	f
+53	515	7	12	2026-12-06 14:25:29	1342177296	submission.event.fileEdited	f
+54	1048585	6	12	2026-12-06 14:25:29	268435457	submission.event.submissionSubmitted	f
+55	1048585	6	3	2026-12-06 14:25:33	268435462	publication.event.published	f
+56	1048585	7	13	2026-12-06 14:25:37	268435458	submission.event.general.metadataUpdated	f
+57	1048585	7	13	2026-12-06 14:25:37	268435458	submission.event.general.metadataUpdated	f
+58	515	8	13	2026-12-06 14:25:46	1342177281	submission.event.fileUploaded	f
+59	1048585	7	13	2026-12-06 14:25:46	1342177288	submission.event.fileRevised	f
+60	515	8	13	2026-12-06 14:25:48	1342177296	submission.event.fileEdited	f
+61	1048585	7	13	2026-12-06 14:25:48	268435457	submission.event.submissionSubmitted	f
+62	1048585	7	3	2026-12-06 14:25:52	268435462	publication.event.published	f
+63	1048585	8	14	2026-12-06 14:25:56	268435458	submission.event.general.metadataUpdated	f
+64	1048585	8	14	2026-12-06 14:25:57	268435458	submission.event.general.metadataUpdated	f
+65	515	9	14	2026-12-06 14:26:05	1342177281	submission.event.fileUploaded	f
+66	1048585	8	14	2026-12-06 14:26:05	1342177288	submission.event.fileRevised	f
+67	515	9	14	2026-12-06 14:26:07	1342177296	submission.event.fileEdited	f
+68	1048585	8	14	2026-12-06 14:26:07	268435457	submission.event.submissionSubmitted	f
+69	1048585	8	3	2026-12-06 14:26:11	268435462	publication.event.published	f
+70	1048585	9	15	2026-12-06 14:26:16	268435458	submission.event.general.metadataUpdated	f
+71	1048585	9	15	2026-12-06 14:26:16	268435458	submission.event.general.metadataUpdated	f
+72	515	10	15	2026-12-06 14:26:24	1342177281	submission.event.fileUploaded	f
+73	1048585	9	15	2026-12-06 14:26:24	1342177288	submission.event.fileRevised	f
+74	515	10	15	2026-12-06 14:26:26	1342177296	submission.event.fileEdited	f
+75	1048585	9	15	2026-12-06 14:26:27	268435457	submission.event.submissionSubmitted	f
+76	1048585	9	3	2026-12-06 14:26:30	268435462	publication.event.published	f
+77	1048585	10	16	2026-12-06 14:26:34	268435458	submission.event.general.metadataUpdated	f
+78	1048585	10	16	2026-12-06 14:26:35	268435458	submission.event.general.metadataUpdated	f
+79	515	11	16	2026-12-06 14:26:43	1342177281	submission.event.fileUploaded	f
+80	1048585	10	16	2026-12-06 14:26:43	1342177288	submission.event.fileRevised	f
+81	515	11	16	2026-12-06 14:26:45	1342177296	submission.event.fileEdited	f
+82	1048585	10	16	2026-12-06 14:26:46	268435457	submission.event.submissionSubmitted	f
+83	1048585	10	3	2026-12-06 14:26:49	268435462	publication.event.published	f
+84	1048585	11	17	2026-12-06 14:26:54	268435458	submission.event.general.metadataUpdated	f
+85	1048585	11	17	2026-12-06 14:26:54	268435458	submission.event.general.metadataUpdated	f
+86	515	12	17	2026-12-06 14:27:02	1342177281	submission.event.fileUploaded	f
+87	1048585	11	17	2026-12-06 14:27:02	1342177288	submission.event.fileRevised	f
+88	515	12	17	2026-12-06 14:27:05	1342177296	submission.event.fileEdited	f
+89	1048585	11	17	2026-12-06 14:27:05	268435457	submission.event.submissionSubmitted	f
+90	1048585	11	3	2026-12-06 14:27:09	268435462	publication.event.published	f
+91	1048585	12	18	2026-12-06 14:27:13	268435458	submission.event.general.metadataUpdated	f
+92	1048585	12	18	2026-12-06 14:27:14	268435458	submission.event.general.metadataUpdated	f
+93	515	13	18	2026-12-06 14:27:22	1342177281	submission.event.fileUploaded	f
+94	1048585	12	18	2026-12-06 14:27:22	1342177288	submission.event.fileRevised	f
+95	515	13	18	2026-12-06 14:27:24	1342177296	submission.event.fileEdited	f
+96	1048585	12	18	2026-12-06 14:27:25	268435457	submission.event.submissionSubmitted	f
+97	1048585	12	3	2026-12-06 14:27:28	268435462	publication.event.published	f
+98	1048585	13	19	2026-12-06 14:27:33	268435458	submission.event.general.metadataUpdated	f
+99	1048585	13	19	2026-12-06 14:27:33	268435458	submission.event.general.metadataUpdated	f
+100	515	14	19	2026-12-06 14:27:41	1342177281	submission.event.fileUploaded	f
+101	1048585	13	19	2026-12-06 14:27:41	1342177288	submission.event.fileRevised	f
+102	515	14	19	2026-12-06 14:27:43	1342177296	submission.event.fileEdited	f
+103	1048585	13	19	2026-12-06 14:27:44	268435457	submission.event.submissionSubmitted	f
+104	1048585	13	3	2026-12-06 14:27:47	268435462	publication.event.published	f
+105	1048585	14	20	2026-12-06 14:27:52	268435458	submission.event.general.metadataUpdated	f
+106	1048585	14	20	2026-12-06 14:27:52	268435458	submission.event.general.metadataUpdated	f
+107	515	15	20	2026-12-06 14:28:01	1342177281	submission.event.fileUploaded	f
+108	1048585	14	20	2026-12-06 14:28:01	1342177288	submission.event.fileRevised	f
+109	515	15	20	2026-12-06 14:28:03	1342177296	submission.event.fileEdited	f
+110	1048585	14	20	2026-12-06 14:28:03	268435457	submission.event.submissionSubmitted	f
+111	1048585	14	3	2026-12-06 14:28:07	268435462	publication.event.published	f
+112	1048585	15	21	2026-12-06 14:28:12	268435458	submission.event.general.metadataUpdated	f
+113	1048585	15	21	2026-12-06 14:28:12	268435458	submission.event.general.metadataUpdated	f
+114	515	16	21	2026-12-06 14:28:20	1342177281	submission.event.fileUploaded	f
+115	1048585	15	21	2026-12-06 14:28:20	1342177288	submission.event.fileRevised	f
+116	515	16	21	2026-12-06 14:28:22	1342177296	submission.event.fileEdited	f
+117	1048585	15	21	2026-12-06 14:28:23	268435457	submission.event.submissionSubmitted	f
+118	1048585	15	3	2026-12-06 14:28:26	268435462	publication.event.published	f
+119	1048585	16	22	2026-12-06 14:28:31	268435458	submission.event.general.metadataUpdated	f
+120	1048585	16	22	2026-12-06 14:28:31	268435458	submission.event.general.metadataUpdated	f
+121	515	17	22	2026-12-06 14:28:40	1342177281	submission.event.fileUploaded	f
+122	1048585	16	22	2026-12-06 14:28:40	1342177288	submission.event.fileRevised	f
+123	515	17	22	2026-12-06 14:28:42	1342177296	submission.event.fileEdited	f
+124	1048585	16	22	2026-12-06 14:28:42	268435457	submission.event.submissionSubmitted	f
+125	1048585	16	3	2026-12-06 14:28:46	268435462	publication.event.published	f
+126	1048585	17	23	2026-12-06 14:28:51	268435458	submission.event.general.metadataUpdated	f
+127	1048585	17	23	2026-12-06 14:28:51	268435458	submission.event.general.metadataUpdated	f
+128	515	18	23	2026-12-06 14:29:00	1342177281	submission.event.fileUploaded	f
+129	1048585	17	23	2026-12-06 14:29:00	1342177288	submission.event.fileRevised	f
+130	515	18	23	2026-12-06 14:29:02	1342177296	submission.event.fileEdited	f
+131	1048585	17	23	2026-12-06 14:29:02	268435457	submission.event.submissionSubmitted	f
+132	1048585	17	3	2026-12-06 14:29:06	268435462	publication.event.published	f
+133	1048585	18	24	2026-12-06 14:29:11	268435458	submission.event.general.metadataUpdated	f
+134	1048585	18	24	2026-12-06 14:29:11	268435458	submission.event.general.metadataUpdated	f
+135	515	19	24	2026-12-06 14:29:19	1342177281	submission.event.fileUploaded	f
+136	1048585	18	24	2026-12-06 14:29:19	1342177288	submission.event.fileRevised	f
+137	515	19	24	2026-12-06 14:29:21	1342177296	submission.event.fileEdited	f
+138	1048585	18	24	2026-12-06 14:29:22	268435457	submission.event.submissionSubmitted	f
+139	1048585	18	3	2026-12-06 14:29:26	268435462	publication.event.published	f
+140	1048585	19	25	2026-12-06 14:29:30	268435458	submission.event.general.metadataUpdated	f
+141	1048585	19	25	2026-12-06 14:29:31	268435458	submission.event.general.metadataUpdated	f
+142	515	20	25	2026-12-06 14:29:39	1342177281	submission.event.fileUploaded	f
+143	1048585	19	25	2026-12-06 14:29:39	1342177288	submission.event.fileRevised	f
+144	515	20	25	2026-12-06 14:29:41	1342177296	submission.event.fileEdited	f
+145	1048585	19	25	2026-12-06 14:29:42	268435457	submission.event.submissionSubmitted	f
+146	1048585	19	3	2026-12-06 14:29:46	268435462	publication.event.published	f
 \.
 
 
@@ -7851,25 +7851,25 @@ COPY public.failed_jobs (id, connection, queue, payload, exception, failed_at) F
 --
 
 COPY public.files (file_id, path, mimetype) FROM stdin;
-1	contexts/1/submissions/1/6b141cf52cc02.pdf	application/pdf
-2	contexts/1/submissions/2/6b141d13ec4c0.pdf	application/pdf
-3	contexts/1/submissions/3/6b141d32a0a99.pdf	application/pdf
-4	contexts/1/submissions/4/6b141d529b62b.pdf	application/pdf
-5	contexts/1/submissions/5/6b141d6c3839a.pdf	application/pdf
-6	contexts/1/submissions/6/6b141d85193de.pdf	application/pdf
-7	contexts/1/submissions/7/6b141d97c4616.pdf	application/pdf
-8	contexts/1/submissions/8/6b141daac0a67.pdf	application/pdf
-9	contexts/1/submissions/9/6b141dbd6f770.pdf	application/pdf
-10	contexts/1/submissions/10/6b141dd045924.pdf	application/pdf
-11	contexts/1/submissions/11/6b141de31c8a5.pdf	application/pdf
-12	contexts/1/submissions/12/6b141df640d3d.pdf	application/pdf
-13	contexts/1/submissions/13/6b141e091d5e0.pdf	application/pdf
-14	contexts/1/submissions/14/6b141e1c373df.pdf	application/pdf
-15	contexts/1/submissions/15/6b141e2f58477.pdf	application/pdf
-16	contexts/1/submissions/16/6b141e42920c8.pdf	application/pdf
-17	contexts/1/submissions/17/6b141e55addba.pdf	application/pdf
-18	contexts/1/submissions/18/6b141e68a0b23.pdf	application/pdf
-19	contexts/1/submissions/19/6b141e7b8f12c.pdf	application/pdf
+1	contexts/1/submissions/1/6b156fc6cbe5b.pdf	application/pdf
+2	contexts/1/submissions/2/6b156fe5a7a11.pdf	application/pdf
+3	contexts/1/submissions/3/6b15700425aa2.pdf	application/pdf
+4	contexts/1/submissions/4/6b15702458a2e.pdf	application/pdf
+5	contexts/1/submissions/5/6b15703e409dd.pdf	application/pdf
+6	contexts/1/submissions/6/6b1570573560f.pdf	application/pdf
+7	contexts/1/submissions/7/6b15706a13f0d.pdf	application/pdf
+8	contexts/1/submissions/8/6b15707d47d1b.pdf	application/pdf
+9	contexts/1/submissions/9/6b15709083564.pdf	application/pdf
+10	contexts/1/submissions/10/6b1570a363f9e.pdf	application/pdf
+11	contexts/1/submissions/11/6b1570b6eb903.pdf	application/pdf
+12	contexts/1/submissions/12/6b1570ca64d39.pdf	application/pdf
+13	contexts/1/submissions/13/6b1570ddbcd87.pdf	application/pdf
+14	contexts/1/submissions/14/6b1570f10e838.pdf	application/pdf
+15	contexts/1/submissions/15/6b157104a03eb.pdf	application/pdf
+16	contexts/1/submissions/16/6b15711828c31.pdf	application/pdf
+17	contexts/1/submissions/17/6b15712c0e8d3.pdf	application/pdf
+18	contexts/1/submissions/18/6b15713f97f5c.pdf	application/pdf
+19	contexts/1/submissions/19/6b15715390473.pdf	application/pdf
 \.
 
 
@@ -8002,7 +8002,7 @@ COPY public.institutions (institution_id, context_id, ror, deleted_at) FROM stdi
 --
 
 COPY public.job_batches (id, name, total_jobs, pending_jobs, failed_jobs, failed_job_ids, options, cancelled_at, created_at, finished_at) FROM stdin;
-a363901a-22d6-42db-869c-fad827fd2da6		0	0	0	[]	YTowOnt9	\N	1796480147	\N
+a3659514-ea65-47ed-8d99-06f1b8817683		0	0	0	[]	YTowOnt9	\N	1796566882	\N
 \.
 
 
@@ -8253,124 +8253,124 @@ COPY public.notification_subscription_settings (setting_id, setting_name, settin
 --
 
 COPY public.notifications (notification_id, context_id, user_id, level, type, date_created, date_read, assoc_type, assoc_id) FROM stdin;
-78	1	\N	2	16777243	2026-12-05 14:21:45	\N	1048585	12
-79	1	\N	2	16777245	2026-12-05 14:21:45	\N	1048585	12
-3	1	\N	3	16777222	2026-12-05 14:17:27	\N	1048585	1
-4	1	\N	3	16777223	2026-12-05 14:17:27	\N	1048585	1
-5	1	4	2	16777217	2026-12-05 14:17:27	\N	1048585	1
-6	1	5	2	16777217	2026-12-05 14:17:27	\N	1048585	1
-7	1	\N	2	16777243	2026-12-05 14:17:27	\N	1048585	1
-8	1	\N	2	16777245	2026-12-05 14:17:27	\N	1048585	1
-9	1	\N	3	16777222	2026-12-05 14:18:08	\N	1048585	2
-10	1	\N	3	16777223	2026-12-05 14:18:08	\N	1048585	2
-11	1	4	2	16777217	2026-12-05 14:18:08	\N	1048585	2
-12	1	5	2	16777217	2026-12-05 14:18:08	\N	1048585	2
-13	1	\N	2	16777243	2026-12-05 14:18:09	\N	1048585	2
-14	1	\N	2	16777245	2026-12-05 14:18:09	\N	1048585	2
-15	1	\N	3	16777222	2026-12-05 14:18:29	\N	1048585	3
-16	1	\N	3	16777223	2026-12-05 14:18:29	\N	1048585	3
-17	1	4	2	16777217	2026-12-05 14:18:29	\N	1048585	3
-18	1	5	2	16777217	2026-12-05 14:18:29	\N	1048585	3
-19	1	\N	2	16777243	2026-12-05 14:18:29	\N	1048585	3
-20	1	\N	2	16777245	2026-12-05 14:18:29	\N	1048585	3
-21	1	4	3	16777259	2026-12-05 14:18:42	\N	1048585	3
-22	1	5	3	16777259	2026-12-05 14:18:42	\N	1048585	3
-23	1	9	3	16777259	2026-12-05 14:18:42	\N	1048585	3
-24	1	\N	3	16777222	2026-12-05 14:19:01	\N	1048585	4
-25	1	\N	3	16777223	2026-12-05 14:19:01	\N	1048585	4
-26	1	4	2	16777217	2026-12-05 14:19:01	\N	1048585	4
-27	1	5	2	16777217	2026-12-05 14:19:01	\N	1048585	4
-28	1	\N	2	16777243	2026-12-05 14:19:01	\N	1048585	4
-29	1	\N	2	16777245	2026-12-05 14:19:01	\N	1048585	4
-31	1	10	2	16777234	2026-12-05 14:19:10	\N	1048585	4
-32	1	\N	3	16777222	2026-12-05 14:19:26	\N	1048585	5
-33	1	\N	3	16777223	2026-12-05 14:19:26	\N	1048585	5
-34	1	4	2	16777217	2026-12-05 14:19:26	\N	1048585	5
-35	1	5	2	16777217	2026-12-05 14:19:26	\N	1048585	5
-36	1	\N	2	16777243	2026-12-05 14:19:27	\N	1048585	5
-37	1	\N	2	16777245	2026-12-05 14:19:27	\N	1048585	5
-38	1	\N	3	16777222	2026-12-05 14:19:51	\N	1048585	6
-39	1	\N	3	16777223	2026-12-05 14:19:51	\N	1048585	6
-40	1	4	2	16777217	2026-12-05 14:19:51	\N	1048585	6
-41	1	5	2	16777217	2026-12-05 14:19:51	\N	1048585	6
-42	1	\N	2	16777243	2026-12-05 14:19:51	\N	1048585	6
-43	1	\N	2	16777245	2026-12-05 14:19:51	\N	1048585	6
-44	1	\N	3	16777222	2026-12-05 14:20:10	\N	1048585	7
-45	1	\N	3	16777223	2026-12-05 14:20:10	\N	1048585	7
-46	1	4	2	16777217	2026-12-05 14:20:10	\N	1048585	7
-47	1	5	2	16777217	2026-12-05 14:20:10	\N	1048585	7
-48	1	\N	2	16777243	2026-12-05 14:20:10	\N	1048585	7
-49	1	\N	2	16777245	2026-12-05 14:20:10	\N	1048585	7
-50	1	\N	3	16777222	2026-12-05 14:20:29	\N	1048585	8
-51	1	\N	3	16777223	2026-12-05 14:20:29	\N	1048585	8
-52	1	4	2	16777217	2026-12-05 14:20:29	\N	1048585	8
-53	1	5	2	16777217	2026-12-05 14:20:29	\N	1048585	8
-54	1	\N	2	16777243	2026-12-05 14:20:29	\N	1048585	8
-55	1	\N	2	16777245	2026-12-05 14:20:29	\N	1048585	8
-56	1	\N	3	16777222	2026-12-05 14:20:48	\N	1048585	9
-57	1	\N	3	16777223	2026-12-05 14:20:48	\N	1048585	9
-58	1	4	2	16777217	2026-12-05 14:20:48	\N	1048585	9
-59	1	5	2	16777217	2026-12-05 14:20:48	\N	1048585	9
-60	1	\N	2	16777243	2026-12-05 14:20:48	\N	1048585	9
-61	1	\N	2	16777245	2026-12-05 14:20:48	\N	1048585	9
-62	1	\N	3	16777222	2026-12-05 14:21:06	\N	1048585	10
-63	1	\N	3	16777223	2026-12-05 14:21:06	\N	1048585	10
-64	1	4	2	16777217	2026-12-05 14:21:06	\N	1048585	10
-65	1	5	2	16777217	2026-12-05 14:21:06	\N	1048585	10
-66	1	\N	2	16777243	2026-12-05 14:21:07	\N	1048585	10
-67	1	\N	2	16777245	2026-12-05 14:21:07	\N	1048585	10
-68	1	\N	3	16777222	2026-12-05 14:21:25	\N	1048585	11
-69	1	\N	3	16777223	2026-12-05 14:21:25	\N	1048585	11
-70	1	4	2	16777217	2026-12-05 14:21:25	\N	1048585	11
-71	1	5	2	16777217	2026-12-05 14:21:25	\N	1048585	11
-72	1	\N	2	16777243	2026-12-05 14:21:26	\N	1048585	11
-73	1	\N	2	16777245	2026-12-05 14:21:26	\N	1048585	11
-74	1	\N	3	16777222	2026-12-05 14:21:44	\N	1048585	12
-75	1	\N	3	16777223	2026-12-05 14:21:44	\N	1048585	12
-76	1	4	2	16777217	2026-12-05 14:21:44	\N	1048585	12
-77	1	5	2	16777217	2026-12-05 14:21:44	\N	1048585	12
-80	1	\N	3	16777222	2026-12-05 14:22:03	\N	1048585	13
-81	1	\N	3	16777223	2026-12-05 14:22:03	\N	1048585	13
-82	1	4	2	16777217	2026-12-05 14:22:03	\N	1048585	13
-83	1	5	2	16777217	2026-12-05 14:22:03	\N	1048585	13
-84	1	\N	2	16777243	2026-12-05 14:22:03	\N	1048585	13
-85	1	\N	2	16777245	2026-12-05 14:22:03	\N	1048585	13
-86	1	\N	3	16777222	2026-12-05 14:22:22	\N	1048585	14
-87	1	\N	3	16777223	2026-12-05 14:22:22	\N	1048585	14
-88	1	4	2	16777217	2026-12-05 14:22:22	\N	1048585	14
-89	1	5	2	16777217	2026-12-05 14:22:22	\N	1048585	14
-90	1	\N	2	16777243	2026-12-05 14:22:23	\N	1048585	14
-91	1	\N	2	16777245	2026-12-05 14:22:23	\N	1048585	14
-92	1	\N	3	16777222	2026-12-05 14:22:41	\N	1048585	15
-93	1	\N	3	16777223	2026-12-05 14:22:41	\N	1048585	15
-94	1	4	2	16777217	2026-12-05 14:22:41	\N	1048585	15
-95	1	5	2	16777217	2026-12-05 14:22:41	\N	1048585	15
-96	1	\N	2	16777243	2026-12-05 14:22:42	\N	1048585	15
-97	1	\N	2	16777245	2026-12-05 14:22:42	\N	1048585	15
-98	1	\N	3	16777222	2026-12-05 14:23:01	\N	1048585	16
-99	1	\N	3	16777223	2026-12-05 14:23:01	\N	1048585	16
-100	1	4	2	16777217	2026-12-05 14:23:01	\N	1048585	16
-101	1	5	2	16777217	2026-12-05 14:23:01	\N	1048585	16
-102	1	\N	2	16777243	2026-12-05 14:23:01	\N	1048585	16
-103	1	\N	2	16777245	2026-12-05 14:23:01	\N	1048585	16
-104	1	\N	3	16777222	2026-12-05 14:23:20	\N	1048585	17
-105	1	\N	3	16777223	2026-12-05 14:23:20	\N	1048585	17
-106	1	4	2	16777217	2026-12-05 14:23:20	\N	1048585	17
-107	1	5	2	16777217	2026-12-05 14:23:20	\N	1048585	17
-108	1	\N	2	16777243	2026-12-05 14:23:20	\N	1048585	17
-109	1	\N	2	16777245	2026-12-05 14:23:20	\N	1048585	17
-110	1	\N	3	16777222	2026-12-05 14:23:39	\N	1048585	18
-111	1	\N	3	16777223	2026-12-05 14:23:39	\N	1048585	18
-112	1	4	2	16777217	2026-12-05 14:23:39	\N	1048585	18
-113	1	5	2	16777217	2026-12-05 14:23:39	\N	1048585	18
-114	1	\N	2	16777243	2026-12-05 14:23:39	\N	1048585	18
-115	1	\N	2	16777245	2026-12-05 14:23:39	\N	1048585	18
-116	1	\N	3	16777222	2026-12-05 14:23:58	\N	1048585	19
-117	1	\N	3	16777223	2026-12-05 14:23:58	\N	1048585	19
-118	1	4	2	16777217	2026-12-05 14:23:58	\N	1048585	19
-119	1	5	2	16777217	2026-12-05 14:23:58	\N	1048585	19
-120	1	\N	2	16777243	2026-12-05 14:23:58	\N	1048585	19
-121	1	\N	2	16777245	2026-12-05 14:23:58	\N	1048585	19
+78	1	\N	2	16777243	2026-12-06 14:27:25	\N	1048585	12
+79	1	\N	2	16777245	2026-12-06 14:27:25	\N	1048585	12
+3	1	\N	3	16777222	2026-12-06 14:23:05	\N	1048585	1
+4	1	\N	3	16777223	2026-12-06 14:23:05	\N	1048585	1
+5	1	4	2	16777217	2026-12-06 14:23:05	\N	1048585	1
+6	1	5	2	16777217	2026-12-06 14:23:05	\N	1048585	1
+7	1	\N	2	16777243	2026-12-06 14:23:05	\N	1048585	1
+8	1	\N	2	16777245	2026-12-06 14:23:05	\N	1048585	1
+9	1	\N	3	16777222	2026-12-06 14:23:46	\N	1048585	2
+10	1	\N	3	16777223	2026-12-06 14:23:46	\N	1048585	2
+11	1	4	2	16777217	2026-12-06 14:23:46	\N	1048585	2
+12	1	5	2	16777217	2026-12-06 14:23:46	\N	1048585	2
+13	1	\N	2	16777243	2026-12-06 14:23:46	\N	1048585	2
+14	1	\N	2	16777245	2026-12-06 14:23:46	\N	1048585	2
+15	1	\N	3	16777222	2026-12-06 14:24:06	\N	1048585	3
+16	1	\N	3	16777223	2026-12-06 14:24:06	\N	1048585	3
+17	1	4	2	16777217	2026-12-06 14:24:06	\N	1048585	3
+18	1	5	2	16777217	2026-12-06 14:24:06	\N	1048585	3
+19	1	\N	2	16777243	2026-12-06 14:24:07	\N	1048585	3
+20	1	\N	2	16777245	2026-12-06 14:24:07	\N	1048585	3
+21	1	4	3	16777259	2026-12-06 14:24:19	\N	1048585	3
+22	1	5	3	16777259	2026-12-06 14:24:19	\N	1048585	3
+23	1	9	3	16777259	2026-12-06 14:24:19	\N	1048585	3
+24	1	\N	3	16777222	2026-12-06 14:24:38	\N	1048585	4
+25	1	\N	3	16777223	2026-12-06 14:24:38	\N	1048585	4
+26	1	4	2	16777217	2026-12-06 14:24:38	\N	1048585	4
+27	1	5	2	16777217	2026-12-06 14:24:38	\N	1048585	4
+28	1	\N	2	16777243	2026-12-06 14:24:39	\N	1048585	4
+29	1	\N	2	16777245	2026-12-06 14:24:39	\N	1048585	4
+31	1	10	2	16777234	2026-12-06 14:24:48	\N	1048585	4
+32	1	\N	3	16777222	2026-12-06 14:25:04	\N	1048585	5
+33	1	\N	3	16777223	2026-12-06 14:25:04	\N	1048585	5
+34	1	4	2	16777217	2026-12-06 14:25:04	\N	1048585	5
+35	1	5	2	16777217	2026-12-06 14:25:04	\N	1048585	5
+36	1	\N	2	16777243	2026-12-06 14:25:05	\N	1048585	5
+37	1	\N	2	16777245	2026-12-06 14:25:05	\N	1048585	5
+38	1	\N	3	16777222	2026-12-06 14:25:29	\N	1048585	6
+39	1	\N	3	16777223	2026-12-06 14:25:29	\N	1048585	6
+40	1	4	2	16777217	2026-12-06 14:25:29	\N	1048585	6
+41	1	5	2	16777217	2026-12-06 14:25:29	\N	1048585	6
+42	1	\N	2	16777243	2026-12-06 14:25:30	\N	1048585	6
+43	1	\N	2	16777245	2026-12-06 14:25:30	\N	1048585	6
+44	1	\N	3	16777222	2026-12-06 14:25:48	\N	1048585	7
+45	1	\N	3	16777223	2026-12-06 14:25:48	\N	1048585	7
+46	1	4	2	16777217	2026-12-06 14:25:48	\N	1048585	7
+47	1	5	2	16777217	2026-12-06 14:25:48	\N	1048585	7
+48	1	\N	2	16777243	2026-12-06 14:25:49	\N	1048585	7
+49	1	\N	2	16777245	2026-12-06 14:25:49	\N	1048585	7
+50	1	\N	3	16777222	2026-12-06 14:26:07	\N	1048585	8
+51	1	\N	3	16777223	2026-12-06 14:26:07	\N	1048585	8
+52	1	4	2	16777217	2026-12-06 14:26:07	\N	1048585	8
+53	1	5	2	16777217	2026-12-06 14:26:07	\N	1048585	8
+54	1	\N	2	16777243	2026-12-06 14:26:08	\N	1048585	8
+55	1	\N	2	16777245	2026-12-06 14:26:08	\N	1048585	8
+56	1	\N	3	16777222	2026-12-06 14:26:27	\N	1048585	9
+57	1	\N	3	16777223	2026-12-06 14:26:27	\N	1048585	9
+58	1	4	2	16777217	2026-12-06 14:26:27	\N	1048585	9
+59	1	5	2	16777217	2026-12-06 14:26:27	\N	1048585	9
+60	1	\N	2	16777243	2026-12-06 14:26:27	\N	1048585	9
+61	1	\N	2	16777245	2026-12-06 14:26:27	\N	1048585	9
+62	1	\N	3	16777222	2026-12-06 14:26:46	\N	1048585	10
+63	1	\N	3	16777223	2026-12-06 14:26:46	\N	1048585	10
+64	1	4	2	16777217	2026-12-06 14:26:46	\N	1048585	10
+65	1	5	2	16777217	2026-12-06 14:26:46	\N	1048585	10
+66	1	\N	2	16777243	2026-12-06 14:26:46	\N	1048585	10
+67	1	\N	2	16777245	2026-12-06 14:26:46	\N	1048585	10
+68	1	\N	3	16777222	2026-12-06 14:27:05	\N	1048585	11
+69	1	\N	3	16777223	2026-12-06 14:27:05	\N	1048585	11
+70	1	4	2	16777217	2026-12-06 14:27:05	\N	1048585	11
+71	1	5	2	16777217	2026-12-06 14:27:05	\N	1048585	11
+72	1	\N	2	16777243	2026-12-06 14:27:05	\N	1048585	11
+73	1	\N	2	16777245	2026-12-06 14:27:05	\N	1048585	11
+74	1	\N	3	16777222	2026-12-06 14:27:25	\N	1048585	12
+75	1	\N	3	16777223	2026-12-06 14:27:25	\N	1048585	12
+76	1	4	2	16777217	2026-12-06 14:27:25	\N	1048585	12
+77	1	5	2	16777217	2026-12-06 14:27:25	\N	1048585	12
+80	1	\N	3	16777222	2026-12-06 14:27:44	\N	1048585	13
+81	1	\N	3	16777223	2026-12-06 14:27:44	\N	1048585	13
+82	1	4	2	16777217	2026-12-06 14:27:44	\N	1048585	13
+83	1	5	2	16777217	2026-12-06 14:27:44	\N	1048585	13
+84	1	\N	2	16777243	2026-12-06 14:27:44	\N	1048585	13
+85	1	\N	2	16777245	2026-12-06 14:27:44	\N	1048585	13
+86	1	\N	3	16777222	2026-12-06 14:28:03	\N	1048585	14
+87	1	\N	3	16777223	2026-12-06 14:28:03	\N	1048585	14
+88	1	4	2	16777217	2026-12-06 14:28:03	\N	1048585	14
+89	1	5	2	16777217	2026-12-06 14:28:03	\N	1048585	14
+90	1	\N	2	16777243	2026-12-06 14:28:03	\N	1048585	14
+91	1	\N	2	16777245	2026-12-06 14:28:03	\N	1048585	14
+92	1	\N	3	16777222	2026-12-06 14:28:23	\N	1048585	15
+93	1	\N	3	16777223	2026-12-06 14:28:23	\N	1048585	15
+94	1	4	2	16777217	2026-12-06 14:28:23	\N	1048585	15
+95	1	5	2	16777217	2026-12-06 14:28:23	\N	1048585	15
+96	1	\N	2	16777243	2026-12-06 14:28:23	\N	1048585	15
+97	1	\N	2	16777245	2026-12-06 14:28:23	\N	1048585	15
+98	1	\N	3	16777222	2026-12-06 14:28:42	\N	1048585	16
+99	1	\N	3	16777223	2026-12-06 14:28:42	\N	1048585	16
+100	1	4	2	16777217	2026-12-06 14:28:42	\N	1048585	16
+101	1	5	2	16777217	2026-12-06 14:28:42	\N	1048585	16
+102	1	\N	2	16777243	2026-12-06 14:28:43	\N	1048585	16
+103	1	\N	2	16777245	2026-12-06 14:28:43	\N	1048585	16
+104	1	\N	3	16777222	2026-12-06 14:29:02	\N	1048585	17
+105	1	\N	3	16777223	2026-12-06 14:29:02	\N	1048585	17
+106	1	4	2	16777217	2026-12-06 14:29:02	\N	1048585	17
+107	1	5	2	16777217	2026-12-06 14:29:02	\N	1048585	17
+108	1	\N	2	16777243	2026-12-06 14:29:02	\N	1048585	17
+109	1	\N	2	16777245	2026-12-06 14:29:02	\N	1048585	17
+110	1	\N	3	16777222	2026-12-06 14:29:22	\N	1048585	18
+111	1	\N	3	16777223	2026-12-06 14:29:22	\N	1048585	18
+112	1	4	2	16777217	2026-12-06 14:29:22	\N	1048585	18
+113	1	5	2	16777217	2026-12-06 14:29:22	\N	1048585	18
+114	1	\N	2	16777243	2026-12-06 14:29:22	\N	1048585	18
+115	1	\N	2	16777245	2026-12-06 14:29:22	\N	1048585	18
+116	1	\N	3	16777222	2026-12-06 14:29:42	\N	1048585	19
+117	1	\N	3	16777223	2026-12-06 14:29:42	\N	1048585	19
+118	1	4	2	16777217	2026-12-06 14:29:42	\N	1048585	19
+119	1	5	2	16777217	2026-12-06 14:29:42	\N	1048585	19
+120	1	\N	2	16777243	2026-12-06 14:29:42	\N	1048585	19
+121	1	\N	2	16777245	2026-12-06 14:29:42	\N	1048585	19
 \.
 
 
@@ -8389,26 +8389,26 @@ COPY public.oai_resumption_tokens (oai_resumption_token_id, token, expire, recor
 COPY public.plugin_settings (plugin_setting_id, plugin_name, context_id, setting_name, setting_value, setting_type) FROM stdin;
 1	defaultthemeplugin	0	enabled	1	bool
 2	usageeventplugin	0	enabled	1	bool
-3	acronplugin	0	enabled	1	bool
-4	acronplugin	0	crontab	[{"className":"PKP\\\\task\\\\StatisticsReport","frequency":{"day":"1"},"args":[]},{"className":"PKP\\\\task\\\\RemoveUnvalidatedExpiredUsers","frequency":{"day":"1"},"args":[]},{"className":"PKP\\\\task\\\\UpdateIPGeoDB","frequency":{"day":"10"},"args":[]},{"className":"APP\\\\tasks\\\\UsageStatsLoader","frequency":{"hour":24},"args":[]},{"className":"PKP\\\\task\\\\ProcessQueueJobs","frequency":{"hour":24},"args":[]},{"className":"PKP\\\\task\\\\RemoveFailedJobs","frequency":{"day":"1"},"args":[]}]	object
-5	tinymceplugin	0	enabled	1	bool
-6	developedbyblockplugin	0	enabled	0	bool
-7	developedbyblockplugin	0	seq	0	int
-8	languagetoggleblockplugin	0	enabled	1	bool
-9	languagetoggleblockplugin	0	seq	4	int
+3	tinymceplugin	0	enabled	1	bool
+4	acronplugin	0	enabled	1	bool
+5	acronplugin	0	crontab	[{"className":"PKP\\\\task\\\\StatisticsReport","frequency":{"day":"1"},"args":[]},{"className":"PKP\\\\task\\\\RemoveUnvalidatedExpiredUsers","frequency":{"day":"1"},"args":[]},{"className":"PKP\\\\task\\\\UpdateIPGeoDB","frequency":{"day":"10"},"args":[]},{"className":"APP\\\\tasks\\\\UsageStatsLoader","frequency":{"hour":24},"args":[]},{"className":"PKP\\\\task\\\\ProcessQueueJobs","frequency":{"hour":24},"args":[]},{"className":"PKP\\\\task\\\\RemoveFailedJobs","frequency":{"day":"1"},"args":[]}]	object
+6	languagetoggleblockplugin	0	enabled	1	bool
+7	languagetoggleblockplugin	0	seq	4	int
+8	developedbyblockplugin	0	enabled	0	bool
+9	developedbyblockplugin	0	seq	0	int
 10	defaultthemeplugin	1	enabled	1	bool
 11	tinymceplugin	1	enabled	1	bool
-12	developedbyblockplugin	1	enabled	0	bool
-13	developedbyblockplugin	1	seq	0	int
-14	languagetoggleblockplugin	1	enabled	1	bool
-15	languagetoggleblockplugin	1	seq	4	int
+12	languagetoggleblockplugin	1	enabled	1	bool
+13	languagetoggleblockplugin	1	seq	4	int
+14	developedbyblockplugin	1	enabled	0	bool
+15	developedbyblockplugin	1	seq	0	int
 16	webfeedplugin	1	enabled	1	bool
 17	webfeedplugin	1	displayPage	homepage	string
 18	webfeedplugin	1	displayItems	1	bool
 19	webfeedplugin	1	recentItems	30	int
 20	webfeedplugin	1	includeIdentifiers	0	bool
-21	googlescholarplugin	1	enabled	1	bool
-22	pdfjsviewerplugin	1	enabled	1	bool
+21	pdfjsviewerplugin	1	enabled	1	bool
+22	googlescholarplugin	1	enabled	1	bool
 23	defaultthemeplugin	1	typography	notoSans	string
 24	defaultthemeplugin	1	baseColour	#1E6292	string
 25	defaultthemeplugin	1	showDescriptionInServerIndex	false	string
@@ -8588,26 +8588,26 @@ COPY public.publication_settings (publication_setting_id, publication_id, locale
 --
 
 COPY public.publications (publication_id, access_status, date_published, last_modified, primary_contact_id, section_id, submission_id, status, url_path, version, doi_id) FROM stdin;
-1	0	\N	2026-12-05 14:17:16	1	1	1	1	\N	1	\N
-18	0	2026-12-05	2026-12-05 14:23:23	24	1	17	3	\N	1	\N
-2	0	2026-12-05	2026-12-05 14:18:13	2	1	2	3	\N	1	\N
-19	0	2026-12-05	2026-12-05 14:23:42	25	1	18	3	\N	1	\N
-3	0	2026-12-05	2026-12-05 14:18:39	5	1	3	3	\N	1	\N
-4	0	2026-12-05	2026-12-05 14:18:45	7	1	3	3	\N	2	\N
-5	0	\N	2026-12-05 14:18:50	9	1	4	1	\N	1	\N
-20	0	2026-12-05	2026-12-05 14:24:01	26	1	19	3	\N	1	\N
-6	0	2026-12-05	2026-12-05 14:19:36	10	1	5	3	\N	1	\N
-7	0	2026-12-05	2026-12-05 14:19:54	11	1	6	3	\N	1	\N
-8	0	2026-12-05	2026-12-05 14:20:13	12	1	7	3	\N	1	\N
-9	0	2026-12-05	2026-12-05 14:20:32	14	1	8	3	\N	1	\N
-10	0	2026-12-05	2026-12-05 14:20:51	15	1	9	3	\N	1	\N
-11	0	2026-12-05	2026-12-05 14:21:10	16	1	10	3	\N	1	\N
-12	0	2026-12-05	2026-12-05 14:21:29	17	1	11	3	\N	1	\N
-13	0	2026-12-05	2026-12-05 14:21:48	19	1	12	3	\N	1	\N
-14	0	2026-12-05	2026-12-05 14:22:07	20	1	13	3	\N	1	\N
-15	0	2026-12-05	2026-12-05 14:22:26	21	1	14	3	\N	1	\N
-16	0	2026-12-05	2026-12-05 14:22:45	22	1	15	3	\N	1	\N
-17	0	2026-12-05	2026-12-05 14:23:04	23	1	16	3	\N	1	\N
+1	0	\N	2026-12-06 14:22:54	1	1	1	1	\N	1	\N
+18	0	2026-12-06	2026-12-06 14:29:06	24	1	17	3	\N	1	\N
+2	0	2026-12-06	2026-12-06 14:23:50	2	1	2	3	\N	1	\N
+19	0	2026-12-06	2026-12-06 14:29:26	25	1	18	3	\N	1	\N
+3	0	2026-12-06	2026-12-06 14:24:17	5	1	3	3	\N	1	\N
+4	0	2026-12-06	2026-12-06 14:24:23	7	1	3	3	\N	2	\N
+5	0	\N	2026-12-06 14:24:28	9	1	4	1	\N	1	\N
+20	0	2026-12-06	2026-12-06 14:29:45	26	1	19	3	\N	1	\N
+6	0	2026-12-06	2026-12-06 14:25:14	10	1	5	3	\N	1	\N
+7	0	2026-12-06	2026-12-06 14:25:33	11	1	6	3	\N	1	\N
+8	0	2026-12-06	2026-12-06 14:25:52	12	1	7	3	\N	1	\N
+9	0	2026-12-06	2026-12-06 14:26:11	14	1	8	3	\N	1	\N
+10	0	2026-12-06	2026-12-06 14:26:30	15	1	9	3	\N	1	\N
+11	0	2026-12-06	2026-12-06 14:26:49	16	1	10	3	\N	1	\N
+12	0	2026-12-06	2026-12-06 14:27:09	17	1	11	3	\N	1	\N
+13	0	2026-12-06	2026-12-06 14:27:28	19	1	12	3	\N	1	\N
+14	0	2026-12-06	2026-12-06 14:27:47	20	1	13	3	\N	1	\N
+15	0	2026-12-06	2026-12-06 14:28:07	21	1	14	3	\N	1	\N
+16	0	2026-12-06	2026-12-06 14:28:26	22	1	15	3	\N	1	\N
+17	0	2026-12-06	2026-12-06 14:28:46	23	1	16	3	\N	1	\N
 \.
 
 
@@ -8704,12 +8704,12 @@ COPY public.review_rounds (review_round_id, submission_id, stage_id, round, revi
 --
 
 COPY public.scheduled_tasks (scheduled_task_id, class_name, last_run) FROM stdin;
-1	PKP\\task\\StatisticsReport	2026-12-05 14:15:47
-2	PKP\\task\\RemoveUnvalidatedExpiredUsers	2026-12-05 14:15:47
-3	PKP\\task\\UpdateIPGeoDB	2026-12-05 14:15:47
-4	APP\\tasks\\UsageStatsLoader	2026-12-05 14:15:48
-5	PKP\\task\\ProcessQueueJobs	2026-12-05 14:15:48
-6	PKP\\task\\RemoveFailedJobs	2026-12-05 14:15:48
+1	PKP\\task\\StatisticsReport	2026-12-06 14:21:21
+2	PKP\\task\\RemoveUnvalidatedExpiredUsers	2026-12-06 14:21:22
+3	PKP\\task\\UpdateIPGeoDB	2026-12-06 14:21:22
+4	APP\\tasks\\UsageStatsLoader	2026-12-06 14:21:22
+5	PKP\\task\\ProcessQueueJobs	2026-12-06 14:21:22
+6	PKP\\task\\RemoveFailedJobs	2026-12-06 14:21:22
 \.
 
 
@@ -8833,54 +8833,54 @@ COPY public.servers (server_id, path, seq, primary_locale, enabled) FROM stdin;
 --
 
 COPY public.sessions (session_id, user_id, ip_address, user_agent, created, last_used, remember, data, domain) FROM stdin;
-1j6pq10481q9pcarkm58731aq4	8	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480249	1796480290	0	csrf|a:2:{s:9:"timestamp";i:1796480290;s:5:"token";s:32:"b12f65baed654c8e6658488449ea054e";}username|s:8:"ckwantes";userId|i:8;	localhost
-bom43rpum7qag2rfl44tbvf5fg	7	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480233	1796480247	0	csrf|a:2:{s:9:"timestamp";i:1796480247;s:5:"token";s:32:"da41a54cff5ad12b26eced8df4765336";}username|s:7:"ccorino";userId|i:7;	localhost
-fgudusnd2gnn052e149gg5sce6	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480159	1796480166	1	csrf|a:2:{s:9:"timestamp";i:1796480166;s:5:"token";s:32:"ac68f1b980cdcb7af10d1858a8272eed";}userId|i:1;username|s:5:"admin";	localhost
-e9qj6771p3scet698k07bt1js0	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480166	1796480170	1	csrf|a:2:{s:9:"timestamp";i:1796480170;s:5:"token";s:32:"98ef95f688cc15afae4b46d8351d646e";}userId|i:1;username|s:5:"admin";	localhost
-5t9ul1lvfm6tr52p62gkt41bvs	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480147	1796480159	1	csrf|a:2:{s:9:"timestamp";i:1796480159;s:5:"token";s:32:"0581728036cec42503559073d4195891";}userId|i:1;username|s:5:"admin";	localhost
-7f1cvjbv3kj5gf6cnchmrvbtpc	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480171	1796480174	1	csrf|a:2:{s:9:"timestamp";i:1796480174;s:5:"token";s:32:"dfca9c998708a99491955443e49d4096";}userId|i:1;username|s:5:"admin";	localhost
-3h1l6f6kvuqcdn8ec420i68rmi	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480175	1796480202	0	csrf|a:2:{s:9:"timestamp";i:1796480202;s:5:"token";s:32:"06bd98831711a3e027f8fc673ccc0ad3";}username|s:5:"admin";	localhost
-d7ph5qqihnpjq2m00450dj2ah2	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480212	1796480232	1	csrf|a:2:{s:9:"timestamp";i:1796480231;s:5:"token";s:32:"36d6185269eb47df57d1ca35cdf14508";}userId|i:1;username|s:5:"admin";	localhost
-o0c4jtkib1p5pbbgkbbjvotfi5	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480208	1796480212	1	csrf|a:2:{s:9:"timestamp";i:1796480212;s:5:"token";s:32:"5e57f9dd7ec5ff9eee8e3b38fe32153c";}userId|i:1;username|s:5:"admin";	localhost
-d0soudj59oftt0f30gilumn45d	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480203	1796480206	0	csrf|a:2:{s:9:"timestamp";i:1796480206;s:5:"token";s:32:"0dc9e9f5238e37af407ea923d0f1f1da";}username|s:5:"rvaca";	localhost
-ivs5cmuatridi2ppujeirt0so3	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480290	1796480294	1	csrf|a:2:{s:9:"timestamp";i:1796480294;s:5:"token";s:32:"93c9353bac6e9a64620dc22f8efa2d95";}userId|i:3;username|s:7:"dbarnes";	localhost
-13ghgtl472v9gok1ne5hocrr13	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480309	1796480313	0	csrf|a:2:{s:9:"timestamp";i:1796480313;s:5:"token";s:32:"d19723682f892fa504fbc12882f488ae";}username|s:7:"dbarnes";	localhost
-e10taihkdvponjcqpng8h99qiq	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480295	1796480309	0	csrf|a:2:{s:9:"timestamp";i:1796480309;s:5:"token";s:32:"ec4ddb4deb8cddee5a7423a3ef71d94f";}username|s:12:"cmontgomerie";	localhost
-krvec18g4lt65ig3v149ut3sfb	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480313	1796480326	1	csrf|a:2:{s:9:"timestamp";i:1796480326;s:5:"token";s:32:"3db03eddc95c0b7096b45fd67949638a";}userId|i:3;username|s:7:"dbarnes";	localhost
-fjbpuvhfrqt4sdjas53er25tpj	10	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480327	1796480341	0	csrf|a:2:{s:9:"timestamp";i:1796480341;s:5:"token";s:32:"99ecd77561c8818bb923069aa570c6ae";}username|s:6:"ddiouf";userId|i:10;	localhost
-khl3dbn5c88jbno6mcjio66ktm	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480341	1796480351	1	csrf|a:2:{s:9:"timestamp";i:1796480351;s:5:"token";s:32:"a6ef5f58436dd9f2c8e70e331980babb";}userId|i:3;username|s:7:"dbarnes";	localhost
-nnl505qnq1kevh1mheq5e8puum	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480353	1796480367	0	csrf|a:2:{s:9:"timestamp";i:1796480367;s:5:"token";s:32:"1ea22e10297aabe2699c181398d0d2bd";}username|s:9:"dphillips";	localhost
-4rg09qcvn99j1e69qo3rh5s364	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480367	1796480370	1	csrf|a:2:{s:9:"timestamp";i:1796480370;s:5:"token";s:32:"e0c4afeef82c346b00c4ef9d850d4c91";}userId|i:3;username|s:7:"dbarnes";	localhost
-8c223ceqi9tgemafmka0gv79ai	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480370	1796480373	0	csrf|a:2:{s:9:"timestamp";i:1796480373;s:5:"token";s:32:"37672109b9b535fd8ca17be9bd197440";}username|s:7:"dbarnes";	localhost
-6ucdb7l462363sjjjhgn78067o	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480374	1796480376	1	csrf|a:2:{s:9:"timestamp";i:1796480376;s:5:"token";s:32:"a9282a820ea8a10c17e36acaae02a217";}userId|i:3;username|s:7:"dbarnes";	localhost
-d4lan1m8erleg22l85gd0qihjm	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480377	1796480392	0	csrf|a:2:{s:9:"timestamp";i:1796480391;s:5:"token";s:32:"27934200abb2579b52fdd9a71346d8df";}username|s:9:"dsokoloff";	localhost
-jvgrcch99k7bij33dosv44bo7b	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480411	1796480414	1	csrf|a:2:{s:9:"timestamp";i:1796480414;s:5:"token";s:32:"b96d6aec1c61194883338b316c35a819";}userId|i:3;username|s:7:"dbarnes";	localhost
-6tporvk54p8kgob3lgq5e171dq	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480524	1796480527	1	csrf|a:2:{s:9:"timestamp";i:1796480527;s:5:"token";s:32:"30ca03251e3f786f54435c1e8b92a0ef";}userId|i:3;username|s:7:"dbarnes";	localhost
-9tq6i22igadb9glas18d1t76uk	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480486	1796480489	1	csrf|a:2:{s:9:"timestamp";i:1796480489;s:5:"token";s:32:"394af1268f4526f88ee694793159888c";}userId|i:3;username|s:7:"dbarnes";	localhost
-c4or7qgobgvbp87ef7a3hgiq99	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480467	1796480470	1	csrf|a:2:{s:9:"timestamp";i:1796480470;s:5:"token";s:32:"411563b70ea293b06c26fba28c72e047";}userId|i:3;username|s:7:"dbarnes";	localhost
-u82feuea9i6hr0u66s6vknsv13	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480448	1796480451	1	csrf|a:2:{s:9:"timestamp";i:1796480451;s:5:"token";s:32:"91150a3c98f75e104f053e328fc6022d";}userId|i:3;username|s:7:"dbarnes";	localhost
-kcj00q36ao6k2r1j4mgdbvin55	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480415	1796480429	0	csrf|a:2:{s:9:"timestamp";i:1796480429;s:5:"token";s:32:"3d52cc5e7dd6fe69c31a241e9f007393";}username|s:9:"fpaglieri";	localhost
-fm8d97aqhuphucvi3i0mo5djh5	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480392	1796480395	1	csrf|a:2:{s:9:"timestamp";i:1796480395;s:5:"token";s:32:"cc2edf348428ed610c56cc2f4610005e";}userId|i:3;username|s:7:"dbarnes";	localhost
-8th39gldkf3remsm77h494gj62	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480396	1796480410	0	csrf|a:2:{s:9:"timestamp";i:1796480410;s:5:"token";s:32:"5296019ce5cfed6ffef711d6936f889d";}username|s:7:"eostrom";	localhost
-o34knqs49dva3uquti171mk9oe	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480429	1796480432	1	csrf|a:2:{s:9:"timestamp";i:1796480433;s:5:"token";s:32:"540e5cb5d0366c065542ab9bb55c6c07";}userId|i:3;username|s:7:"dbarnes";	localhost
-d5jmp0espc3unhnvka6st3rl2f	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480471	1796480486	0	csrf|a:2:{s:9:"timestamp";i:1796480486;s:5:"token";s:32:"152d2273dc5846bf8f1b72095033313c";}username|s:10:"kalkhafaji";	localhost
-9o76cjrv102r340cja0lt4rvj4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480434	1796480448	0	csrf|a:2:{s:9:"timestamp";i:1796480448;s:5:"token";s:32:"2997c189f46cb650673290e53cdd7630";}username|s:10:"jmwandenga";	localhost
-up0ni1dga8cgp6ppmcc2kc8lim	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480452	1796480467	0	csrf|a:2:{s:9:"timestamp";i:1796480467;s:5:"token";s:32:"32c0418b16b255a531b150282795c4d3";}username|s:6:"jnovak";	localhost
-urn4lda7nvdl7b94ohpnf17bij	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480505	1796480508	1	csrf|a:2:{s:9:"timestamp";i:1796480508;s:5:"token";s:32:"97f9c0bec524a8185123df07f616da9b";}userId|i:3;username|s:7:"dbarnes";	localhost
-h1u56057u0frece8i4hn6nl2i7	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480490	1796480505	0	csrf|a:2:{s:9:"timestamp";i:1796480505;s:5:"token";s:32:"df031567cd7f17d072bac0387e5a641f";}username|s:12:"lchristopher";	localhost
-aq4j6hn8te45hf3d865ukdg04u	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480509	1796480524	0	csrf|a:2:{s:9:"timestamp";i:1796480523;s:5:"token";s:32:"c3ce74dc53ab8fff80a5ac707e4ae038";}username|s:8:"lkumiega";	localhost
-uq665n5u80qokhdg6qho7duvmr	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480543	1796480546	1	csrf|a:2:{s:9:"timestamp";i:1796480546;s:5:"token";s:32:"39afdd64a4be7c34edc160d9fefb16f7";}userId|i:3;username|s:7:"dbarnes";	localhost
-ggntmvdkdfd5qrh32aqmvs1bnb	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480528	1796480543	0	csrf|a:2:{s:9:"timestamp";i:1796480543;s:5:"token";s:32:"e8691bfa2e502e4e2c1ec5d9d7864208";}username|s:7:"pdaniel";	localhost
-4m8q0li3tm5sknfq7lq9m48mfs	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480562	1796480565	1	csrf|a:2:{s:9:"timestamp";i:1796480565;s:5:"token";s:32:"648fdffb8fcaae0af254d3f95b2fd829";}userId|i:3;username|s:7:"dbarnes";	localhost
-brjf8mvejslihjd1t1uctvf0c3	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480547	1796480562	0	csrf|a:2:{s:9:"timestamp";i:1796480562;s:5:"token";s:32:"08c17d62375957e7370e44df9928b65a";}username|s:8:"rbaiyewu";	localhost
-61lao5nhdrk4d5jfmmnh5pqe8h	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480567	1796480581	0	csrf|a:2:{s:9:"timestamp";i:1796480581;s:5:"token";s:32:"73248eefe47e0c5bd1e6bb346f7fa413";}username|s:6:"rrossi";	localhost
-r014etpdh494t4nqa3vtv8rah2	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480581	1796480585	1	csrf|a:2:{s:9:"timestamp";i:1796480585;s:5:"token";s:32:"c16dcd98ad82da78d584c7e3ebc35b4f";}userId|i:3;username|s:7:"dbarnes";	localhost
-689p8tbv8ac9nccnfesf1r0m0g	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480586	1796480600	0	csrf|a:2:{s:9:"timestamp";i:1796480600;s:5:"token";s:32:"4d456a0586ba4e557cce0ae1ee0a494f";}username|s:12:"vkarbasizaed";	localhost
-8dfv7njsvi92pp0f68ejvvr9dq	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480605	1796480619	0	csrf|a:2:{s:9:"timestamp";i:1796480619;s:5:"token";s:32:"bfd1b1f4452cd6d0c12f9589f8ba7e72";}username|s:11:"vwilliamson";	localhost
-0oi4u2pdurjkm9a7fjqedeo8n1	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480619	1796480623	1	csrf|a:2:{s:9:"timestamp";i:1796480623;s:5:"token";s:32:"4483f2d31dc57a84faed8f578d905949";}userId|i:3;username|s:7:"dbarnes";	localhost
-ism9khpsv4uoj1v6tfhlq3njfm	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480638	1796480642	1	csrf|a:2:{s:9:"timestamp";i:1796480642;s:5:"token";s:32:"d63d2059fcb4979840db0ac593987a90";}userId|i:3;username|s:7:"dbarnes";	localhost
-1up805m79evq6tgi53auvi2dlj	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480600	1796480604	1	csrf|a:2:{s:9:"timestamp";i:1796480604;s:5:"token";s:32:"e7750fdb339723eef4c631585b5bf9bf";}userId|i:3;username|s:7:"dbarnes";	localhost
-hcpk41f8l79snrj2lidv40qjb4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796480624	1796480638	0	csrf|a:2:{s:9:"timestamp";i:1796480638;s:5:"token";s:32:"63d01ce2b05acfd4f9d306e633b4ac4a";}username|s:6:"zwoods";	localhost
+grnfik2dbs547rgs4iceri23l6	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566895	1796566902	1	csrf|a:2:{s:9:"timestamp";i:1796566902;s:5:"token";s:32:"076a784d83de092b5ad57bdfbab421eb";}userId|i:1;username|s:5:"admin";	localhost
+uasd4phnsckp6oa2uqsgvhcdtf	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566903	1796566907	1	csrf|a:2:{s:9:"timestamp";i:1796566907;s:5:"token";s:32:"3f710298b06e1df23e56d3ddca019a10";}userId|i:1;username|s:5:"admin";	localhost
+i6qdtq0fs0n1pusn72rbtm1oia	8	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566987	1796567027	0	csrf|a:2:{s:9:"timestamp";i:1796567027;s:5:"token";s:32:"e5a9b6fe85c926a769859685ac19c5bb";}username|s:8:"ckwantes";userId|i:8;	localhost
+n4o9v3vias1jqpra0qnbse6d9o	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566881	1796566895	1	csrf|a:2:{s:9:"timestamp";i:1796566895;s:5:"token";s:32:"bcae9f724d935c6bc2eda0d6687eb90a";}userId|i:1;username|s:5:"admin";	localhost
+1r4sknpp60on1faqon6l0cgu3k	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566907	1796566911	1	csrf|a:2:{s:9:"timestamp";i:1796566911;s:5:"token";s:32:"1736843d14fd419d15bd79c9e62060d4";}userId|i:1;username|s:5:"admin";	localhost
+vs94p7ifilsql71cn5utcgfbl0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566912	1796566940	0	csrf|a:2:{s:9:"timestamp";i:1796566940;s:5:"token";s:32:"77dde3e2292ab93ef3fc617e1b7aacb8";}username|s:5:"admin";	localhost
+3ilj08vo1qfs80sdqr1qqmi6jp	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566950	1796566969	1	csrf|a:2:{s:9:"timestamp";i:1796566969;s:5:"token";s:32:"e4e2518ea38fb7b58919d359e417f29d";}userId|i:1;username|s:5:"admin";	localhost
+io3c9lt4kdkiibq5gtkie311fd	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566945	1796566949	1	csrf|a:2:{s:9:"timestamp";i:1796566949;s:5:"token";s:32:"b803fd9c706baaa645ca1c5016587d70";}userId|i:1;username|s:5:"admin";	localhost
+bv7cmdu92rv7bk1uasev63e32a	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566940	1796566943	0	csrf|a:2:{s:9:"timestamp";i:1796566943;s:5:"token";s:32:"9a4688e3f305aaa221250a3c4d3f04c0";}username|s:5:"rvaca";	localhost
+ql3qj0i0crrmdd78hfn1kcpkg8	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567028	1796567031	1	csrf|a:2:{s:9:"timestamp";i:1796567031;s:5:"token";s:32:"a491664240817c9e8f2828005d4ff4e3";}userId|i:3;username|s:7:"dbarnes";	localhost
+kb44r6jvgtl5uk2a9m7lctq220	7	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796566971	1796566985	0	csrf|a:2:{s:9:"timestamp";i:1796566985;s:5:"token";s:32:"049bf9841ad07609e9472a734f5c9588";}username|s:7:"ccorino";userId|i:7;	localhost
+g2ek2vap3p3j0l4e3i6avk0jal	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567047	1796567050	0	csrf|a:2:{s:9:"timestamp";i:1796567050;s:5:"token";s:32:"0f93f0b1527442b6963c1d58e29fd05f";}username|s:7:"dbarnes";	localhost
+1hpftb0122vpprvig13lj74eus	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567032	1796567047	0	csrf|a:2:{s:9:"timestamp";i:1796567047;s:5:"token";s:32:"4170d90310bbd3148936d63a4275b3f1";}username|s:12:"cmontgomerie";	localhost
+efp6cbpphponps99uaq5mn86jm	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567051	1796567063	1	csrf|a:2:{s:9:"timestamp";i:1796567063;s:5:"token";s:32:"55e4197283fd387938e81aa15c719144";}userId|i:3;username|s:7:"dbarnes";	localhost
+j06ukhtnlecrg707v7o2bpfft5	10	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567065	1796567078	0	csrf|a:2:{s:9:"timestamp";i:1796567078;s:5:"token";s:32:"ad6be92d2979ddd1ed902f55e34981e5";}username|s:6:"ddiouf";userId|i:10;	localhost
+s69jhsod3in7cv5jopflvs4q0v	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567079	1796567089	1	csrf|a:2:{s:9:"timestamp";i:1796567089;s:5:"token";s:32:"6ccd1274f994e9aa69e870f9a0a34e26";}userId|i:3;username|s:7:"dbarnes";	localhost
+ejuakt707kqfr9k0m6t25jkp3f	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567091	1796567105	0	csrf|a:2:{s:9:"timestamp";i:1796567105;s:5:"token";s:32:"62c876a09ebe12d661c58ce705cbe228";}username|s:9:"dphillips";	localhost
+e101egeqaj9fggdv1nbqetcg28	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567105	1796567108	1	csrf|a:2:{s:9:"timestamp";i:1796567108;s:5:"token";s:32:"90ac8a6ea5c31534ce38c1bf6940975b";}userId|i:3;username|s:7:"dbarnes";	localhost
+80948nqtlgn1a06ffmf2gpmf6k	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567108	1796567112	0	csrf|a:2:{s:9:"timestamp";i:1796567112;s:5:"token";s:32:"b7245556f96b4c349352dc41cf058431";}username|s:7:"dbarnes";	localhost
+fuf4vnuq9ulr4n6p890158qova	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567112	1796567114	1	csrf|a:2:{s:9:"timestamp";i:1796567114;s:5:"token";s:32:"2e461469248350f054c1d774f37d2491";}userId|i:3;username|s:7:"dbarnes";	localhost
+sc9apgteko0lmpum644c1jtaj4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567116	1796567130	0	csrf|a:2:{s:9:"timestamp";i:1796567130;s:5:"token";s:32:"066cdc618aa4536c845b2edb0da0f749";}username|s:9:"dsokoloff";	localhost
+g1johi9mde1bbokraqbm0pgicn	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567187	1796567190	1	csrf|a:2:{s:9:"timestamp";i:1796567190;s:5:"token";s:32:"44498985acb1112c94259517590be149";}userId|i:3;username|s:7:"dbarnes";	localhost
+6qndvepp0irib3eq0t2h4m17d4	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567149	1796567152	1	csrf|a:2:{s:9:"timestamp";i:1796567152;s:5:"token";s:32:"0481b33cec903a6e29e72b56d3cd8327";}userId|i:3;username|s:7:"dbarnes";	localhost
+o300ib3v9vd35o6jr2kk3heu6h	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567211	1796567226	0	csrf|a:2:{s:9:"timestamp";i:1796567226;s:5:"token";s:32:"c0a66bc3cdf5fb3592b01bcf3beb138e";}username|s:10:"kalkhafaji";	localhost
+aflh7d79vqjui3nfrd615uo163	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567154	1796567168	0	csrf|a:2:{s:9:"timestamp";i:1796567168;s:5:"token";s:32:"30267a45145d3179b141523c3a4c6bb3";}username|s:9:"fpaglieri";	localhost
+ptn8il06mnpn62h3chon5i0kv0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567192	1796567206	0	csrf|a:2:{s:9:"timestamp";i:1796567206;s:5:"token";s:32:"25d8775a0241d0f3ebbc71ab1bf2456d";}username|s:6:"jnovak";	localhost
+p94sojij8nl28qdheicaetchhm	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567168	1796567171	1	csrf|a:2:{s:9:"timestamp";i:1796567171;s:5:"token";s:32:"462bc796351e9156fc5da67a80293d30";}userId|i:3;username|s:7:"dbarnes";	localhost
+14eqaj16o9emiiab1s4315ihs9	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567130	1796567133	1	csrf|a:2:{s:9:"timestamp";i:1796567133;s:5:"token";s:32:"9a92e65a90e1293773eab43247450cbb";}userId|i:3;username|s:7:"dbarnes";	localhost
+oq4q1ci6m47ur452ma86hd01fp	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567173	1796567187	0	csrf|a:2:{s:9:"timestamp";i:1796567187;s:5:"token";s:32:"60417d7ed375f925886f16095b3b477f";}username|s:10:"jmwandenga";	localhost
+1oakksrpefreif7aja42gfbqi9	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567134	1796567149	0	csrf|a:2:{s:9:"timestamp";i:1796567149;s:5:"token";s:32:"3f5c65bcd997d4c39bc3aa393fd9ffe5";}username|s:7:"eostrom";	localhost
+ebeau6p0rslpsrl6tn9jdkerr3	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567250	1796567264	0	csrf|a:2:{s:9:"timestamp";i:1796567264;s:5:"token";s:32:"7e8c2ecbbdd9e2f17b8d5cef19ec4171";}username|s:8:"lkumiega";	localhost
+lda8nkf7lafn60madbmcd31u31	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567231	1796567245	0	csrf|a:2:{s:9:"timestamp";i:1796567245;s:5:"token";s:32:"bfbc475d5c3f4268b54c29e344321fd1";}username|s:12:"lchristopher";	localhost
+veqdvvuomhis21n8blvqknr9n9	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567206	1796567210	1	csrf|a:2:{s:9:"timestamp";i:1796567210;s:5:"token";s:32:"6dd6b39cbe5fdbceb1d2f827d1c97e0e";}userId|i:3;username|s:7:"dbarnes";	localhost
+0li5be6ckkmau1euhrc1u61lq1	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567226	1796567229	1	csrf|a:2:{s:9:"timestamp";i:1796567229;s:5:"token";s:32:"520865a71a7f7919b615146af6f93000";}userId|i:3;username|s:7:"dbarnes";	localhost
+m22du9mte2sd91t1c1cidtte12	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567245	1796567249	1	csrf|a:2:{s:9:"timestamp";i:1796567249;s:5:"token";s:32:"fcfe86a59103f836162ced44c166fb62";}userId|i:3;username|s:7:"dbarnes";	localhost
+81k2a8qrsbc7f8cmkunq35mi47	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567289	1796567303	0	csrf|a:2:{s:9:"timestamp";i:1796567303;s:5:"token";s:32:"b5dee4f03b4fb7658734f6642fbbeda2";}username|s:8:"rbaiyewu";	localhost
+d8tpuub83t21ug9u7o3hdk7vjd	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567264	1796567268	1	csrf|a:2:{s:9:"timestamp";i:1796567268;s:5:"token";s:32:"c059fcc3755ebe535ebf266c6ac60de9";}userId|i:3;username|s:7:"dbarnes";	localhost
+r02ovgur77bt8j7pe782kiohfi	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567269	1796567284	0	csrf|a:2:{s:9:"timestamp";i:1796567284;s:5:"token";s:32:"3b39e965f30fcd6f018498606a88e06f";}username|s:7:"pdaniel";	localhost
+jnk8ta1k86adulh6nqdkhsqf9h	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567284	1796567287	1	csrf|a:2:{s:9:"timestamp";i:1796567287;s:5:"token";s:32:"4feaee1803a7a3738686cd9f2f4fcea7";}userId|i:3;username|s:7:"dbarnes";	localhost
+meompej6192kar0ao1deulfu3p	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567303	1796567307	1	csrf|a:2:{s:9:"timestamp";i:1796567307;s:5:"token";s:32:"000cfc19a1ab96622dfe5ef7d68d7f6a";}userId|i:3;username|s:7:"dbarnes";	localhost
+p86i04kc9upsv233bj6mepdohn	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567308	1796567323	0	csrf|a:2:{s:9:"timestamp";i:1796567323;s:5:"token";s:32:"7ed6aa002901e88912063788caf2877b";}username|s:6:"rrossi";	localhost
+d6475pq5vkdkiehdootqe7q1ft	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567323	1796567327	1	csrf|a:2:{s:9:"timestamp";i:1796567327;s:5:"token";s:32:"77fb27c2f61749474b544b18cf89551f";}userId|i:3;username|s:7:"dbarnes";	localhost
+8nd23nvsol4o5ccar6tvc8tn8t	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567328	1796567343	0	csrf|a:2:{s:9:"timestamp";i:1796567342;s:5:"token";s:32:"7d1746e32e140239529aff67c8f6c5bf";}username|s:12:"vkarbasizaed";	localhost
+sb3ob5ioije4h4ftba24ugnv9s	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567368	1796567382	0	csrf|a:2:{s:9:"timestamp";i:1796567382;s:5:"token";s:32:"324aff632faa492391ae84357c90d697";}username|s:6:"zwoods";	localhost
+b4qdmlk3al53fadg5djp7akdut	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567348	1796567362	0	csrf|a:2:{s:9:"timestamp";i:1796567362;s:5:"token";s:32:"216dcd64315d2047b9bc4ac65b1d57b7";}username|s:11:"vwilliamson";	localhost
+0e4ndgp0077uok55d4pene7apm	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567362	1796567366	1	csrf|a:2:{s:9:"timestamp";i:1796567366;s:5:"token";s:32:"947d50cfb16de1345d9f729dc1f18e18";}userId|i:3;username|s:7:"dbarnes";	localhost
+2tm4aos3s02tno4noivmf09ctc	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567343	1796567346	1	csrf|a:2:{s:9:"timestamp";i:1796567346;s:5:"token";s:32:"fa8c4ab779344214f1c72e1eddfde580";}userId|i:3;username|s:7:"dbarnes";	localhost
+g9vbqd1l07lqnsvnqfv4ovab99	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1796567382	1796567386	1	csrf|a:2:{s:9:"timestamp";i:1796567386;s:5:"token";s:32:"acf45a9978155a91c4715907114929cd";}userId|i:3;username|s:7:"dbarnes";	localhost
 \.
 
 
@@ -8909,7 +8909,7 @@ COPY public.site_settings (site_setting_id, setting_name, locale, setting_value)
 9	isSushiApiPublic		1
 10	disableSharedReviewerStatistics		0
 11	themePluginPath		default
-12	uniqueSiteId		AF727C6F-8D38-4ED9-8E27-F92C44879CFD
+12	uniqueSiteId		FCC379D7-F4B2-4E31-8D94-30E2EEDC633F
 \.
 
 
@@ -8918,63 +8918,63 @@ COPY public.site_settings (site_setting_id, setting_name, locale, setting_value)
 --
 
 COPY public.stage_assignments (stage_assignment_id, submission_id, user_group_id, user_id, date_assigned, recommend_only, can_change_metadata) FROM stdin;
-2	1	3	4	2026-12-05 14:17:27	0	1
-3	1	3	5	2026-12-05 14:17:27	0	1
-50	17	3	4	2026-12-05 14:23:20	0	1
-51	17	3	5	2026-12-05 14:23:20	0	1
-1	1	4	7	2026-12-05 14:17:27	0	1
-5	2	3	4	2026-12-05 14:18:08	0	1
-6	2	3	5	2026-12-05 14:18:08	0	1
-4	2	4	8	2026-12-05 14:18:08	0	1
-8	3	3	4	2026-12-05 14:18:29	0	1
-9	3	3	5	2026-12-05 14:18:29	0	1
-49	17	4	23	2026-12-05 14:23:20	0	1
-7	3	4	9	2026-12-05 14:18:29	0	1
-11	4	3	4	2026-12-05 14:19:01	0	1
-12	4	3	5	2026-12-05 14:19:01	0	1
-53	18	3	4	2026-12-05 14:23:39	0	1
-54	18	3	5	2026-12-05 14:23:39	0	1
-10	4	4	10	2026-12-05 14:19:01	0	1
-14	5	3	4	2026-12-05 14:19:26	0	1
-15	5	3	5	2026-12-05 14:19:26	0	1
-13	5	4	11	2026-12-05 14:19:26	0	1
-17	6	3	4	2026-12-05 14:19:51	0	1
-18	6	3	5	2026-12-05 14:19:51	0	1
-52	18	4	24	2026-12-05 14:23:39	0	1
-16	6	4	12	2026-12-05 14:19:51	0	1
-20	7	3	4	2026-12-05 14:20:10	0	1
-21	7	3	5	2026-12-05 14:20:10	0	1
-56	19	3	4	2026-12-05 14:23:58	0	1
-57	19	3	5	2026-12-05 14:23:58	0	1
-19	7	4	13	2026-12-05 14:20:10	0	1
-23	8	3	4	2026-12-05 14:20:29	0	1
-24	8	3	5	2026-12-05 14:20:29	0	1
-22	8	4	14	2026-12-05 14:20:29	0	1
-26	9	3	4	2026-12-05 14:20:48	0	1
-27	9	3	5	2026-12-05 14:20:48	0	1
-55	19	4	25	2026-12-05 14:23:58	0	1
-25	9	4	15	2026-12-05 14:20:48	0	1
-29	10	3	4	2026-12-05 14:21:06	0	1
-30	10	3	5	2026-12-05 14:21:06	0	1
-28	10	4	16	2026-12-05 14:21:07	0	1
-32	11	3	4	2026-12-05 14:21:25	0	1
-33	11	3	5	2026-12-05 14:21:25	0	1
-31	11	4	17	2026-12-05 14:21:25	0	1
-35	12	3	4	2026-12-05 14:21:44	0	1
-36	12	3	5	2026-12-05 14:21:44	0	1
-34	12	4	18	2026-12-05 14:21:44	0	1
-38	13	3	4	2026-12-05 14:22:03	0	1
-39	13	3	5	2026-12-05 14:22:03	0	1
-37	13	4	19	2026-12-05 14:22:03	0	1
-41	14	3	4	2026-12-05 14:22:22	0	1
-42	14	3	5	2026-12-05 14:22:22	0	1
-40	14	4	20	2026-12-05 14:22:22	0	1
-44	15	3	4	2026-12-05 14:22:41	0	1
-45	15	3	5	2026-12-05 14:22:41	0	1
-43	15	4	21	2026-12-05 14:22:42	0	1
-47	16	3	4	2026-12-05 14:23:01	0	1
-48	16	3	5	2026-12-05 14:23:01	0	1
-46	16	4	22	2026-12-05 14:23:01	0	1
+2	1	3	4	2026-12-06 14:23:05	0	1
+3	1	3	5	2026-12-06 14:23:05	0	1
+1	1	4	7	2026-12-06 14:23:05	0	1
+50	17	3	4	2026-12-06 14:29:02	0	1
+51	17	3	5	2026-12-06 14:29:02	0	1
+5	2	3	4	2026-12-06 14:23:46	0	1
+6	2	3	5	2026-12-06 14:23:46	0	1
+4	2	4	8	2026-12-06 14:23:46	0	1
+49	17	4	23	2026-12-06 14:29:02	0	1
+8	3	3	4	2026-12-06 14:24:06	0	1
+9	3	3	5	2026-12-06 14:24:06	0	1
+7	3	4	9	2026-12-06 14:24:07	0	1
+11	4	3	4	2026-12-06 14:24:38	0	1
+12	4	3	5	2026-12-06 14:24:38	0	1
+10	4	4	10	2026-12-06 14:24:39	0	1
+53	18	3	4	2026-12-06 14:29:22	0	1
+54	18	3	5	2026-12-06 14:29:22	0	1
+14	5	3	4	2026-12-06 14:25:04	0	1
+15	5	3	5	2026-12-06 14:25:04	0	1
+13	5	4	11	2026-12-06 14:25:04	0	1
+52	18	4	24	2026-12-06 14:29:22	0	1
+17	6	3	4	2026-12-06 14:25:29	0	1
+18	6	3	5	2026-12-06 14:25:29	0	1
+16	6	4	12	2026-12-06 14:25:29	0	1
+20	7	3	4	2026-12-06 14:25:48	0	1
+21	7	3	5	2026-12-06 14:25:48	0	1
+19	7	4	13	2026-12-06 14:25:49	0	1
+56	19	3	4	2026-12-06 14:29:42	0	1
+57	19	3	5	2026-12-06 14:29:42	0	1
+23	8	3	4	2026-12-06 14:26:07	0	1
+24	8	3	5	2026-12-06 14:26:07	0	1
+22	8	4	14	2026-12-06 14:26:08	0	1
+55	19	4	25	2026-12-06 14:29:42	0	1
+26	9	3	4	2026-12-06 14:26:27	0	1
+27	9	3	5	2026-12-06 14:26:27	0	1
+25	9	4	15	2026-12-06 14:26:27	0	1
+29	10	3	4	2026-12-06 14:26:46	0	1
+30	10	3	5	2026-12-06 14:26:46	0	1
+28	10	4	16	2026-12-06 14:26:46	0	1
+32	11	3	4	2026-12-06 14:27:05	0	1
+33	11	3	5	2026-12-06 14:27:05	0	1
+31	11	4	17	2026-12-06 14:27:05	0	1
+35	12	3	4	2026-12-06 14:27:25	0	1
+36	12	3	5	2026-12-06 14:27:25	0	1
+34	12	4	18	2026-12-06 14:27:25	0	1
+38	13	3	4	2026-12-06 14:27:44	0	1
+39	13	3	5	2026-12-06 14:27:44	0	1
+37	13	4	19	2026-12-06 14:27:44	0	1
+41	14	3	4	2026-12-06 14:28:03	0	1
+42	14	3	5	2026-12-06 14:28:03	0	1
+40	14	4	20	2026-12-06 14:28:03	0	1
+44	15	3	4	2026-12-06 14:28:23	0	1
+45	15	3	5	2026-12-06 14:28:23	0	1
+43	15	4	21	2026-12-06 14:28:23	0	1
+47	16	3	4	2026-12-06 14:28:42	0	1
+48	16	3	5	2026-12-06 14:28:42	0	1
+46	16	4	22	2026-12-06 14:28:43	0	1
 \.
 
 
@@ -9077,26 +9077,26 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 --
 
 COPY public.submission_files (submission_file_id, submission_id, file_id, source_submission_file_id, genre_id, file_stage, direct_sales_price, sales_type, viewable, created_at, updated_at, uploader_user_id, assoc_type, assoc_id) FROM stdin;
-1	1	1	\N	1	10	\N	\N	\N	2026-12-05 14:17:25	2026-12-05 14:17:27	7	521	1
-2	2	2	\N	1	10	\N	\N	\N	2026-12-05 14:17:55	2026-12-05 14:17:58	8	521	2
-3	3	3	\N	1	10	\N	\N	\N	2026-12-05 14:18:26	2026-12-05 14:18:28	9	521	3
-4	3	3	\N	1	10	\N	\N	\N	2026-12-05 14:18:42	2026-12-05 14:18:42	9	521	4
-5	4	4	\N	1	10	\N	\N	\N	2026-12-05 14:18:58	2026-12-05 14:19:00	10	521	5
-6	5	5	\N	1	10	\N	\N	\N	2026-12-05 14:19:24	2026-12-05 14:19:26	11	521	6
-7	6	6	\N	1	10	\N	\N	\N	2026-12-05 14:19:49	2026-12-05 14:19:51	12	521	7
-8	7	7	\N	1	10	\N	\N	\N	2026-12-05 14:20:07	2026-12-05 14:20:10	13	521	8
-9	8	8	\N	1	10	\N	\N	\N	2026-12-05 14:20:26	2026-12-05 14:20:28	14	521	9
-10	9	9	\N	1	10	\N	\N	\N	2026-12-05 14:20:45	2026-12-05 14:20:47	15	521	10
-11	10	10	\N	1	10	\N	\N	\N	2026-12-05 14:21:04	2026-12-05 14:21:06	16	521	11
-12	11	11	\N	1	10	\N	\N	\N	2026-12-05 14:21:23	2026-12-05 14:21:25	17	521	12
-13	12	12	\N	1	10	\N	\N	\N	2026-12-05 14:21:42	2026-12-05 14:21:44	18	521	13
-14	13	13	\N	1	10	\N	\N	\N	2026-12-05 14:22:01	2026-12-05 14:22:03	19	521	14
-15	14	14	\N	1	10	\N	\N	\N	2026-12-05 14:22:20	2026-12-05 14:22:22	20	521	15
-16	15	15	\N	1	10	\N	\N	\N	2026-12-05 14:22:39	2026-12-05 14:22:41	21	521	16
-17	16	16	\N	1	10	\N	\N	\N	2026-12-05 14:22:58	2026-12-05 14:23:00	22	521	17
-18	17	17	\N	1	10	\N	\N	\N	2026-12-05 14:23:17	2026-12-05 14:23:19	23	521	18
-19	18	18	\N	1	10	\N	\N	\N	2026-12-05 14:23:36	2026-12-05 14:23:38	24	521	19
-20	19	19	\N	1	10	\N	\N	\N	2026-12-05 14:23:55	2026-12-05 14:23:57	25	521	20
+1	1	1	\N	1	10	\N	\N	\N	2026-12-06 14:23:02	2026-12-06 14:23:05	7	521	1
+2	2	2	\N	1	10	\N	\N	\N	2026-12-06 14:23:33	2026-12-06 14:23:35	8	521	2
+3	3	3	\N	1	10	\N	\N	\N	2026-12-06 14:24:04	2026-12-06 14:24:06	9	521	3
+4	3	3	\N	1	10	\N	\N	\N	2026-12-06 14:24:19	2026-12-06 14:24:19	9	521	4
+5	4	4	\N	1	10	\N	\N	\N	2026-12-06 14:24:36	2026-12-06 14:24:38	10	521	5
+6	5	5	\N	1	10	\N	\N	\N	2026-12-06 14:25:02	2026-12-06 14:25:04	11	521	6
+7	6	6	\N	1	10	\N	\N	\N	2026-12-06 14:25:27	2026-12-06 14:25:29	12	521	7
+8	7	7	\N	1	10	\N	\N	\N	2026-12-06 14:25:46	2026-12-06 14:25:48	13	521	8
+9	8	8	\N	1	10	\N	\N	\N	2026-12-06 14:26:05	2026-12-06 14:26:07	14	521	9
+10	9	9	\N	1	10	\N	\N	\N	2026-12-06 14:26:24	2026-12-06 14:26:26	15	521	10
+11	10	10	\N	1	10	\N	\N	\N	2026-12-06 14:26:43	2026-12-06 14:26:45	16	521	11
+12	11	11	\N	1	10	\N	\N	\N	2026-12-06 14:27:02	2026-12-06 14:27:05	17	521	12
+13	12	12	\N	1	10	\N	\N	\N	2026-12-06 14:27:22	2026-12-06 14:27:24	18	521	13
+14	13	13	\N	1	10	\N	\N	\N	2026-12-06 14:27:41	2026-12-06 14:27:43	19	521	14
+15	14	14	\N	1	10	\N	\N	\N	2026-12-06 14:28:01	2026-12-06 14:28:03	20	521	15
+16	15	15	\N	1	10	\N	\N	\N	2026-12-06 14:28:20	2026-12-06 14:28:22	21	521	16
+17	16	16	\N	1	10	\N	\N	\N	2026-12-06 14:28:40	2026-12-06 14:28:42	22	521	17
+18	17	17	\N	1	10	\N	\N	\N	2026-12-06 14:29:00	2026-12-06 14:29:02	23	521	18
+19	18	18	\N	1	10	\N	\N	\N	2026-12-06 14:29:19	2026-12-06 14:29:21	24	521	19
+20	19	19	\N	1	10	\N	\N	\N	2026-12-06 14:29:39	2026-12-06 14:29:41	25	521	20
 \.
 
 
@@ -10252,43 +10252,43 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 141	3	37	130
 142	3	73	131
 143	3	38	132
-1750	97	501	0
-1751	97	502	1
-1752	97	503	2
-1753	97	2	3
-1754	97	542	4
-1755	97	541	5
-1756	97	503	6
-1757	97	2	7
-1758	98	215	0
-1759	98	504	1
-1760	98	505	2
-1761	98	506	3
-1762	99	509	0
-1763	99	517	1
-1764	99	504	2
-1765	99	207	3
-1766	99	522	4
-1767	99	526	5
-1768	99	515	6
-1769	99	248	7
-1770	99	175	8
-1771	99	518	9
-1772	99	507	10
-1773	99	513	11
-1774	99	506	12
-1775	99	215	13
-1776	99	537	14
-1777	99	332	15
-1778	99	506	16
-1779	99	521	17
-1780	99	516	18
-1781	99	533	19
-1782	99	527	20
-1783	99	523	21
-1784	99	535	22
-1785	99	504	23
-1786	99	505	24
+929	49	257	0
+930	49	258	1
+931	49	2	2
+932	49	256	3
+933	50	267	0
+934	50	261	1
+935	50	263	2
+936	50	185	3
+937	50	264	4
+938	50	265	5
+939	50	262	6
+940	50	259	7
+941	50	266	8
+942	50	260	9
+943	51	296	0
+944	51	262	1
+945	51	278	2
+946	51	280	3
+947	51	276	4
+948	51	282	5
+949	51	263	6
+950	51	270	7
+951	51	298	8
+952	51	281	9
+953	51	289	10
+954	51	291	11
+955	51	264	12
+956	51	294	13
+957	51	262	14
+958	51	295	15
+959	51	267	16
+960	51	261	17
+961	51	263	18
+962	51	185	19
+963	51	283	20
+964	51	264	21
+965	51	271	22
 230	9	101	0
 231	9	102	1
 232	9	2	2
@@ -10377,39 +10377,30 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 315	11	105	71
 316	13	115	0
 317	13	114	1
-1296	73	390	0
-1297	73	392	1
-1298	73	2	2
-1299	73	391	3
-1300	74	395	0
-1301	74	393	1
-1302	74	394	2
-1303	74	396	3
-1787	99	412	25
-1788	99	519	26
-1789	99	511	27
-1790	99	474	28
-1791	99	506	29
-1792	99	215	30
-1793	99	535	31
-1794	99	504	32
-1795	99	505	33
-1796	99	486	34
-1797	99	508	35
-1798	99	503	36
-1799	99	512	37
-1800	99	519	38
-1801	99	504	39
-1802	99	375	40
-1803	99	474	41
-1804	99	529	42
-1805	99	525	43
-1806	99	510	44
-1807	99	539	45
-1808	99	534	46
-1809	99	538	47
-1810	99	531	48
-1811	99	520	49
+966	51	263	23
+967	51	284	24
+968	51	274	25
+969	51	270	26
+970	51	273	27
+971	51	288	28
+972	51	261	29
+973	51	272	30
+974	51	279	31
+975	51	298	32
+976	51	286	33
+977	51	156	34
+978	51	262	35
+979	51	269	36
+980	51	290	37
+981	51	56	38
+982	51	261	39
+983	51	270	40
+984	51	287	41
+985	51	185	42
+986	51	263	43
+987	51	283	44
+988	51	264	45
+989	51	277	46
 990	51	275	47
 991	51	297	48
 992	51	293	49
@@ -10419,10 +10410,6 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 996	51	268	53
 997	51	273	54
 998	51	288	55
-1812	99	486	50
-1813	99	505	51
-1814	99	540	52
-1815	99	524	53
 1083	57	299	0
 1084	57	300	1
 1085	57	2	2
@@ -10507,8 +10494,19 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 1164	59	255	72
 1165	61	175	0
 1166	61	346	1
-929	49	257	0
-930	49	258	1
+1296	73	390	0
+1297	73	392	1
+1298	73	2	2
+1299	73	391	3
+1300	74	395	0
+1301	74	393	1
+1302	74	394	2
+1303	74	396	3
+1225	65	349	0
+1226	65	347	1
+1227	65	348	2
+1228	65	2	3
+1229	65	388	4
 648	25	164	0
 649	25	163	1
 650	25	2	2
@@ -10650,113 +10648,33 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 786	35	244	18
 787	35	246	19
 788	35	245	20
-1816	99	539	54
-1817	99	534	55
-1818	99	474	56
-1819	99	514	57
-1820	99	528	58
-1821	99	530	59
-1822	99	532	60
-1823	99	255	61
-1824	99	412	62
-1825	99	536	63
-1826	99	446	64
-1827	99	474	65
-1828	101	207	0
-1829	101	248	1
-1830	101	175	2
-1831	101	506	3
-1832	101	215	4
-1833	101	517	5
-931	49	2	2
-932	49	256	3
-933	50	267	0
-934	50	261	1
-935	50	263	2
-936	50	185	3
-937	50	264	4
-938	50	265	5
-939	50	262	6
-940	50	259	7
-941	50	266	8
-942	50	260	9
-943	51	296	0
-944	51	262	1
-945	51	278	2
-946	51	280	3
-947	51	276	4
-948	51	282	5
-949	51	263	6
-950	51	270	7
-951	51	298	8
-952	51	281	9
-953	51	289	10
-954	51	291	11
-955	51	264	12
-956	51	294	13
-957	51	262	14
-958	51	295	15
-959	51	267	16
-960	51	261	17
-961	51	263	18
-962	51	185	19
-963	51	283	20
-964	51	264	21
-965	51	271	22
-966	51	263	23
-967	51	284	24
-968	51	274	25
-969	51	270	26
-970	51	273	27
-971	51	288	28
-972	51	261	29
-973	51	272	30
-974	51	279	31
-975	51	298	32
-976	51	286	33
-977	51	156	34
-978	51	262	35
-979	51	269	36
-980	51	290	37
-981	51	56	38
-982	51	261	39
-983	51	270	40
-984	51	287	41
-985	51	185	42
-986	51	263	43
-987	51	283	44
-988	51	264	45
-989	51	277	46
-1358	81	400	0
-1359	81	399	1
-1360	81	2	2
-1361	81	398	3
-1362	81	397	4
-1363	82	402	0
-1364	82	405	1
-1365	82	401	2
-1366	82	243	3
-1367	82	403	4
-1368	82	404	5
-1369	82	406	6
-1370	83	409	0
-1371	83	405	1
-1372	83	425	2
-1373	83	401	3
-1374	83	423	4
-1375	83	412	5
-1376	83	427	6
-1377	83	410	7
-1378	83	242	8
-1379	83	404	9
-1380	83	406	10
-1381	83	413	11
-1382	83	431	12
-1225	65	349	0
-1226	65	347	1
-1227	65	348	2
-1228	65	2	3
-1229	65	388	4
+3234	139	155	1
+3235	139	483	2
+3236	139	912	3
+3237	139	900	4
+3238	139	907	5
+3239	139	902	6
+3240	139	870	7
+3241	139	893	8
+3242	139	711	9
+3243	139	861	10
+3244	139	365	11
+3245	139	7	12
+3246	139	886	13
+3247	139	846	14
+3248	139	863	15
+3249	139	898	16
+3250	139	910	17
+3251	139	870	18
+3252	139	819	19
+3253	139	882	20
+3254	139	889	21
+3255	139	849	22
+3256	139	587	23
+3257	139	636	24
+3258	139	868	25
+3259	139	907	26
+3260	139	873	27
 1230	65	387	5
 1231	65	389	6
 1232	65	348	7
@@ -10815,6 +10733,39 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 1285	69	383	4
 1286	69	385	5
 1287	69	382	6
+2961	129	780	0
+2962	129	781	1
+2963	129	2	2
+2964	129	779	3
+2965	130	783	0
+2966	130	784	1
+2967	130	430	2
+2968	130	782	3
+1358	81	400	0
+1359	81	399	1
+1360	81	2	2
+1361	81	398	3
+1362	81	397	4
+1363	82	402	0
+1364	82	405	1
+1365	82	401	2
+1366	82	243	3
+1367	82	403	4
+1368	82	404	5
+1369	82	406	6
+1370	83	409	0
+1371	83	405	1
+1372	83	425	2
+1373	83	401	3
+1374	83	423	4
+1375	83	412	5
+1376	83	427	6
+1377	83	410	7
+1378	83	242	8
+1379	83	404	9
+1380	83	406	10
+1381	83	413	11
+1382	83	431	12
 1383	83	406	13
 1384	83	183	14
 1385	83	426	15
@@ -10844,11 +10795,55 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 1409	83	417	39
 1410	83	424	40
 1411	83	416	41
-3633	153	965	0
-3634	153	966	1
-3635	153	2	2
-3636	153	100	3
-3637	154	118	0
+2969	131	243	0
+2970	131	785	1
+2971	131	784	2
+2972	131	783	3
+2973	131	430	4
+2974	131	224	5
+2975	131	192	6
+2976	131	802	7
+2977	131	808	8
+2978	131	782	9
+2979	131	813	10
+2980	131	827	11
+2981	131	784	12
+2982	131	334	13
+2983	131	807	14
+2984	131	801	15
+2985	131	268	16
+2986	131	826	17
+2987	131	813	18
+2988	131	784	19
+2989	131	783	20
+2019	107	30	8
+2020	107	12	9
+2021	107	596	10
+2022	107	50	11
+2023	107	19	12
+2024	107	564	13
+2025	107	610	14
+2026	107	599	15
+2027	107	450	16
+2028	107	598	17
+2029	107	89	18
+2030	107	571	19
+2031	107	603	20
+2032	107	561	21
+2033	107	581	22
+2034	107	568	23
+2035	107	88	24
+2036	107	578	25
+2037	107	622	26
+2038	107	585	27
+2039	107	601	28
+2040	107	566	29
+2041	107	601	30
+2042	107	612	31
+2043	107	554	32
+2044	107	95	33
+2045	107	615	34
+2046	107	587	35
 1541	89	400	0
 1542	89	435	1
 1543	89	436	2
@@ -10978,86 +10973,6 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 1667	91	448	113
 1668	91	485	114
 1669	93	438	0
-3638	154	969	1
-3639	154	209	2
-3640	154	970	3
-3641	154	967	4
-3642	154	968	5
-3643	155	990	0
-3644	155	516	1
-3645	155	977	2
-3646	155	130	3
-3647	155	973	4
-3648	155	975	5
-3649	155	516	6
-3650	155	980	7
-3651	155	971	8
-3652	155	977	9
-3653	155	986	10
-3654	155	979	11
-3655	155	981	12
-3656	155	989	13
-3657	155	988	14
-3658	155	987	15
-3659	155	418	16
-3660	155	985	17
-3661	155	895	18
-3662	155	983	19
-3663	155	976	20
-3664	155	978	21
-3665	155	322	22
-3666	155	809	23
-3667	155	986	24
-3668	155	974	25
-3669	155	987	26
-3670	155	982	27
-3671	155	894	28
-3672	155	984	29
-3673	155	735	30
-3674	155	977	31
-3675	155	972	32
-3676	155	988	33
-3677	155	987	34
-3678	155	418	35
-3679	155	51	36
-3680	155	93	37
-3681	157	118	0
-3682	157	969	1
-3683	157	209	2
-3684	157	970	3
-3685	157	991	4
-2961	129	780	0
-2962	129	781	1
-2963	129	2	2
-2964	129	779	3
-2965	130	783	0
-2966	130	784	1
-2967	130	430	2
-2968	130	782	3
-2969	131	243	0
-2970	131	785	1
-2971	131	784	2
-2972	131	783	3
-2973	131	430	4
-2974	131	224	5
-2975	131	192	6
-2976	131	802	7
-2977	131	808	8
-2978	131	782	9
-2979	131	813	10
-2980	131	827	11
-2981	131	784	12
-2982	131	334	13
-2983	131	807	14
-2984	131	801	15
-2985	131	268	16
-2986	131	826	17
-2987	131	813	18
-2988	131	784	19
-2989	131	783	20
-2990	131	825	21
-2991	131	833	22
-2992	131	790	23
 1997	105	545	0
 1998	105	544	1
 1999	105	543	2
@@ -11080,34 +10995,90 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 2016	107	618	5
 2017	107	46	6
 2018	107	602	7
-2019	107	30	8
-2020	107	12	9
-2021	107	596	10
-2022	107	50	11
-2023	107	19	12
-2024	107	564	13
-2025	107	610	14
-2026	107	599	15
-2027	107	450	16
-2028	107	598	17
-2029	107	89	18
-2030	107	571	19
-2031	107	603	20
-2032	107	561	21
-2033	107	581	22
-2034	107	568	23
-2035	107	88	24
-2036	107	578	25
-2037	107	622	26
-2038	107	585	27
-2039	107	601	28
-2040	107	566	29
-2041	107	601	30
-2042	107	612	31
-2043	107	554	32
-2044	107	95	33
-2045	107	615	34
-2046	107	587	35
+1750	97	501	0
+1751	97	502	1
+1752	97	503	2
+1753	97	2	3
+1754	97	542	4
+1755	97	541	5
+1756	97	503	6
+1757	97	2	7
+1758	98	215	0
+1759	98	504	1
+1760	98	505	2
+1761	98	506	3
+1762	99	509	0
+1763	99	517	1
+1764	99	504	2
+1765	99	207	3
+1766	99	522	4
+1767	99	526	5
+1768	99	515	6
+1769	99	248	7
+1770	99	175	8
+1771	99	518	9
+1772	99	507	10
+1773	99	513	11
+1774	99	506	12
+1775	99	215	13
+1776	99	537	14
+1777	99	332	15
+1778	99	506	16
+1779	99	521	17
+1780	99	516	18
+1781	99	533	19
+1782	99	527	20
+1783	99	523	21
+1784	99	535	22
+1785	99	504	23
+1786	99	505	24
+1787	99	412	25
+1788	99	519	26
+1789	99	511	27
+1790	99	474	28
+1791	99	506	29
+1792	99	215	30
+1793	99	535	31
+1794	99	504	32
+1795	99	505	33
+1796	99	486	34
+1797	99	508	35
+1798	99	503	36
+1799	99	512	37
+1800	99	519	38
+1801	99	504	39
+1802	99	375	40
+1803	99	474	41
+1804	99	529	42
+1805	99	525	43
+1806	99	510	44
+1807	99	539	45
+1808	99	534	46
+1809	99	538	47
+1810	99	531	48
+1811	99	520	49
+1812	99	486	50
+1813	99	505	51
+1814	99	540	52
+1815	99	524	53
+1816	99	539	54
+1817	99	534	55
+1818	99	474	56
+1819	99	514	57
+1820	99	528	58
+1821	99	530	59
+1822	99	532	60
+1823	99	255	61
+1824	99	412	62
+1825	99	536	63
+1826	99	446	64
+1827	99	474	65
+1828	101	207	0
+1829	101	248	1
+1830	101	175	2
+1831	101	506	3
+1832	101	215	4
+1833	101	517	5
 2047	107	600	36
 2048	107	594	37
 2049	107	617	38
@@ -11221,6 +11192,9 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 2157	109	74	0
 2158	109	623	1
 2159	109	624	2
+2990	131	825	21
+2991	131	833	22
+2992	131	790	23
 2993	131	819	24
 2994	131	791	25
 2995	131	63	26
@@ -11296,10 +11270,140 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 3065	131	29	96
 3066	131	815	97
 3067	131	824	98
-3520	147	928	30
-3521	147	926	31
-3473	145	917	0
-3474	145	916	1
+3261	139	883	28
+3262	139	848	29
+3263	139	843	30
+3264	139	587	31
+3265	139	873	32
+3266	139	476	33
+3267	139	844	34
+3268	139	880	35
+3269	139	902	36
+3270	139	7	37
+3271	139	91	38
+3272	139	26	39
+3273	139	848	40
+3274	139	843	41
+3275	139	740	42
+3276	139	871	43
+3277	139	907	44
+3278	139	906	45
+3279	139	894	46
+3280	139	847	47
+3281	139	879	48
+3282	139	274	49
+3283	139	5	50
+3284	139	500	51
+3285	139	890	52
+3286	139	598	53
+3287	139	855	54
+3288	139	911	55
+3289	139	903	56
+3290	139	869	57
+3291	139	872	58
+3292	139	874	59
+3293	139	45	60
+3294	139	892	61
+3295	139	891	62
+3296	139	500	63
+3297	139	907	64
+3298	139	856	65
+3299	139	897	66
+3300	139	876	67
+3301	139	824	68
+3302	139	901	69
+3303	139	7	70
+3304	139	46	71
+3305	139	597	72
+3306	139	717	73
+3307	139	877	74
+3308	139	869	75
+3309	139	890	76
+3310	139	85	77
+3311	139	862	78
+3312	139	901	79
+3313	139	853	80
+3314	139	902	81
+3315	139	915	82
+3316	139	274	83
+3317	139	884	84
+3318	139	636	85
+3319	139	851	86
+3320	139	854	87
+3321	139	896	88
+3322	139	866	89
+3323	139	793	90
+3324	139	905	91
+3325	139	860	92
+3326	139	865	93
+3327	139	875	94
+3328	139	858	95
+3329	139	885	96
+3330	139	899	97
+3331	139	914	98
+3332	139	860	99
+3333	139	873	100
+3334	139	845	101
+3335	139	909	102
+3336	139	904	103
+3337	139	908	104
+3338	139	857	105
+3339	139	909	106
+3340	139	895	107
+3341	139	852	108
+3633	153	965	0
+3634	153	966	1
+3635	153	2	2
+3636	153	100	3
+3637	154	118	0
+3638	154	969	1
+3639	154	209	2
+3640	154	970	3
+3641	154	967	4
+3642	154	968	5
+3643	155	990	0
+3644	155	516	1
+3645	155	977	2
+3646	155	130	3
+3647	155	973	4
+3648	155	975	5
+3649	155	516	6
+3650	155	980	7
+3651	155	971	8
+3652	155	977	9
+3653	155	986	10
+3654	155	979	11
+3655	155	981	12
+3656	155	989	13
+3657	155	988	14
+3658	155	987	15
+3659	155	418	16
+3660	155	985	17
+3661	155	895	18
+3662	155	983	19
+3663	155	976	20
+3664	155	978	21
+3665	155	322	22
+3666	155	809	23
+3667	155	986	24
+3668	155	974	25
+3669	155	987	26
+3670	155	982	27
+3671	155	894	28
+3672	155	984	29
+3673	155	735	30
+3674	155	977	31
+3675	155	972	32
+3676	155	988	33
+3677	155	987	34
+3678	155	418	35
+3679	155	51	36
+3680	155	93	37
+3681	157	118	0
+3682	157	969	1
+3683	157	209	2
+3684	157	970	3
+3685	157	991	4
 2388	113	625	0
 2389	113	626	1
 2390	113	2	2
@@ -11421,18 +11525,6 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 2506	115	651	102
 2507	115	643	103
 2508	115	381	104
-3475	145	2	2
-3476	145	918	3
-3477	146	927	0
-3478	146	50	1
-3479	146	919	2
-3480	146	929	3
-3481	146	921	4
-3482	146	596	5
-3483	146	922	6
-3484	146	923	7
-3485	146	928	8
-3486	146	926	9
 2509	115	628	105
 2510	115	629	106
 2511	115	630	107
@@ -11540,6 +11632,30 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 2613	115	696	209
 2614	115	663	210
 2615	117	438	0
+3342	139	892	109
+3343	139	842	110
+3344	139	112	111
+3345	139	867	112
+3346	139	859	113
+3347	139	864	114
+3348	139	878	115
+3349	139	595	116
+3350	139	913	117
+3351	139	907	118
+3352	139	5	119
+3353	139	887	120
+3354	139	846	121
+3355	139	673	122
+3356	139	52	123
+3357	139	888	124
+3358	139	94	125
+3359	139	784	126
+3360	139	881	127
+3361	139	489	128
+3362	139	850	129
+3363	141	907	0
+3364	141	623	1
+3365	141	624	2
 3217	137	840	0
 3218	137	839	1
 3219	137	838	2
@@ -11548,117 +11664,6 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 3222	138	371	1
 3223	138	618	2
 3224	138	841	3
-3225	138	608	4
-3226	138	612	5
-3227	138	30	6
-3228	138	12	7
-3229	138	26	8
-3230	138	50	9
-3231	138	74	10
-3232	138	600	11
-3233	139	595	0
-3234	139	155	1
-3235	139	483	2
-3236	139	912	3
-3237	139	900	4
-3238	139	907	5
-3239	139	902	6
-3240	139	870	7
-3241	139	893	8
-3242	139	711	9
-3243	139	861	10
-3244	139	365	11
-3245	139	7	12
-3246	139	886	13
-3247	139	846	14
-3248	139	863	15
-3249	139	898	16
-3250	139	910	17
-3251	139	870	18
-3252	139	819	19
-3253	139	882	20
-3254	139	889	21
-3255	139	849	22
-3256	139	587	23
-3257	139	636	24
-3258	139	868	25
-3259	139	907	26
-3260	139	873	27
-3261	139	883	28
-3262	139	848	29
-3263	139	843	30
-3264	139	587	31
-3265	139	873	32
-3266	139	476	33
-3267	139	844	34
-3268	139	880	35
-3269	139	902	36
-3270	139	7	37
-3271	139	91	38
-3272	139	26	39
-3273	139	848	40
-3274	139	843	41
-3275	139	740	42
-3276	139	871	43
-3277	139	907	44
-3278	139	906	45
-3279	139	894	46
-3280	139	847	47
-3281	139	879	48
-3282	139	274	49
-3283	139	5	50
-3284	139	500	51
-3285	139	890	52
-3286	139	598	53
-3287	139	855	54
-3288	139	911	55
-3289	139	903	56
-3290	139	869	57
-3291	139	872	58
-3292	139	874	59
-3293	139	45	60
-3294	139	892	61
-3295	139	891	62
-3296	139	500	63
-3297	139	907	64
-3298	139	856	65
-3299	139	897	66
-3300	139	876	67
-3301	139	824	68
-3302	139	901	69
-3303	139	7	70
-3304	139	46	71
-3305	139	597	72
-3306	139	717	73
-3307	139	877	74
-3308	139	869	75
-3309	139	890	76
-3310	139	85	77
-3311	139	862	78
-3312	139	901	79
-3313	139	853	80
-3314	139	902	81
-3315	139	915	82
-3316	139	274	83
-3317	139	884	84
-3318	139	636	85
-3319	139	851	86
-3320	139	854	87
-3321	139	896	88
-3322	139	866	89
-3323	139	793	90
-3324	139	905	91
-3325	139	860	92
-3326	139	865	93
-3327	139	875	94
-3328	139	858	95
-3329	139	885	96
-3330	139	899	97
-3331	139	914	98
-3332	139	860	99
-3333	139	873	100
-3334	139	845	101
-3335	139	909	102
 2735	121	720	0
 2736	121	721	1
 2737	121	2	2
@@ -11778,36 +11783,37 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 2851	125	749	10
 2852	125	332	11
 2853	125	240	12
-3336	139	904	103
-3337	139	908	104
-3338	139	857	105
-3339	139	909	106
-3340	139	895	107
-3341	139	852	108
-3342	139	892	109
-3343	139	842	110
-3344	139	112	111
-3345	139	867	112
-3346	139	859	113
-3347	139	864	114
-3348	139	878	115
-3349	139	595	116
-3350	139	913	117
-3351	139	907	118
-3352	139	5	119
-3353	139	887	120
-3354	139	846	121
-3355	139	673	122
-3356	139	52	123
-3357	139	888	124
-3358	139	94	125
-3359	139	784	126
-3360	139	881	127
-3361	139	489	128
-3362	139	850	129
-3363	141	907	0
-3364	141	623	1
-3365	141	624	2
+3225	138	608	4
+3226	138	612	5
+3227	138	30	6
+3228	138	12	7
+3229	138	26	8
+3230	138	50	9
+3231	138	74	10
+3232	138	600	11
+3233	139	595	0
+3694	161	994	0
+3695	161	993	1
+3696	161	992	2
+3697	162	996	0
+3698	162	995	1
+3699	162	995	2
+3700	165	175	0
+3701	165	346	1
+3473	145	917	0
+3474	145	916	1
+3475	145	2	2
+3476	145	918	3
+3477	146	927	0
+3478	146	50	1
+3479	146	919	2
+3480	146	929	3
+3481	146	921	4
+3482	146	596	5
+3483	146	922	6
+3484	146	923	7
+3485	146	928	8
+3486	146	926	9
 3487	146	920	10
 3488	146	925	11
 3489	146	924	12
@@ -11841,6 +11847,8 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 3517	147	932	27
 3518	147	945	28
 3519	147	923	29
+3520	147	928	30
+3521	147	926	31
 3522	147	934	32
 3523	147	952	33
 3524	147	929	34
@@ -11899,14 +11907,6 @@ COPY public.submission_search_object_keywords (submission_search_object_keyword_
 3577	147	928	87
 3578	147	828	88
 3579	147	365	89
-3694	161	994	0
-3695	161	993	1
-3696	161	992	2
-3697	162	996	0
-3698	162	995	1
-3699	162	995	2
-3700	165	175	0
-3701	165	346	1
 \.
 
 
@@ -12083,25 +12083,25 @@ COPY public.submission_settings (submission_setting_id, submission_id, locale, s
 --
 
 COPY public.submissions (submission_id, context_id, current_publication_id, date_last_activity, date_submitted, last_modified, stage_id, locale, status, submission_progress, work_type) FROM stdin;
-11	1	12	2026-12-05 14:21:29	2026-12-05 14:21:25	2026-12-05 14:21:25	5	en	3		0
-5	1	6	2026-12-05 14:19:36	2026-12-05 14:19:26	2026-12-05 14:19:26	5	en	3		0
-1	1	1	2026-12-05 14:17:27	2026-12-05 14:17:27	2026-12-05 14:17:27	5	en	1		0
-18	1	19	2026-12-05 14:23:42	2026-12-05 14:23:39	2026-12-05 14:23:39	5	en	3		0
-12	1	13	2026-12-05 14:21:48	2026-12-05 14:21:44	2026-12-05 14:21:44	5	en	3		0
-6	1	7	2026-12-05 14:19:54	2026-12-05 14:19:51	2026-12-05 14:19:51	5	en	3		0
-2	1	2	2026-12-05 14:18:13	2026-12-05 14:18:08	2026-12-05 14:18:08	5	en	3		0
-7	1	8	2026-12-05 14:20:13	2026-12-05 14:20:10	2026-12-05 14:20:10	5	en	3		0
-13	1	14	2026-12-05 14:22:07	2026-12-05 14:22:03	2026-12-05 14:22:03	5	en	3		0
-19	1	20	2026-12-05 14:24:01	2026-12-05 14:23:58	2026-12-05 14:23:58	5	en	3		0
-8	1	9	2026-12-05 14:20:32	2026-12-05 14:20:29	2026-12-05 14:20:29	5	en	3		0
-3	1	4	2026-12-05 14:18:46	2026-12-05 14:18:29	2026-12-05 14:18:29	5	en	3		0
-14	1	15	2026-12-05 14:22:26	2026-12-05 14:22:22	2026-12-05 14:22:22	5	en	3		0
-9	1	10	2026-12-05 14:20:51	2026-12-05 14:20:48	2026-12-05 14:20:48	5	en	3		0
-4	1	5	2026-12-05 14:19:01	2026-12-05 14:19:01	2026-12-05 14:19:01	5	en	4		0
-15	1	16	2026-12-05 14:22:45	2026-12-05 14:22:41	2026-12-05 14:22:41	5	en	3		0
-10	1	11	2026-12-05 14:21:10	2026-12-05 14:21:06	2026-12-05 14:21:06	5	en	3		0
-16	1	17	2026-12-05 14:23:04	2026-12-05 14:23:01	2026-12-05 14:23:01	5	en	3		0
-17	1	18	2026-12-05 14:23:23	2026-12-05 14:23:20	2026-12-05 14:23:20	5	en	3		0
+5	1	6	2026-12-06 14:25:14	2026-12-06 14:25:04	2026-12-06 14:25:04	5	en	3		0
+1	1	1	2026-12-06 14:23:05	2026-12-06 14:23:05	2026-12-06 14:23:05	5	en	1		0
+6	1	7	2026-12-06 14:25:33	2026-12-06 14:25:29	2026-12-06 14:25:29	5	en	3		0
+12	1	13	2026-12-06 14:27:28	2026-12-06 14:27:25	2026-12-06 14:27:25	5	en	3		0
+18	1	19	2026-12-06 14:29:26	2026-12-06 14:29:22	2026-12-06 14:29:22	5	en	3		0
+2	1	2	2026-12-06 14:23:50	2026-12-06 14:23:46	2026-12-06 14:23:46	5	en	3		0
+7	1	8	2026-12-06 14:25:52	2026-12-06 14:25:48	2026-12-06 14:25:48	5	en	3		0
+13	1	14	2026-12-06 14:27:47	2026-12-06 14:27:44	2026-12-06 14:27:44	5	en	3		0
+19	1	20	2026-12-06 14:29:46	2026-12-06 14:29:42	2026-12-06 14:29:42	5	en	3		0
+8	1	9	2026-12-06 14:26:11	2026-12-06 14:26:07	2026-12-06 14:26:07	5	en	3		0
+3	1	4	2026-12-06 14:24:23	2026-12-06 14:24:06	2026-12-06 14:24:06	5	en	3		0
+14	1	15	2026-12-06 14:28:07	2026-12-06 14:28:03	2026-12-06 14:28:03	5	en	3		0
+9	1	10	2026-12-06 14:26:30	2026-12-06 14:26:27	2026-12-06 14:26:27	5	en	3		0
+4	1	5	2026-12-06 14:24:38	2026-12-06 14:24:38	2026-12-06 14:24:38	5	en	4		0
+15	1	16	2026-12-06 14:28:26	2026-12-06 14:28:23	2026-12-06 14:28:23	5	en	3		0
+10	1	11	2026-12-06 14:26:49	2026-12-06 14:26:46	2026-12-06 14:26:46	5	en	3		0
+16	1	17	2026-12-06 14:28:46	2026-12-06 14:28:42	2026-12-06 14:28:42	5	en	3		0
+11	1	12	2026-12-06 14:27:09	2026-12-06 14:27:05	2026-12-06 14:27:05	5	en	3		0
+17	1	18	2026-12-06 14:29:06	2026-12-06 14:29:02	2026-12-06 14:29:02	5	en	3		0
 \.
 
 
@@ -12404,31 +12404,31 @@ COPY public.user_user_groups (user_user_group_id, user_group_id, user_id) FROM s
 --
 
 COPY public.users (user_id, username, password, email, url, phone, mailing_address, billing_address, country, locales, gossip, date_last_email, date_registered, date_validated, date_last_login, must_change_password, auth_id, auth_str, disabled, disabled_reason, inline_help) FROM stdin;
-16	jnovak	$2y$10$Vf3wFlZ.OinbUkpqHs4kIe4xkqro0s4elmNJt2Yj2f3TJ.5J9AthO	jnovak@mailinator.com	\N	\N	\N	\N	DK	[]	\N	\N	2026-12-05 14:20:54	\N	2026-12-05 14:20:54	\N	\N	\N	0	\N	1
-25	zwoods	$2y$10$fWr.M6Z2hHYq5STJT3eOHOlpQKhDqUG.xA5rXUmN3EoUk6hAYoaJi	zwoods@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-05 14:23:46	\N	2026-12-05 14:23:46	\N	\N	\N	0	\N	1
-4	dbuskins	$2y$10$15plvZxfJ2h.La/9kgjyIuV/zKbVLnxVOPEc.RGiSPNgNoR5eW036	dbuskins@mailinator.com				\N	US	[]	\N	\N	2026-12-05 14:16:31	\N	\N	0	\N	\N	0	\N	1
-5	sberardo	$2y$10$47uzHdp19/5/Xs5SH6SoUOwrejQlJqDWIjGk8lRZd0CW6OidzUSQS	sberardo@mailinator.com				\N	CA	[]	\N	\N	2026-12-05 14:16:37	\N	\N	0	\N	\N	0	\N	1
-6	minoue	$2y$10$XCLl3ipnFr5La2T95CzV8.2oSFKcEGGv3V6JNCV8JfCmtgnRMmTXS	minoue@mailinator.com				\N	JP	[]	\N	\N	2026-12-05 14:16:42	\N	\N	0	\N	\N	0	\N	1
-17	kalkhafaji	$2y$10$mqQMDEAWDrG6uS4vG.dnF.HkPPQZB3JH3vsz2OcmJZnR55Uxruos2	kalkhafaji@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-05 14:21:13	\N	2026-12-05 14:21:13	\N	\N	\N	0	\N	1
-3	dbarnes	$2y$10$pG1hAZr7UUSqKaTQXnFEROfvtB.rS4qQd5yQREemqwnblX55XgpxS	dbarnes@mailinator.com				\N	AU	[]	\N	\N	2026-12-05 14:16:26	\N	2026-12-05 14:23:59	0	\N	\N	0	\N	1
-2	rvaca	$2y$10$3j91L81f34fDmllw7lZ8GuJUusQENdKWqGihg.jaMuGlxWewsl6pC	rvaca@mailinator.com				\N	MX	[]	\N	\N	2026-12-05 14:16:22	\N	2026-12-05 14:16:45	0	\N	\N	0	\N	1
-1	admin	$2y$10$c6vFGPlbFbf1quAAkxOyHObUtr13MkBvoKFMk2nDcLvLJH./ascM6	pkpadmin@mailinator.com	\N	\N	\N	\N	\N	[]	\N	\N	2026-12-05 14:15:44	\N	2026-12-05 14:16:53	\N	\N	\N	0	\N	1
-7	ccorino	$2y$10$5wMxRd701R/KGBFC6zU9e.2hW14l6oRX8eT9odbSZ9rkWhOfPMLMC	ccorino@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-05 14:17:15	\N	2026-12-05 14:17:15	\N	\N	\N	0	\N	1
-8	ckwantes	$2y$10$ju.WlKc5z4Q8t7LczORKcuT7CBI6.SomBzDe0ZjNf7/3PsXQC6w4K	ckwantes@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-05 14:17:31	\N	2026-12-05 14:17:31	\N	\N	\N	0	\N	1
-18	lchristopher	$2y$10$J37G2l8KAO/EqG/7nqcc/OSNF37TpZv5.cKc1o/a/2QPs85SfAcwS	lchristopher@mailinator.com	\N	\N	\N	\N	AU	[]	\N	\N	2026-12-05 14:21:32	\N	2026-12-05 14:21:32	\N	\N	\N	0	\N	1
-9	cmontgomerie	$2y$10$gCKYrXjIYl3r2rjDkj3Miey8Aldodp14pID2QlBwD5OsvC3dqFloi	cmontgomerie@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-05 14:18:17	\N	2026-12-05 14:18:17	\N	\N	\N	0	\N	1
-10	ddiouf	$2y$10$.T2WX/.c64Xqnfo9HqbPf.zuvrT5E.b.dCEfJbhbj9be/ffm35RNi	ddiouf@mailinator.com	\N	\N	\N	\N	EG	[]	\N	\N	2026-12-05 14:18:49	\N	2026-12-05 14:18:49	\N	\N	\N	0	\N	1
-19	lkumiega	$2y$10$XFujftp/rX/2Zgc/LkqYWe0J1CA32OSmlvGPvd1boU2oobMPJ3uZa	lkumiega@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-05 14:21:51	\N	2026-12-05 14:21:51	\N	\N	\N	0	\N	1
-11	dphillips	$2y$10$9CDz4is/nNHk6eir0oAcxe88dBL.e2ha2ONlj0K8TedybgqEUL6ZO	dphillips@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-05 14:19:14	\N	2026-12-05 14:19:14	\N	\N	\N	0	\N	1
-20	pdaniel	$2y$10$vWw139y6x/.LzYjpYZTW9.JWGb0uYo5DlaSJ.SxPpGRanUid54cCG	pdaniel@mailinator.com	\N	\N	\N	\N	GB	[]	\N	\N	2026-12-05 14:22:10	\N	2026-12-05 14:22:10	\N	\N	\N	0	\N	1
-12	dsokoloff	$2y$10$dCWPiEoeeS5oz66OR84uw.OekdMI40UVcSDbiWqsflGWfpG6nTxUK	dsokoloff@mailinator.com	\N	\N	\N	\N	IE	[]	\N	\N	2026-12-05 14:19:39	\N	2026-12-05 14:19:39	\N	\N	\N	0	\N	1
-13	eostrom	$2y$10$.wr4.KZlFNjPX9lG.geug.NLU.k4MgXAf4WGYeiQVZDcfRqF9.v3S	eostrom@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-05 14:19:58	\N	2026-12-05 14:19:58	\N	\N	\N	0	\N	1
-14	fpaglieri	$2y$10$Qkk9YivTnNZpsFXw/igege4eJfguv7htrKxt3y./lHdjd74d7Z7L6	fpaglieri@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-05 14:20:17	\N	2026-12-05 14:20:17	\N	\N	\N	0	\N	1
-15	jmwandenga	$2y$10$BXRqy9ZZYQJrWxayj4pL0OIXbN.aDTLE360H4o9YOAwcavIL8Tt9K	jmwandenga@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-05 14:20:36	\N	2026-12-05 14:20:36	\N	\N	\N	0	\N	1
-21	rbaiyewu	$2y$10$IL24Ntj5BDzlD0X0yllM6O09YW.l02yBurSRTfV1VrpbYQR5nBnlG	rbaiyewu@mailinator.com	\N	\N	\N	\N	KE	[]	\N	\N	2026-12-05 14:22:29	\N	2026-12-05 14:22:29	\N	\N	\N	0	\N	1
-22	rrossi	$2y$10$NsSyDNlYlcVnFavryEQAdOfny27jK8DbrBK8XxeJdtbSqR01lo3QW	rrossi@mailinator.com	\N	\N	\N	\N	ES	[]	\N	\N	2026-12-05 14:22:49	\N	2026-12-05 14:22:49	\N	\N	\N	0	\N	1
-23	vkarbasizaed	$2y$10$9Q14bMiZKgGbe7HNVB3dJu8TdGMk./dIlBhXRluCHWYM6f63spOUm	vkarbasizaed@mailinator.com	\N	\N	\N	\N	IR	[]	\N	\N	2026-12-05 14:23:08	\N	2026-12-05 14:23:08	\N	\N	\N	0	\N	1
-24	vwilliamson	$2y$10$CanNEolhb8S6C9KZsAk8a.KZ4mmGm7a.RNaRnEPvRBJmh1tdl5HtG	vwilliamson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-05 14:23:27	\N	2026-12-05 14:23:27	\N	\N	\N	0	\N	1
+16	jnovak	$2y$10$/4NwqpDME7kGvklWJBKRi.0CA7WCoB8s7sdBsCXULRGmJDph0ATw6	jnovak@mailinator.com	\N	\N	\N	\N	DK	[]	\N	\N	2026-12-06 14:26:33	\N	2026-12-06 14:26:34	\N	\N	\N	0	\N	1
+25	zwoods	$2y$10$Gz4JbwxnBweSVCAidwYY/.y2zD4Ed8FBoKiRUCYo5jOn1CSq.VhZq	zwoods@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-06 14:29:29	\N	2026-12-06 14:29:30	\N	\N	\N	0	\N	1
+4	dbuskins	$2y$10$hBHQhKusCyZzrEnDF/qv0elHH1omodMzC5fxLjuL2TeD2IDp3x5ve	dbuskins@mailinator.com				\N	US	[]	\N	\N	2026-12-06 14:22:09	\N	\N	0	\N	\N	0	\N	1
+5	sberardo	$2y$10$DbYxfehiWZgM0G3xmz1dC.LAVS5HJj.mUI3VFTjUiEnSCFXM5HPdC	sberardo@mailinator.com				\N	CA	[]	\N	\N	2026-12-06 14:22:14	\N	\N	0	\N	\N	0	\N	1
+6	minoue	$2y$10$MBe8nxtHwFN1LEKaYUVxkOrDkgrUBEq2tYP1z2NxrB0Pw7DkQ2pQW	minoue@mailinator.com				\N	JP	[]	\N	\N	2026-12-06 14:22:19	\N	\N	0	\N	\N	0	\N	1
+17	kalkhafaji	$2y$10$njNI1y8un/owu9Q1qVLt0usq/p4budqSZHoUH4Yh3nlyT4Kt7ry0q	kalkhafaji@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-06 14:26:53	\N	2026-12-06 14:26:53	\N	\N	\N	0	\N	1
+3	dbarnes	$2y$10$tHZi7dUY3PtiIUnAkmlczOoXdsMDNTMcYqEgIyfIBQaP7K7UF1vAa	dbarnes@mailinator.com				\N	AU	[]	\N	\N	2026-12-06 14:22:04	\N	2026-12-06 14:29:43	0	\N	\N	0	\N	1
+2	rvaca	$2y$10$BxeimST79ctN4LXdAoE8iuQO/1NMLJWLg5ZtFbAFNXHJ3Fp6rrYzO	rvaca@mailinator.com				\N	MX	[]	\N	\N	2026-12-06 14:21:59	\N	2026-12-06 14:22:22	0	\N	\N	0	\N	1
+1	admin	$2y$10$h9EltVF6yvBFe5DmzfEymuxW60/9D4QHSHH7cVd2bNQhFCO3wmoOW	pkpadmin@mailinator.com	\N	\N	\N	\N	\N	[]	\N	\N	2026-12-06 14:21:19	\N	2026-12-06 14:22:31	\N	\N	\N	0	\N	1
+7	ccorino	$2y$10$hdIQ.Xm17g4TujghvTxKJ..GI4VGd5XmasbU/uyemArojpLqCeQVK	ccorino@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-06 14:22:53	\N	2026-12-06 14:22:53	\N	\N	\N	0	\N	1
+8	ckwantes	$2y$10$gf5AljEhkGYVweSvSperqOCbMrMNFNCNTEgZ.cuvWchLZXEoqk8MK	ckwantes@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-06 14:23:09	\N	2026-12-06 14:23:09	\N	\N	\N	0	\N	1
+18	lchristopher	$2y$10$mONsv.U.PPO41SlGhwwlUe8.NCqboyk/eBp4ghCWJqLcIcEs.ivXO	lchristopher@mailinator.com	\N	\N	\N	\N	AU	[]	\N	\N	2026-12-06 14:27:12	\N	2026-12-06 14:27:12	\N	\N	\N	0	\N	1
+9	cmontgomerie	$2y$10$ty1q0QnT8d1UryMW0Z/uQOsqqo/Wf1ZaNSfc5vKJzyqfKl2VfqIry	cmontgomerie@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-06 14:23:54	\N	2026-12-06 14:23:54	\N	\N	\N	0	\N	1
+10	ddiouf	$2y$10$8m4oTgow/xKbB71UoNbxLuM0Uut4LDyQW6wdLWHd70CbTK/hPWVpC	ddiouf@mailinator.com	\N	\N	\N	\N	EG	[]	\N	\N	2026-12-06 14:24:26	\N	2026-12-06 14:24:27	\N	\N	\N	0	\N	1
+19	lkumiega	$2y$10$iLn7uC.gHciRF7WrZzr/puY2.uASDaisGnMRiWSTCW4rA4ru6qFxW	lkumiega@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-06 14:27:32	\N	2026-12-06 14:27:32	\N	\N	\N	0	\N	1
+11	dphillips	$2y$10$yno5begrMXE67f33OlEejeE1LqRGNyiE8LH4u9mwTkvO5tK0/rMlu	dphillips@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-06 14:24:52	\N	2026-12-06 14:24:52	\N	\N	\N	0	\N	1
+20	pdaniel	$2y$10$WxNAalMczbIGtJQzXduARO.zKZJgag80oyX4ZiZR6vuHAnxLmC2tK	pdaniel@mailinator.com	\N	\N	\N	\N	GB	[]	\N	\N	2026-12-06 14:27:51	\N	2026-12-06 14:27:51	\N	\N	\N	0	\N	1
+12	dsokoloff	$2y$10$Q.MSEHBId7ZXLDxSeUPgN.dLANvc68rFx445t2rGvPqDhqPjclaQ.	dsokoloff@mailinator.com	\N	\N	\N	\N	IE	[]	\N	\N	2026-12-06 14:25:17	\N	2026-12-06 14:25:17	\N	\N	\N	0	\N	1
+13	eostrom	$2y$10$nqus6M08k9bQkEIgXEV5yOdL9R46mLr2mjRtotisukFoa0PnGwiZ.	eostrom@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-06 14:25:36	\N	2026-12-06 14:25:36	\N	\N	\N	0	\N	1
+14	fpaglieri	$2y$10$dR49ELsyeozMINTxRpEaKOaICXsfIGhL6FnlI1wpHz./eNNn38H.m	fpaglieri@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-06 14:25:55	\N	2026-12-06 14:25:55	\N	\N	\N	0	\N	1
+15	jmwandenga	$2y$10$ylOv.RIFoXb2cJaVJelCrewNOx0GirC4qIBpZUO.aAMtOBH88xsy.	jmwandenga@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-06 14:26:15	\N	2026-12-06 14:26:15	\N	\N	\N	0	\N	1
+21	rbaiyewu	$2y$10$gAGPjrSGgDmJ9O/vAp2GXuIr.7gWBgRG8W6MSVy75P3WeVSeMGh8W	rbaiyewu@mailinator.com	\N	\N	\N	\N	KE	[]	\N	\N	2026-12-06 14:28:11	\N	2026-12-06 14:28:11	\N	\N	\N	0	\N	1
+22	rrossi	$2y$10$IO8qqwwQxRzuh5O1WzUxJOyVKVb.bkjm2whILOhLZ7dg.qjVQ2Ug6	rrossi@mailinator.com	\N	\N	\N	\N	ES	[]	\N	\N	2026-12-06 14:28:30	\N	2026-12-06 14:28:30	\N	\N	\N	0	\N	1
+23	vkarbasizaed	$2y$10$29pE2FSp57QqnUIku/Spt.W6nXRKj0kF7.HOF9E9128ZKGvfS1/7q	vkarbasizaed@mailinator.com	\N	\N	\N	\N	IR	[]	\N	\N	2026-12-06 14:28:50	\N	2026-12-06 14:28:50	\N	\N	\N	0	\N	1
+24	vwilliamson	$2y$10$Z9P07Enx26r/meIQFiLpg.JjdPi6yXUJfoBCC4fhHmHvIokVWSx0q	vwilliamson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-06 14:29:09	\N	2026-12-06 14:29:10	\N	\N	\N	0	\N	1
 \.
 
 
@@ -12437,25 +12437,25 @@ COPY public.users (user_id, username, password, email, url, phone, mailing_addre
 --
 
 COPY public.versions (version_id, major, minor, revision, build, date_installed, current, product_type, product, product_class_name, lazy_load, sitewide) FROM stdin;
-1	1	0	0	0	2026-12-05 14:15:44	1	plugins.metadata	dc11		0	0
-2	1	0	1	0	2026-12-05 14:15:44	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
-3	1	0	0	0	2026-12-05 14:15:44	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
-4	1	0	0	0	2026-12-05 14:15:44	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
-5	1	2	0	0	2026-12-05 14:15:44	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
-6	1	0	0	0	2026-12-05 14:15:44	1	plugins.generic	webFeed	WebFeedPlugin	1	0
-7	1	0	0	0	2026-12-05 14:15:44	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
-8	1	0	0	0	2026-12-05 14:15:44	1	plugins.generic	usageEvent		0	0
-9	1	3	4	9	2026-12-05 14:15:44	1	plugins.generic	orcidProfile	OrcidProfilePlugin	1	0
-10	1	1	0	0	2026-12-05 14:15:44	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
-11	1	0	1	0	2026-12-05 14:15:44	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
-12	0	1	0	0	2026-12-05 14:15:44	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
-13	1	3	0	0	2026-12-05 14:15:44	1	plugins.generic	acron	AcronPlugin	1	1
-14	2	2	0	0	2026-12-05 14:15:44	1	plugins.generic	crossref		0	0
-15	1	0	0	0	2026-12-05 14:15:44	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
-16	1	0	0	0	2026-12-05 14:15:44	1	plugins.importexport	native		0	0
-17	1	0	0	0	2026-12-05 14:15:44	1	plugins.oaiMetadataFormats	dc		0	0
-18	1	0	0	0	2026-12-05 14:15:44	1	plugins.themes	default	DefaultThemePlugin	1	0
-19	3	4	0	13	2026-12-05 14:15:44	1	core	ops		0	1
+1	1	0	0	0	2026-12-06 14:21:19	1	plugins.metadata	dc11		0	0
+2	1	0	1	0	2026-12-06 14:21:19	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
+3	1	0	0	0	2026-12-06 14:21:19	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
+4	1	0	0	0	2026-12-06 14:21:19	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
+5	1	0	0	0	2026-12-06 14:21:19	1	plugins.generic	webFeed	WebFeedPlugin	1	0
+6	1	0	1	0	2026-12-06 14:21:19	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
+7	1	2	0	0	2026-12-06 14:21:19	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
+8	1	3	4	9	2026-12-06 14:21:19	1	plugins.generic	orcidProfile	OrcidProfilePlugin	1	0
+9	1	0	0	0	2026-12-06 14:21:19	1	plugins.generic	usageEvent		0	0
+10	2	2	0	0	2026-12-06 14:21:19	1	plugins.generic	crossref		0	0
+11	1	0	0	0	2026-12-06 14:21:19	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
+12	1	0	0	0	2026-12-06 14:21:19	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
+13	1	3	0	0	2026-12-06 14:21:19	1	plugins.generic	acron	AcronPlugin	1	1
+14	0	1	0	0	2026-12-06 14:21:19	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
+15	1	1	0	0	2026-12-06 14:21:19	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
+16	1	0	0	0	2026-12-06 14:21:19	1	plugins.importexport	native		0	0
+17	1	0	0	0	2026-12-06 14:21:19	1	plugins.oaiMetadataFormats	dc		0	0
+18	1	0	0	0	2026-12-06 14:21:19	1	plugins.themes	default	DefaultThemePlugin	1	0
+19	3	4	0	13	2026-12-06 14:21:16	1	core	ops		0	1
 \.
 
 
@@ -17023,5 +17023,5 @@ ALTER TABLE ONLY public.usage_stats_total_temporary_records
 -- PostgreSQL database dump complete
 --
 
-\unrestrict MIgEJGrZ3kG9XVPtt0WQ55JwwUSzhzCreuf8yFNm4VA6ixUt6la9Eps0qaMYYAr
+\unrestrict rfUx2Zu00J683lg05tiz7NqDsiSDv5VvOQgTMmnOu2vC8Mp7EVVc0bhmalgxhKz
 
