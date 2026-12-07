@@ -1,0 +1,10 @@
+[2026-12-07 17:37:37] production.INFO: http://localhost  
+[2026-12-07 17:37:37] production.NOTICE: Task process started.  
+[2026-12-07 17:39:07] production.ERROR: Server error: `GET https://zenodo.org/api/records/24378467/files/v2.16-2026-11-19-ror-data.zip/content` resulted in a `504 Gateway Time-out` response:
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><c (truncated...)
+  
+[2026-12-07 17:39:07] production.NOTICE: Task process stopped.  
