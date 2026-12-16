@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict wfx82xgcDUM6aqAqk7qjoWAoeJxlOjPfabDiHqoRdY47a8ap8gbmkzhXc6AR1GS
+\restrict G6GfLWQv6HkOkUNllPzEgVcgHdw2vdHPMeCHHou9EOSgafhhzpYSlGRsDqWoCdm
 
 -- Dumped from database version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
 -- Dumped by pg_dump version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
@@ -5167,36 +5167,36 @@ COPY public.data_object_tombstones (tombstone_id, data_object_id, date_deleted, 
 --
 
 COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, stage_id, round, editor_id, decision, date_decided) FROM stdin;
-1	1	0	1	0	3	3	2026-12-14 22:16:10
-2	1	1	3	1	3	2	2026-12-14 22:16:16
-3	2	0	1	0	3	3	2026-12-14 22:17:14
-4	4	0	1	0	3	1	2026-12-14 22:18:34
-5	4	3	2	1	3	3	2026-12-14 22:18:40
-6	4	4	3	1	3	2	2026-12-14 22:18:46
-7	4	0	4	0	3	7	2026-12-14 22:18:52
-8	5	0	1	0	3	1	2026-12-14 22:19:30
-9	5	5	2	1	3	3	2026-12-14 22:19:35
-10	5	6	3	1	3	2	2026-12-14 22:19:42
-11	5	0	4	0	3	7	2026-12-14 22:19:47
-12	6	0	1	0	3	1	2026-12-14 22:20:44
-13	6	7	2	1	6	15	2026-12-14 22:20:55
-14	7	0	1	0	3	3	2026-12-14 22:21:57
-15	7	8	3	1	3	2	2026-12-14 22:22:04
-16	9	0	1	0	3	1	2026-12-14 22:23:08
-17	11	0	1	0	3	1	2026-12-14 22:24:08
-18	11	10	2	1	3	3	2026-12-14 22:24:13
-19	11	11	3	1	3	2	2026-12-14 22:24:39
-20	12	0	1	0	3	1	2026-12-14 22:25:28
-21	13	0	1	0	3	1	2026-12-14 22:26:25
-22	13	13	2	1	3	3	2026-12-14 22:26:31
-23	13	14	3	1	3	2	2026-12-14 22:27:05
-24	14	0	1	0	3	1	2026-12-14 22:27:49
-25	14	15	2	1	3	3	2026-12-14 22:27:55
-26	14	16	3	1	3	2	2026-12-14 22:28:01
-27	14	0	4	0	3	7	2026-12-14 22:28:07
-28	15	0	1	0	3	3	2026-12-14 22:29:04
-29	16	0	1	0	3	3	2026-12-14 22:29:33
-30	17	0	1	0	3	1	2026-12-14 22:31:02
+1	1	0	1	0	3	3	2026-12-16 01:05:13
+2	1	1	3	1	3	2	2026-12-16 01:05:20
+3	2	0	1	0	3	3	2026-12-16 01:06:42
+4	4	0	1	0	3	1	2026-12-16 01:08:27
+5	4	3	2	1	3	3	2026-12-16 01:08:36
+6	4	4	3	1	3	2	2026-12-16 01:08:46
+7	4	0	4	0	3	7	2026-12-16 01:08:56
+8	5	0	1	0	3	1	2026-12-16 01:09:45
+9	5	5	2	1	3	3	2026-12-16 01:09:53
+10	5	6	3	1	3	2	2026-12-16 01:10:02
+11	5	0	4	0	3	7	2026-12-16 01:10:10
+12	6	0	1	0	3	1	2026-12-16 01:11:32
+13	6	7	2	1	6	15	2026-12-16 01:11:49
+14	7	0	1	0	3	3	2026-12-16 01:13:13
+15	7	8	3	1	3	2	2026-12-16 01:13:24
+16	9	0	1	0	3	1	2026-12-16 01:14:52
+17	11	0	1	0	3	1	2026-12-16 01:16:07
+18	11	10	2	1	3	3	2026-12-16 01:16:14
+19	11	11	3	1	3	2	2026-12-16 01:16:51
+20	12	0	1	0	3	1	2026-12-16 01:18:01
+21	13	0	1	0	3	1	2026-12-16 01:19:21
+22	13	13	2	1	3	3	2026-12-16 01:19:30
+23	13	14	3	1	3	2	2026-12-16 01:20:23
+24	14	0	1	0	3	1	2026-12-16 01:21:25
+25	14	15	2	1	3	3	2026-12-16 01:21:34
+26	14	16	3	1	3	2	2026-12-16 01:21:44
+27	14	0	4	0	3	7	2026-12-16 01:21:54
+28	15	0	1	0	3	3	2026-12-16 01:23:23
+29	16	0	1	0	3	3	2026-12-16 01:24:02
+30	17	0	1	0	3	1	2026-12-16 01:26:08
 \.
 
 
@@ -5205,79 +5205,79 @@ COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, st
 --
 
 COPY public.email_log (log_id, assoc_type, assoc_id, sender_id, date_sent, event_type, from_address, recipients, cc_recipients, bcc_recipients, subject, body) FROM stdin;
-1	1048585	1	19	2026-12-14 22:16:06	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Arthur Clark:<br />\n<br />\nThank you for submitting the manuscript, &quot;The ABCs of Human Survival: A Paradigm for Global Citizenship&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/1' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a><br />\nUsername: aclark<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-2	1048585	1	3	2026-12-14 22:16:15	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-3	1048585	1	3	2026-12-14 22:16:16	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Arthur Clark:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "The ABCs of Human Survival: A Paradigm for Global Citizenship".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-4	1048585	2	20	2026-12-14 22:17:09	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Alvin Finkel" <afinkel@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Alvin Finkel:<br />\n<br />\nThank you for submitting the manuscript, &quot;The West and Beyond: New Perspectives on an Imagined Region&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/2' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/2</a><br />\nUsername: afinkel<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-5	1048585	2	20	2026-12-14 22:17:09	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Sarah Carter" <scarter@mailinator.com>, "Peter Fortna" <pfortna@mailinator.com>, "Gerald Friesen" <gfriesen@mailinator.com>, "Lyle Dick" <ldick@mailinator.com>, "Winona Wheeler" <wwheeler@mailinator.com>, "Matt Dyce" <mdyce@mailinator.com>, "James Opp" <jopp@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nAlvin Finkel has submitted the manuscript, &quot;The West and Beyond: New Perspectives on an Imagined Region&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-6	1048585	2	3	2026-12-14 22:17:20	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-7	1048585	2	3	2026-12-14 22:17:24	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-8	1048585	3	21	2026-12-14 22:17:50	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Bob Barnetson" <bbarnetson@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Bob Barnetson:<br />\n<br />\nThank you for submitting the manuscript, &quot;The Political Economy of Workplace Injury in Canada&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/3' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/3</a><br />\nUsername: bbarnetson<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-9	1048585	4	22	2026-12-14 22:18:29	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Bart Beaty:<br />\n<br />\nThank you for submitting the manuscript, &quot;How Canadians Communicate: Contexts of Canadian Popular Culture&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/4' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a><br />\nUsername: bbeaty<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-10	1048585	4	22	2026-12-14 22:18:29	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nBart Beaty has submitted the manuscript, &quot;How Canadians Communicate: Contexts of Canadian Popular Culture&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-11	1048585	4	3	2026-12-14 22:18:39	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Aisla McCrae,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4</a><br><br>Username: amccrae<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-12	1048585	4	3	2026-12-14 22:18:40	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>, "Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Bart Beaty; Toby Miller, Ira Wagman, Will Straw:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "How Canadians Communicate: Contexts of Canadian Popular Culture".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-13	1048585	4	3	2026-12-14 22:18:45	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-14	1048585	4	3	2026-12-14 22:18:46	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>, "Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Bart Beaty; Toby Miller, Ira Wagman, Will Straw:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "How Canadians Communicate: Contexts of Canadian Popular Culture".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-23	1048585	6	24	2026-12-14 22:20:40	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Greg Bobish" <gbobish@mailinator.com>, "Daryl Bullis" <dbullis@mailinator.com>, "Jenna Hecker" <jhecker@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nDeborah Bernnard has submitted the manuscript, &quot;The Information Literacy User’s Guide&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-15	1048585	4	3	2026-12-14 22:18:52	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>, "Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Bart Beaty; Toby Miller, Ira Wagman, Will Straw:<br><br>The editing of your manuscript, "How Canadians Communicate: Contexts of Canadian Popular Culture," is complete. We are now sending it to production.<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-16	1048585	5	23	2026-12-14 22:19:26	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Chantal Allan:<br />\n<br />\nThank you for submitting the manuscript, &quot;Bomb Canada and Other Unkind Remarks in the American Media&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/5' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a><br />\nUsername: callan<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-17	1048585	5	3	2026-12-14 22:19:34	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-18	1048585	5	3	2026-12-14 22:19:35	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Chantal Allan:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Bomb Canada and Other Unkind Remarks in the American Media".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-19	1048585	5	3	2026-12-14 22:19:40	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-20	1048585	5	3	2026-12-14 22:19:42	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Chantal Allan:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Bomb Canada and Other Unkind Remarks in the American Media".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-21	1048585	5	3	2026-12-14 22:19:47	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Chantal Allan:<br><br>The editing of your manuscript, "Bomb Canada and Other Unkind Remarks in the American Media," is complete. We are now sending it to production.<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-22	1048585	6	24	2026-12-14 22:20:40	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Deborah Bernnard" <dbernnard@mailinator.com>	\N	dbuskins@mailinator.com	[JPK] Submission Acknowledgement	Deborah Bernnard:<br />\n<br />\nThank you for submitting the manuscript, &quot;The Information Literacy User’s Guide&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/6' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/6</a><br />\nUsername: dbernnard<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-24	1048585	6	6	2026-12-14 22:20:55	805306372	"Minoti Inoue" <minoue@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPK] Editor Recommendation	<p>Daniel Barnes, David Buskins:<br><br>The recommendation regarding the submission to Public Knowledge Press, "The Information Literacy User’s Guide" is: Send to External Review</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-25	1048585	7	25	2026-12-14 22:21:51	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Dietmar Kennepohl:<br />\n<br />\nThank you for submitting the manuscript, &quot;Accessible Elements: Teaching Science Online and at a Distance&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/7' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/7</a><br />\nUsername: dkennepohl<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-26	1048585	7	25	2026-12-14 22:21:52	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Terry Anderson" <tanderson@mailinator.com>, "Paul Gorsky" <pgorsky@mailinator.com>, "Gale Parchoma" <gparchoma@mailinator.com>, "Stuart Palmer" <spalmer@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nDietmar Kennepohl has submitted the manuscript, &quot;Accessible Elements: Teaching Science Online and at a Distance&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-27	1048585	7	3	2026-12-14 22:22:02	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-28	1048585	7	3	2026-12-14 22:22:04	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>, "Terry Anderson" <tanderson@mailinator.com>, "Paul Gorsky" <pgorsky@mailinator.com>, "Gale Parchoma" <gparchoma@mailinator.com>, "Stuart Palmer" <spalmer@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Dietmar Kennepohl; Terry Anderson, Paul Gorsky, Gale Parchoma, Stuart Palmer:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Accessible Elements: Teaching Science Online and at a Distance".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">http://localhost/index.php/publicknowledge/authorDashboard/submission/7</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-29	1048585	8	3	2026-12-14 22:22:15	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Daniel Barnes:<br />\n<br />\nThank you for submitting the manuscript, &quot;Editorial&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/8' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/8</a><br />\nUsername: dbarnes<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-30	1048585	9	26	2026-12-14 22:23:03	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Fernando Perini" <fperini@mailinator.com>	\N	dbuskins@mailinator.com	[JPK] Submission Acknowledgement	Fernando Perini:<br />\n<br />\nThank you for submitting the manuscript, &quot;Enabling Openness: The future of the information society in Latin America and the Caribbean&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/9' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/9</a><br />\nUsername: fperini<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-31	1048585	9	26	2026-12-14 22:23:03	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Robin Mansell" <rmansell@mailinator.com>, "Hernan Galperin" <hgalperin@mailinator.com>, "Pablo Bello" <pbello@mailinator.com>, "Eleonora Rabinovich" <erabinovich@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nFernando Perini has submitted the manuscript, &quot;Enabling Openness: The future of the information society in Latin America and the Caribbean&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-32	1048585	10	27	2026-12-14 22:23:51	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Jennifer Brower" <jbrower@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Jennifer Brower:<br />\n<br />\nThank you for submitting the manuscript, &quot;Lost Tracks: Buffalo National Park, 1909-1939&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/10' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/10</a><br />\nUsername: jbrower<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-33	1048585	11	28	2026-12-14 22:24:04	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Jonathan Locke Hart:<br />\n<br />\nThank you for submitting the manuscript, &quot;Dreamwork&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/11' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a><br />\nUsername: jlockehart<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-34	1048585	11	3	2026-12-14 22:24:12	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Aisla McCrae,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11</a><br><br>Username: amccrae<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-35	1048585	11	3	2026-12-14 22:24:13	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Jonathan Locke Hart:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Dreamwork".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-36	1048585	11	3	2026-12-14 22:24:18	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-37	1048585	11	3	2026-12-14 22:24:21	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-38	1048585	11	10	2026-12-14 22:24:24	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Dreamwork,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-11, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-39	1048585	11	12	2026-12-14 22:24:31	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Dreamwork,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-11, if not before.<br />\n<br />\nGonzalo Favio<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-40	1048585	11	3	2026-12-14 22:24:39	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Jonathan Locke Hart:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Dreamwork".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-41	1048585	12	29	2026-12-14 22:25:23	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Laurent Elder" <lelder@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Laurent Elder:<br />\n<br />\nThank you for submitting the manuscript, &quot;Connecting ICTs to Development&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/12' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/12</a><br />\nUsername: lelder<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-42	1048585	12	29	2026-12-14 22:25:23	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank Tulus" <ftulus@mailinator.com>, "Raymond Hyma" <rhyma@mailinator.com>, "John Valk" <jvalk@mailinator.com>, "Khaled Fourati" <fkourati@mailinator.com>, "Jeremy de Beer" <jdebeer@mailinator.com>, "Sara Bannerman" <sbannerman@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nLaurent Elder has submitted the manuscript, &quot;Connecting ICTs to Development&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-43	1048585	12	3	2026-12-14 22:25:33	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Julie Janssen,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Username: jjanssen<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-44	1048585	12	3	2026-12-14 22:25:37	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-45	1048585	12	3	2026-12-14 22:25:41	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Aisla McCrae,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Username: amccrae<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-46	1048585	12	8	2026-12-14 22:25:46	1073741829	"Paul Hudson" <phudson@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Connecting ICTs to Development,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-11, if not before.<br />\n<br />\nPaul Hudson<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-47	1048585	13	30	2026-12-14 22:26:20	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Mohamed Ally:<br />\n<br />\nThank you for submitting the manuscript, &quot;Mobile Learning: Transforming the Delivery of Education and Training&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/13' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a><br />\nUsername: mally<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-48	1048585	13	30	2026-12-14 22:26:20	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nMohamed Ally has submitted the manuscript, &quot;Mobile Learning: Transforming the Delivery of Education and Training&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-49	1048585	13	3	2026-12-14 22:26:30	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-50	1048585	13	3	2026-12-14 22:26:31	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>, "John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Mohamed Ally; John Traxler, Marguerite Koole, Torstein Rekkedal:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Mobile Learning: Transforming the Delivery of Education and Training".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-51	1048585	13	3	2026-12-14 22:26:36	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-52	1048585	13	3	2026-12-14 22:26:40	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-53	1048585	13	3	2026-12-14 22:26:44	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-54	1048585	13	10	2026-12-14 22:26:48	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Mobile Learning: Transforming the Delivery of Education and Training,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-11, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-55	1048585	13	12	2026-12-14 22:26:55	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Mobile Learning: Transforming the Delivery of Education and Training,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-11, if not before.<br />\n<br />\nGonzalo Favio<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-56	1048585	13	3	2026-12-14 22:27:05	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>, "John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Mohamed Ally; John Traxler, Marguerite Koole, Torstein Rekkedal:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Mobile Learning: Transforming the Delivery of Education and Training".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-57	1048585	14	31	2026-12-14 22:27:43	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Michael Dawson:<br />\n<br />\nThank you for submitting the manuscript, &quot;From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/14' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a><br />\nUsername: mdawson<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-58	1048585	14	31	2026-12-14 22:27:43	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nMichael Dawson has submitted the manuscript, &quot;From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-59	1048585	14	3	2026-12-14 22:27:54	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Julie Janssen,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14</a><br><br>Username: jjanssen<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-60	1048585	14	3	2026-12-14 22:27:55	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>, "Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Michael Dawson; Brian Dupuis, Michael Wilson:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-61	1048585	14	3	2026-12-14 22:28:00	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-62	1048585	14	3	2026-12-14 22:28:01	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>, "Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Michael Dawson; Brian Dupuis, Michael Wilson:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-63	1048585	14	3	2026-12-14 22:28:07	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>, "Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Michael Dawson; Brian Dupuis, Michael Wilson:<br><br>The editing of your manuscript, "From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots," is complete. We are now sending it to production.<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-64	1048585	15	32	2026-12-14 22:28:59	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Max Foran" <mforan@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Max Foran:<br />\n<br />\nThank you for submitting the manuscript, &quot;Expansive Discourses: Urban Sprawl in Calgary, 1945-1978&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/15' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/15</a><br />\nUsername: mforan<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-65	1048585	16	33	2026-12-14 22:29:29	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Power" <mpower@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Michael Power:<br />\n<br />\nThank you for submitting the manuscript, &quot;A Designer's Log: Case Studies in Instructional Design&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/16' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/16</a><br />\nUsername: mpower<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-66	1048585	16	3	2026-12-14 22:29:38	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-67	1048585	16	3	2026-12-14 22:29:41	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-68	1048585	16	3	2026-12-14 22:29:45	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-69	1048585	16	10	2026-12-14 22:29:49	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;A Designer's Log: Case Studies in Instructional Design,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-11, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-70	1048585	17	34	2026-12-14 22:30:56	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Matthew Smith" <msmith@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Matthew Smith:<br />\n<br />\nThank you for submitting the manuscript, &quot;Open Development: Networked Innovations in International Development&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/17' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/17</a><br />\nUsername: msmith<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-71	1048585	17	34	2026-12-14 22:30:56	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Yochai Benkler" <ybenkler@mailinator.com>, "Katherine Reilly" <kreilly@mailinator.com>, "Melissa Loudon" <mloudon@mailinator.com>, "Ulrike Rivett" <urivett@mailinator.com>, "Mark Graham" <mgraham@mailinator.com>, "Håvard Haarstad" <hhaarstad@mailinator.com>, "Marshall Smith" <masmith@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nMatthew Smith has submitted the manuscript, &quot;Open Development: Networked Innovations in International Development&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-72	1048585	17	3	2026-12-14 22:31:08	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Julie Janssen,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Username: jjanssen<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
-73	1048585	17	3	2026-12-14 22:31:13	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-11 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-11.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+1	1048585	1	19	2026-12-16 01:05:07	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Arthur Clark:<br />\n<br />\nThank you for submitting the manuscript, &quot;The ABCs of Human Survival: A Paradigm for Global Citizenship&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/1' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a><br />\nUsername: aclark<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+2	1048585	1	3	2026-12-16 01:05:18	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+3	1048585	1	3	2026-12-16 01:05:20	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Arthur Clark:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "The ABCs of Human Survival: A Paradigm for Global Citizenship".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+4	1048585	2	20	2026-12-16 01:06:34	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Alvin Finkel" <afinkel@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Alvin Finkel:<br />\n<br />\nThank you for submitting the manuscript, &quot;The West and Beyond: New Perspectives on an Imagined Region&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/2' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/2</a><br />\nUsername: afinkel<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+5	1048585	2	20	2026-12-16 01:06:34	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Sarah Carter" <scarter@mailinator.com>, "Peter Fortna" <pfortna@mailinator.com>, "Gerald Friesen" <gfriesen@mailinator.com>, "Lyle Dick" <ldick@mailinator.com>, "Winona Wheeler" <wwheeler@mailinator.com>, "Matt Dyce" <mdyce@mailinator.com>, "James Opp" <jopp@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nAlvin Finkel has submitted the manuscript, &quot;The West and Beyond: New Perspectives on an Imagined Region&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+6	1048585	2	3	2026-12-16 01:06:50	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+7	1048585	2	3	2026-12-16 01:06:56	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+8	1048585	3	21	2026-12-16 01:07:27	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Bob Barnetson" <bbarnetson@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Bob Barnetson:<br />\n<br />\nThank you for submitting the manuscript, &quot;The Political Economy of Workplace Injury in Canada&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/3' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/3</a><br />\nUsername: bbarnetson<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+9	1048585	4	22	2026-12-16 01:08:19	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Bart Beaty:<br />\n<br />\nThank you for submitting the manuscript, &quot;How Canadians Communicate: Contexts of Canadian Popular Culture&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/4' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a><br />\nUsername: bbeaty<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+10	1048585	4	22	2026-12-16 01:08:19	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nBart Beaty has submitted the manuscript, &quot;How Canadians Communicate: Contexts of Canadian Popular Culture&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+11	1048585	4	3	2026-12-16 01:08:34	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Aisla McCrae,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4</a><br><br>Username: amccrae<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+12	1048585	4	3	2026-12-16 01:08:36	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>, "Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Bart Beaty; Toby Miller, Ira Wagman, Will Straw:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "How Canadians Communicate: Contexts of Canadian Popular Culture".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+13	1048585	4	3	2026-12-16 01:08:43	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+14	1048585	4	3	2026-12-16 01:08:46	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>, "Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Bart Beaty; Toby Miller, Ira Wagman, Will Straw:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "How Canadians Communicate: Contexts of Canadian Popular Culture".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+23	1048585	6	24	2026-12-16 01:11:24	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Greg Bobish" <gbobish@mailinator.com>, "Daryl Bullis" <dbullis@mailinator.com>, "Jenna Hecker" <jhecker@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nDeborah Bernnard has submitted the manuscript, &quot;The Information Literacy User’s Guide&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+15	1048585	4	3	2026-12-16 01:08:56	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>, "Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Bart Beaty; Toby Miller, Ira Wagman, Will Straw:<br><br>The editing of your manuscript, "How Canadians Communicate: Contexts of Canadian Popular Culture," is complete. We are now sending it to production.<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+16	1048585	5	23	2026-12-16 01:09:38	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Chantal Allan:<br />\n<br />\nThank you for submitting the manuscript, &quot;Bomb Canada and Other Unkind Remarks in the American Media&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/5' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a><br />\nUsername: callan<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+17	1048585	5	3	2026-12-16 01:09:51	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+18	1048585	5	3	2026-12-16 01:09:53	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Chantal Allan:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Bomb Canada and Other Unkind Remarks in the American Media".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+19	1048585	5	3	2026-12-16 01:10:00	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+20	1048585	5	3	2026-12-16 01:10:02	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Chantal Allan:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Bomb Canada and Other Unkind Remarks in the American Media".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+21	1048585	5	3	2026-12-16 01:10:11	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Chantal Allan:<br><br>The editing of your manuscript, "Bomb Canada and Other Unkind Remarks in the American Media," is complete. We are now sending it to production.<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+22	1048585	6	24	2026-12-16 01:11:24	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Deborah Bernnard" <dbernnard@mailinator.com>	\N	dbuskins@mailinator.com	[JPK] Submission Acknowledgement	Deborah Bernnard:<br />\n<br />\nThank you for submitting the manuscript, &quot;The Information Literacy User’s Guide&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/6' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/6</a><br />\nUsername: dbernnard<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+24	1048585	6	6	2026-12-16 01:11:49	805306372	"Minoti Inoue" <minoue@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPK] Editor Recommendation	<p>Daniel Barnes, David Buskins:<br><br>The recommendation regarding the submission to Public Knowledge Press, "The Information Literacy User’s Guide" is: Send to External Review</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+25	1048585	7	25	2026-12-16 01:13:05	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Dietmar Kennepohl:<br />\n<br />\nThank you for submitting the manuscript, &quot;Accessible Elements: Teaching Science Online and at a Distance&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/7' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/7</a><br />\nUsername: dkennepohl<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+26	1048585	7	25	2026-12-16 01:13:05	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Terry Anderson" <tanderson@mailinator.com>, "Paul Gorsky" <pgorsky@mailinator.com>, "Gale Parchoma" <gparchoma@mailinator.com>, "Stuart Palmer" <spalmer@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nDietmar Kennepohl has submitted the manuscript, &quot;Accessible Elements: Teaching Science Online and at a Distance&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+27	1048585	7	3	2026-12-16 01:13:21	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+28	1048585	7	3	2026-12-16 01:13:24	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>, "Terry Anderson" <tanderson@mailinator.com>, "Paul Gorsky" <pgorsky@mailinator.com>, "Gale Parchoma" <gparchoma@mailinator.com>, "Stuart Palmer" <spalmer@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Dietmar Kennepohl; Terry Anderson, Paul Gorsky, Gale Parchoma, Stuart Palmer:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Accessible Elements: Teaching Science Online and at a Distance".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">http://localhost/index.php/publicknowledge/authorDashboard/submission/7</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+29	1048585	8	3	2026-12-16 01:13:41	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Daniel Barnes:<br />\n<br />\nThank you for submitting the manuscript, &quot;Editorial&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/8' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/8</a><br />\nUsername: dbarnes<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+30	1048585	9	26	2026-12-16 01:14:44	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Fernando Perini" <fperini@mailinator.com>	\N	dbuskins@mailinator.com	[JPK] Submission Acknowledgement	Fernando Perini:<br />\n<br />\nThank you for submitting the manuscript, &quot;Enabling Openness: The future of the information society in Latin America and the Caribbean&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/9' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/9</a><br />\nUsername: fperini<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+31	1048585	9	26	2026-12-16 01:14:44	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Robin Mansell" <rmansell@mailinator.com>, "Hernan Galperin" <hgalperin@mailinator.com>, "Pablo Bello" <pbello@mailinator.com>, "Eleonora Rabinovich" <erabinovich@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nFernando Perini has submitted the manuscript, &quot;Enabling Openness: The future of the information society in Latin America and the Caribbean&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+32	1048585	10	27	2026-12-16 01:15:44	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Jennifer Brower" <jbrower@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Jennifer Brower:<br />\n<br />\nThank you for submitting the manuscript, &quot;Lost Tracks: Buffalo National Park, 1909-1939&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/10' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/10</a><br />\nUsername: jbrower<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+33	1048585	11	28	2026-12-16 01:16:01	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Jonathan Locke Hart:<br />\n<br />\nThank you for submitting the manuscript, &quot;Dreamwork&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/11' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a><br />\nUsername: jlockehart<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+34	1048585	11	3	2026-12-16 01:16:12	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Aisla McCrae,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11</a><br><br>Username: amccrae<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+35	1048585	11	3	2026-12-16 01:16:14	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Jonathan Locke Hart:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Dreamwork".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+36	1048585	11	3	2026-12-16 01:16:20	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+37	1048585	11	3	2026-12-16 01:16:24	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+38	1048585	11	10	2026-12-16 01:16:29	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Dreamwork,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-13, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+39	1048585	11	12	2026-12-16 01:16:38	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Dreamwork,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-13, if not before.<br />\n<br />\nGonzalo Favio<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+40	1048585	11	3	2026-12-16 01:16:52	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>	\N	\N	[JPK] Editor Decision	Jonathan Locke Hart:<br />\r\n<br />\r\nWe have reached a decision regarding your submission to Public Knowledge Press, &quot;Dreamwork&quot;.<br />\r\n<br />\r\nOur decision is to:<br />\r\n<br />\r\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/11' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+41	1048585	12	29	2026-12-16 01:17:52	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Laurent Elder" <lelder@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Laurent Elder:<br />\n<br />\nThank you for submitting the manuscript, &quot;Connecting ICTs to Development&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/12' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/12</a><br />\nUsername: lelder<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+42	1048585	12	29	2026-12-16 01:17:52	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank Tulus" <ftulus@mailinator.com>, "Raymond Hyma" <rhyma@mailinator.com>, "John Valk" <jvalk@mailinator.com>, "Khaled Fourati" <fkourati@mailinator.com>, "Jeremy de Beer" <jdebeer@mailinator.com>, "Sara Bannerman" <sbannerman@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nLaurent Elder has submitted the manuscript, &quot;Connecting ICTs to Development&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+43	1048585	12	3	2026-12-16 01:18:08	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Julie Janssen,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Username: jjanssen<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+44	1048585	12	3	2026-12-16 01:18:14	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+45	1048585	12	3	2026-12-16 01:18:19	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Aisla McCrae,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Username: amccrae<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+46	1048585	12	8	2026-12-16 01:18:26	1073741829	"Paul Hudson" <phudson@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Connecting ICTs to Development,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-13, if not before.<br />\n<br />\nPaul Hudson<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+54	1048585	13	10	2026-12-16 01:19:55	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Mobile Learning: Transforming the Delivery of Education and Training,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-13, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+47	1048585	13	30	2026-12-16 01:19:12	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Mohamed Ally:<br />\n<br />\nThank you for submitting the manuscript, &quot;Mobile Learning: Transforming the Delivery of Education and Training&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/13' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a><br />\nUsername: mally<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+48	1048585	13	30	2026-12-16 01:19:12	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nMohamed Ally has submitted the manuscript, &quot;Mobile Learning: Transforming the Delivery of Education and Training&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+49	1048585	13	3	2026-12-16 01:19:28	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+50	1048585	13	3	2026-12-16 01:19:30	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>, "John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Mohamed Ally; John Traxler, Marguerite Koole, Torstein Rekkedal:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Mobile Learning: Transforming the Delivery of Education and Training".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+51	1048585	13	3	2026-12-16 01:19:37	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+52	1048585	13	3	2026-12-16 01:19:42	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+53	1048585	13	3	2026-12-16 01:19:48	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+55	1048585	13	12	2026-12-16 01:20:06	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;Mobile Learning: Transforming the Delivery of Education and Training,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-13, if not before.<br />\n<br />\nGonzalo Favio<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+56	1048585	13	3	2026-12-16 01:20:23	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>, "John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Mohamed Ally; John Traxler, Marguerite Koole, Torstein Rekkedal:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "Mobile Learning: Transforming the Delivery of Education and Training".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+57	1048585	14	31	2026-12-16 01:21:15	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Michael Dawson:<br />\n<br />\nThank you for submitting the manuscript, &quot;From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/14' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a><br />\nUsername: mdawson<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+58	1048585	14	31	2026-12-16 01:21:15	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nMichael Dawson has submitted the manuscript, &quot;From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+59	1048585	14	3	2026-12-16 01:21:32	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Julie Janssen,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14</a><br><br>Username: jjanssen<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+60	1048585	14	3	2026-12-16 01:21:34	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>, "Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Michael Dawson; Brian Dupuis, Michael Wilson:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+61	1048585	14	3	2026-12-16 01:21:42	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+62	1048585	14	3	2026-12-16 01:21:44	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>, "Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Michael Dawson; Brian Dupuis, Michael Wilson:<br><br>We have reached a decision regarding your submission to Public Knowledge Press, "From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots".<br><br>Our decision is to:<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+63	1048585	14	3	2026-12-16 01:21:54	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>, "Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>	\N	\N	[JPK] Editor Decision	<p>Michael Dawson; Brian Dupuis, Michael Wilson:<br><br>The editing of your manuscript, "From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots," is complete. We are now sending it to production.<br><br>Manuscript URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+64	1048585	15	32	2026-12-16 01:23:16	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Max Foran" <mforan@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Max Foran:<br />\n<br />\nThank you for submitting the manuscript, &quot;Expansive Discourses: Urban Sprawl in Calgary, 1945-1978&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/15' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/15</a><br />\nUsername: mforan<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+65	1048585	16	33	2026-12-16 01:23:54	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Power" <mpower@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Michael Power:<br />\n<br />\nThank you for submitting the manuscript, &quot;A Designer's Log: Case Studies in Instructional Design&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/16' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/16</a><br />\nUsername: mpower<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+66	1048585	16	3	2026-12-16 01:24:08	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Adela Gallego,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16</a><br><br>Username: agallego<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+67	1048585	16	3	2026-12-16 01:24:12	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Al Zacharia,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16</a><br><br>Username: alzacharia<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+68	1048585	16	3	2026-12-16 01:24:17	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Gonzalo Favio,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16</a><br><br>Username: gfavio<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+69	1048585	16	10	2026-12-16 01:24:22	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>	\N	\N	[JPK] Able to Review	Editor(s):<br />\n<br />\nI am able and willing to review the submission, &quot;A Designer's Log: Case Studies in Instructional Design,&quot; for Public Knowledge Press. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-13, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+70	1048585	17	34	2026-12-16 01:25:57	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Matthew Smith" <msmith@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Matthew Smith:<br />\n<br />\nThank you for submitting the manuscript, &quot;Open Development: Networked Innovations in International Development&quot; to Public Knowledge Press. With the online press management system that we are using, you will be able to track its progress through the editorial process by logging in to the press web site:<br />\n<br />\nManuscript URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/17' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/17</a><br />\nUsername: msmith<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+71	1048585	17	34	2026-12-16 01:25:57	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Yochai Benkler" <ybenkler@mailinator.com>, "Katherine Reilly" <kreilly@mailinator.com>, "Melissa Loudon" <mloudon@mailinator.com>, "Ulrike Rivett" <urivett@mailinator.com>, "Mark Graham" <mgraham@mailinator.com>, "Håvard Haarstad" <hhaarstad@mailinator.com>, "Marshall Smith" <masmith@mailinator.com>	\N	\N	[JPK] Submission Acknowledgement	Hello,<br />\n<br />\nMatthew Smith has submitted the manuscript, &quot;Open Development: Networked Innovations in International Development&quot; to Public Knowledge Press. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this press as a venue for your work.<br />\n<br />\nRamiro Vaca<br/>Public Knowledge Press<br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+72	1048585	17	3	2026-12-16 01:26:17	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Julie Janssen,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Username: jjanssen<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+73	1048585	17	3	2026-12-16 01:26:23	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPK] Manuscript Review Request	<p>Dear Paul Hudson,<br><br>You have been selected as a potential reviewer of the following submission. Below is an overview of the submission, as well as the timeline for this review. We hope that you are able to participate.<br><br>Please log into the press web site by 2027-01-13 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation.<br><br>The review itself is due 2027-01-13.<br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Username: phudson<br><br>Thank you for considering this request.<br><br><br>Sincerely,<br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
 \.
 
 
@@ -5508,515 +5508,517 @@ COPY public.email_templates_settings (email_id, locale, setting_name, setting_va
 --
 
 COPY public.event_log (log_id, assoc_type, assoc_id, user_id, date_logged, event_type, message, is_translated) FROM stdin;
-1	1048585	1	19	2026-12-14 22:15:54	268435458	submission.event.general.metadataUpdated	0
-2	1048585	1	19	2026-12-14 22:15:54	268435458	submission.event.general.metadataUpdated	0
-3	515	1	19	2026-12-14 22:15:55	1342177281	submission.event.fileUploaded	0
-4	1048585	1	19	2026-12-14 22:15:55	1342177288	submission.event.fileRevised	0
-5	515	1	19	2026-12-14 22:15:55	1342177296	submission.event.fileEdited	0
-6	1048585	1	19	2026-12-14 22:15:55	1342177296	submission.event.fileEdited	0
-7	1048585	1	19	2026-12-14 22:16:06	268435458	submission.event.general.metadataUpdated	0
-8	1048585	1	19	2026-12-14 22:16:06	268435457	submission.event.submissionSubmitted	0
-9	1048585	1	3	2026-12-14 22:16:10	805306371	log.editor.decision	0
-10	515	2	3	2026-12-14 22:16:10	1342177281	submission.event.fileUploaded	0
-11	1048585	1	3	2026-12-14 22:16:10	1342177288	submission.event.fileRevised	0
-12	1048585	1	3	2026-12-14 22:16:14	1073741825	log.review.reviewerAssigned	0
-13	1048585	1	3	2026-12-14 22:16:16	805306371	log.editor.decision	0
-14	1048585	1	3	2026-12-14 22:16:19	268435459	submission.event.participantAdded	0
-15	1048585	2	20	2026-12-14 22:16:24	268435458	submission.event.general.metadataUpdated	0
-16	1048585	2	20	2026-12-14 22:16:24	268435458	submission.event.general.metadataUpdated	0
-17	515	3	20	2026-12-14 22:16:25	1342177281	submission.event.fileUploaded	0
-18	1048585	2	20	2026-12-14 22:16:25	1342177288	submission.event.fileRevised	0
-19	515	3	20	2026-12-14 22:16:25	1342177296	submission.event.fileEdited	0
-20	1048585	2	20	2026-12-14 22:16:25	1342177296	submission.event.fileEdited	0
-21	515	4	20	2026-12-14 22:16:25	1342177281	submission.event.fileUploaded	0
-22	1048585	2	20	2026-12-14 22:16:25	1342177288	submission.event.fileRevised	0
-23	515	4	20	2026-12-14 22:16:25	1342177296	submission.event.fileEdited	0
-24	1048585	2	20	2026-12-14 22:16:25	1342177296	submission.event.fileEdited	0
-25	515	5	20	2026-12-14 22:16:25	1342177281	submission.event.fileUploaded	0
-26	1048585	2	20	2026-12-14 22:16:25	1342177288	submission.event.fileRevised	0
-27	515	5	20	2026-12-14 22:16:25	1342177296	submission.event.fileEdited	0
-28	1048585	2	20	2026-12-14 22:16:25	1342177296	submission.event.fileEdited	0
-29	515	6	20	2026-12-14 22:16:25	1342177281	submission.event.fileUploaded	0
-30	1048585	2	20	2026-12-14 22:16:25	1342177288	submission.event.fileRevised	0
-31	515	6	20	2026-12-14 22:16:26	1342177296	submission.event.fileEdited	0
-32	1048585	2	20	2026-12-14 22:16:26	1342177296	submission.event.fileEdited	0
-33	1048585	2	20	2026-12-14 22:16:28	268435458	submission.event.general.metadataUpdated	0
-34	1048585	2	20	2026-12-14 22:16:30	268435458	submission.event.general.metadataUpdated	0
-35	1048585	2	20	2026-12-14 22:16:33	268435458	submission.event.general.metadataUpdated	0
-36	1048585	2	20	2026-12-14 22:16:35	268435458	submission.event.general.metadataUpdated	0
-37	1048585	2	20	2026-12-14 22:16:37	268435458	submission.event.general.metadataUpdated	0
-38	1048585	2	20	2026-12-14 22:16:40	268435458	submission.event.general.metadataUpdated	0
-39	1048585	2	20	2026-12-14 22:16:42	268435458	submission.event.general.metadataUpdated	0
-40	1048585	2	20	2026-12-14 22:17:08	268435458	submission.event.general.metadataUpdated	0
-41	1048585	2	20	2026-12-14 22:17:09	268435457	submission.event.submissionSubmitted	0
-42	1048585	2	3	2026-12-14 22:17:14	805306371	log.editor.decision	0
-43	515	7	3	2026-12-14 22:17:14	1342177281	submission.event.fileUploaded	0
-44	1048585	2	3	2026-12-14 22:17:14	1342177288	submission.event.fileRevised	0
-45	515	8	3	2026-12-14 22:17:14	1342177281	submission.event.fileUploaded	0
-46	1048585	2	3	2026-12-14 22:17:14	1342177288	submission.event.fileRevised	0
-47	515	9	3	2026-12-14 22:17:14	1342177281	submission.event.fileUploaded	0
-48	1048585	2	3	2026-12-14 22:17:14	1342177288	submission.event.fileRevised	0
-49	515	10	3	2026-12-14 22:17:15	1342177281	submission.event.fileUploaded	0
-50	1048585	2	3	2026-12-14 22:17:15	1342177288	submission.event.fileRevised	0
-51	1048585	2	3	2026-12-14 22:17:20	1073741825	log.review.reviewerAssigned	0
-52	1048585	2	3	2026-12-14 22:17:24	1073741825	log.review.reviewerAssigned	0
-53	1048585	3	21	2026-12-14 22:17:30	268435458	submission.event.general.metadataUpdated	0
-54	1048585	3	21	2026-12-14 22:17:30	268435458	submission.event.general.metadataUpdated	0
-55	515	11	21	2026-12-14 22:17:30	1342177281	submission.event.fileUploaded	0
-56	1048585	3	21	2026-12-14 22:17:30	1342177288	submission.event.fileRevised	0
-57	515	11	21	2026-12-14 22:17:30	1342177296	submission.event.fileEdited	0
-58	1048585	3	21	2026-12-14 22:17:30	1342177296	submission.event.fileEdited	0
-59	1048585	3	21	2026-12-14 22:17:49	268435458	submission.event.general.metadataUpdated	0
-60	1048585	3	21	2026-12-14 22:17:50	268435457	submission.event.submissionSubmitted	0
-61	1048585	4	22	2026-12-14 22:17:55	268435458	submission.event.general.metadataUpdated	0
-62	1048585	4	22	2026-12-14 22:17:55	268435458	submission.event.general.metadataUpdated	0
-63	515	12	22	2026-12-14 22:17:56	1342177281	submission.event.fileUploaded	0
-64	1048585	4	22	2026-12-14 22:17:56	1342177288	submission.event.fileRevised	0
-65	515	12	22	2026-12-14 22:17:56	1342177296	submission.event.fileEdited	0
-66	1048585	4	22	2026-12-14 22:17:56	1342177296	submission.event.fileEdited	0
-67	515	13	22	2026-12-14 22:17:56	1342177281	submission.event.fileUploaded	0
-68	1048585	4	22	2026-12-14 22:17:56	1342177288	submission.event.fileRevised	0
-69	515	13	22	2026-12-14 22:17:56	1342177296	submission.event.fileEdited	0
-70	1048585	4	22	2026-12-14 22:17:56	1342177296	submission.event.fileEdited	0
-71	515	14	22	2026-12-14 22:17:56	1342177281	submission.event.fileUploaded	0
-72	1048585	4	22	2026-12-14 22:17:56	1342177288	submission.event.fileRevised	0
-73	515	14	22	2026-12-14 22:17:57	1342177296	submission.event.fileEdited	0
-74	1048585	4	22	2026-12-14 22:17:57	1342177296	submission.event.fileEdited	0
-75	515	15	22	2026-12-14 22:17:57	1342177281	submission.event.fileUploaded	0
-76	1048585	4	22	2026-12-14 22:17:57	1342177288	submission.event.fileRevised	0
-77	515	15	22	2026-12-14 22:17:57	1342177296	submission.event.fileEdited	0
-78	1048585	4	22	2026-12-14 22:17:57	1342177296	submission.event.fileEdited	0
-79	1048585	4	22	2026-12-14 22:18:00	268435458	submission.event.general.metadataUpdated	0
-80	1048585	4	22	2026-12-14 22:18:02	268435458	submission.event.general.metadataUpdated	0
-81	1048585	4	22	2026-12-14 22:18:05	268435458	submission.event.general.metadataUpdated	0
-82	1048585	4	22	2026-12-14 22:18:28	268435458	submission.event.general.metadataUpdated	0
-83	1048585	4	22	2026-12-14 22:18:29	268435457	submission.event.submissionSubmitted	0
-84	1048585	4	3	2026-12-14 22:18:34	805306371	log.editor.decision	0
-85	515	16	3	2026-12-14 22:18:34	1342177281	submission.event.fileUploaded	0
-86	1048585	4	3	2026-12-14 22:18:34	1342177288	submission.event.fileRevised	0
-87	515	17	3	2026-12-14 22:18:34	1342177281	submission.event.fileUploaded	0
-88	1048585	4	3	2026-12-14 22:18:34	1342177288	submission.event.fileRevised	0
-89	515	18	3	2026-12-14 22:18:34	1342177281	submission.event.fileUploaded	0
-90	1048585	4	3	2026-12-14 22:18:34	1342177288	submission.event.fileRevised	0
-91	515	19	3	2026-12-14 22:18:34	1342177281	submission.event.fileUploaded	0
-92	1048585	4	3	2026-12-14 22:18:34	1342177288	submission.event.fileRevised	0
-93	1048585	4	3	2026-12-14 22:18:39	1073741825	log.review.reviewerAssigned	0
-94	1048585	4	3	2026-12-14 22:18:40	805306371	log.editor.decision	0
-95	1048585	4	3	2026-12-14 22:18:45	1073741825	log.review.reviewerAssigned	0
-96	1048585	4	3	2026-12-14 22:18:46	805306371	log.editor.decision	0
-97	1048585	4	3	2026-12-14 22:18:50	268435459	submission.event.participantAdded	0
-98	1048585	4	3	2026-12-14 22:18:52	805306371	log.editor.decision	0
-99	1048585	4	3	2026-12-14 22:18:56	268435459	submission.event.participantAdded	0
-100	1048585	5	23	2026-12-14 22:19:01	268435458	submission.event.general.metadataUpdated	0
-101	1048585	5	23	2026-12-14 22:19:01	268435458	submission.event.general.metadataUpdated	0
-102	515	20	23	2026-12-14 22:19:02	1342177281	submission.event.fileUploaded	0
-103	1048585	5	23	2026-12-14 22:19:02	1342177288	submission.event.fileRevised	0
-104	515	20	23	2026-12-14 22:19:02	1342177296	submission.event.fileEdited	0
-105	1048585	5	23	2026-12-14 22:19:02	1342177296	submission.event.fileEdited	0
-106	1048585	5	23	2026-12-14 22:19:25	268435458	submission.event.general.metadataUpdated	0
-107	1048585	5	23	2026-12-14 22:19:26	268435457	submission.event.submissionSubmitted	0
-108	1048585	5	3	2026-12-14 22:19:30	805306371	log.editor.decision	0
-109	515	21	3	2026-12-14 22:19:30	1342177281	submission.event.fileUploaded	0
-110	1048585	5	3	2026-12-14 22:19:30	1342177288	submission.event.fileRevised	0
-111	1048585	5	3	2026-12-14 22:19:34	1073741825	log.review.reviewerAssigned	0
-112	1048585	5	3	2026-12-14 22:19:35	805306371	log.editor.decision	0
-113	1048585	5	3	2026-12-14 22:19:40	1073741825	log.review.reviewerAssigned	0
-114	1048585	5	3	2026-12-14 22:19:42	805306371	log.editor.decision	0
-115	1048585	5	3	2026-12-14 22:19:45	268435459	submission.event.participantAdded	0
-116	1048585	5	3	2026-12-14 22:19:47	805306371	log.editor.decision	0
-117	1048585	5	3	2026-12-14 22:19:50	268435459	submission.event.participantAdded	0
-118	1048585	5	3	2026-12-14 22:19:52	268435459	submission.event.participantAdded	0
-119	1048585	5	3	2026-12-14 22:19:55	268435474	submission.event.publicationFormatCreated	0
-120	515	22	3	2026-12-14 22:19:57	1342177281	submission.event.fileUploaded	0
-121	1048585	5	3	2026-12-14 22:19:57	1342177288	submission.event.fileRevised	0
-122	1048585	5	3	2026-12-14 22:19:58	268435464	submission.event.publicationFormatPublished	0
-123	1048585	5	3	2026-12-14 22:19:59	268435476	submission.event.publicationFormatMadeAvailable	0
-124	515	22	3	2026-12-14 22:20:00	1342177296	submission.event.fileEdited	0
-125	1048585	5	3	2026-12-14 22:20:00	1342177296	submission.event.fileEdited	0
-126	515	22	3	2026-12-14 22:20:00	1342177287	submission.event.signoffSignoff	0
-127	1048585	5	3	2026-12-14 22:20:03	268435462	publication.event.published	0
-128	1048585	6	24	2026-12-14 22:20:08	268435458	submission.event.general.metadataUpdated	0
-129	1048585	6	24	2026-12-14 22:20:08	268435458	submission.event.general.metadataUpdated	0
-130	515	23	24	2026-12-14 22:20:08	1342177281	submission.event.fileUploaded	0
-131	1048585	6	24	2026-12-14 22:20:08	1342177288	submission.event.fileRevised	0
-132	515	23	24	2026-12-14 22:20:08	1342177296	submission.event.fileEdited	0
-133	1048585	6	24	2026-12-14 22:20:08	1342177296	submission.event.fileEdited	0
-134	515	24	24	2026-12-14 22:20:09	1342177281	submission.event.fileUploaded	0
-135	1048585	6	24	2026-12-14 22:20:09	1342177288	submission.event.fileRevised	0
-136	515	24	24	2026-12-14 22:20:09	1342177296	submission.event.fileEdited	0
-137	1048585	6	24	2026-12-14 22:20:09	1342177296	submission.event.fileEdited	0
-138	515	25	24	2026-12-14 22:20:09	1342177281	submission.event.fileUploaded	0
-139	1048585	6	24	2026-12-14 22:20:09	1342177288	submission.event.fileRevised	0
-140	515	25	24	2026-12-14 22:20:09	1342177296	submission.event.fileEdited	0
-141	1048585	6	24	2026-12-14 22:20:09	1342177296	submission.event.fileEdited	0
-142	515	26	24	2026-12-14 22:20:09	1342177281	submission.event.fileUploaded	0
-143	1048585	6	24	2026-12-14 22:20:09	1342177288	submission.event.fileRevised	0
-144	515	26	24	2026-12-14 22:20:09	1342177296	submission.event.fileEdited	0
-145	1048585	6	24	2026-12-14 22:20:09	1342177296	submission.event.fileEdited	0
-146	1048585	6	24	2026-12-14 22:20:12	268435458	submission.event.general.metadataUpdated	0
-147	1048585	6	24	2026-12-14 22:20:14	268435458	submission.event.general.metadataUpdated	0
-148	1048585	6	24	2026-12-14 22:20:17	268435458	submission.event.general.metadataUpdated	0
-149	1048585	6	24	2026-12-14 22:20:39	268435458	submission.event.general.metadataUpdated	0
-150	1048585	6	24	2026-12-14 22:20:40	268435457	submission.event.submissionSubmitted	0
-151	1048585	6	3	2026-12-14 22:20:44	805306371	log.editor.decision	0
-152	515	27	3	2026-12-14 22:20:44	1342177281	submission.event.fileUploaded	0
-153	1048585	6	3	2026-12-14 22:20:44	1342177288	submission.event.fileRevised	0
-154	515	28	3	2026-12-14 22:20:44	1342177281	submission.event.fileUploaded	0
-155	1048585	6	3	2026-12-14 22:20:44	1342177288	submission.event.fileRevised	0
-156	515	29	3	2026-12-14 22:20:44	1342177281	submission.event.fileUploaded	0
-157	1048585	6	3	2026-12-14 22:20:44	1342177288	submission.event.fileRevised	0
-158	515	30	3	2026-12-14 22:20:44	1342177281	submission.event.fileUploaded	0
-159	1048585	6	3	2026-12-14 22:20:44	1342177288	submission.event.fileRevised	0
-160	1048585	6	3	2026-12-14 22:20:49	268435459	submission.event.participantAdded	0
-161	1048585	6	6	2026-12-14 22:20:55	805306372	log.editor.recommendation	0
-162	1048585	7	25	2026-12-14 22:21:07	268435458	submission.event.general.metadataUpdated	0
-163	1048585	7	25	2026-12-14 22:21:07	268435458	submission.event.general.metadataUpdated	0
-164	515	31	25	2026-12-14 22:21:07	1342177281	submission.event.fileUploaded	0
-165	1048585	7	25	2026-12-14 22:21:07	1342177288	submission.event.fileRevised	0
-166	515	31	25	2026-12-14 22:21:07	1342177296	submission.event.fileEdited	0
-167	1048585	7	25	2026-12-14 22:21:07	1342177296	submission.event.fileEdited	0
-168	515	32	25	2026-12-14 22:21:07	1342177281	submission.event.fileUploaded	0
-169	1048585	7	25	2026-12-14 22:21:07	1342177288	submission.event.fileRevised	0
-170	515	32	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-171	1048585	7	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-172	515	33	25	2026-12-14 22:21:08	1342177281	submission.event.fileUploaded	0
-173	1048585	7	25	2026-12-14 22:21:08	1342177288	submission.event.fileRevised	0
-174	515	33	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-175	1048585	7	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-176	515	34	25	2026-12-14 22:21:08	1342177281	submission.event.fileUploaded	0
-177	1048585	7	25	2026-12-14 22:21:08	1342177288	submission.event.fileRevised	0
-178	515	34	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-179	1048585	7	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-180	515	35	25	2026-12-14 22:21:08	1342177281	submission.event.fileUploaded	0
-181	1048585	7	25	2026-12-14 22:21:08	1342177288	submission.event.fileRevised	0
-182	515	35	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-183	1048585	7	25	2026-12-14 22:21:08	1342177296	submission.event.fileEdited	0
-184	1048585	7	25	2026-12-14 22:21:12	268435458	submission.event.general.metadataUpdated	0
-185	1048585	7	25	2026-12-14 22:21:14	268435458	submission.event.general.metadataUpdated	0
-186	1048585	7	25	2026-12-14 22:21:17	268435458	submission.event.general.metadataUpdated	0
-187	1048585	7	25	2026-12-14 22:21:19	268435458	submission.event.general.metadataUpdated	0
-188	1048585	7	25	2026-12-14 22:21:51	268435458	submission.event.general.metadataUpdated	0
-189	1048585	7	25	2026-12-14 22:21:52	268435457	submission.event.submissionSubmitted	0
-190	1048585	7	3	2026-12-14 22:21:57	805306371	log.editor.decision	0
-191	515	36	3	2026-12-14 22:21:57	1342177281	submission.event.fileUploaded	0
-192	1048585	7	3	2026-12-14 22:21:57	1342177288	submission.event.fileRevised	0
-193	515	37	3	2026-12-14 22:21:57	1342177281	submission.event.fileUploaded	0
-194	1048585	7	3	2026-12-14 22:21:57	1342177288	submission.event.fileRevised	0
-195	515	38	3	2026-12-14 22:21:57	1342177281	submission.event.fileUploaded	0
-196	1048585	7	3	2026-12-14 22:21:57	1342177288	submission.event.fileRevised	0
-197	515	39	3	2026-12-14 22:21:57	1342177281	submission.event.fileUploaded	0
-198	1048585	7	3	2026-12-14 22:21:57	1342177288	submission.event.fileRevised	0
-199	515	40	3	2026-12-14 22:21:57	1342177281	submission.event.fileUploaded	0
-200	1048585	7	3	2026-12-14 22:21:57	1342177288	submission.event.fileRevised	0
-201	1048585	7	3	2026-12-14 22:22:02	1073741825	log.review.reviewerAssigned	0
-202	1048585	7	3	2026-12-14 22:22:04	805306371	log.editor.decision	0
-203	1048585	7	3	2026-12-14 22:22:08	268435459	submission.event.participantAdded	0
-204	1048585	8	3	2026-12-14 22:22:13	268435458	submission.event.general.metadataUpdated	0
-205	1048585	8	3	2026-12-14 22:22:13	268435458	submission.event.general.metadataUpdated	0
-206	515	41	3	2026-12-14 22:22:13	1342177281	submission.event.fileUploaded	0
-207	1048585	8	3	2026-12-14 22:22:13	1342177288	submission.event.fileRevised	0
-208	515	41	3	2026-12-14 22:22:14	1342177296	submission.event.fileEdited	0
-209	1048585	8	3	2026-12-14 22:22:14	1342177296	submission.event.fileEdited	0
-210	1048585	8	3	2026-12-14 22:22:14	268435458	submission.event.general.metadataUpdated	0
-211	1048585	8	3	2026-12-14 22:22:15	268435457	submission.event.submissionSubmitted	0
-212	1048585	9	26	2026-12-14 22:22:20	268435458	submission.event.general.metadataUpdated	0
-213	1048585	9	26	2026-12-14 22:22:20	268435458	submission.event.general.metadataUpdated	0
-214	515	42	26	2026-12-14 22:22:21	1342177281	submission.event.fileUploaded	0
-215	1048585	9	26	2026-12-14 22:22:21	1342177288	submission.event.fileRevised	0
-216	515	42	26	2026-12-14 22:22:21	1342177296	submission.event.fileEdited	0
-217	1048585	9	26	2026-12-14 22:22:21	1342177296	submission.event.fileEdited	0
-218	515	43	26	2026-12-14 22:22:21	1342177281	submission.event.fileUploaded	0
-219	1048585	9	26	2026-12-14 22:22:21	1342177288	submission.event.fileRevised	0
-220	515	43	26	2026-12-14 22:22:21	1342177296	submission.event.fileEdited	0
-221	1048585	9	26	2026-12-14 22:22:21	1342177296	submission.event.fileEdited	0
-222	515	44	26	2026-12-14 22:22:21	1342177281	submission.event.fileUploaded	0
-223	1048585	9	26	2026-12-14 22:22:21	1342177288	submission.event.fileRevised	0
-224	515	44	26	2026-12-14 22:22:21	1342177296	submission.event.fileEdited	0
-225	1048585	9	26	2026-12-14 22:22:21	1342177296	submission.event.fileEdited	0
-226	515	45	26	2026-12-14 22:22:22	1342177281	submission.event.fileUploaded	0
-227	1048585	9	26	2026-12-14 22:22:22	1342177288	submission.event.fileRevised	0
-228	515	45	26	2026-12-14 22:22:22	1342177296	submission.event.fileEdited	0
-229	1048585	9	26	2026-12-14 22:22:22	1342177296	submission.event.fileEdited	0
-230	515	46	26	2026-12-14 22:22:22	1342177281	submission.event.fileUploaded	0
-231	1048585	9	26	2026-12-14 22:22:22	1342177288	submission.event.fileRevised	0
-232	515	46	26	2026-12-14 22:22:22	1342177296	submission.event.fileEdited	0
-233	1048585	9	26	2026-12-14 22:22:22	1342177296	submission.event.fileEdited	0
-234	1048585	9	26	2026-12-14 22:22:25	268435458	submission.event.general.metadataUpdated	0
-235	1048585	9	26	2026-12-14 22:22:27	268435458	submission.event.general.metadataUpdated	0
-236	1048585	9	26	2026-12-14 22:22:30	268435458	submission.event.general.metadataUpdated	0
-237	1048585	9	26	2026-12-14 22:22:32	268435458	submission.event.general.metadataUpdated	0
-238	1048585	9	26	2026-12-14 22:23:02	268435458	submission.event.general.metadataUpdated	0
-239	1048585	9	26	2026-12-14 22:23:03	268435457	submission.event.submissionSubmitted	0
-240	1048585	9	3	2026-12-14 22:23:08	805306371	log.editor.decision	0
-241	515	47	3	2026-12-14 22:23:08	1342177281	submission.event.fileUploaded	0
-242	1048585	9	3	2026-12-14 22:23:08	1342177288	submission.event.fileRevised	0
-243	515	48	3	2026-12-14 22:23:08	1342177281	submission.event.fileUploaded	0
-244	1048585	9	3	2026-12-14 22:23:08	1342177288	submission.event.fileRevised	0
-245	515	49	3	2026-12-14 22:23:08	1342177281	submission.event.fileUploaded	0
-246	1048585	9	3	2026-12-14 22:23:08	1342177288	submission.event.fileRevised	0
-247	515	50	3	2026-12-14 22:23:08	1342177281	submission.event.fileUploaded	0
-248	1048585	9	3	2026-12-14 22:23:08	1342177288	submission.event.fileRevised	0
-249	515	51	3	2026-12-14 22:23:08	1342177281	submission.event.fileUploaded	0
-250	1048585	9	3	2026-12-14 22:23:08	1342177288	submission.event.fileRevised	0
-251	1048585	10	27	2026-12-14 22:23:15	268435458	submission.event.general.metadataUpdated	0
-252	1048585	10	27	2026-12-14 22:23:15	268435458	submission.event.general.metadataUpdated	0
-253	515	52	27	2026-12-14 22:23:16	1342177281	submission.event.fileUploaded	0
-254	1048585	10	27	2026-12-14 22:23:16	1342177288	submission.event.fileRevised	0
-255	515	52	27	2026-12-14 22:23:16	1342177296	submission.event.fileEdited	0
-256	1048585	10	27	2026-12-14 22:23:16	1342177296	submission.event.fileEdited	0
-257	1048585	10	27	2026-12-14 22:23:50	268435458	submission.event.general.metadataUpdated	0
-258	1048585	10	27	2026-12-14 22:23:51	268435457	submission.event.submissionSubmitted	0
-259	1048585	11	28	2026-12-14 22:23:56	268435458	submission.event.general.metadataUpdated	0
-260	1048585	11	28	2026-12-14 22:23:56	268435458	submission.event.general.metadataUpdated	0
-261	515	53	28	2026-12-14 22:23:56	1342177281	submission.event.fileUploaded	0
-262	1048585	11	28	2026-12-14 22:23:56	1342177288	submission.event.fileRevised	0
-263	515	53	28	2026-12-14 22:23:57	1342177296	submission.event.fileEdited	0
-264	1048585	11	28	2026-12-14 22:23:57	1342177296	submission.event.fileEdited	0
-265	1048585	11	28	2026-12-14 22:24:04	268435458	submission.event.general.metadataUpdated	0
-266	1048585	11	28	2026-12-14 22:24:04	268435457	submission.event.submissionSubmitted	0
-267	1048585	11	3	2026-12-14 22:24:08	805306371	log.editor.decision	0
-268	1048585	11	3	2026-12-14 22:24:12	1073741825	log.review.reviewerAssigned	0
-269	1048585	11	3	2026-12-14 22:24:13	805306371	log.editor.decision	0
-270	1048585	11	3	2026-12-14 22:24:18	1073741825	log.review.reviewerAssigned	0
-271	1048585	11	3	2026-12-14 22:24:21	1073741825	log.review.reviewerAssigned	0
-272	1048585	11	10	2026-12-14 22:24:24	1073741830	log.review.reviewAccepted	0
-273	1048585	11	10	2026-12-14 22:24:27	1073741848	log.review.reviewReady	0
-274	1048585	11	12	2026-12-14 22:24:31	1073741830	log.review.reviewAccepted	0
-275	1048585	11	12	2026-12-14 22:24:33	1073741848	log.review.reviewReady	0
-276	1048585	11	3	2026-12-14 22:24:39	805306371	log.editor.decision	0
-277	1048585	12	29	2026-12-14 22:24:46	268435458	submission.event.general.metadataUpdated	0
-278	1048585	12	29	2026-12-14 22:24:46	268435458	submission.event.general.metadataUpdated	0
-279	515	54	29	2026-12-14 22:24:46	1342177281	submission.event.fileUploaded	0
-280	1048585	12	29	2026-12-14 22:24:46	1342177288	submission.event.fileRevised	0
-281	515	54	29	2026-12-14 22:24:46	1342177296	submission.event.fileEdited	0
-282	1048585	12	29	2026-12-14 22:24:46	1342177296	submission.event.fileEdited	0
-283	515	55	29	2026-12-14 22:24:46	1342177281	submission.event.fileUploaded	0
-284	1048585	12	29	2026-12-14 22:24:46	1342177288	submission.event.fileRevised	0
-285	515	55	29	2026-12-14 22:24:47	1342177296	submission.event.fileEdited	0
-286	1048585	12	29	2026-12-14 22:24:47	1342177296	submission.event.fileEdited	0
-287	515	56	29	2026-12-14 22:24:47	1342177281	submission.event.fileUploaded	0
-288	1048585	12	29	2026-12-14 22:24:47	1342177288	submission.event.fileRevised	0
-289	515	56	29	2026-12-14 22:24:47	1342177296	submission.event.fileEdited	0
-290	1048585	12	29	2026-12-14 22:24:47	1342177296	submission.event.fileEdited	0
-291	1048585	12	29	2026-12-14 22:24:49	268435458	submission.event.general.metadataUpdated	0
-292	1048585	12	29	2026-12-14 22:24:51	268435458	submission.event.general.metadataUpdated	0
-293	1048585	12	29	2026-12-14 22:24:54	268435458	submission.event.general.metadataUpdated	0
-294	1048585	12	29	2026-12-14 22:24:56	268435458	submission.event.general.metadataUpdated	0
-295	1048585	12	29	2026-12-14 22:24:58	268435458	submission.event.general.metadataUpdated	0
-296	1048585	12	29	2026-12-14 22:25:00	268435458	submission.event.general.metadataUpdated	0
-297	1048585	12	29	2026-12-14 22:25:03	268435458	submission.event.general.metadataUpdated	0
-298	1048585	12	29	2026-12-14 22:25:22	268435458	submission.event.general.metadataUpdated	0
-299	1048585	12	29	2026-12-14 22:25:23	268435457	submission.event.submissionSubmitted	0
-300	1048585	12	3	2026-12-14 22:25:28	805306371	log.editor.decision	0
-301	515	57	3	2026-12-14 22:25:28	1342177281	submission.event.fileUploaded	0
-302	1048585	12	3	2026-12-14 22:25:28	1342177288	submission.event.fileRevised	0
-303	515	58	3	2026-12-14 22:25:28	1342177281	submission.event.fileUploaded	0
-304	1048585	12	3	2026-12-14 22:25:28	1342177288	submission.event.fileRevised	0
-305	515	59	3	2026-12-14 22:25:28	1342177281	submission.event.fileUploaded	0
-306	1048585	12	3	2026-12-14 22:25:28	1342177288	submission.event.fileRevised	0
-307	1048585	12	3	2026-12-14 22:25:33	1073741825	log.review.reviewerAssigned	0
-308	1048585	12	3	2026-12-14 22:25:37	1073741825	log.review.reviewerAssigned	0
-309	1048585	12	3	2026-12-14 22:25:41	1073741825	log.review.reviewerAssigned	0
-310	1048585	12	8	2026-12-14 22:25:46	1073741830	log.review.reviewAccepted	0
-311	1048585	12	8	2026-12-14 22:25:49	1073741848	log.review.reviewReady	0
-312	1048585	13	30	2026-12-14 22:25:54	268435458	submission.event.general.metadataUpdated	0
-313	1048585	13	30	2026-12-14 22:25:54	268435458	submission.event.general.metadataUpdated	0
-314	515	60	30	2026-12-14 22:25:55	1342177281	submission.event.fileUploaded	0
-315	1048585	13	30	2026-12-14 22:25:55	1342177288	submission.event.fileRevised	0
-316	515	60	30	2026-12-14 22:25:55	1342177296	submission.event.fileEdited	0
-317	1048585	13	30	2026-12-14 22:25:55	1342177296	submission.event.fileEdited	0
-318	515	61	30	2026-12-14 22:25:55	1342177281	submission.event.fileUploaded	0
-319	1048585	13	30	2026-12-14 22:25:55	1342177288	submission.event.fileRevised	0
-320	515	61	30	2026-12-14 22:25:55	1342177296	submission.event.fileEdited	0
-321	1048585	13	30	2026-12-14 22:25:55	1342177296	submission.event.fileEdited	0
-322	515	62	30	2026-12-14 22:25:55	1342177281	submission.event.fileUploaded	0
-323	1048585	13	30	2026-12-14 22:25:55	1342177288	submission.event.fileRevised	0
-324	515	62	30	2026-12-14 22:25:56	1342177296	submission.event.fileEdited	0
-325	1048585	13	30	2026-12-14 22:25:56	1342177296	submission.event.fileEdited	0
-326	1048585	13	30	2026-12-14 22:25:58	268435458	submission.event.general.metadataUpdated	0
-327	1048585	13	30	2026-12-14 22:26:00	268435458	submission.event.general.metadataUpdated	0
-328	1048585	13	30	2026-12-14 22:26:03	268435458	submission.event.general.metadataUpdated	0
-329	1048585	13	30	2026-12-14 22:26:19	268435458	submission.event.general.metadataUpdated	0
-330	1048585	13	30	2026-12-14 22:26:20	268435457	submission.event.submissionSubmitted	0
-331	1048585	13	3	2026-12-14 22:26:25	805306371	log.editor.decision	0
-332	515	63	3	2026-12-14 22:26:25	1342177281	submission.event.fileUploaded	0
-333	1048585	13	3	2026-12-14 22:26:25	1342177288	submission.event.fileRevised	0
-334	515	64	3	2026-12-14 22:26:25	1342177281	submission.event.fileUploaded	0
-335	1048585	13	3	2026-12-14 22:26:25	1342177288	submission.event.fileRevised	0
-336	515	65	3	2026-12-14 22:26:25	1342177281	submission.event.fileUploaded	0
-337	1048585	13	3	2026-12-14 22:26:25	1342177288	submission.event.fileRevised	0
-338	1048585	13	3	2026-12-14 22:26:30	1073741825	log.review.reviewerAssigned	0
-339	1048585	13	3	2026-12-14 22:26:31	805306371	log.editor.decision	0
-340	1048585	13	3	2026-12-14 22:26:36	1073741825	log.review.reviewerAssigned	0
-341	1048585	13	3	2026-12-14 22:26:40	1073741825	log.review.reviewerAssigned	0
-342	1048585	13	3	2026-12-14 22:26:44	1073741825	log.review.reviewerAssigned	0
-343	1048585	13	10	2026-12-14 22:26:48	1073741830	log.review.reviewAccepted	0
-344	1048585	13	10	2026-12-14 22:26:51	1073741848	log.review.reviewReady	0
-345	1048585	13	12	2026-12-14 22:26:55	1073741830	log.review.reviewAccepted	0
-346	1048585	13	12	2026-12-14 22:26:58	1073741848	log.review.reviewReady	0
-347	1048585	13	3	2026-12-14 22:27:05	805306371	log.editor.decision	0
-348	1048585	14	31	2026-12-14 22:27:12	268435458	submission.event.general.metadataUpdated	0
-349	1048585	14	31	2026-12-14 22:27:12	268435458	submission.event.general.metadataUpdated	0
-350	515	66	31	2026-12-14 22:27:13	1342177281	submission.event.fileUploaded	0
-351	1048585	14	31	2026-12-14 22:27:13	1342177288	submission.event.fileRevised	0
-352	515	66	31	2026-12-14 22:27:13	1342177296	submission.event.fileEdited	0
-353	1048585	14	31	2026-12-14 22:27:13	1342177296	submission.event.fileEdited	0
-354	515	67	31	2026-12-14 22:27:13	1342177281	submission.event.fileUploaded	0
-355	1048585	14	31	2026-12-14 22:27:13	1342177288	submission.event.fileRevised	0
-356	515	67	31	2026-12-14 22:27:13	1342177296	submission.event.fileEdited	0
-357	1048585	14	31	2026-12-14 22:27:13	1342177296	submission.event.fileEdited	0
-358	515	68	31	2026-12-14 22:27:13	1342177281	submission.event.fileUploaded	0
-359	1048585	14	31	2026-12-14 22:27:13	1342177288	submission.event.fileRevised	0
-360	515	68	31	2026-12-14 22:27:13	1342177296	submission.event.fileEdited	0
-361	1048585	14	31	2026-12-14 22:27:13	1342177296	submission.event.fileEdited	0
-362	515	69	31	2026-12-14 22:27:14	1342177281	submission.event.fileUploaded	0
-363	1048585	14	31	2026-12-14 22:27:14	1342177288	submission.event.fileRevised	0
-364	515	69	31	2026-12-14 22:27:14	1342177296	submission.event.fileEdited	0
-365	1048585	14	31	2026-12-14 22:27:14	1342177296	submission.event.fileEdited	0
-366	515	70	31	2026-12-14 22:27:14	1342177281	submission.event.fileUploaded	0
-367	1048585	14	31	2026-12-14 22:27:14	1342177288	submission.event.fileRevised	0
-368	515	70	31	2026-12-14 22:27:14	1342177296	submission.event.fileEdited	0
-369	1048585	14	31	2026-12-14 22:27:14	1342177296	submission.event.fileEdited	0
-370	515	71	31	2026-12-14 22:27:14	1342177281	submission.event.fileUploaded	0
-371	1048585	14	31	2026-12-14 22:27:14	1342177288	submission.event.fileRevised	0
-372	515	71	31	2026-12-14 22:27:15	1342177296	submission.event.fileEdited	0
-373	1048585	14	31	2026-12-14 22:27:15	1342177296	submission.event.fileEdited	0
-374	1048585	14	31	2026-12-14 22:27:18	268435458	submission.event.general.metadataUpdated	0
-375	1048585	14	31	2026-12-14 22:27:21	268435458	submission.event.general.metadataUpdated	0
-376	1048585	14	31	2026-12-14 22:27:43	268435458	submission.event.general.metadataUpdated	0
-377	1048585	14	31	2026-12-14 22:27:43	268435457	submission.event.submissionSubmitted	0
-378	1048585	14	3	2026-12-14 22:27:49	805306371	log.editor.decision	0
-379	515	72	3	2026-12-14 22:27:49	1342177281	submission.event.fileUploaded	0
-380	1048585	14	3	2026-12-14 22:27:49	1342177288	submission.event.fileRevised	0
-381	515	73	3	2026-12-14 22:27:49	1342177281	submission.event.fileUploaded	0
-382	1048585	14	3	2026-12-14 22:27:49	1342177288	submission.event.fileRevised	0
-383	515	74	3	2026-12-14 22:27:49	1342177281	submission.event.fileUploaded	0
-384	1048585	14	3	2026-12-14 22:27:49	1342177288	submission.event.fileRevised	0
-385	515	75	3	2026-12-14 22:27:49	1342177281	submission.event.fileUploaded	0
-386	1048585	14	3	2026-12-14 22:27:49	1342177288	submission.event.fileRevised	0
-387	515	76	3	2026-12-14 22:27:49	1342177281	submission.event.fileUploaded	0
-388	1048585	14	3	2026-12-14 22:27:49	1342177288	submission.event.fileRevised	0
-389	515	77	3	2026-12-14 22:27:49	1342177281	submission.event.fileUploaded	0
-390	1048585	14	3	2026-12-14 22:27:49	1342177288	submission.event.fileRevised	0
-391	1048585	14	3	2026-12-14 22:27:54	1073741825	log.review.reviewerAssigned	0
-392	1048585	14	3	2026-12-14 22:27:55	805306371	log.editor.decision	0
-393	1048585	14	3	2026-12-14 22:28:00	1073741825	log.review.reviewerAssigned	0
-394	1048585	14	3	2026-12-14 22:28:01	805306371	log.editor.decision	0
-395	1048585	14	3	2026-12-14 22:28:04	268435459	submission.event.participantAdded	0
-396	1048585	14	3	2026-12-14 22:28:07	805306371	log.editor.decision	0
-397	1048585	14	3	2026-12-14 22:28:11	268435459	submission.event.participantAdded	0
-398	1048585	14	3	2026-12-14 22:28:13	268435459	submission.event.participantAdded	0
-399	1048585	14	3	2026-12-14 22:28:17	268435474	submission.event.publicationFormatCreated	0
-400	515	78	3	2026-12-14 22:28:21	1342177281	submission.event.fileUploaded	0
-401	1048585	14	3	2026-12-14 22:28:21	1342177288	submission.event.fileRevised	0
-402	515	79	3	2026-12-14 22:28:21	1342177281	submission.event.fileUploaded	0
-403	1048585	14	3	2026-12-14 22:28:21	1342177288	submission.event.fileRevised	0
-404	515	80	3	2026-12-14 22:28:21	1342177281	submission.event.fileUploaded	0
-405	1048585	14	3	2026-12-14 22:28:21	1342177288	submission.event.fileRevised	0
-406	515	81	3	2026-12-14 22:28:21	1342177281	submission.event.fileUploaded	0
-407	1048585	14	3	2026-12-14 22:28:21	1342177288	submission.event.fileRevised	0
-408	515	82	3	2026-12-14 22:28:21	1342177281	submission.event.fileUploaded	0
-409	1048585	14	3	2026-12-14 22:28:21	1342177288	submission.event.fileRevised	0
-410	515	83	3	2026-12-14 22:28:21	1342177281	submission.event.fileUploaded	0
-411	1048585	14	3	2026-12-14 22:28:21	1342177288	submission.event.fileRevised	0
-412	1048585	14	3	2026-12-14 22:28:22	268435464	submission.event.publicationFormatPublished	0
-413	1048585	14	3	2026-12-14 22:28:23	268435476	submission.event.publicationFormatMadeAvailable	0
-414	515	78	3	2026-12-14 22:28:24	1342177296	submission.event.fileEdited	0
-415	1048585	14	3	2026-12-14 22:28:24	1342177296	submission.event.fileEdited	0
-416	515	78	3	2026-12-14 22:28:24	1342177287	submission.event.signoffSignoff	0
-417	515	79	3	2026-12-14 22:28:27	1342177296	submission.event.fileEdited	0
-418	1048585	14	3	2026-12-14 22:28:27	1342177296	submission.event.fileEdited	0
-419	515	79	3	2026-12-14 22:28:27	1342177287	submission.event.signoffSignoff	0
-420	515	80	3	2026-12-14 22:28:29	1342177296	submission.event.fileEdited	0
-421	1048585	14	3	2026-12-14 22:28:29	1342177296	submission.event.fileEdited	0
-422	515	80	3	2026-12-14 22:28:29	1342177287	submission.event.signoffSignoff	0
-423	515	81	3	2026-12-14 22:28:32	1342177296	submission.event.fileEdited	0
-424	1048585	14	3	2026-12-14 22:28:32	1342177296	submission.event.fileEdited	0
-425	515	81	3	2026-12-14 22:28:32	1342177287	submission.event.signoffSignoff	0
-426	515	82	3	2026-12-14 22:28:35	1342177296	submission.event.fileEdited	0
-427	1048585	14	3	2026-12-14 22:28:35	1342177296	submission.event.fileEdited	0
-428	515	82	3	2026-12-14 22:28:35	1342177287	submission.event.signoffSignoff	0
-429	515	83	3	2026-12-14 22:28:37	1342177296	submission.event.fileEdited	0
-430	1048585	14	3	2026-12-14 22:28:37	1342177296	submission.event.fileEdited	0
-431	515	83	3	2026-12-14 22:28:37	1342177287	submission.event.signoffSignoff	0
-432	1048585	14	3	2026-12-14 22:28:41	268435462	publication.event.published	0
-433	1048585	15	32	2026-12-14 22:28:46	268435458	submission.event.general.metadataUpdated	0
-434	1048585	15	32	2026-12-14 22:28:46	268435458	submission.event.general.metadataUpdated	0
-435	515	84	32	2026-12-14 22:28:47	1342177281	submission.event.fileUploaded	0
-436	1048585	15	32	2026-12-14 22:28:47	1342177288	submission.event.fileRevised	0
-437	515	84	32	2026-12-14 22:28:47	1342177296	submission.event.fileEdited	0
-438	1048585	15	32	2026-12-14 22:28:47	1342177296	submission.event.fileEdited	0
-439	1048585	15	32	2026-12-14 22:28:58	268435458	submission.event.general.metadataUpdated	0
-440	1048585	15	32	2026-12-14 22:28:59	268435457	submission.event.submissionSubmitted	0
-441	1048585	15	3	2026-12-14 22:29:04	805306371	log.editor.decision	0
-442	515	85	3	2026-12-14 22:29:04	1342177281	submission.event.fileUploaded	0
-443	1048585	15	3	2026-12-14 22:29:04	1342177288	submission.event.fileRevised	0
-444	1048585	16	33	2026-12-14 22:29:09	268435458	submission.event.general.metadataUpdated	0
-445	1048585	16	33	2026-12-14 22:29:09	268435458	submission.event.general.metadataUpdated	0
-446	515	86	33	2026-12-14 22:29:10	1342177281	submission.event.fileUploaded	0
-447	1048585	16	33	2026-12-14 22:29:10	1342177288	submission.event.fileRevised	0
-448	515	86	33	2026-12-14 22:29:10	1342177296	submission.event.fileEdited	0
-449	1048585	16	33	2026-12-14 22:29:10	1342177296	submission.event.fileEdited	0
-450	1048585	16	33	2026-12-14 22:29:28	268435458	submission.event.general.metadataUpdated	0
-451	1048585	16	33	2026-12-14 22:29:29	268435457	submission.event.submissionSubmitted	0
-452	1048585	16	3	2026-12-14 22:29:33	805306371	log.editor.decision	0
-453	515	87	3	2026-12-14 22:29:33	1342177281	submission.event.fileUploaded	0
-454	1048585	16	3	2026-12-14 22:29:33	1342177288	submission.event.fileRevised	0
-455	1048585	16	3	2026-12-14 22:29:38	1073741825	log.review.reviewerAssigned	0
-456	1048585	16	3	2026-12-14 22:29:41	1073741825	log.review.reviewerAssigned	0
-457	1048585	16	3	2026-12-14 22:29:45	1073741825	log.review.reviewerAssigned	0
-458	1048585	16	10	2026-12-14 22:29:49	1073741830	log.review.reviewAccepted	0
-459	1048585	16	10	2026-12-14 22:29:52	1073741848	log.review.reviewReady	0
-460	1048585	17	34	2026-12-14 22:29:57	268435458	submission.event.general.metadataUpdated	0
-461	1048585	17	34	2026-12-14 22:29:57	268435458	submission.event.general.metadataUpdated	0
-462	515	88	34	2026-12-14 22:29:57	1342177281	submission.event.fileUploaded	0
-463	1048585	17	34	2026-12-14 22:29:57	1342177288	submission.event.fileRevised	0
-464	515	88	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-465	1048585	17	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-466	515	89	34	2026-12-14 22:29:58	1342177281	submission.event.fileUploaded	0
-467	1048585	17	34	2026-12-14 22:29:58	1342177288	submission.event.fileRevised	0
-468	515	89	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-469	1048585	17	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-470	515	90	34	2026-12-14 22:29:58	1342177281	submission.event.fileUploaded	0
-471	1048585	17	34	2026-12-14 22:29:58	1342177288	submission.event.fileRevised	0
-472	515	90	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-473	1048585	17	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-474	515	91	34	2026-12-14 22:29:58	1342177281	submission.event.fileUploaded	0
-475	1048585	17	34	2026-12-14 22:29:58	1342177288	submission.event.fileRevised	0
-476	515	91	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-477	1048585	17	34	2026-12-14 22:29:58	1342177296	submission.event.fileEdited	0
-478	515	92	34	2026-12-14 22:29:59	1342177281	submission.event.fileUploaded	0
-479	1048585	17	34	2026-12-14 22:29:59	1342177288	submission.event.fileRevised	0
-480	515	92	34	2026-12-14 22:29:59	1342177296	submission.event.fileEdited	0
-481	1048585	17	34	2026-12-14 22:29:59	1342177296	submission.event.fileEdited	0
-482	515	93	34	2026-12-14 22:29:59	1342177281	submission.event.fileUploaded	0
-483	1048585	17	34	2026-12-14 22:29:59	1342177288	submission.event.fileRevised	0
-484	515	93	34	2026-12-14 22:29:59	1342177296	submission.event.fileEdited	0
-485	1048585	17	34	2026-12-14 22:29:59	1342177296	submission.event.fileEdited	0
-486	1048585	17	34	2026-12-14 22:30:02	268435458	submission.event.general.metadataUpdated	0
-487	1048585	17	34	2026-12-14 22:30:04	268435458	submission.event.general.metadataUpdated	0
-488	1048585	17	34	2026-12-14 22:30:06	268435458	submission.event.general.metadataUpdated	0
-489	1048585	17	34	2026-12-14 22:30:09	268435458	submission.event.general.metadataUpdated	0
-490	1048585	17	34	2026-12-14 22:30:11	268435458	submission.event.general.metadataUpdated	0
-491	1048585	17	34	2026-12-14 22:30:13	268435458	submission.event.general.metadataUpdated	0
-492	1048585	17	34	2026-12-14 22:30:16	268435458	submission.event.general.metadataUpdated	0
-493	1048585	17	34	2026-12-14 22:30:55	268435458	submission.event.general.metadataUpdated	0
-494	1048585	17	34	2026-12-14 22:30:56	268435457	submission.event.submissionSubmitted	0
-495	1048585	17	3	2026-12-14 22:31:02	805306371	log.editor.decision	0
-496	515	94	3	2026-12-14 22:31:02	1342177281	submission.event.fileUploaded	0
-497	1048585	17	3	2026-12-14 22:31:02	1342177288	submission.event.fileRevised	0
-498	515	95	3	2026-12-14 22:31:02	1342177281	submission.event.fileUploaded	0
-499	1048585	17	3	2026-12-14 22:31:02	1342177288	submission.event.fileRevised	0
-500	515	96	3	2026-12-14 22:31:02	1342177281	submission.event.fileUploaded	0
-501	1048585	17	3	2026-12-14 22:31:02	1342177288	submission.event.fileRevised	0
-502	515	97	3	2026-12-14 22:31:02	1342177281	submission.event.fileUploaded	0
-503	1048585	17	3	2026-12-14 22:31:02	1342177288	submission.event.fileRevised	0
-504	515	98	3	2026-12-14 22:31:02	1342177281	submission.event.fileUploaded	0
-505	1048585	17	3	2026-12-14 22:31:02	1342177288	submission.event.fileRevised	0
-506	515	99	3	2026-12-14 22:31:03	1342177281	submission.event.fileUploaded	0
-507	1048585	17	3	2026-12-14 22:31:03	1342177288	submission.event.fileRevised	0
-508	1048585	17	3	2026-12-14 22:31:08	1073741825	log.review.reviewerAssigned	0
-509	1048585	17	3	2026-12-14 22:31:13	1073741825	log.review.reviewerAssigned	0
+1	1048585	1	19	2026-12-16 01:04:53	268435458	submission.event.general.metadataUpdated	0
+2	1048585	1	19	2026-12-16 01:04:53	268435458	submission.event.general.metadataUpdated	0
+3	515	1	19	2026-12-16 01:04:54	1342177281	submission.event.fileUploaded	0
+4	1048585	1	19	2026-12-16 01:04:54	1342177288	submission.event.fileRevised	0
+5	515	1	19	2026-12-16 01:04:54	1342177296	submission.event.fileEdited	0
+6	1048585	1	19	2026-12-16 01:04:54	1342177296	submission.event.fileEdited	0
+7	1048585	1	19	2026-12-16 01:05:06	268435458	submission.event.general.metadataUpdated	0
+8	1048585	1	19	2026-12-16 01:05:07	268435457	submission.event.submissionSubmitted	0
+9	1048585	1	3	2026-12-16 01:05:13	805306371	log.editor.decision	0
+10	515	2	3	2026-12-16 01:05:13	1342177281	submission.event.fileUploaded	0
+11	1048585	1	3	2026-12-16 01:05:13	1342177288	submission.event.fileRevised	0
+12	1048585	1	3	2026-12-16 01:05:18	1073741825	log.review.reviewerAssigned	0
+13	1048585	1	3	2026-12-16 01:05:20	805306371	log.editor.decision	0
+14	1048585	1	3	2026-12-16 01:05:24	268435459	submission.event.participantAdded	0
+15	1048585	2	20	2026-12-16 01:05:31	268435458	submission.event.general.metadataUpdated	0
+16	1048585	2	20	2026-12-16 01:05:31	268435458	submission.event.general.metadataUpdated	0
+17	515	3	20	2026-12-16 01:05:32	1342177281	submission.event.fileUploaded	0
+18	1048585	2	20	2026-12-16 01:05:32	1342177288	submission.event.fileRevised	0
+19	515	3	20	2026-12-16 01:05:32	1342177296	submission.event.fileEdited	0
+20	1048585	2	20	2026-12-16 01:05:32	1342177296	submission.event.fileEdited	0
+21	515	4	20	2026-12-16 01:05:33	1342177281	submission.event.fileUploaded	0
+22	1048585	2	20	2026-12-16 01:05:33	1342177288	submission.event.fileRevised	0
+23	515	4	20	2026-12-16 01:05:33	1342177296	submission.event.fileEdited	0
+24	1048585	2	20	2026-12-16 01:05:33	1342177296	submission.event.fileEdited	0
+25	515	5	20	2026-12-16 01:05:33	1342177281	submission.event.fileUploaded	0
+26	1048585	2	20	2026-12-16 01:05:33	1342177288	submission.event.fileRevised	0
+27	515	5	20	2026-12-16 01:05:33	1342177296	submission.event.fileEdited	0
+28	1048585	2	20	2026-12-16 01:05:33	1342177296	submission.event.fileEdited	0
+29	515	6	20	2026-12-16 01:05:33	1342177281	submission.event.fileUploaded	0
+30	1048585	2	20	2026-12-16 01:05:33	1342177288	submission.event.fileRevised	0
+31	515	6	20	2026-12-16 01:05:34	1342177296	submission.event.fileEdited	0
+32	1048585	2	20	2026-12-16 01:05:34	1342177296	submission.event.fileEdited	0
+33	1048585	2	20	2026-12-16 01:05:37	268435458	submission.event.general.metadataUpdated	0
+34	1048585	2	20	2026-12-16 01:05:40	268435458	submission.event.general.metadataUpdated	0
+35	1048585	2	20	2026-12-16 01:05:43	268435458	submission.event.general.metadataUpdated	0
+36	1048585	2	20	2026-12-16 01:05:46	268435458	submission.event.general.metadataUpdated	0
+37	1048585	2	20	2026-12-16 01:05:49	268435458	submission.event.general.metadataUpdated	0
+38	1048585	2	20	2026-12-16 01:05:53	268435458	submission.event.general.metadataUpdated	0
+39	1048585	2	20	2026-12-16 01:05:56	268435458	submission.event.general.metadataUpdated	0
+40	1048585	2	20	2026-12-16 01:06:32	268435458	submission.event.general.metadataUpdated	0
+41	1048585	2	20	2026-12-16 01:06:34	268435457	submission.event.submissionSubmitted	0
+42	1048585	2	3	2026-12-16 01:06:42	805306371	log.editor.decision	0
+43	515	7	3	2026-12-16 01:06:42	1342177281	submission.event.fileUploaded	0
+44	1048585	2	3	2026-12-16 01:06:42	1342177288	submission.event.fileRevised	0
+45	515	8	3	2026-12-16 01:06:42	1342177281	submission.event.fileUploaded	0
+46	1048585	2	3	2026-12-16 01:06:42	1342177288	submission.event.fileRevised	0
+47	515	9	3	2026-12-16 01:06:42	1342177281	submission.event.fileUploaded	0
+48	1048585	2	3	2026-12-16 01:06:42	1342177288	submission.event.fileRevised	0
+49	515	10	3	2026-12-16 01:06:42	1342177281	submission.event.fileUploaded	0
+50	1048585	2	3	2026-12-16 01:06:42	1342177288	submission.event.fileRevised	0
+51	1048585	2	3	2026-12-16 01:06:50	1073741825	log.review.reviewerAssigned	0
+52	1048585	2	3	2026-12-16 01:06:56	1073741825	log.review.reviewerAssigned	0
+53	1048585	3	21	2026-12-16 01:07:03	268435458	submission.event.general.metadataUpdated	0
+54	1048585	3	21	2026-12-16 01:07:03	268435458	submission.event.general.metadataUpdated	0
+55	515	11	21	2026-12-16 01:07:04	1342177281	submission.event.fileUploaded	0
+56	1048585	3	21	2026-12-16 01:07:04	1342177288	submission.event.fileRevised	0
+57	515	11	21	2026-12-16 01:07:04	1342177296	submission.event.fileEdited	0
+58	1048585	3	21	2026-12-16 01:07:04	1342177296	submission.event.fileEdited	0
+59	1048585	3	21	2026-12-16 01:07:26	268435458	submission.event.general.metadataUpdated	0
+60	1048585	3	21	2026-12-16 01:07:27	268435457	submission.event.submissionSubmitted	0
+61	1048585	4	22	2026-12-16 01:07:34	268435458	submission.event.general.metadataUpdated	0
+62	1048585	4	22	2026-12-16 01:07:34	268435458	submission.event.general.metadataUpdated	0
+63	515	12	22	2026-12-16 01:07:35	1342177281	submission.event.fileUploaded	0
+64	1048585	4	22	2026-12-16 01:07:35	1342177288	submission.event.fileRevised	0
+65	515	12	22	2026-12-16 01:07:35	1342177296	submission.event.fileEdited	0
+66	1048585	4	22	2026-12-16 01:07:35	1342177296	submission.event.fileEdited	0
+67	515	13	22	2026-12-16 01:07:35	1342177281	submission.event.fileUploaded	0
+68	1048585	4	22	2026-12-16 01:07:35	1342177288	submission.event.fileRevised	0
+69	515	13	22	2026-12-16 01:07:35	1342177296	submission.event.fileEdited	0
+70	1048585	4	22	2026-12-16 01:07:35	1342177296	submission.event.fileEdited	0
+71	515	14	22	2026-12-16 01:07:36	1342177281	submission.event.fileUploaded	0
+72	1048585	4	22	2026-12-16 01:07:36	1342177288	submission.event.fileRevised	0
+73	515	14	22	2026-12-16 01:07:36	1342177296	submission.event.fileEdited	0
+74	1048585	4	22	2026-12-16 01:07:36	1342177296	submission.event.fileEdited	0
+75	515	15	22	2026-12-16 01:07:36	1342177281	submission.event.fileUploaded	0
+76	1048585	4	22	2026-12-16 01:07:36	1342177288	submission.event.fileRevised	0
+77	515	15	22	2026-12-16 01:07:36	1342177296	submission.event.fileEdited	0
+78	1048585	4	22	2026-12-16 01:07:36	1342177296	submission.event.fileEdited	0
+79	1048585	4	22	2026-12-16 01:07:40	268435458	submission.event.general.metadataUpdated	0
+80	1048585	4	22	2026-12-16 01:07:43	268435458	submission.event.general.metadataUpdated	0
+81	1048585	4	22	2026-12-16 01:07:47	268435458	submission.event.general.metadataUpdated	0
+82	1048585	4	22	2026-12-16 01:08:18	268435458	submission.event.general.metadataUpdated	0
+83	1048585	4	22	2026-12-16 01:08:19	268435457	submission.event.submissionSubmitted	0
+84	1048585	4	3	2026-12-16 01:08:27	805306371	log.editor.decision	0
+85	515	16	3	2026-12-16 01:08:27	1342177281	submission.event.fileUploaded	0
+86	1048585	4	3	2026-12-16 01:08:27	1342177288	submission.event.fileRevised	0
+87	515	17	3	2026-12-16 01:08:27	1342177281	submission.event.fileUploaded	0
+88	1048585	4	3	2026-12-16 01:08:27	1342177288	submission.event.fileRevised	0
+89	515	18	3	2026-12-16 01:08:27	1342177281	submission.event.fileUploaded	0
+90	1048585	4	3	2026-12-16 01:08:27	1342177288	submission.event.fileRevised	0
+91	515	19	3	2026-12-16 01:08:27	1342177281	submission.event.fileUploaded	0
+92	1048585	4	3	2026-12-16 01:08:27	1342177288	submission.event.fileRevised	0
+93	1048585	4	3	2026-12-16 01:08:34	1073741825	log.review.reviewerAssigned	0
+94	1048585	4	3	2026-12-16 01:08:36	805306371	log.editor.decision	0
+95	1048585	4	3	2026-12-16 01:08:43	1073741825	log.review.reviewerAssigned	0
+96	1048585	4	3	2026-12-16 01:08:46	805306371	log.editor.decision	0
+97	1048585	4	3	2026-12-16 01:08:53	268435459	submission.event.participantAdded	0
+98	1048585	4	3	2026-12-16 01:08:56	805306371	log.editor.decision	0
+99	1048585	4	3	2026-12-16 01:09:03	268435459	submission.event.participantAdded	0
+100	1048585	5	23	2026-12-16 01:09:10	268435458	submission.event.general.metadataUpdated	0
+101	1048585	5	23	2026-12-16 01:09:10	268435458	submission.event.general.metadataUpdated	0
+102	515	20	23	2026-12-16 01:09:11	1342177281	submission.event.fileUploaded	0
+103	1048585	5	23	2026-12-16 01:09:11	1342177288	submission.event.fileRevised	0
+104	515	20	23	2026-12-16 01:09:11	1342177296	submission.event.fileEdited	0
+105	1048585	5	23	2026-12-16 01:09:11	1342177296	submission.event.fileEdited	0
+106	1048585	5	23	2026-12-16 01:09:37	268435458	submission.event.general.metadataUpdated	0
+107	1048585	5	23	2026-12-16 01:09:38	268435457	submission.event.submissionSubmitted	0
+108	1048585	5	3	2026-12-16 01:09:45	805306371	log.editor.decision	0
+109	515	21	3	2026-12-16 01:09:45	1342177281	submission.event.fileUploaded	0
+110	1048585	5	3	2026-12-16 01:09:45	1342177288	submission.event.fileRevised	0
+111	1048585	5	3	2026-12-16 01:09:51	1073741825	log.review.reviewerAssigned	0
+112	1048585	5	3	2026-12-16 01:09:53	805306371	log.editor.decision	0
+113	1048585	5	3	2026-12-16 01:10:00	1073741825	log.review.reviewerAssigned	0
+114	1048585	5	3	2026-12-16 01:10:02	805306371	log.editor.decision	0
+115	1048585	5	3	2026-12-16 01:10:08	268435459	submission.event.participantAdded	0
+116	1048585	5	3	2026-12-16 01:10:10	805306371	log.editor.decision	0
+117	1048585	5	3	2026-12-16 01:10:16	268435459	submission.event.participantAdded	0
+118	1048585	5	3	2026-12-16 01:10:20	268435459	submission.event.participantAdded	0
+119	1048585	5	3	2026-12-16 01:10:25	268435474	submission.event.publicationFormatCreated	0
+120	515	22	3	2026-12-16 01:10:28	1342177281	submission.event.fileUploaded	0
+121	1048585	5	3	2026-12-16 01:10:28	1342177288	submission.event.fileRevised	0
+122	1048585	5	3	2026-12-16 01:10:29	268435464	submission.event.publicationFormatPublished	0
+123	1048585	5	3	2026-12-16 01:10:31	268435476	submission.event.publicationFormatMadeAvailable	0
+124	515	22	3	2026-12-16 01:10:33	1342177296	submission.event.fileEdited	0
+125	1048585	5	3	2026-12-16 01:10:33	1342177296	submission.event.fileEdited	0
+126	515	22	3	2026-12-16 01:10:33	1342177287	submission.event.signoffSignoff	0
+127	1048585	5	3	2026-12-16 01:10:37	268435462	publication.event.published	0
+128	1048585	6	24	2026-12-16 01:10:43	268435458	submission.event.general.metadataUpdated	0
+129	1048585	6	24	2026-12-16 01:10:43	268435458	submission.event.general.metadataUpdated	0
+130	515	23	24	2026-12-16 01:10:44	1342177281	submission.event.fileUploaded	0
+131	1048585	6	24	2026-12-16 01:10:44	1342177288	submission.event.fileRevised	0
+132	515	23	24	2026-12-16 01:10:44	1342177296	submission.event.fileEdited	0
+133	1048585	6	24	2026-12-16 01:10:44	1342177296	submission.event.fileEdited	0
+134	515	24	24	2026-12-16 01:10:44	1342177281	submission.event.fileUploaded	0
+135	1048585	6	24	2026-12-16 01:10:45	1342177288	submission.event.fileRevised	0
+136	515	24	24	2026-12-16 01:10:45	1342177296	submission.event.fileEdited	0
+137	1048585	6	24	2026-12-16 01:10:45	1342177296	submission.event.fileEdited	0
+138	515	25	24	2026-12-16 01:10:45	1342177281	submission.event.fileUploaded	0
+139	1048585	6	24	2026-12-16 01:10:45	1342177288	submission.event.fileRevised	0
+140	515	25	24	2026-12-16 01:10:45	1342177296	submission.event.fileEdited	0
+141	1048585	6	24	2026-12-16 01:10:45	1342177296	submission.event.fileEdited	0
+142	515	26	24	2026-12-16 01:10:45	1342177281	submission.event.fileUploaded	0
+143	1048585	6	24	2026-12-16 01:10:45	1342177288	submission.event.fileRevised	0
+144	515	26	24	2026-12-16 01:10:46	1342177296	submission.event.fileEdited	0
+145	1048585	6	24	2026-12-16 01:10:46	1342177296	submission.event.fileEdited	0
+146	1048585	6	24	2026-12-16 01:10:49	268435458	submission.event.general.metadataUpdated	0
+147	1048585	6	24	2026-12-16 01:10:52	268435458	submission.event.general.metadataUpdated	0
+148	1048585	6	24	2026-12-16 01:10:56	268435458	submission.event.general.metadataUpdated	0
+149	1048585	6	24	2026-12-16 01:11:23	268435458	submission.event.general.metadataUpdated	0
+150	1048585	6	24	2026-12-16 01:11:24	268435457	submission.event.submissionSubmitted	0
+151	1048585	6	3	2026-12-16 01:11:32	805306371	log.editor.decision	0
+152	515	27	3	2026-12-16 01:11:32	1342177281	submission.event.fileUploaded	0
+153	1048585	6	3	2026-12-16 01:11:32	1342177288	submission.event.fileRevised	0
+154	515	28	3	2026-12-16 01:11:32	1342177281	submission.event.fileUploaded	0
+155	1048585	6	3	2026-12-16 01:11:32	1342177288	submission.event.fileRevised	0
+156	515	29	3	2026-12-16 01:11:32	1342177281	submission.event.fileUploaded	0
+157	1048585	6	3	2026-12-16 01:11:32	1342177288	submission.event.fileRevised	0
+158	515	30	3	2026-12-16 01:11:32	1342177281	submission.event.fileUploaded	0
+159	1048585	6	3	2026-12-16 01:11:32	1342177288	submission.event.fileRevised	0
+160	1048585	6	3	2026-12-16 01:11:39	268435459	submission.event.participantAdded	0
+161	1048585	6	6	2026-12-16 01:11:49	805306372	log.editor.recommendation	0
+162	1048585	7	25	2026-12-16 01:12:04	268435458	submission.event.general.metadataUpdated	0
+163	1048585	7	25	2026-12-16 01:12:04	268435458	submission.event.general.metadataUpdated	0
+164	515	31	25	2026-12-16 01:12:05	1342177281	submission.event.fileUploaded	0
+165	1048585	7	25	2026-12-16 01:12:05	1342177288	submission.event.fileRevised	0
+166	515	31	25	2026-12-16 01:12:05	1342177296	submission.event.fileEdited	0
+167	1048585	7	25	2026-12-16 01:12:05	1342177296	submission.event.fileEdited	0
+168	515	32	25	2026-12-16 01:12:06	1342177281	submission.event.fileUploaded	0
+169	1048585	7	25	2026-12-16 01:12:06	1342177288	submission.event.fileRevised	0
+170	515	32	25	2026-12-16 01:12:06	1342177296	submission.event.fileEdited	0
+171	1048585	7	25	2026-12-16 01:12:06	1342177296	submission.event.fileEdited	0
+172	515	33	25	2026-12-16 01:12:06	1342177281	submission.event.fileUploaded	0
+173	1048585	7	25	2026-12-16 01:12:06	1342177288	submission.event.fileRevised	0
+174	515	33	25	2026-12-16 01:12:06	1342177296	submission.event.fileEdited	0
+175	1048585	7	25	2026-12-16 01:12:06	1342177296	submission.event.fileEdited	0
+176	515	34	25	2026-12-16 01:12:07	1342177281	submission.event.fileUploaded	0
+177	1048585	7	25	2026-12-16 01:12:07	1342177288	submission.event.fileRevised	0
+178	515	34	25	2026-12-16 01:12:07	1342177296	submission.event.fileEdited	0
+179	1048585	7	25	2026-12-16 01:12:07	1342177296	submission.event.fileEdited	0
+180	515	35	25	2026-12-16 01:12:07	1342177281	submission.event.fileUploaded	0
+181	1048585	7	25	2026-12-16 01:12:07	1342177288	submission.event.fileRevised	0
+182	515	35	25	2026-12-16 01:12:07	1342177296	submission.event.fileEdited	0
+183	1048585	7	25	2026-12-16 01:12:07	1342177296	submission.event.fileEdited	0
+184	1048585	7	25	2026-12-16 01:12:12	268435458	submission.event.general.metadataUpdated	0
+185	1048585	7	25	2026-12-16 01:12:15	268435458	submission.event.general.metadataUpdated	0
+186	1048585	7	25	2026-12-16 01:12:18	268435458	submission.event.general.metadataUpdated	0
+187	1048585	7	25	2026-12-16 01:12:22	268435458	submission.event.general.metadataUpdated	0
+188	1048585	7	25	2026-12-16 01:13:03	268435458	submission.event.general.metadataUpdated	0
+189	1048585	7	25	2026-12-16 01:13:05	268435457	submission.event.submissionSubmitted	0
+190	1048585	7	3	2026-12-16 01:13:13	805306371	log.editor.decision	0
+191	515	36	3	2026-12-16 01:13:13	1342177281	submission.event.fileUploaded	0
+192	1048585	7	3	2026-12-16 01:13:13	1342177288	submission.event.fileRevised	0
+193	515	37	3	2026-12-16 01:13:13	1342177281	submission.event.fileUploaded	0
+194	1048585	7	3	2026-12-16 01:13:13	1342177288	submission.event.fileRevised	0
+195	515	38	3	2026-12-16 01:13:13	1342177281	submission.event.fileUploaded	0
+196	1048585	7	3	2026-12-16 01:13:13	1342177288	submission.event.fileRevised	0
+197	515	39	3	2026-12-16 01:13:13	1342177281	submission.event.fileUploaded	0
+198	1048585	7	3	2026-12-16 01:13:13	1342177288	submission.event.fileRevised	0
+199	515	40	3	2026-12-16 01:13:13	1342177281	submission.event.fileUploaded	0
+200	1048585	7	3	2026-12-16 01:13:13	1342177288	submission.event.fileRevised	0
+201	1048585	7	3	2026-12-16 01:13:21	1073741825	log.review.reviewerAssigned	0
+202	1048585	7	3	2026-12-16 01:13:24	805306371	log.editor.decision	0
+203	1048585	7	3	2026-12-16 01:13:31	268435459	submission.event.participantAdded	0
+204	1048585	8	3	2026-12-16 01:13:38	268435458	submission.event.general.metadataUpdated	0
+205	1048585	8	3	2026-12-16 01:13:38	268435458	submission.event.general.metadataUpdated	0
+206	515	41	3	2026-12-16 01:13:39	1342177281	submission.event.fileUploaded	0
+207	1048585	8	3	2026-12-16 01:13:39	1342177288	submission.event.fileRevised	0
+208	515	41	3	2026-12-16 01:13:39	1342177296	submission.event.fileEdited	0
+209	1048585	8	3	2026-12-16 01:13:39	1342177296	submission.event.fileEdited	0
+210	1048585	8	3	2026-12-16 01:13:40	268435458	submission.event.general.metadataUpdated	0
+211	1048585	8	3	2026-12-16 01:13:41	268435457	submission.event.submissionSubmitted	0
+212	1048585	9	26	2026-12-16 01:13:47	268435458	submission.event.general.metadataUpdated	0
+213	1048585	9	26	2026-12-16 01:13:47	268435458	submission.event.general.metadataUpdated	0
+214	515	42	26	2026-12-16 01:13:48	1342177281	submission.event.fileUploaded	0
+215	1048585	9	26	2026-12-16 01:13:48	1342177288	submission.event.fileRevised	0
+216	515	42	26	2026-12-16 01:13:48	1342177296	submission.event.fileEdited	0
+217	1048585	9	26	2026-12-16 01:13:48	1342177296	submission.event.fileEdited	0
+218	515	43	26	2026-12-16 01:13:49	1342177281	submission.event.fileUploaded	0
+219	1048585	9	26	2026-12-16 01:13:49	1342177288	submission.event.fileRevised	0
+220	515	43	26	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	0
+221	1048585	9	26	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	0
+222	515	44	26	2026-12-16 01:13:49	1342177281	submission.event.fileUploaded	0
+223	1048585	9	26	2026-12-16 01:13:49	1342177288	submission.event.fileRevised	0
+224	515	44	26	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	0
+225	1048585	9	26	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	0
+226	515	45	26	2026-12-16 01:13:50	1342177281	submission.event.fileUploaded	0
+227	1048585	9	26	2026-12-16 01:13:50	1342177288	submission.event.fileRevised	0
+228	515	45	26	2026-12-16 01:13:50	1342177296	submission.event.fileEdited	0
+229	1048585	9	26	2026-12-16 01:13:50	1342177296	submission.event.fileEdited	0
+230	515	46	26	2026-12-16 01:13:50	1342177281	submission.event.fileUploaded	0
+231	1048585	9	26	2026-12-16 01:13:50	1342177288	submission.event.fileRevised	0
+232	515	46	26	2026-12-16 01:13:50	1342177296	submission.event.fileEdited	0
+233	1048585	9	26	2026-12-16 01:13:50	1342177296	submission.event.fileEdited	0
+234	1048585	9	26	2026-12-16 01:13:54	268435458	submission.event.general.metadataUpdated	0
+235	1048585	9	26	2026-12-16 01:13:57	268435458	submission.event.general.metadataUpdated	0
+236	1048585	9	26	2026-12-16 01:14:00	268435458	submission.event.general.metadataUpdated	0
+237	1048585	9	26	2026-12-16 01:14:04	268435458	submission.event.general.metadataUpdated	0
+238	1048585	9	26	2026-12-16 01:14:42	268435458	submission.event.general.metadataUpdated	0
+239	1048585	9	26	2026-12-16 01:14:44	268435457	submission.event.submissionSubmitted	0
+240	1048585	9	3	2026-12-16 01:14:52	805306371	log.editor.decision	0
+241	515	47	3	2026-12-16 01:14:52	1342177281	submission.event.fileUploaded	0
+242	1048585	9	3	2026-12-16 01:14:52	1342177288	submission.event.fileRevised	0
+243	515	48	3	2026-12-16 01:14:52	1342177281	submission.event.fileUploaded	0
+244	1048585	9	3	2026-12-16 01:14:52	1342177288	submission.event.fileRevised	0
+245	515	49	3	2026-12-16 01:14:52	1342177281	submission.event.fileUploaded	0
+246	1048585	9	3	2026-12-16 01:14:52	1342177288	submission.event.fileRevised	0
+247	515	50	3	2026-12-16 01:14:52	1342177281	submission.event.fileUploaded	0
+248	1048585	9	3	2026-12-16 01:14:52	1342177288	submission.event.fileRevised	0
+249	515	51	3	2026-12-16 01:14:53	1342177281	submission.event.fileUploaded	0
+250	1048585	9	3	2026-12-16 01:14:53	1342177288	submission.event.fileRevised	0
+251	1048585	10	27	2026-12-16 01:15:02	268435458	submission.event.general.metadataUpdated	0
+252	1048585	10	27	2026-12-16 01:15:02	268435458	submission.event.general.metadataUpdated	0
+253	515	52	27	2026-12-16 01:15:03	1342177281	submission.event.fileUploaded	0
+254	1048585	10	27	2026-12-16 01:15:03	1342177288	submission.event.fileRevised	0
+255	515	52	27	2026-12-16 01:15:03	1342177296	submission.event.fileEdited	0
+256	1048585	10	27	2026-12-16 01:15:03	1342177296	submission.event.fileEdited	0
+257	1048585	10	27	2026-12-16 01:15:43	268435458	submission.event.general.metadataUpdated	0
+258	1048585	10	27	2026-12-16 01:15:44	268435457	submission.event.submissionSubmitted	0
+259	1048585	11	28	2026-12-16 01:15:50	268435458	submission.event.general.metadataUpdated	0
+260	1048585	11	28	2026-12-16 01:15:50	268435458	submission.event.general.metadataUpdated	0
+261	515	53	28	2026-12-16 01:15:51	1342177281	submission.event.fileUploaded	0
+262	1048585	11	28	2026-12-16 01:15:51	1342177288	submission.event.fileRevised	0
+263	515	53	28	2026-12-16 01:15:51	1342177296	submission.event.fileEdited	0
+264	1048585	11	28	2026-12-16 01:15:51	1342177296	submission.event.fileEdited	0
+265	1048585	11	28	2026-12-16 01:16:00	268435458	submission.event.general.metadataUpdated	0
+266	1048585	11	28	2026-12-16 01:16:01	268435457	submission.event.submissionSubmitted	0
+267	1048585	11	3	2026-12-16 01:16:07	805306371	log.editor.decision	0
+268	515	54	3	2026-12-16 01:16:07	1342177281	submission.event.fileUploaded	0
+269	1048585	11	3	2026-12-16 01:16:07	1342177288	submission.event.fileRevised	0
+270	1048585	11	3	2026-12-16 01:16:12	1073741825	log.review.reviewerAssigned	0
+271	1048585	11	3	2026-12-16 01:16:14	805306371	log.editor.decision	0
+272	1048585	11	3	2026-12-16 01:16:19	1073741825	log.review.reviewerAssigned	0
+273	1048585	11	3	2026-12-16 01:16:24	1073741825	log.review.reviewerAssigned	0
+274	1048585	11	10	2026-12-16 01:16:29	1073741830	log.review.reviewAccepted	0
+275	1048585	11	10	2026-12-16 01:16:33	1073741848	log.review.reviewReady	0
+276	1048585	11	12	2026-12-16 01:16:38	1073741830	log.review.reviewAccepted	0
+277	1048585	11	12	2026-12-16 01:16:42	1073741848	log.review.reviewReady	0
+278	1048585	11	3	2026-12-16 01:16:51	805306371	log.editor.decision	0
+279	1048585	12	29	2026-12-16 01:17:01	268435458	submission.event.general.metadataUpdated	0
+280	1048585	12	29	2026-12-16 01:17:01	268435458	submission.event.general.metadataUpdated	0
+281	515	55	29	2026-12-16 01:17:02	1342177281	submission.event.fileUploaded	0
+282	1048585	12	29	2026-12-16 01:17:02	1342177288	submission.event.fileRevised	0
+283	515	55	29	2026-12-16 01:17:02	1342177296	submission.event.fileEdited	0
+284	1048585	12	29	2026-12-16 01:17:02	1342177296	submission.event.fileEdited	0
+285	515	56	29	2026-12-16 01:17:02	1342177281	submission.event.fileUploaded	0
+286	1048585	12	29	2026-12-16 01:17:02	1342177288	submission.event.fileRevised	0
+287	515	56	29	2026-12-16 01:17:02	1342177296	submission.event.fileEdited	0
+288	1048585	12	29	2026-12-16 01:17:02	1342177296	submission.event.fileEdited	0
+289	515	57	29	2026-12-16 01:17:03	1342177281	submission.event.fileUploaded	0
+290	1048585	12	29	2026-12-16 01:17:03	1342177288	submission.event.fileRevised	0
+291	515	57	29	2026-12-16 01:17:03	1342177296	submission.event.fileEdited	0
+292	1048585	12	29	2026-12-16 01:17:03	1342177296	submission.event.fileEdited	0
+293	1048585	12	29	2026-12-16 01:17:06	268435458	submission.event.general.metadataUpdated	0
+294	1048585	12	29	2026-12-16 01:17:09	268435458	submission.event.general.metadataUpdated	0
+295	1048585	12	29	2026-12-16 01:17:12	268435458	submission.event.general.metadataUpdated	0
+296	1048585	12	29	2026-12-16 01:17:15	268435458	submission.event.general.metadataUpdated	0
+297	1048585	12	29	2026-12-16 01:17:18	268435458	submission.event.general.metadataUpdated	0
+298	1048585	12	29	2026-12-16 01:17:21	268435458	submission.event.general.metadataUpdated	0
+299	1048585	12	29	2026-12-16 01:17:25	268435458	submission.event.general.metadataUpdated	0
+300	1048585	12	29	2026-12-16 01:17:50	268435458	submission.event.general.metadataUpdated	0
+301	1048585	12	29	2026-12-16 01:17:52	268435457	submission.event.submissionSubmitted	0
+302	1048585	12	3	2026-12-16 01:18:01	805306371	log.editor.decision	0
+303	515	58	3	2026-12-16 01:18:01	1342177281	submission.event.fileUploaded	0
+304	1048585	12	3	2026-12-16 01:18:01	1342177288	submission.event.fileRevised	0
+305	515	59	3	2026-12-16 01:18:01	1342177281	submission.event.fileUploaded	0
+306	1048585	12	3	2026-12-16 01:18:01	1342177288	submission.event.fileRevised	0
+307	515	60	3	2026-12-16 01:18:01	1342177281	submission.event.fileUploaded	0
+308	1048585	12	3	2026-12-16 01:18:01	1342177288	submission.event.fileRevised	0
+309	1048585	12	3	2026-12-16 01:18:08	1073741825	log.review.reviewerAssigned	0
+310	1048585	12	3	2026-12-16 01:18:13	1073741825	log.review.reviewerAssigned	0
+311	1048585	12	3	2026-12-16 01:18:19	1073741825	log.review.reviewerAssigned	0
+312	1048585	12	8	2026-12-16 01:18:26	1073741830	log.review.reviewAccepted	0
+313	1048585	12	8	2026-12-16 01:18:30	1073741848	log.review.reviewReady	0
+314	1048585	13	30	2026-12-16 01:18:37	268435458	submission.event.general.metadataUpdated	0
+315	1048585	13	30	2026-12-16 01:18:37	268435458	submission.event.general.metadataUpdated	0
+316	515	61	30	2026-12-16 01:18:38	1342177281	submission.event.fileUploaded	0
+317	1048585	13	30	2026-12-16 01:18:38	1342177288	submission.event.fileRevised	0
+318	515	61	30	2026-12-16 01:18:38	1342177296	submission.event.fileEdited	0
+319	1048585	13	30	2026-12-16 01:18:38	1342177296	submission.event.fileEdited	0
+320	515	62	30	2026-12-16 01:18:39	1342177281	submission.event.fileUploaded	0
+321	1048585	13	30	2026-12-16 01:18:39	1342177288	submission.event.fileRevised	0
+322	515	62	30	2026-12-16 01:18:39	1342177296	submission.event.fileEdited	0
+323	1048585	13	30	2026-12-16 01:18:39	1342177296	submission.event.fileEdited	0
+324	515	63	30	2026-12-16 01:18:39	1342177281	submission.event.fileUploaded	0
+325	1048585	13	30	2026-12-16 01:18:39	1342177288	submission.event.fileRevised	0
+326	515	63	30	2026-12-16 01:18:39	1342177296	submission.event.fileEdited	0
+327	1048585	13	30	2026-12-16 01:18:39	1342177296	submission.event.fileEdited	0
+328	1048585	13	30	2026-12-16 01:18:43	268435458	submission.event.general.metadataUpdated	0
+329	1048585	13	30	2026-12-16 01:18:46	268435458	submission.event.general.metadataUpdated	0
+330	1048585	13	30	2026-12-16 01:18:49	268435458	submission.event.general.metadataUpdated	0
+331	1048585	13	30	2026-12-16 01:19:11	268435458	submission.event.general.metadataUpdated	0
+332	1048585	13	30	2026-12-16 01:19:12	268435457	submission.event.submissionSubmitted	0
+333	1048585	13	3	2026-12-16 01:19:21	805306371	log.editor.decision	0
+334	515	64	3	2026-12-16 01:19:21	1342177281	submission.event.fileUploaded	0
+335	1048585	13	3	2026-12-16 01:19:21	1342177288	submission.event.fileRevised	0
+336	515	65	3	2026-12-16 01:19:21	1342177281	submission.event.fileUploaded	0
+337	1048585	13	3	2026-12-16 01:19:21	1342177288	submission.event.fileRevised	0
+338	515	66	3	2026-12-16 01:19:21	1342177281	submission.event.fileUploaded	0
+339	1048585	13	3	2026-12-16 01:19:21	1342177288	submission.event.fileRevised	0
+340	1048585	13	3	2026-12-16 01:19:28	1073741825	log.review.reviewerAssigned	0
+341	1048585	13	3	2026-12-16 01:19:30	805306371	log.editor.decision	0
+342	1048585	13	3	2026-12-16 01:19:37	1073741825	log.review.reviewerAssigned	0
+343	1048585	13	3	2026-12-16 01:19:42	1073741825	log.review.reviewerAssigned	0
+344	1048585	13	3	2026-12-16 01:19:48	1073741825	log.review.reviewerAssigned	0
+345	1048585	13	10	2026-12-16 01:19:55	1073741830	log.review.reviewAccepted	0
+346	1048585	13	10	2026-12-16 01:19:59	1073741848	log.review.reviewReady	0
+347	1048585	13	12	2026-12-16 01:20:06	1073741830	log.review.reviewAccepted	0
+348	1048585	13	12	2026-12-16 01:20:10	1073741848	log.review.reviewReady	0
+349	1048585	13	3	2026-12-16 01:20:23	805306371	log.editor.decision	0
+350	1048585	14	31	2026-12-16 01:20:33	268435458	submission.event.general.metadataUpdated	0
+351	1048585	14	31	2026-12-16 01:20:33	268435458	submission.event.general.metadataUpdated	0
+352	515	67	31	2026-12-16 01:20:34	1342177281	submission.event.fileUploaded	0
+353	1048585	14	31	2026-12-16 01:20:34	1342177288	submission.event.fileRevised	0
+354	515	67	31	2026-12-16 01:20:34	1342177296	submission.event.fileEdited	0
+355	1048585	14	31	2026-12-16 01:20:34	1342177296	submission.event.fileEdited	0
+356	515	68	31	2026-12-16 01:20:34	1342177281	submission.event.fileUploaded	0
+357	1048585	14	31	2026-12-16 01:20:34	1342177288	submission.event.fileRevised	0
+358	515	68	31	2026-12-16 01:20:35	1342177296	submission.event.fileEdited	0
+359	1048585	14	31	2026-12-16 01:20:35	1342177296	submission.event.fileEdited	0
+360	515	69	31	2026-12-16 01:20:35	1342177281	submission.event.fileUploaded	0
+361	1048585	14	31	2026-12-16 01:20:35	1342177288	submission.event.fileRevised	0
+362	515	69	31	2026-12-16 01:20:35	1342177296	submission.event.fileEdited	0
+363	1048585	14	31	2026-12-16 01:20:35	1342177296	submission.event.fileEdited	0
+364	515	70	31	2026-12-16 01:20:35	1342177281	submission.event.fileUploaded	0
+365	1048585	14	31	2026-12-16 01:20:35	1342177288	submission.event.fileRevised	0
+366	515	70	31	2026-12-16 01:20:36	1342177296	submission.event.fileEdited	0
+367	1048585	14	31	2026-12-16 01:20:36	1342177296	submission.event.fileEdited	0
+368	515	71	31	2026-12-16 01:20:36	1342177281	submission.event.fileUploaded	0
+369	1048585	14	31	2026-12-16 01:20:36	1342177288	submission.event.fileRevised	0
+370	515	71	31	2026-12-16 01:20:36	1342177296	submission.event.fileEdited	0
+371	1048585	14	31	2026-12-16 01:20:36	1342177296	submission.event.fileEdited	0
+372	515	72	31	2026-12-16 01:20:37	1342177281	submission.event.fileUploaded	0
+373	1048585	14	31	2026-12-16 01:20:37	1342177288	submission.event.fileRevised	0
+374	515	72	31	2026-12-16 01:20:37	1342177296	submission.event.fileEdited	0
+375	1048585	14	31	2026-12-16 01:20:37	1342177296	submission.event.fileEdited	0
+376	1048585	14	31	2026-12-16 01:20:42	268435458	submission.event.general.metadataUpdated	0
+377	1048585	14	31	2026-12-16 01:20:45	268435458	submission.event.general.metadataUpdated	0
+378	1048585	14	31	2026-12-16 01:21:14	268435458	submission.event.general.metadataUpdated	0
+379	1048585	14	31	2026-12-16 01:21:15	268435457	submission.event.submissionSubmitted	0
+380	1048585	14	3	2026-12-16 01:21:25	805306371	log.editor.decision	0
+381	515	73	3	2026-12-16 01:21:25	1342177281	submission.event.fileUploaded	0
+382	1048585	14	3	2026-12-16 01:21:25	1342177288	submission.event.fileRevised	0
+383	515	74	3	2026-12-16 01:21:25	1342177281	submission.event.fileUploaded	0
+384	1048585	14	3	2026-12-16 01:21:25	1342177288	submission.event.fileRevised	0
+385	515	75	3	2026-12-16 01:21:25	1342177281	submission.event.fileUploaded	0
+386	1048585	14	3	2026-12-16 01:21:25	1342177288	submission.event.fileRevised	0
+387	515	76	3	2026-12-16 01:21:25	1342177281	submission.event.fileUploaded	0
+388	1048585	14	3	2026-12-16 01:21:25	1342177288	submission.event.fileRevised	0
+389	515	77	3	2026-12-16 01:21:25	1342177281	submission.event.fileUploaded	0
+390	1048585	14	3	2026-12-16 01:21:25	1342177288	submission.event.fileRevised	0
+391	515	78	3	2026-12-16 01:21:25	1342177281	submission.event.fileUploaded	0
+392	1048585	14	3	2026-12-16 01:21:25	1342177288	submission.event.fileRevised	0
+393	1048585	14	3	2026-12-16 01:21:32	1073741825	log.review.reviewerAssigned	0
+394	1048585	14	3	2026-12-16 01:21:34	805306371	log.editor.decision	0
+395	1048585	14	3	2026-12-16 01:21:42	1073741825	log.review.reviewerAssigned	0
+396	1048585	14	3	2026-12-16 01:21:44	805306371	log.editor.decision	0
+397	1048585	14	3	2026-12-16 01:21:51	268435459	submission.event.participantAdded	0
+398	1048585	14	3	2026-12-16 01:21:54	805306371	log.editor.decision	0
+399	1048585	14	3	2026-12-16 01:22:00	268435459	submission.event.participantAdded	0
+400	1048585	14	3	2026-12-16 01:22:05	268435459	submission.event.participantAdded	0
+401	1048585	14	3	2026-12-16 01:22:10	268435474	submission.event.publicationFormatCreated	0
+402	515	79	3	2026-12-16 01:22:17	1342177281	submission.event.fileUploaded	0
+403	1048585	14	3	2026-12-16 01:22:17	1342177288	submission.event.fileRevised	0
+404	515	80	3	2026-12-16 01:22:17	1342177281	submission.event.fileUploaded	0
+405	1048585	14	3	2026-12-16 01:22:17	1342177288	submission.event.fileRevised	0
+406	515	81	3	2026-12-16 01:22:17	1342177281	submission.event.fileUploaded	0
+407	1048585	14	3	2026-12-16 01:22:17	1342177288	submission.event.fileRevised	0
+408	515	82	3	2026-12-16 01:22:17	1342177281	submission.event.fileUploaded	0
+409	1048585	14	3	2026-12-16 01:22:17	1342177288	submission.event.fileRevised	0
+410	515	83	3	2026-12-16 01:22:17	1342177281	submission.event.fileUploaded	0
+411	1048585	14	3	2026-12-16 01:22:17	1342177288	submission.event.fileRevised	0
+412	515	84	3	2026-12-16 01:22:17	1342177281	submission.event.fileUploaded	0
+413	1048585	14	3	2026-12-16 01:22:17	1342177288	submission.event.fileRevised	0
+414	1048585	14	3	2026-12-16 01:22:19	268435464	submission.event.publicationFormatPublished	0
+415	1048585	14	3	2026-12-16 01:22:21	268435476	submission.event.publicationFormatMadeAvailable	0
+416	515	79	3	2026-12-16 01:22:23	1342177296	submission.event.fileEdited	0
+417	1048585	14	3	2026-12-16 01:22:23	1342177296	submission.event.fileEdited	0
+418	515	79	3	2026-12-16 01:22:23	1342177287	submission.event.signoffSignoff	0
+419	515	80	3	2026-12-16 01:22:28	1342177296	submission.event.fileEdited	0
+420	1048585	14	3	2026-12-16 01:22:28	1342177296	submission.event.fileEdited	0
+421	515	80	3	2026-12-16 01:22:28	1342177287	submission.event.signoffSignoff	0
+422	515	81	3	2026-12-16 01:22:33	1342177296	submission.event.fileEdited	0
+423	1048585	14	3	2026-12-16 01:22:33	1342177296	submission.event.fileEdited	0
+424	515	81	3	2026-12-16 01:22:33	1342177287	submission.event.signoffSignoff	0
+425	515	82	3	2026-12-16 01:22:38	1342177296	submission.event.fileEdited	0
+426	1048585	14	3	2026-12-16 01:22:38	1342177296	submission.event.fileEdited	0
+427	515	82	3	2026-12-16 01:22:38	1342177287	submission.event.signoffSignoff	0
+428	515	83	3	2026-12-16 01:22:43	1342177296	submission.event.fileEdited	0
+429	1048585	14	3	2026-12-16 01:22:43	1342177296	submission.event.fileEdited	0
+430	515	83	3	2026-12-16 01:22:43	1342177287	submission.event.signoffSignoff	0
+431	515	84	3	2026-12-16 01:22:49	1342177296	submission.event.fileEdited	0
+432	1048585	14	3	2026-12-16 01:22:49	1342177296	submission.event.fileEdited	0
+433	515	84	3	2026-12-16 01:22:49	1342177287	submission.event.signoffSignoff	0
+434	1048585	14	3	2026-12-16 01:22:54	268435462	publication.event.published	0
+435	1048585	15	32	2026-12-16 01:23:01	268435458	submission.event.general.metadataUpdated	0
+436	1048585	15	32	2026-12-16 01:23:01	268435458	submission.event.general.metadataUpdated	0
+437	515	85	32	2026-12-16 01:23:02	1342177281	submission.event.fileUploaded	0
+438	1048585	15	32	2026-12-16 01:23:02	1342177288	submission.event.fileRevised	0
+439	515	85	32	2026-12-16 01:23:02	1342177296	submission.event.fileEdited	0
+440	1048585	15	32	2026-12-16 01:23:02	1342177296	submission.event.fileEdited	0
+441	1048585	15	32	2026-12-16 01:23:15	268435458	submission.event.general.metadataUpdated	0
+442	1048585	15	32	2026-12-16 01:23:16	268435457	submission.event.submissionSubmitted	0
+443	1048585	15	3	2026-12-16 01:23:23	805306371	log.editor.decision	0
+444	515	86	3	2026-12-16 01:23:23	1342177281	submission.event.fileUploaded	0
+445	1048585	15	3	2026-12-16 01:23:23	1342177288	submission.event.fileRevised	0
+446	1048585	16	33	2026-12-16 01:23:31	268435458	submission.event.general.metadataUpdated	0
+447	1048585	16	33	2026-12-16 01:23:31	268435458	submission.event.general.metadataUpdated	0
+448	515	87	33	2026-12-16 01:23:32	1342177281	submission.event.fileUploaded	0
+449	1048585	16	33	2026-12-16 01:23:32	1342177288	submission.event.fileRevised	0
+450	515	87	33	2026-12-16 01:23:32	1342177296	submission.event.fileEdited	0
+451	1048585	16	33	2026-12-16 01:23:32	1342177296	submission.event.fileEdited	0
+452	1048585	16	33	2026-12-16 01:23:53	268435458	submission.event.general.metadataUpdated	0
+453	1048585	16	33	2026-12-16 01:23:54	268435457	submission.event.submissionSubmitted	0
+454	1048585	16	3	2026-12-16 01:24:02	805306371	log.editor.decision	0
+455	515	88	3	2026-12-16 01:24:02	1342177281	submission.event.fileUploaded	0
+456	1048585	16	3	2026-12-16 01:24:02	1342177288	submission.event.fileRevised	0
+457	1048585	16	3	2026-12-16 01:24:07	1073741825	log.review.reviewerAssigned	0
+458	1048585	16	3	2026-12-16 01:24:12	1073741825	log.review.reviewerAssigned	0
+459	1048585	16	3	2026-12-16 01:24:17	1073741825	log.review.reviewerAssigned	0
+460	1048585	16	10	2026-12-16 01:24:22	1073741830	log.review.reviewAccepted	0
+461	1048585	16	10	2026-12-16 01:24:26	1073741848	log.review.reviewReady	0
+462	1048585	17	34	2026-12-16 01:24:33	268435458	submission.event.general.metadataUpdated	0
+463	1048585	17	34	2026-12-16 01:24:33	268435458	submission.event.general.metadataUpdated	0
+464	515	89	34	2026-12-16 01:24:34	1342177281	submission.event.fileUploaded	0
+465	1048585	17	34	2026-12-16 01:24:34	1342177288	submission.event.fileRevised	0
+466	515	89	34	2026-12-16 01:24:34	1342177296	submission.event.fileEdited	0
+467	1048585	17	34	2026-12-16 01:24:34	1342177296	submission.event.fileEdited	0
+468	515	90	34	2026-12-16 01:24:34	1342177281	submission.event.fileUploaded	0
+469	1048585	17	34	2026-12-16 01:24:34	1342177288	submission.event.fileRevised	0
+470	515	90	34	2026-12-16 01:24:34	1342177296	submission.event.fileEdited	0
+471	1048585	17	34	2026-12-16 01:24:34	1342177296	submission.event.fileEdited	0
+472	515	91	34	2026-12-16 01:24:35	1342177281	submission.event.fileUploaded	0
+473	1048585	17	34	2026-12-16 01:24:35	1342177288	submission.event.fileRevised	0
+474	515	91	34	2026-12-16 01:24:35	1342177296	submission.event.fileEdited	0
+475	1048585	17	34	2026-12-16 01:24:35	1342177296	submission.event.fileEdited	0
+476	515	92	34	2026-12-16 01:24:35	1342177281	submission.event.fileUploaded	0
+477	1048585	17	34	2026-12-16 01:24:35	1342177288	submission.event.fileRevised	0
+478	515	92	34	2026-12-16 01:24:35	1342177296	submission.event.fileEdited	0
+479	1048585	17	34	2026-12-16 01:24:35	1342177296	submission.event.fileEdited	0
+480	515	93	34	2026-12-16 01:24:35	1342177281	submission.event.fileUploaded	0
+481	1048585	17	34	2026-12-16 01:24:35	1342177288	submission.event.fileRevised	0
+482	515	93	34	2026-12-16 01:24:36	1342177296	submission.event.fileEdited	0
+483	1048585	17	34	2026-12-16 01:24:36	1342177296	submission.event.fileEdited	0
+484	515	94	34	2026-12-16 01:24:36	1342177281	submission.event.fileUploaded	0
+485	1048585	17	34	2026-12-16 01:24:36	1342177288	submission.event.fileRevised	0
+486	515	94	34	2026-12-16 01:24:36	1342177296	submission.event.fileEdited	0
+487	1048585	17	34	2026-12-16 01:24:36	1342177296	submission.event.fileEdited	0
+488	1048585	17	34	2026-12-16 01:24:40	268435458	submission.event.general.metadataUpdated	0
+489	1048585	17	34	2026-12-16 01:24:43	268435458	submission.event.general.metadataUpdated	0
+490	1048585	17	34	2026-12-16 01:24:46	268435458	submission.event.general.metadataUpdated	0
+491	1048585	17	34	2026-12-16 01:24:50	268435458	submission.event.general.metadataUpdated	0
+492	1048585	17	34	2026-12-16 01:24:53	268435458	submission.event.general.metadataUpdated	0
+493	1048585	17	34	2026-12-16 01:24:56	268435458	submission.event.general.metadataUpdated	0
+494	1048585	17	34	2026-12-16 01:25:00	268435458	submission.event.general.metadataUpdated	0
+495	1048585	17	34	2026-12-16 01:25:55	268435458	submission.event.general.metadataUpdated	0
+496	1048585	17	34	2026-12-16 01:25:57	268435457	submission.event.submissionSubmitted	0
+497	1048585	17	3	2026-12-16 01:26:08	805306371	log.editor.decision	0
+498	515	95	3	2026-12-16 01:26:08	1342177281	submission.event.fileUploaded	0
+499	1048585	17	3	2026-12-16 01:26:08	1342177288	submission.event.fileRevised	0
+500	515	96	3	2026-12-16 01:26:08	1342177281	submission.event.fileUploaded	0
+501	1048585	17	3	2026-12-16 01:26:08	1342177288	submission.event.fileRevised	0
+502	515	97	3	2026-12-16 01:26:08	1342177281	submission.event.fileUploaded	0
+503	1048585	17	3	2026-12-16 01:26:08	1342177288	submission.event.fileRevised	0
+504	515	98	3	2026-12-16 01:26:08	1342177281	submission.event.fileUploaded	0
+505	1048585	17	3	2026-12-16 01:26:08	1342177288	submission.event.fileRevised	0
+506	515	99	3	2026-12-16 01:26:08	1342177281	submission.event.fileUploaded	0
+507	1048585	17	3	2026-12-16 01:26:08	1342177288	submission.event.fileRevised	0
+508	515	100	3	2026-12-16 01:26:08	1342177281	submission.event.fileUploaded	0
+509	1048585	17	3	2026-12-16 01:26:08	1342177288	submission.event.fileRevised	0
+510	1048585	17	3	2026-12-16 01:26:17	1073741825	log.review.reviewerAssigned	0
+511	1048585	17	3	2026-12-16 01:26:23	1073741825	log.review.reviewerAssigned	0
 \.
 
 
@@ -7270,1196 +7272,1209 @@ COPY public.event_log_settings (log_id, setting_name, setting_value, setting_typ
 267	editorName	Daniel Barnes	string
 267	submissionId	11	int
 267	decision	Send to Internal Review	string
-268	reviewAssignmentId	9	string
-268	reviewerName	Aisla McCrae	string
+268	fileStage	19	int
+268	sourceSubmissionFileId	53	int
+268	submissionFileId	54	int
+268	fileId	28	int
 268	submissionId	11	int
-268	stageId	2	int
-268	round	1	int
-269	editorName	Daniel Barnes	string
+268	originalFileName	Dreamwork.pdf	string
+268	username	dbarnes	string
+269	fileStage	19	int
+269	submissionFileId	54	int
+269	fileId	28	int
 269	submissionId	11	int
-269	decision	Send to External Review	string
-270	reviewAssignmentId	10	string
-270	reviewerName	Adela Gallego	string
+269	username	dbarnes	string
+269	name	Dreamwork.pdf	string
+270	reviewAssignmentId	9	string
+270	reviewerName	Aisla McCrae	string
 270	submissionId	11	int
-270	stageId	3	int
+270	stageId	2	int
 270	round	1	int
-271	reviewAssignmentId	11	string
-271	reviewerName	Gonzalo Favio	string
+271	editorName	Daniel Barnes	string
 271	submissionId	11	int
-271	stageId	3	int
-271	round	1	int
-272	reviewAssignmentId	10	int
+271	decision	Send to External Review	string
+272	reviewAssignmentId	10	string
 272	reviewerName	Adela Gallego	string
 272	submissionId	11	int
+272	stageId	3	int
 272	round	1	int
-273	reviewAssignmentId	10	int
-273	reviewerName	Adela Gallego	string
+273	reviewAssignmentId	11	string
+273	reviewerName	Gonzalo Favio	string
 273	submissionId	11	int
+273	stageId	3	int
 273	round	1	int
-274	reviewAssignmentId	11	int
-274	reviewerName	Gonzalo Favio	string
+274	reviewAssignmentId	10	int
+274	reviewerName	Adela Gallego	string
 274	submissionId	11	int
 274	round	1	int
-275	reviewAssignmentId	11	int
-275	reviewerName	Gonzalo Favio	string
+275	reviewAssignmentId	10	int
+275	reviewerName	Adela Gallego	string
 275	submissionId	11	int
 275	round	1	int
-276	editorName	Daniel Barnes	string
+276	reviewAssignmentId	11	int
+276	reviewerName	Gonzalo Favio	string
 276	submissionId	11	int
-276	decision	Accept Submission	string
-279	fileStage	2	int
-279	sourceSubmissionFileId	\N	string
-279	submissionFileId	54	int
-279	fileId	29	int
-279	submissionId	12	int
-279	originalFileName	Catalyzing Access through Social and Tec.pdf	string
-279	username	lelder	string
-280	fileStage	2	int
-280	submissionFileId	54	int
-280	fileId	29	int
-280	submissionId	12	int
-280	username	lelder	string
-280	name	Catalyzing Access through Social and Tec.pdf	string
+276	round	1	int
+277	reviewAssignmentId	11	int
+277	reviewerName	Gonzalo Favio	string
+277	submissionId	11	int
+277	round	1	int
+278	editorName	Daniel Barnes	string
+278	submissionId	11	int
+278	decision	Accept Submission	string
 281	fileStage	2	int
 281	sourceSubmissionFileId	\N	string
-281	submissionFileId	54	int
+281	submissionFileId	55	int
 281	fileId	29	int
 281	submissionId	12	int
 281	originalFileName	Catalyzing Access through Social and Tec.pdf	string
 281	username	lelder	string
 282	fileStage	2	int
-282	sourceSubmissionFileId	\N	string
-282	submissionFileId	54	int
+282	submissionFileId	55	int
 282	fileId	29	int
 282	submissionId	12	int
 282	username	lelder	string
-282	originalFileName	Catalyzing Access through Social and Tec.pdf	string
 282	name	Catalyzing Access through Social and Tec.pdf	string
 283	fileStage	2	int
 283	sourceSubmissionFileId	\N	string
 283	submissionFileId	55	int
-283	fileId	30	int
+283	fileId	29	int
 283	submissionId	12	int
-283	originalFileName	Catalyzing Access via Telecommunications.pdf	string
+283	originalFileName	Catalyzing Access through Social and Tec.pdf	string
 283	username	lelder	string
 284	fileStage	2	int
+284	sourceSubmissionFileId	\N	string
 284	submissionFileId	55	int
-284	fileId	30	int
+284	fileId	29	int
 284	submissionId	12	int
 284	username	lelder	string
-284	name	Catalyzing Access via Telecommunications.pdf	string
+284	originalFileName	Catalyzing Access through Social and Tec.pdf	string
+284	name	Catalyzing Access through Social and Tec.pdf	string
 285	fileStage	2	int
 285	sourceSubmissionFileId	\N	string
-285	submissionFileId	55	int
+285	submissionFileId	56	int
 285	fileId	30	int
 285	submissionId	12	int
 285	originalFileName	Catalyzing Access via Telecommunications.pdf	string
 285	username	lelder	string
 286	fileStage	2	int
-286	sourceSubmissionFileId	\N	string
-286	submissionFileId	55	int
+286	submissionFileId	56	int
 286	fileId	30	int
 286	submissionId	12	int
 286	username	lelder	string
-286	originalFileName	Catalyzing Access via Telecommunications.pdf	string
 286	name	Catalyzing Access via Telecommunications.pdf	string
 287	fileStage	2	int
 287	sourceSubmissionFileId	\N	string
 287	submissionFileId	56	int
-287	fileId	31	int
+287	fileId	30	int
 287	submissionId	12	int
-287	originalFileName	Access to Knowledge as a New Paradigm fo.pdf	string
+287	originalFileName	Catalyzing Access via Telecommunications.pdf	string
 287	username	lelder	string
 288	fileStage	2	int
+288	sourceSubmissionFileId	\N	string
 288	submissionFileId	56	int
-288	fileId	31	int
+288	fileId	30	int
 288	submissionId	12	int
 288	username	lelder	string
-288	name	Access to Knowledge as a New Paradigm fo.pdf	string
+288	originalFileName	Catalyzing Access via Telecommunications.pdf	string
+288	name	Catalyzing Access via Telecommunications.pdf	string
 289	fileStage	2	int
 289	sourceSubmissionFileId	\N	string
-289	submissionFileId	56	int
+289	submissionFileId	57	int
 289	fileId	31	int
 289	submissionId	12	int
-321	submissionFileId	61	int
 289	originalFileName	Access to Knowledge as a New Paradigm fo.pdf	string
 289	username	lelder	string
 290	fileStage	2	int
-290	sourceSubmissionFileId	\N	string
-290	submissionFileId	56	int
+290	submissionFileId	57	int
 290	fileId	31	int
 290	submissionId	12	int
 290	username	lelder	string
-290	originalFileName	Access to Knowledge as a New Paradigm fo.pdf	string
 290	name	Access to Knowledge as a New Paradigm fo.pdf	string
-300	editorName	Daniel Barnes	string
-300	submissionId	12	int
-300	decision	Send to Internal Review	string
-301	fileStage	19	int
-301	sourceSubmissionFileId	54	int
-301	submissionFileId	57	int
-301	fileId	29	int
-301	submissionId	12	int
-301	originalFileName	Catalyzing Access through Social and Tec.pdf	string
-301	username	dbarnes	string
-302	fileStage	19	int
-302	submissionFileId	57	int
-302	fileId	29	int
+291	fileStage	2	int
+291	sourceSubmissionFileId	\N	string
+291	submissionFileId	57	int
+291	fileId	31	int
+291	submissionId	12	int
+291	originalFileName	Access to Knowledge as a New Paradigm fo.pdf	string
+291	username	lelder	string
+292	fileStage	2	int
+292	sourceSubmissionFileId	\N	string
+292	submissionFileId	57	int
+292	fileId	31	int
+292	submissionId	12	int
+292	username	lelder	string
+292	originalFileName	Access to Knowledge as a New Paradigm fo.pdf	string
+292	name	Access to Knowledge as a New Paradigm fo.pdf	string
+302	editorName	Daniel Barnes	string
 302	submissionId	12	int
-302	username	dbarnes	string
-302	name	Catalyzing Access through Social and Tec.pdf	string
+302	decision	Send to Internal Review	string
 303	fileStage	19	int
 303	sourceSubmissionFileId	55	int
 303	submissionFileId	58	int
-303	fileId	30	int
+303	fileId	29	int
 303	submissionId	12	int
-303	originalFileName	Catalyzing Access via Telecommunications.pdf	string
+303	originalFileName	Catalyzing Access through Social and Tec.pdf	string
 303	username	dbarnes	string
 304	fileStage	19	int
 304	submissionFileId	58	int
-304	fileId	30	int
+304	fileId	29	int
 304	submissionId	12	int
 304	username	dbarnes	string
-304	name	Catalyzing Access via Telecommunications.pdf	string
+304	name	Catalyzing Access through Social and Tec.pdf	string
 305	fileStage	19	int
 305	sourceSubmissionFileId	56	int
 305	submissionFileId	59	int
-305	fileId	31	int
+305	fileId	30	int
 305	submissionId	12	int
-305	originalFileName	Access to Knowledge as a New Paradigm fo.pdf	string
+305	originalFileName	Catalyzing Access via Telecommunications.pdf	string
 305	username	dbarnes	string
 306	fileStage	19	int
 306	submissionFileId	59	int
-306	fileId	31	int
+306	fileId	30	int
 306	submissionId	12	int
 306	username	dbarnes	string
-306	name	Access to Knowledge as a New Paradigm fo.pdf	string
-307	reviewAssignmentId	12	string
-307	reviewerName	Julie Janssen	string
+306	name	Catalyzing Access via Telecommunications.pdf	string
+307	fileStage	19	int
+307	sourceSubmissionFileId	57	int
+307	submissionFileId	60	int
+307	fileId	31	int
 307	submissionId	12	int
-307	stageId	2	int
-307	round	1	int
-308	reviewAssignmentId	13	string
-308	reviewerName	Paul Hudson	string
+307	originalFileName	Access to Knowledge as a New Paradigm fo.pdf	string
+307	username	dbarnes	string
+308	fileStage	19	int
+308	submissionFileId	60	int
+308	fileId	31	int
 308	submissionId	12	int
-308	stageId	2	int
-308	round	1	int
-309	reviewAssignmentId	14	string
-309	reviewerName	Aisla McCrae	string
+308	username	dbarnes	string
+308	name	Access to Knowledge as a New Paradigm fo.pdf	string
+309	reviewAssignmentId	12	string
+309	reviewerName	Julie Janssen	string
 309	submissionId	12	int
 309	stageId	2	int
 309	round	1	int
-310	reviewAssignmentId	13	int
+310	reviewAssignmentId	13	string
 310	reviewerName	Paul Hudson	string
 310	submissionId	12	int
+310	stageId	2	int
 310	round	1	int
-311	reviewAssignmentId	13	int
-311	reviewerName	Paul Hudson	string
+311	reviewAssignmentId	14	string
+311	reviewerName	Aisla McCrae	string
 311	submissionId	12	int
+311	stageId	2	int
 311	round	1	int
-314	fileStage	2	int
-314	sourceSubmissionFileId	\N	string
-314	submissionFileId	60	int
-314	fileId	32	int
-314	submissionId	13	int
-314	originalFileName	Current State of Mobile Learning.pdf	string
-314	username	mally	string
-315	fileStage	2	int
-315	submissionFileId	60	int
-315	fileId	32	int
-315	submissionId	13	int
-315	username	mally	string
-315	name	Current State of Mobile Learning.pdf	string
+312	reviewAssignmentId	13	int
+312	reviewerName	Paul Hudson	string
+312	submissionId	12	int
+312	round	1	int
+313	reviewAssignmentId	13	int
+313	reviewerName	Paul Hudson	string
+313	submissionId	12	int
+313	round	1	int
 316	fileStage	2	int
 316	sourceSubmissionFileId	\N	string
-316	submissionFileId	60	int
+316	submissionFileId	61	int
 316	fileId	32	int
 316	submissionId	13	int
 316	originalFileName	Current State of Mobile Learning.pdf	string
 316	username	mally	string
 317	fileStage	2	int
-317	sourceSubmissionFileId	\N	string
-317	submissionFileId	60	int
+317	submissionFileId	61	int
 317	fileId	32	int
 317	submissionId	13	int
 317	username	mally	string
-317	originalFileName	Current State of Mobile Learning.pdf	string
 317	name	Current State of Mobile Learning.pdf	string
 318	fileStage	2	int
 318	sourceSubmissionFileId	\N	string
 318	submissionFileId	61	int
-318	fileId	33	int
+318	fileId	32	int
 318	submissionId	13	int
-318	originalFileName	A Model for Framing Mobile Learning.pdf	string
+318	originalFileName	Current State of Mobile Learning.pdf	string
 318	username	mally	string
 319	fileStage	2	int
+319	sourceSubmissionFileId	\N	string
 319	submissionFileId	61	int
-319	fileId	33	int
+319	fileId	32	int
 319	submissionId	13	int
 319	username	mally	string
-319	name	A Model for Framing Mobile Learning.pdf	string
+319	originalFileName	Current State of Mobile Learning.pdf	string
+319	name	Current State of Mobile Learning.pdf	string
 320	fileStage	2	int
 320	sourceSubmissionFileId	\N	string
-320	submissionFileId	61	int
+320	submissionFileId	62	int
 320	fileId	33	int
 320	submissionId	13	int
 320	originalFileName	A Model for Framing Mobile Learning.pdf	string
 320	username	mally	string
 321	fileStage	2	int
-321	sourceSubmissionFileId	\N	string
+321	submissionFileId	62	int
 321	fileId	33	int
 321	submissionId	13	int
 321	username	mally	string
-321	originalFileName	A Model for Framing Mobile Learning.pdf	string
 321	name	A Model for Framing Mobile Learning.pdf	string
 322	fileStage	2	int
 322	sourceSubmissionFileId	\N	string
 322	submissionFileId	62	int
-322	fileId	34	int
+322	fileId	33	int
 322	submissionId	13	int
-322	originalFileName	Mobile Distance Learning with PDAs: Deve.pdf	string
+322	originalFileName	A Model for Framing Mobile Learning.pdf	string
 322	username	mally	string
 323	fileStage	2	int
+323	sourceSubmissionFileId	\N	string
 323	submissionFileId	62	int
-323	fileId	34	int
+323	fileId	33	int
 323	submissionId	13	int
 323	username	mally	string
-323	name	Mobile Distance Learning with PDAs: Deve.pdf	string
+323	originalFileName	A Model for Framing Mobile Learning.pdf	string
+323	name	A Model for Framing Mobile Learning.pdf	string
 324	fileStage	2	int
 324	sourceSubmissionFileId	\N	string
-324	submissionFileId	62	int
+324	submissionFileId	63	int
 324	fileId	34	int
 324	submissionId	13	int
 324	originalFileName	Mobile Distance Learning with PDAs: Deve.pdf	string
 324	username	mally	string
 325	fileStage	2	int
-325	sourceSubmissionFileId	\N	string
-325	submissionFileId	62	int
+325	submissionFileId	63	int
 325	fileId	34	int
 325	submissionId	13	int
 325	username	mally	string
-325	originalFileName	Mobile Distance Learning with PDAs: Deve.pdf	string
 325	name	Mobile Distance Learning with PDAs: Deve.pdf	string
-331	editorName	Daniel Barnes	string
-331	submissionId	13	int
-331	decision	Send to Internal Review	string
-332	fileStage	19	int
-332	sourceSubmissionFileId	60	int
-332	submissionFileId	63	int
-332	fileId	32	int
-332	submissionId	13	int
-332	originalFileName	Current State of Mobile Learning.pdf	string
-332	username	dbarnes	string
-333	fileStage	19	int
-333	submissionFileId	63	int
-333	fileId	32	int
+326	fileStage	2	int
+326	sourceSubmissionFileId	\N	string
+326	submissionFileId	63	int
+326	fileId	34	int
+326	submissionId	13	int
+326	originalFileName	Mobile Distance Learning with PDAs: Deve.pdf	string
+326	username	mally	string
+327	fileStage	2	int
+327	sourceSubmissionFileId	\N	string
+327	submissionFileId	63	int
+327	fileId	34	int
+327	submissionId	13	int
+327	username	mally	string
+327	originalFileName	Mobile Distance Learning with PDAs: Deve.pdf	string
+327	name	Mobile Distance Learning with PDAs: Deve.pdf	string
+333	editorName	Daniel Barnes	string
 333	submissionId	13	int
-333	username	dbarnes	string
-333	name	Current State of Mobile Learning.pdf	string
+333	decision	Send to Internal Review	string
 334	fileStage	19	int
 334	sourceSubmissionFileId	61	int
 334	submissionFileId	64	int
-334	fileId	33	int
+334	fileId	32	int
 334	submissionId	13	int
-334	originalFileName	A Model for Framing Mobile Learning.pdf	string
+334	originalFileName	Current State of Mobile Learning.pdf	string
 334	username	dbarnes	string
 335	fileStage	19	int
 335	submissionFileId	64	int
-335	fileId	33	int
+335	fileId	32	int
 335	submissionId	13	int
 335	username	dbarnes	string
-335	name	A Model for Framing Mobile Learning.pdf	string
+335	name	Current State of Mobile Learning.pdf	string
 336	fileStage	19	int
 336	sourceSubmissionFileId	62	int
 336	submissionFileId	65	int
-336	fileId	34	int
+336	fileId	33	int
 336	submissionId	13	int
-336	originalFileName	Mobile Distance Learning with PDAs: Deve.pdf	string
+336	originalFileName	A Model for Framing Mobile Learning.pdf	string
 336	username	dbarnes	string
 337	fileStage	19	int
 337	submissionFileId	65	int
-337	fileId	34	int
+337	fileId	33	int
 337	submissionId	13	int
 337	username	dbarnes	string
-337	name	Mobile Distance Learning with PDAs: Deve.pdf	string
-338	reviewAssignmentId	15	string
-338	reviewerName	Paul Hudson	string
+337	name	A Model for Framing Mobile Learning.pdf	string
+338	fileStage	19	int
+338	sourceSubmissionFileId	63	int
+338	submissionFileId	66	int
+338	fileId	34	int
 338	submissionId	13	int
-338	stageId	2	int
-338	round	1	int
-339	editorName	Daniel Barnes	string
+338	originalFileName	Mobile Distance Learning with PDAs: Deve.pdf	string
+338	username	dbarnes	string
+339	fileStage	19	int
+339	submissionFileId	66	int
+339	fileId	34	int
 339	submissionId	13	int
-339	decision	Send to External Review	string
-340	reviewAssignmentId	16	string
-340	reviewerName	Adela Gallego	string
+339	username	dbarnes	string
+339	name	Mobile Distance Learning with PDAs: Deve.pdf	string
+340	reviewAssignmentId	15	string
+340	reviewerName	Paul Hudson	string
 340	submissionId	13	int
-340	stageId	3	int
+340	stageId	2	int
 340	round	1	int
-341	reviewAssignmentId	17	string
-341	reviewerName	Al Zacharia	string
+341	editorName	Daniel Barnes	string
 341	submissionId	13	int
-341	stageId	3	int
-341	round	1	int
-342	reviewAssignmentId	18	string
-342	reviewerName	Gonzalo Favio	string
+341	decision	Send to External Review	string
+342	reviewAssignmentId	16	string
+342	reviewerName	Adela Gallego	string
 342	submissionId	13	int
 342	stageId	3	int
 342	round	1	int
-343	reviewAssignmentId	16	int
-343	reviewerName	Adela Gallego	string
+343	reviewAssignmentId	17	string
+343	reviewerName	Al Zacharia	string
 343	submissionId	13	int
+343	stageId	3	int
 343	round	1	int
-344	reviewAssignmentId	16	int
-344	reviewerName	Adela Gallego	string
+344	reviewAssignmentId	18	string
+344	reviewerName	Gonzalo Favio	string
 344	submissionId	13	int
+344	stageId	3	int
 344	round	1	int
-345	reviewAssignmentId	18	int
-345	reviewerName	Gonzalo Favio	string
+345	reviewAssignmentId	16	int
+345	reviewerName	Adela Gallego	string
 345	submissionId	13	int
 345	round	1	int
-346	reviewAssignmentId	18	int
-346	reviewerName	Gonzalo Favio	string
+346	reviewAssignmentId	16	int
+346	reviewerName	Adela Gallego	string
 346	submissionId	13	int
 346	round	1	int
-347	editorName	Daniel Barnes	string
+347	reviewAssignmentId	18	int
+347	reviewerName	Gonzalo Favio	string
 347	submissionId	13	int
-347	decision	Accept Submission	string
-350	fileStage	2	int
-350	sourceSubmissionFileId	\N	string
-350	submissionFileId	66	int
-350	fileId	35	int
-350	submissionId	14	int
-350	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
-350	username	mdawson	string
-351	fileStage	2	int
-351	submissionFileId	66	int
-351	fileId	35	int
-351	submissionId	14	int
-351	username	mdawson	string
-351	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
+347	round	1	int
+348	reviewAssignmentId	18	int
+348	reviewerName	Gonzalo Favio	string
+348	submissionId	13	int
+348	round	1	int
+349	editorName	Daniel Barnes	string
+349	submissionId	13	int
+349	decision	Accept Submission	string
 352	fileStage	2	int
 352	sourceSubmissionFileId	\N	string
-352	submissionFileId	66	int
+352	submissionFileId	67	int
 352	fileId	35	int
 352	submissionId	14	int
 352	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
 352	username	mdawson	string
 353	fileStage	2	int
-353	sourceSubmissionFileId	\N	string
-353	submissionFileId	66	int
+353	submissionFileId	67	int
 353	fileId	35	int
 353	submissionId	14	int
 353	username	mdawson	string
-353	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
 353	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
 354	fileStage	2	int
 354	sourceSubmissionFileId	\N	string
 354	submissionFileId	67	int
-354	fileId	36	int
+354	fileId	35	int
 354	submissionId	14	int
-354	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
+354	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
 354	username	mdawson	string
 355	fileStage	2	int
+355	sourceSubmissionFileId	\N	string
 355	submissionFileId	67	int
-355	fileId	36	int
+355	fileId	35	int
 355	submissionId	14	int
 355	username	mdawson	string
-355	name	Chapter 2: Classical Music and the Class.pdf	string
+355	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
+355	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
 356	fileStage	2	int
 356	sourceSubmissionFileId	\N	string
-356	submissionFileId	67	int
+356	submissionFileId	68	int
 356	fileId	36	int
 356	submissionId	14	int
 356	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
 356	username	mdawson	string
 357	fileStage	2	int
-357	sourceSubmissionFileId	\N	string
-357	submissionFileId	67	int
+357	submissionFileId	68	int
 357	fileId	36	int
 357	submissionId	14	int
 357	username	mdawson	string
-357	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
 357	name	Chapter 2: Classical Music and the Class.pdf	string
 358	fileStage	2	int
 358	sourceSubmissionFileId	\N	string
 358	submissionFileId	68	int
-358	fileId	37	int
+358	fileId	36	int
 358	submissionId	14	int
-358	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
+358	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
 358	username	mdawson	string
 359	fileStage	2	int
+359	sourceSubmissionFileId	\N	string
 359	submissionFileId	68	int
-359	fileId	37	int
+359	fileId	36	int
 359	submissionId	14	int
 359	username	mdawson	string
-359	name	Chapter 3: Situated Cognition and Bricol.pdf	string
+359	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
+359	name	Chapter 2: Classical Music and the Class.pdf	string
 360	fileStage	2	int
 360	sourceSubmissionFileId	\N	string
-360	submissionFileId	68	int
+360	submissionFileId	69	int
 360	fileId	37	int
 360	submissionId	14	int
 360	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
 360	username	mdawson	string
 361	fileStage	2	int
-361	sourceSubmissionFileId	\N	string
-361	submissionFileId	68	int
+361	submissionFileId	69	int
 361	fileId	37	int
 361	submissionId	14	int
 361	username	mdawson	string
-361	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
 361	name	Chapter 3: Situated Cognition and Bricol.pdf	string
 362	fileStage	2	int
 362	sourceSubmissionFileId	\N	string
 362	submissionFileId	69	int
-362	fileId	38	int
+362	fileId	37	int
 362	submissionId	14	int
-362	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+362	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
 362	username	mdawson	string
 363	fileStage	2	int
+363	sourceSubmissionFileId	\N	string
 363	submissionFileId	69	int
-363	fileId	38	int
+363	fileId	37	int
 363	submissionId	14	int
 363	username	mdawson	string
-363	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+363	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
+363	name	Chapter 3: Situated Cognition and Bricol.pdf	string
 364	fileStage	2	int
 364	sourceSubmissionFileId	\N	string
-364	submissionFileId	69	int
+364	submissionFileId	70	int
 364	fileId	38	int
 364	submissionId	14	int
 364	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 364	username	mdawson	string
 365	fileStage	2	int
-365	sourceSubmissionFileId	\N	string
-365	submissionFileId	69	int
+365	submissionFileId	70	int
 365	fileId	38	int
 365	submissionId	14	int
 365	username	mdawson	string
-365	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 365	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 366	fileStage	2	int
 366	sourceSubmissionFileId	\N	string
 366	submissionFileId	70	int
-366	fileId	39	int
+366	fileId	38	int
 366	submissionId	14	int
-366	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
+366	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 366	username	mdawson	string
 367	fileStage	2	int
+367	sourceSubmissionFileId	\N	string
 367	submissionFileId	70	int
-367	fileId	39	int
+367	fileId	38	int
 367	submissionId	14	int
 367	username	mdawson	string
-367	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+367	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+367	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 368	fileStage	2	int
 368	sourceSubmissionFileId	\N	string
-368	submissionFileId	70	int
+368	submissionFileId	71	int
 368	fileId	39	int
 368	submissionId	14	int
-391	stageId	2	int
-391	round	1	int
 368	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
 368	username	mdawson	string
 369	fileStage	2	int
-369	sourceSubmissionFileId	\N	string
-369	submissionFileId	70	int
+369	submissionFileId	71	int
 369	fileId	39	int
 369	submissionId	14	int
 369	username	mdawson	string
-369	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
 369	name	Segmentation of Vascular Ultrasound Imag.pdf	string
 370	fileStage	2	int
 370	sourceSubmissionFileId	\N	string
 370	submissionFileId	71	int
-370	fileId	40	int
+370	fileId	39	int
 370	submissionId	14	int
-370	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+370	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
 370	username	mdawson	string
 371	fileStage	2	int
+371	sourceSubmissionFileId	\N	string
 371	submissionFileId	71	int
-371	fileId	40	int
+371	fileId	39	int
 371	submissionId	14	int
 371	username	mdawson	string
-371	name	The Canadian Nutrient File: Nutrient Val.pdf	string
+371	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
+371	name	Segmentation of Vascular Ultrasound Imag.pdf	string
 372	fileStage	2	int
 372	sourceSubmissionFileId	\N	string
-372	submissionFileId	71	int
+372	submissionFileId	72	int
 372	fileId	40	int
 372	submissionId	14	int
 372	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
 372	username	mdawson	string
 373	fileStage	2	int
-373	sourceSubmissionFileId	\N	string
-373	submissionFileId	71	int
+373	submissionFileId	72	int
 373	fileId	40	int
 373	submissionId	14	int
 373	username	mdawson	string
-373	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
 373	name	The Canadian Nutrient File: Nutrient Val.pdf	string
-378	editorName	Daniel Barnes	string
-378	submissionId	14	int
-378	decision	Send to Internal Review	string
-379	fileStage	19	int
-379	sourceSubmissionFileId	66	int
-379	submissionFileId	72	int
-379	fileId	35	int
-379	submissionId	14	int
-379	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
-379	username	dbarnes	string
-380	fileStage	19	int
-380	submissionFileId	72	int
-380	fileId	35	int
+374	fileStage	2	int
+374	sourceSubmissionFileId	\N	string
+374	submissionFileId	72	int
+374	fileId	40	int
+374	submissionId	14	int
+374	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+374	username	mdawson	string
+375	fileStage	2	int
+375	sourceSubmissionFileId	\N	string
+375	submissionFileId	72	int
+375	fileId	40	int
+375	submissionId	14	int
+375	username	mdawson	string
+375	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+375	name	The Canadian Nutrient File: Nutrient Val.pdf	string
+380	editorName	Daniel Barnes	string
 380	submissionId	14	int
-380	username	dbarnes	string
-380	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
+380	decision	Send to Internal Review	string
 381	fileStage	19	int
 381	sourceSubmissionFileId	67	int
 381	submissionFileId	73	int
-381	fileId	36	int
+381	fileId	35	int
 381	submissionId	14	int
-381	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
+381	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
 381	username	dbarnes	string
 382	fileStage	19	int
 382	submissionFileId	73	int
-382	fileId	36	int
+382	fileId	35	int
 382	submissionId	14	int
 382	username	dbarnes	string
-382	name	Chapter 2: Classical Music and the Class.pdf	string
+382	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
 383	fileStage	19	int
 383	sourceSubmissionFileId	68	int
 383	submissionFileId	74	int
-383	fileId	37	int
+383	fileId	36	int
 383	submissionId	14	int
-383	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
+383	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
 383	username	dbarnes	string
 384	fileStage	19	int
 384	submissionFileId	74	int
-384	fileId	37	int
+384	fileId	36	int
 384	submissionId	14	int
 384	username	dbarnes	string
-384	name	Chapter 3: Situated Cognition and Bricol.pdf	string
+384	name	Chapter 2: Classical Music and the Class.pdf	string
 385	fileStage	19	int
 385	sourceSubmissionFileId	69	int
 385	submissionFileId	75	int
-385	fileId	38	int
+385	fileId	37	int
 385	submissionId	14	int
-385	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+385	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
 385	username	dbarnes	string
 386	fileStage	19	int
 386	submissionFileId	75	int
-386	fileId	38	int
+386	fileId	37	int
 386	submissionId	14	int
 386	username	dbarnes	string
-386	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+386	name	Chapter 3: Situated Cognition and Bricol.pdf	string
 387	fileStage	19	int
 387	sourceSubmissionFileId	70	int
 387	submissionFileId	76	int
-387	fileId	39	int
+387	fileId	38	int
 387	submissionId	14	int
-387	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
+387	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 387	username	dbarnes	string
 388	fileStage	19	int
 388	submissionFileId	76	int
-388	fileId	39	int
+388	fileId	38	int
 388	submissionId	14	int
 388	username	dbarnes	string
-388	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+388	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 389	fileStage	19	int
 389	sourceSubmissionFileId	71	int
 389	submissionFileId	77	int
-389	fileId	40	int
+389	fileId	39	int
 389	submissionId	14	int
-389	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+389	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
 389	username	dbarnes	string
 390	fileStage	19	int
 390	submissionFileId	77	int
-390	fileId	40	int
+390	fileId	39	int
 390	submissionId	14	int
 390	username	dbarnes	string
-390	name	The Canadian Nutrient File: Nutrient Val.pdf	string
-391	reviewAssignmentId	19	string
-391	reviewerName	Julie Janssen	string
+390	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+391	fileStage	19	int
+391	sourceSubmissionFileId	72	int
+391	submissionFileId	78	int
+391	fileId	40	int
 391	submissionId	14	int
-392	editorName	Daniel Barnes	string
+416	username	dbarnes	string
+391	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+391	username	dbarnes	string
+392	fileStage	19	int
+392	submissionFileId	78	int
+392	fileId	40	int
 392	submissionId	14	int
-392	decision	Send to External Review	string
-393	reviewAssignmentId	20	string
-393	reviewerName	Al Zacharia	string
+392	username	dbarnes	string
+392	name	The Canadian Nutrient File: Nutrient Val.pdf	string
+393	reviewAssignmentId	19	string
+393	reviewerName	Julie Janssen	string
 393	submissionId	14	int
-393	stageId	3	int
+393	stageId	2	int
 393	round	1	int
 394	editorName	Daniel Barnes	string
 394	submissionId	14	int
-394	decision	Accept Submission	string
-395	name	Maria Fritz	string
-395	username	mfritz	string
-395	userGroupName	Copyeditor	string
+394	decision	Send to External Review	string
+395	reviewAssignmentId	20	string
+395	reviewerName	Al Zacharia	string
+395	submissionId	14	int
+395	stageId	3	int
+395	round	1	int
 396	editorName	Daniel Barnes	string
 396	submissionId	14	int
-396	decision	Send To Production	string
-397	name	Graham Cox	string
-397	username	gcox	string
-397	userGroupName	Layout Editor	string
-398	name	Sabine Kumar	string
-398	username	skumar	string
-398	userGroupName	Proofreader	string
-399	formatName	PDF	string
-400	fileStage	10	int
-400	sourceSubmissionFileId	66	int
-400	submissionFileId	78	int
-400	fileId	35	int
-400	submissionId	14	int
-400	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
-400	username	dbarnes	string
-401	fileStage	10	int
-401	submissionFileId	78	int
-401	fileId	35	int
-401	submissionId	14	int
-401	username	dbarnes	string
-401	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
+396	decision	Accept Submission	string
+397	name	Maria Fritz	string
+397	username	mfritz	string
+397	userGroupName	Copyeditor	string
+398	editorName	Daniel Barnes	string
+398	submissionId	14	int
+398	decision	Send To Production	string
+399	name	Graham Cox	string
+399	username	gcox	string
+399	userGroupName	Layout Editor	string
+400	name	Sabine Kumar	string
+400	username	skumar	string
+400	userGroupName	Proofreader	string
+401	formatName	PDF	string
 402	fileStage	10	int
 402	sourceSubmissionFileId	67	int
 402	submissionFileId	79	int
-402	fileId	36	int
+402	fileId	35	int
 402	submissionId	14	int
-402	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
+402	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
 402	username	dbarnes	string
 403	fileStage	10	int
 403	submissionFileId	79	int
-403	fileId	36	int
+403	fileId	35	int
 403	submissionId	14	int
 403	username	dbarnes	string
-403	name	Chapter 2: Classical Music and the Class.pdf	string
+403	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
 404	fileStage	10	int
 404	sourceSubmissionFileId	68	int
 404	submissionFileId	80	int
-404	fileId	37	int
+404	fileId	36	int
 404	submissionId	14	int
-404	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
+404	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
 404	username	dbarnes	string
 405	fileStage	10	int
 405	submissionFileId	80	int
-405	fileId	37	int
+405	fileId	36	int
 405	submissionId	14	int
 405	username	dbarnes	string
-405	name	Chapter 3: Situated Cognition and Bricol.pdf	string
+405	name	Chapter 2: Classical Music and the Class.pdf	string
 406	fileStage	10	int
 406	sourceSubmissionFileId	69	int
 406	submissionFileId	81	int
-406	fileId	38	int
+406	fileId	37	int
 406	submissionId	14	int
-406	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+406	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
 406	username	dbarnes	string
 407	fileStage	10	int
 407	submissionFileId	81	int
-407	fileId	38	int
+407	fileId	37	int
 407	submissionId	14	int
 407	username	dbarnes	string
-407	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+407	name	Chapter 3: Situated Cognition and Bricol.pdf	string
 408	fileStage	10	int
 408	sourceSubmissionFileId	70	int
 408	submissionFileId	82	int
-408	fileId	39	int
+408	fileId	38	int
 408	submissionId	14	int
-408	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
+408	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 408	username	dbarnes	string
 409	fileStage	10	int
 409	submissionFileId	82	int
-409	fileId	39	int
+409	fileId	38	int
 409	submissionId	14	int
 409	username	dbarnes	string
-409	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+409	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 410	fileStage	10	int
 410	sourceSubmissionFileId	71	int
 410	submissionFileId	83	int
-410	fileId	40	int
+410	fileId	39	int
 410	submissionId	14	int
-410	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+410	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
 410	username	dbarnes	string
 411	fileStage	10	int
 411	submissionFileId	83	int
-411	fileId	40	int
+411	fileId	39	int
 411	submissionId	14	int
 411	username	dbarnes	string
-411	name	The Canadian Nutrient File: Nutrient Val.pdf	string
-412	publicationFormatName	PDF	string
-413	publicationFormatName	PDF	string
-414	fileStage	10	int
-414	sourceSubmissionFileId	66	int
-414	submissionFileId	78	int
-414	fileId	35	int
-414	submissionId	14	int
-414	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
-414	username	dbarnes	string
-415	fileStage	10	int
-415	sourceSubmissionFileId	66	int
-415	submissionFileId	78	int
-415	fileId	35	int
-415	submissionId	14	int
-415	username	dbarnes	string
-415	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
-415	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
-416	file	Chapter 1: Mind Control—Internal or Exte.pdf	string
-416	name	Daniel Barnes	string
-416	username	dbarnes	string
+411	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+412	fileStage	10	int
+412	sourceSubmissionFileId	72	int
+412	submissionFileId	84	int
+412	fileId	40	int
+412	submissionId	14	int
+412	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+412	username	dbarnes	string
+413	fileStage	10	int
+413	submissionFileId	84	int
+413	fileId	40	int
+413	submissionId	14	int
+413	username	dbarnes	string
+413	name	The Canadian Nutrient File: Nutrient Val.pdf	string
+414	publicationFormatName	PDF	string
+415	publicationFormatName	PDF	string
+416	fileStage	10	int
+416	sourceSubmissionFileId	67	int
+416	submissionFileId	79	int
+416	fileId	35	int
+416	submissionId	14	int
+416	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
 417	fileStage	10	int
 417	sourceSubmissionFileId	67	int
 417	submissionFileId	79	int
-417	fileId	36	int
+417	fileId	35	int
 417	submissionId	14	int
-417	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
 417	username	dbarnes	string
-418	fileStage	10	int
-418	sourceSubmissionFileId	67	int
-418	submissionFileId	79	int
-418	fileId	36	int
-418	submissionId	14	int
+417	originalFileName	Chapter 1: Mind Control—Internal or Exte.pdf	string
+417	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
+418	file	Chapter 1: Mind Control—Internal or Exte.pdf	string
+418	name	Daniel Barnes	string
 418	username	dbarnes	string
-418	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
-418	name	Chapter 2: Classical Music and the Class.pdf	string
-419	file	Chapter 2: Classical Music and the Class.pdf	string
-419	name	Daniel Barnes	string
+419	fileStage	10	int
+419	sourceSubmissionFileId	68	int
+419	submissionFileId	80	int
+419	fileId	36	int
+419	submissionId	14	int
+419	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
 419	username	dbarnes	string
 420	fileStage	10	int
 420	sourceSubmissionFileId	68	int
 420	submissionFileId	80	int
-420	fileId	37	int
+420	fileId	36	int
 420	submissionId	14	int
-420	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
 420	username	dbarnes	string
-421	fileStage	10	int
-421	sourceSubmissionFileId	68	int
-421	submissionFileId	80	int
-421	fileId	37	int
-421	submissionId	14	int
+420	originalFileName	Chapter 2: Classical Music and the Class.pdf	string
+420	name	Chapter 2: Classical Music and the Class.pdf	string
+421	file	Chapter 2: Classical Music and the Class.pdf	string
+421	name	Daniel Barnes	string
 421	username	dbarnes	string
-421	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
-421	name	Chapter 3: Situated Cognition and Bricol.pdf	string
-422	file	Chapter 3: Situated Cognition and Bricol.pdf	string
-422	name	Daniel Barnes	string
+422	fileStage	10	int
+422	sourceSubmissionFileId	69	int
+422	submissionFileId	81	int
+422	fileId	37	int
+422	submissionId	14	int
+422	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
 422	username	dbarnes	string
 423	fileStage	10	int
 423	sourceSubmissionFileId	69	int
 423	submissionFileId	81	int
-423	fileId	38	int
+423	fileId	37	int
 423	submissionId	14	int
-423	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 423	username	dbarnes	string
-424	fileStage	10	int
-424	sourceSubmissionFileId	69	int
-424	submissionFileId	81	int
-424	fileId	38	int
-424	submissionId	14	int
+423	originalFileName	Chapter 3: Situated Cognition and Bricol.pdf	string
+423	name	Chapter 3: Situated Cognition and Bricol.pdf	string
+424	file	Chapter 3: Situated Cognition and Bricol.pdf	string
+424	name	Daniel Barnes	string
 424	username	dbarnes	string
-424	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
-424	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
-425	file	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
-425	name	Daniel Barnes	string
+425	fileStage	10	int
+425	sourceSubmissionFileId	70	int
+425	submissionFileId	82	int
+425	fileId	38	int
+425	submissionId	14	int
+425	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
 425	username	dbarnes	string
 426	fileStage	10	int
 426	sourceSubmissionFileId	70	int
 426	submissionFileId	82	int
-426	fileId	39	int
+426	fileId	38	int
 426	submissionId	14	int
-426	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
 426	username	dbarnes	string
-427	fileStage	10	int
-427	sourceSubmissionFileId	70	int
-427	submissionFileId	82	int
-427	fileId	39	int
-427	submissionId	14	int
+426	originalFileName	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+426	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+427	file	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+427	name	Daniel Barnes	string
 427	username	dbarnes	string
-427	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
-427	name	Segmentation of Vascular Ultrasound Imag.pdf	string
-428	file	Segmentation of Vascular Ultrasound Imag.pdf	string
-428	name	Daniel Barnes	string
+428	fileStage	10	int
+428	sourceSubmissionFileId	71	int
+428	submissionFileId	83	int
+428	fileId	39	int
+428	submissionId	14	int
+428	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
 428	username	dbarnes	string
 429	fileStage	10	int
 429	sourceSubmissionFileId	71	int
 429	submissionFileId	83	int
-429	fileId	40	int
+429	fileId	39	int
 429	submissionId	14	int
-429	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
 429	username	dbarnes	string
-430	fileStage	10	int
-430	sourceSubmissionFileId	71	int
-430	submissionFileId	83	int
-430	fileId	40	int
-430	submissionId	14	int
+429	originalFileName	Segmentation of Vascular Ultrasound Imag.pdf	string
+429	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+430	file	Segmentation of Vascular Ultrasound Imag.pdf	string
+430	name	Daniel Barnes	string
 430	username	dbarnes	string
-430	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
-430	name	The Canadian Nutrient File: Nutrient Val.pdf	string
-431	file	The Canadian Nutrient File: Nutrient Val.pdf	string
-431	name	Daniel Barnes	string
+431	fileStage	10	int
+431	sourceSubmissionFileId	72	int
+431	submissionFileId	84	int
+431	fileId	40	int
+431	submissionId	14	int
+431	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
 431	username	dbarnes	string
-435	fileStage	2	int
-435	sourceSubmissionFileId	\N	string
-435	submissionFileId	84	int
-435	fileId	41	int
-435	submissionId	15	int
-435	originalFileName	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
-435	username	mforan	string
-436	fileStage	2	int
-436	submissionFileId	84	int
-436	fileId	41	int
-436	submissionId	15	int
-436	username	mforan	string
-436	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
+432	fileStage	10	int
+432	sourceSubmissionFileId	72	int
+432	submissionFileId	84	int
+432	fileId	40	int
+432	submissionId	14	int
+432	username	dbarnes	string
+432	originalFileName	The Canadian Nutrient File: Nutrient Val.pdf	string
+432	name	The Canadian Nutrient File: Nutrient Val.pdf	string
+433	file	The Canadian Nutrient File: Nutrient Val.pdf	string
+433	name	Daniel Barnes	string
+433	username	dbarnes	string
 437	fileStage	2	int
 437	sourceSubmissionFileId	\N	string
-437	submissionFileId	84	int
+437	submissionFileId	85	int
 437	fileId	41	int
 437	submissionId	15	int
 437	originalFileName	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
 437	username	mforan	string
 438	fileStage	2	int
-438	sourceSubmissionFileId	\N	string
-438	submissionFileId	84	int
+438	submissionFileId	85	int
 438	fileId	41	int
 438	submissionId	15	int
 438	username	mforan	string
-438	originalFileName	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
 438	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
-441	editorName	Daniel Barnes	string
-441	submissionId	15	int
-441	decision	Send to External Review	string
-442	fileStage	4	int
-442	sourceSubmissionFileId	84	int
-442	submissionFileId	85	int
-442	fileId	41	int
-442	submissionId	15	int
-442	originalFileName	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
-442	username	dbarnes	string
-443	fileStage	4	int
-443	submissionFileId	85	int
-443	fileId	41	int
+439	fileStage	2	int
+439	sourceSubmissionFileId	\N	string
+439	submissionFileId	85	int
+439	fileId	41	int
+439	submissionId	15	int
+439	originalFileName	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
+439	username	mforan	string
+440	fileStage	2	int
+440	sourceSubmissionFileId	\N	string
+440	submissionFileId	85	int
+440	fileId	41	int
+440	submissionId	15	int
+440	username	mforan	string
+440	originalFileName	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
+440	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
+443	editorName	Daniel Barnes	string
 443	submissionId	15	int
-443	username	dbarnes	string
-443	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
-446	fileStage	2	int
-446	sourceSubmissionFileId	\N	string
-446	submissionFileId	86	int
-446	fileId	42	int
-446	submissionId	16	int
-446	originalFileName	A Designer's Log: Case Studies in Instructional Design.pdf	string
-446	username	mpower	string
-447	fileStage	2	int
-447	submissionFileId	86	int
-447	fileId	42	int
-447	submissionId	16	int
-447	username	mpower	string
-447	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
+443	decision	Send to External Review	string
+444	fileStage	4	int
+444	sourceSubmissionFileId	85	int
+444	submissionFileId	86	int
+444	fileId	41	int
+444	submissionId	15	int
+444	originalFileName	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
+444	username	dbarnes	string
+445	fileStage	4	int
+445	submissionFileId	86	int
+445	fileId	41	int
+445	submissionId	15	int
+445	username	dbarnes	string
+445	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
 448	fileStage	2	int
 448	sourceSubmissionFileId	\N	string
-448	submissionFileId	86	int
+448	submissionFileId	87	int
 448	fileId	42	int
 448	submissionId	16	int
 448	originalFileName	A Designer's Log: Case Studies in Instructional Design.pdf	string
 448	username	mpower	string
 449	fileStage	2	int
-449	sourceSubmissionFileId	\N	string
-449	submissionFileId	86	int
+449	submissionFileId	87	int
 449	fileId	42	int
 449	submissionId	16	int
 449	username	mpower	string
-449	originalFileName	A Designer's Log: Case Studies in Instructional Design.pdf	string
 449	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
-452	editorName	Daniel Barnes	string
-452	submissionId	16	int
-452	decision	Send to External Review	string
-453	fileStage	4	int
-453	sourceSubmissionFileId	86	int
-453	submissionFileId	87	int
-453	fileId	42	int
-453	submissionId	16	int
-453	originalFileName	A Designer's Log: Case Studies in Instructional Design.pdf	string
-453	username	dbarnes	string
-454	fileStage	4	int
-454	submissionFileId	87	int
-454	fileId	42	int
+450	fileStage	2	int
+450	sourceSubmissionFileId	\N	string
+450	submissionFileId	87	int
+450	fileId	42	int
+450	submissionId	16	int
+450	originalFileName	A Designer's Log: Case Studies in Instructional Design.pdf	string
+450	username	mpower	string
+451	fileStage	2	int
+451	sourceSubmissionFileId	\N	string
+451	submissionFileId	87	int
+451	fileId	42	int
+451	submissionId	16	int
+451	username	mpower	string
+451	originalFileName	A Designer's Log: Case Studies in Instructional Design.pdf	string
+451	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
+454	editorName	Daniel Barnes	string
 454	submissionId	16	int
-454	username	dbarnes	string
-454	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
-455	reviewAssignmentId	21	string
-455	reviewerName	Adela Gallego	string
+454	decision	Send to External Review	string
+455	fileStage	4	int
+455	sourceSubmissionFileId	87	int
+455	submissionFileId	88	int
+455	fileId	42	int
 455	submissionId	16	int
-455	stageId	3	int
-455	round	1	int
-456	reviewAssignmentId	22	string
-456	reviewerName	Al Zacharia	string
+455	originalFileName	A Designer's Log: Case Studies in Instructional Design.pdf	string
+455	username	dbarnes	string
+456	fileStage	4	int
+456	submissionFileId	88	int
+456	fileId	42	int
 456	submissionId	16	int
-456	stageId	3	int
-456	round	1	int
-457	reviewAssignmentId	23	string
-457	reviewerName	Gonzalo Favio	string
+456	username	dbarnes	string
+456	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
+457	reviewAssignmentId	21	string
+457	reviewerName	Adela Gallego	string
 457	submissionId	16	int
 457	stageId	3	int
 457	round	1	int
-458	reviewAssignmentId	21	int
-458	reviewerName	Adela Gallego	string
+458	reviewAssignmentId	22	string
+458	reviewerName	Al Zacharia	string
 458	submissionId	16	int
+458	stageId	3	int
 458	round	1	int
-459	reviewAssignmentId	21	int
-459	reviewerName	Adela Gallego	string
+459	reviewAssignmentId	23	string
+459	reviewerName	Gonzalo Favio	string
 459	submissionId	16	int
+459	stageId	3	int
 459	round	1	int
-462	fileStage	2	int
-462	sourceSubmissionFileId	\N	string
-462	submissionFileId	88	int
-462	fileId	43	int
-462	submissionId	17	int
-462	originalFileName	Preface.pdf	string
-462	username	msmith	string
-463	fileStage	2	int
-463	submissionFileId	88	int
-463	fileId	43	int
-463	submissionId	17	int
-463	username	msmith	string
-463	name	Preface.pdf	string
+460	reviewAssignmentId	21	int
+460	reviewerName	Adela Gallego	string
+460	submissionId	16	int
+460	round	1	int
+461	reviewAssignmentId	21	int
+461	reviewerName	Adela Gallego	string
+461	submissionId	16	int
+461	round	1	int
 464	fileStage	2	int
 464	sourceSubmissionFileId	\N	string
-464	submissionFileId	88	int
+464	submissionFileId	89	int
 464	fileId	43	int
 464	submissionId	17	int
 464	originalFileName	Preface.pdf	string
 464	username	msmith	string
 465	fileStage	2	int
-465	sourceSubmissionFileId	\N	string
-465	submissionFileId	88	int
+465	submissionFileId	89	int
 465	fileId	43	int
 465	submissionId	17	int
 465	username	msmith	string
-465	originalFileName	Preface.pdf	string
 465	name	Preface.pdf	string
 466	fileStage	2	int
 466	sourceSubmissionFileId	\N	string
 466	submissionFileId	89	int
-466	fileId	44	int
+466	fileId	43	int
 466	submissionId	17	int
-466	originalFileName	Introduction.pdf	string
+466	originalFileName	Preface.pdf	string
 466	username	msmith	string
 467	fileStage	2	int
+467	sourceSubmissionFileId	\N	string
 467	submissionFileId	89	int
-467	fileId	44	int
+467	fileId	43	int
 467	submissionId	17	int
 467	username	msmith	string
-467	name	Introduction.pdf	string
+467	originalFileName	Preface.pdf	string
+467	name	Preface.pdf	string
 468	fileStage	2	int
 468	sourceSubmissionFileId	\N	string
-468	submissionFileId	89	int
+468	submissionFileId	90	int
 468	fileId	44	int
 468	submissionId	17	int
 468	originalFileName	Introduction.pdf	string
 468	username	msmith	string
 469	fileStage	2	int
-469	sourceSubmissionFileId	\N	string
-469	submissionFileId	89	int
+469	submissionFileId	90	int
 469	fileId	44	int
 469	submissionId	17	int
 469	username	msmith	string
-469	originalFileName	Introduction.pdf	string
 469	name	Introduction.pdf	string
 470	fileStage	2	int
 470	sourceSubmissionFileId	\N	string
 470	submissionFileId	90	int
-470	fileId	45	int
+470	fileId	44	int
 470	submissionId	17	int
-470	originalFileName	The Emergence of Open Development in a N.pdf	string
+470	originalFileName	Introduction.pdf	string
 470	username	msmith	string
 471	fileStage	2	int
+471	sourceSubmissionFileId	\N	string
 471	submissionFileId	90	int
-471	fileId	45	int
+471	fileId	44	int
 471	submissionId	17	int
 471	username	msmith	string
-471	name	The Emergence of Open Development in a N.pdf	string
+471	originalFileName	Introduction.pdf	string
+471	name	Introduction.pdf	string
 472	fileStage	2	int
 472	sourceSubmissionFileId	\N	string
-472	submissionFileId	90	int
+472	submissionFileId	91	int
 472	fileId	45	int
 472	submissionId	17	int
 472	originalFileName	The Emergence of Open Development in a N.pdf	string
 472	username	msmith	string
 473	fileStage	2	int
-473	sourceSubmissionFileId	\N	string
-473	submissionFileId	90	int
+473	submissionFileId	91	int
 473	fileId	45	int
 473	submissionId	17	int
 473	username	msmith	string
-473	originalFileName	The Emergence of Open Development in a N.pdf	string
 473	name	The Emergence of Open Development in a N.pdf	string
 474	fileStage	2	int
 474	sourceSubmissionFileId	\N	string
 474	submissionFileId	91	int
-474	fileId	46	int
+474	fileId	45	int
 474	submissionId	17	int
-474	originalFileName	Enacting Openness in ICT4D Research.pdf	string
+474	originalFileName	The Emergence of Open Development in a N.pdf	string
 474	username	msmith	string
 475	fileStage	2	int
+475	sourceSubmissionFileId	\N	string
 475	submissionFileId	91	int
-475	fileId	46	int
+475	fileId	45	int
 475	submissionId	17	int
 475	username	msmith	string
-475	name	Enacting Openness in ICT4D Research.pdf	string
+475	originalFileName	The Emergence of Open Development in a N.pdf	string
+475	name	The Emergence of Open Development in a N.pdf	string
 476	fileStage	2	int
 476	sourceSubmissionFileId	\N	string
-476	submissionFileId	91	int
+476	submissionFileId	92	int
 476	fileId	46	int
 476	submissionId	17	int
 476	originalFileName	Enacting Openness in ICT4D Research.pdf	string
 476	username	msmith	string
 477	fileStage	2	int
-477	sourceSubmissionFileId	\N	string
-477	submissionFileId	91	int
+477	submissionFileId	92	int
 477	fileId	46	int
 477	submissionId	17	int
 477	username	msmith	string
-477	originalFileName	Enacting Openness in ICT4D Research.pdf	string
 477	name	Enacting Openness in ICT4D Research.pdf	string
 478	fileStage	2	int
 478	sourceSubmissionFileId	\N	string
 478	submissionFileId	92	int
-478	fileId	47	int
+478	fileId	46	int
 478	submissionId	17	int
-478	originalFileName	Transparency and Development: Ethical Co.pdf	string
+478	originalFileName	Enacting Openness in ICT4D Research.pdf	string
 478	username	msmith	string
 479	fileStage	2	int
+479	sourceSubmissionFileId	\N	string
 479	submissionFileId	92	int
-479	fileId	47	int
+479	fileId	46	int
 479	submissionId	17	int
 479	username	msmith	string
-479	name	Transparency and Development: Ethical Co.pdf	string
+479	originalFileName	Enacting Openness in ICT4D Research.pdf	string
+479	name	Enacting Openness in ICT4D Research.pdf	string
 480	fileStage	2	int
 480	sourceSubmissionFileId	\N	string
-480	submissionFileId	92	int
+480	submissionFileId	93	int
 480	fileId	47	int
 480	submissionId	17	int
 480	originalFileName	Transparency and Development: Ethical Co.pdf	string
 480	username	msmith	string
 481	fileStage	2	int
-481	sourceSubmissionFileId	\N	string
-481	submissionFileId	92	int
+481	submissionFileId	93	int
 481	fileId	47	int
 481	submissionId	17	int
 481	username	msmith	string
-481	originalFileName	Transparency and Development: Ethical Co.pdf	string
 481	name	Transparency and Development: Ethical Co.pdf	string
 482	fileStage	2	int
 482	sourceSubmissionFileId	\N	string
 482	submissionFileId	93	int
-482	fileId	48	int
+482	fileId	47	int
 482	submissionId	17	int
-482	originalFileName	Open Educational Resources: Opportunitie.pdf	string
+482	originalFileName	Transparency and Development: Ethical Co.pdf	string
 482	username	msmith	string
 483	fileStage	2	int
+483	sourceSubmissionFileId	\N	string
 483	submissionFileId	93	int
-483	fileId	48	int
+483	fileId	47	int
 483	submissionId	17	int
 483	username	msmith	string
-483	name	Open Educational Resources: Opportunitie.pdf	string
+483	originalFileName	Transparency and Development: Ethical Co.pdf	string
+483	name	Transparency and Development: Ethical Co.pdf	string
 484	fileStage	2	int
 484	sourceSubmissionFileId	\N	string
-484	submissionFileId	93	int
+484	submissionFileId	94	int
 484	fileId	48	int
 484	submissionId	17	int
 484	originalFileName	Open Educational Resources: Opportunitie.pdf	string
 484	username	msmith	string
 485	fileStage	2	int
-485	sourceSubmissionFileId	\N	string
-485	submissionFileId	93	int
+485	submissionFileId	94	int
 485	fileId	48	int
 485	submissionId	17	int
 485	username	msmith	string
-485	originalFileName	Open Educational Resources: Opportunitie.pdf	string
 485	name	Open Educational Resources: Opportunitie.pdf	string
-495	editorName	Daniel Barnes	string
-495	submissionId	17	int
-495	decision	Send to Internal Review	string
-496	fileStage	19	int
-496	sourceSubmissionFileId	88	int
-496	submissionFileId	94	int
-496	fileId	43	int
-496	submissionId	17	int
-496	originalFileName	Preface.pdf	string
-496	username	dbarnes	string
-497	fileStage	19	int
-497	submissionFileId	94	int
-497	fileId	43	int
+486	fileStage	2	int
+486	sourceSubmissionFileId	\N	string
+486	submissionFileId	94	int
+486	fileId	48	int
+486	submissionId	17	int
+486	originalFileName	Open Educational Resources: Opportunitie.pdf	string
+486	username	msmith	string
+487	fileStage	2	int
+487	sourceSubmissionFileId	\N	string
+487	submissionFileId	94	int
+487	fileId	48	int
+487	submissionId	17	int
+487	username	msmith	string
+487	originalFileName	Open Educational Resources: Opportunitie.pdf	string
+487	name	Open Educational Resources: Opportunitie.pdf	string
+497	editorName	Daniel Barnes	string
 497	submissionId	17	int
-497	username	dbarnes	string
-497	name	Preface.pdf	string
+497	decision	Send to Internal Review	string
 498	fileStage	19	int
 498	sourceSubmissionFileId	89	int
 498	submissionFileId	95	int
-498	fileId	44	int
+498	fileId	43	int
 498	submissionId	17	int
-498	originalFileName	Introduction.pdf	string
+498	originalFileName	Preface.pdf	string
 498	username	dbarnes	string
 499	fileStage	19	int
 499	submissionFileId	95	int
-499	fileId	44	int
+499	fileId	43	int
 499	submissionId	17	int
 499	username	dbarnes	string
-499	name	Introduction.pdf	string
+499	name	Preface.pdf	string
 500	fileStage	19	int
 500	sourceSubmissionFileId	90	int
 500	submissionFileId	96	int
-500	fileId	45	int
+500	fileId	44	int
 500	submissionId	17	int
-500	originalFileName	The Emergence of Open Development in a N.pdf	string
+500	originalFileName	Introduction.pdf	string
 500	username	dbarnes	string
 501	fileStage	19	int
 501	submissionFileId	96	int
-501	fileId	45	int
+501	fileId	44	int
 501	submissionId	17	int
 501	username	dbarnes	string
-501	name	The Emergence of Open Development in a N.pdf	string
+501	name	Introduction.pdf	string
 502	fileStage	19	int
 502	sourceSubmissionFileId	91	int
 502	submissionFileId	97	int
-502	fileId	46	int
+502	fileId	45	int
 502	submissionId	17	int
-502	originalFileName	Enacting Openness in ICT4D Research.pdf	string
+502	originalFileName	The Emergence of Open Development in a N.pdf	string
 502	username	dbarnes	string
 503	fileStage	19	int
 503	submissionFileId	97	int
-503	fileId	46	int
+503	fileId	45	int
 503	submissionId	17	int
 503	username	dbarnes	string
-503	name	Enacting Openness in ICT4D Research.pdf	string
+503	name	The Emergence of Open Development in a N.pdf	string
 504	fileStage	19	int
 504	sourceSubmissionFileId	92	int
 504	submissionFileId	98	int
-504	fileId	47	int
+504	fileId	46	int
 504	submissionId	17	int
-504	originalFileName	Transparency and Development: Ethical Co.pdf	string
+504	originalFileName	Enacting Openness in ICT4D Research.pdf	string
 504	username	dbarnes	string
 505	fileStage	19	int
 505	submissionFileId	98	int
-505	fileId	47	int
+505	fileId	46	int
 505	submissionId	17	int
 505	username	dbarnes	string
-505	name	Transparency and Development: Ethical Co.pdf	string
+505	name	Enacting Openness in ICT4D Research.pdf	string
 506	fileStage	19	int
 506	sourceSubmissionFileId	93	int
 506	submissionFileId	99	int
-506	fileId	48	int
+506	fileId	47	int
 506	submissionId	17	int
-506	originalFileName	Open Educational Resources: Opportunitie.pdf	string
+506	originalFileName	Transparency and Development: Ethical Co.pdf	string
 506	username	dbarnes	string
 507	fileStage	19	int
 507	submissionFileId	99	int
-507	fileId	48	int
+507	fileId	47	int
 507	submissionId	17	int
 507	username	dbarnes	string
-507	name	Open Educational Resources: Opportunitie.pdf	string
-508	reviewAssignmentId	24	string
-508	reviewerName	Julie Janssen	string
+507	name	Transparency and Development: Ethical Co.pdf	string
+508	fileStage	19	int
+508	sourceSubmissionFileId	94	int
+508	submissionFileId	100	int
+508	fileId	48	int
 508	submissionId	17	int
-508	stageId	2	int
-508	round	1	int
-509	reviewAssignmentId	25	string
-509	reviewerName	Paul Hudson	string
+508	originalFileName	Open Educational Resources: Opportunitie.pdf	string
+508	username	dbarnes	string
+509	fileStage	19	int
+509	submissionFileId	100	int
+509	fileId	48	int
 509	submissionId	17	int
-509	stageId	2	int
-509	round	1	int
+509	username	dbarnes	string
+509	name	Open Educational Resources: Opportunitie.pdf	string
+510	reviewAssignmentId	24	string
+510	reviewerName	Julie Janssen	string
+510	submissionId	17	int
+510	stageId	2	int
+510	round	1	int
+511	reviewAssignmentId	25	string
+511	reviewerName	Paul Hudson	string
+511	submissionId	17	int
+511	stageId	2	int
+511	round	1	int
 \.
 
 
@@ -8476,54 +8491,54 @@ COPY public.features (submission_id, assoc_type, assoc_id, seq) FROM stdin;
 --
 
 COPY public.files (file_id, path, mimetype) FROM stdin;
-1	presses/1/monographs/1/6b206a9b1194c.pdf	application/pdf
-2	presses/1/monographs/2/6b206ab907252.pdf	application/pdf
-3	presses/1/monographs/2/6b206ab945590.pdf	application/pdf
-4	presses/1/monographs/2/6b206ab98f7c1.pdf	application/pdf
-5	presses/1/monographs/2/6b206ab9d1810.pdf	application/pdf
-6	presses/1/monographs/3/6b206afac1f54.pdf	application/pdf
-7	presses/1/monographs/4/6b206b1466737.pdf	application/pdf
-8	presses/1/monographs/4/6b206b14a49cf.pdf	application/pdf
-9	presses/1/monographs/4/6b206b14eb77f.pdf	application/pdf
-10	presses/1/monographs/4/6b206b1543533.pdf	application/pdf
-11	presses/1/monographs/5/6b206b565ba1a.pdf	application/pdf
-12	presses/1/monographs/6/6b206b98c7d20.pdf	application/pdf
-13	presses/1/monographs/6/6b206b9913e9e.pdf	application/pdf
-14	presses/1/monographs/6/6b206b9950ba4.pdf	application/pdf
-15	presses/1/monographs/6/6b206b9993e5a.pdf	application/pdf
-16	presses/1/monographs/7/6b206bd3ac2c2.pdf	application/pdf
-17	presses/1/monographs/7/6b206bd3ecb9b.pdf	application/pdf
-18	presses/1/monographs/7/6b206bd436bd5.pdf	application/pdf
-19	presses/1/monographs/7/6b206bd47912d.pdf	application/pdf
-20	presses/1/monographs/7/6b206bd4c4b9e.pdf	application/pdf
-21	presses/1/monographs/8/6b206c15ddcde.pdf	application/pdf
-22	presses/1/monographs/9/6b206c1d2bb19.pdf	application/pdf
-23	presses/1/monographs/9/6b206c1d6c264.pdf	application/pdf
-24	presses/1/monographs/9/6b206c1dae37a.pdf	application/pdf
-25	presses/1/monographs/9/6b206c1e01f66.pdf	application/pdf
-26	presses/1/monographs/9/6b206c1e4fbc5.pdf	application/pdf
-27	presses/1/monographs/10/6b206c547968c.pdf	application/pdf
-28	presses/1/monographs/11/6b206c7cd0924.pdf	application/pdf
-29	presses/1/monographs/12/6b206caeb000e.pdf	application/pdf
-30	presses/1/monographs/12/6b206caeebcd9.pdf	application/pdf
-31	presses/1/monographs/12/6b206caf3ed74.pdf	application/pdf
-32	presses/1/monographs/13/6b206cf33ac06.pdf	application/pdf
-33	presses/1/monographs/13/6b206cf3791c5.pdf	application/pdf
-34	presses/1/monographs/13/6b206cf3c06fc.pdf	application/pdf
-35	presses/1/monographs/14/6b206d414084f.pdf	application/pdf
-36	presses/1/monographs/14/6b206d417e606.pdf	application/pdf
-37	presses/1/monographs/14/6b206d41bc149.pdf	application/pdf
-38	presses/1/monographs/14/6b206d420d6f8.pdf	application/pdf
-39	presses/1/monographs/14/6b206d4253328.pdf	application/pdf
-40	presses/1/monographs/14/6b206d42cb791.pdf	application/pdf
-41	presses/1/monographs/15/6b206d9f38d68.pdf	application/pdf
-42	presses/1/monographs/16/6b206db6885a9.pdf	application/pdf
-43	presses/1/monographs/17/6b206de5df125.pdf	application/pdf
-44	presses/1/monographs/17/6b206de6283ad.pdf	application/pdf
-45	presses/1/monographs/17/6b206de66e971.pdf	application/pdf
-46	presses/1/monographs/17/6b206de6b8735.pdf	application/pdf
-47	presses/1/monographs/17/6b206de70d6df.pdf	application/pdf
-48	presses/1/monographs/17/6b206de75a6fb.pdf	application/pdf
+1	presses/1/monographs/1/6b21e3b5f12ea.pdf	application/pdf
+2	presses/1/monographs/2/6b21e3dc94b4d.pdf	application/pdf
+3	presses/1/monographs/2/6b21e3dcf0145.pdf	application/pdf
+4	presses/1/monographs/2/6b21e3dd662bb.pdf	application/pdf
+5	presses/1/monographs/2/6b21e3ddd8f37.pdf	application/pdf
+6	presses/1/monographs/3/6b21e438942b3.pdf	application/pdf
+7	presses/1/monographs/4/6b21e4572f91b.pdf	application/pdf
+8	presses/1/monographs/4/6b21e457966e1.pdf	application/pdf
+9	presses/1/monographs/4/6b21e4580d373.pdf	application/pdf
+10	presses/1/monographs/4/6b21e458787bb.pdf	application/pdf
+11	presses/1/monographs/5/6b21e4b776d0a.pdf	application/pdf
+12	presses/1/monographs/6/6b21e5148eae9.pdf	application/pdf
+13	presses/1/monographs/6/6b21e514ec303.pdf	application/pdf
+14	presses/1/monographs/6/6b21e5155df14.pdf	application/pdf
+15	presses/1/monographs/6/6b21e515db54c.pdf	application/pdf
+16	presses/1/monographs/7/6b21e565ae1e1.pdf	application/pdf
+17	presses/1/monographs/7/6b21e56613a14.pdf	application/pdf
+18	presses/1/monographs/7/6b21e5667ac12.pdf	application/pdf
+19	presses/1/monographs/7/6b21e566ee29b.pdf	application/pdf
+20	presses/1/monographs/7/6b21e56770e51.pdf	application/pdf
+21	presses/1/monographs/8/6b21e5c361b5f.pdf	application/pdf
+22	presses/1/monographs/9/6b21e5ccaeeb0.pdf	application/pdf
+23	presses/1/monographs/9/6b21e5cd178d3.pdf	application/pdf
+24	presses/1/monographs/9/6b21e5cd7d7fe.pdf	application/pdf
+25	presses/1/monographs/9/6b21e5cdf3b4e.pdf	application/pdf
+26	presses/1/monographs/9/6b21e5ce73cff.pdf	application/pdf
+27	presses/1/monographs/10/6b21e6176018d.pdf	application/pdf
+28	presses/1/monographs/11/6b21e647aa730.pdf	application/pdf
+29	presses/1/monographs/12/6b21e68e36d06.pdf	application/pdf
+30	presses/1/monographs/12/6b21e68e8fef4.pdf	application/pdf
+31	presses/1/monographs/12/6b21e68f0282c.pdf	application/pdf
+32	presses/1/monographs/13/6b21e6eeaa94d.pdf	application/pdf
+33	presses/1/monographs/13/6b21e6ef13bfe.pdf	application/pdf
+34	presses/1/monographs/13/6b21e6ef7e99c.pdf	application/pdf
+35	presses/1/monographs/14/6b21e76277b12.pdf	application/pdf
+36	presses/1/monographs/14/6b21e762e0947.pdf	application/pdf
+37	presses/1/monographs/14/6b21e7635268a.pdf	application/pdf
+38	presses/1/monographs/14/6b21e763bc3c9.pdf	application/pdf
+39	presses/1/monographs/14/6b21e7644087d.pdf	application/pdf
+40	presses/1/monographs/14/6b21e7650ff48.pdf	application/pdf
+41	presses/1/monographs/15/6b21e7f66e6e5.pdf	application/pdf
+42	presses/1/monographs/16/6b21e814acea9.pdf	application/pdf
+43	presses/1/monographs/17/6b21e85228c33.pdf	application/pdf
+44	presses/1/monographs/17/6b21e85284fe2.pdf	application/pdf
+45	presses/1/monographs/17/6b21e852efb6d.pdf	application/pdf
+46	presses/1/monographs/17/6b21e853729a8.pdf	application/pdf
+47	presses/1/monographs/17/6b21e853e87b8.pdf	application/pdf
+48	presses/1/monographs/17/6b21e854772b3.pdf	application/pdf
 \.
 
 
@@ -8533,24 +8548,24 @@ COPY public.files (file_id, path, mimetype) FROM stdin;
 
 COPY public.filter_groups (filter_group_id, symbolic, display_name, description, input_type, output_type) FROM stdin;
 1	publicationFormat=>dc11	plugins.metadata.dc11.publicationFormatAdapter.displayName	plugins.metadata.dc11.publicationFormatAdapter.description	class::classes.publicationFormat.PublicationFormat	metadata::plugins.metadata.dc11.schema.Dc11Schema(PUBLICATION_FORMAT)
-2	monograph=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/native/native.xsd)
-3	native-xml=>monograph	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.submission.Submission[]
-4	author=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.monograph.Author[]	xml::schema(plugins/importexport/native/native.xsd)
-5	native-xml=>author	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.monograph.Author[]
-6	publication-format=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.publicationFormat.PublicationFormat	xml::schema(plugins/importexport/native/native.xsd)
-7	native-xml=>PublicationFormat	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.publicationFormat.PublicationFormat[]
-8	SubmissionFile=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::lib.pkp.classes.submission.SubmissionFile	xml::schema(plugins/importexport/native/native.xsd)
-9	native-xml=>SubmissionFile	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::lib.pkp.classes.submission.SubmissionFile
-10	monograph=>onix30-xml	plugins.importexport.onix30.displayName	plugins.importexport.onix30.description	class::classes.submission.Submission	xml::schema(plugins/importexport/native/ONIX_BookProduct_3.0_reference_notstrict.xsd)
-11	publication=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.publication.Publication	xml::schema(plugins/importexport/native/native.xsd)
-12	native-xml=>Publication	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.publication.Publication
-13	chapter=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.monograph.Chapter[]	xml::schema(plugins/importexport/native/native.xsd)
-14	native-xml=>chapter	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.monograph.Chapter
-15	monographs=>onix30-xml	plugins.importexport.onix30.displayName	plugins.importexport.onix30.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/onix30/ONIX_BookProduct_3.0_reference.xsd)
-16	user=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.user.User[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
-17	user-xml=>user	plugins.importexport.users.displayName	plugins.importexport.users.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::classes.users.User[]
-18	usergroup=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.security.UserGroup[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
-19	user-xml=>usergroup	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::lib.pkp.classes.security.UserGroup[]
+2	monographs=>onix30-xml	plugins.importexport.onix30.displayName	plugins.importexport.onix30.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/onix30/ONIX_BookProduct_3.0_reference.xsd)
+3	user=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.user.User[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
+4	user-xml=>user	plugins.importexport.users.displayName	plugins.importexport.users.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::classes.users.User[]
+5	usergroup=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.security.UserGroup[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
+6	user-xml=>usergroup	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::lib.pkp.classes.security.UserGroup[]
+7	monograph=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/native/native.xsd)
+8	native-xml=>monograph	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.submission.Submission[]
+9	author=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.monograph.Author[]	xml::schema(plugins/importexport/native/native.xsd)
+10	native-xml=>author	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.monograph.Author[]
+11	publication-format=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.publicationFormat.PublicationFormat	xml::schema(plugins/importexport/native/native.xsd)
+12	native-xml=>PublicationFormat	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.publicationFormat.PublicationFormat[]
+13	SubmissionFile=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::lib.pkp.classes.submission.SubmissionFile	xml::schema(plugins/importexport/native/native.xsd)
+14	native-xml=>SubmissionFile	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::lib.pkp.classes.submission.SubmissionFile
+15	monograph=>onix30-xml	plugins.importexport.onix30.displayName	plugins.importexport.onix30.description	class::classes.submission.Submission	xml::schema(plugins/importexport/native/ONIX_BookProduct_3.0_reference_notstrict.xsd)
+16	publication=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.publication.Publication	xml::schema(plugins/importexport/native/native.xsd)
+17	native-xml=>Publication	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.publication.Publication
+18	chapter=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.monograph.Chapter[]	xml::schema(plugins/importexport/native/native.xsd)
+19	native-xml=>chapter	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.monograph.Chapter
 \.
 
 
@@ -8568,24 +8583,24 @@ COPY public.filter_settings (filter_id, locale, setting_name, setting_value, set
 
 COPY public.filters (filter_id, filter_group_id, context_id, display_name, class_name, is_template, parent_filter_id, seq) FROM stdin;
 1	1	0	Extract metadata from a(n) PublicationFormat	plugins.metadata.dc11.filter.Dc11SchemaPublicationFormatAdapter	0	0	0
-2	2	0	Native XML submission export	plugins.importexport.native.filter.MonographNativeXmlFilter	0	0	0
-3	3	0	Native XML submission import	plugins.importexport.native.filter.NativeXmlMonographFilter	0	0	0
-4	4	0	Native XML author export	plugins.importexport.native.filter.AuthorNativeXmlFilter	0	0	0
-5	5	0	Native XML author import	plugins.importexport.native.filter.NativeXmlAuthorFilter	0	0	0
-6	6	0	Native XML representation export	plugins.importexport.native.filter.PublicationFormatNativeXmlFilter	0	0	0
-7	7	0	Native XML representation import	plugins.importexport.native.filter.NativeXmlPublicationFormatFilter	0	0	0
-8	9	0	Native XML submission file import	plugins.importexport.native.filter.NativeXmlMonographFileFilter	0	0	0
-9	8	0	Native XML submission file export	lib.pkp.plugins.importexport.native.filter.SubmissionFileNativeXmlFilter	0	0	0
-10	10	0	ONIX 3.0 XML monograph export	plugins.importexport.onix30.filter.MonographONIX30XmlFilter	0	0	0
-11	11	0	Native XML Publication export	plugins.importexport.native.filter.PublicationNativeXmlFilter	0	0	0
-12	12	0	Native XML publication import	plugins.importexport.native.filter.NativeXmlPublicationFilter	0	0	0
-13	13	0	Native XML chapter export	plugins.importexport.native.filter.ChapterNativeXmlFilter	0	0	0
-14	14	0	Native XML Chapter import	plugins.importexport.native.filter.NativeXmlChapterFilter	0	0	0
+2	2	0	ONIX 3.0 XML monograph export	plugins.importexport.onix30.filter.MonographONIX30XmlFilter	0	0	0
+3	3	0	User XML user export	lib.pkp.plugins.importexport.users.filter.PKPUserUserXmlFilter	0	0	0
+4	4	0	User XML user import	lib.pkp.plugins.importexport.users.filter.UserXmlPKPUserFilter	0	0	0
+5	5	0	Native XML user group export	lib.pkp.plugins.importexport.users.filter.UserGroupNativeXmlFilter	0	0	0
+6	6	0	Native XML user group import	lib.pkp.plugins.importexport.users.filter.NativeXmlUserGroupFilter	0	0	0
+7	7	0	Native XML submission export	plugins.importexport.native.filter.MonographNativeXmlFilter	0	0	0
+8	8	0	Native XML submission import	plugins.importexport.native.filter.NativeXmlMonographFilter	0	0	0
+9	9	0	Native XML author export	plugins.importexport.native.filter.AuthorNativeXmlFilter	0	0	0
+10	10	0	Native XML author import	plugins.importexport.native.filter.NativeXmlAuthorFilter	0	0	0
+11	11	0	Native XML representation export	plugins.importexport.native.filter.PublicationFormatNativeXmlFilter	0	0	0
+12	12	0	Native XML representation import	plugins.importexport.native.filter.NativeXmlPublicationFormatFilter	0	0	0
+13	14	0	Native XML submission file import	plugins.importexport.native.filter.NativeXmlMonographFileFilter	0	0	0
+14	13	0	Native XML submission file export	lib.pkp.plugins.importexport.native.filter.SubmissionFileNativeXmlFilter	0	0	0
 15	15	0	ONIX 3.0 XML monograph export	plugins.importexport.onix30.filter.MonographONIX30XmlFilter	0	0	0
-16	16	0	User XML user export	lib.pkp.plugins.importexport.users.filter.PKPUserUserXmlFilter	0	0	0
-17	17	0	User XML user import	lib.pkp.plugins.importexport.users.filter.UserXmlPKPUserFilter	0	0	0
-18	18	0	Native XML user group export	lib.pkp.plugins.importexport.users.filter.UserGroupNativeXmlFilter	0	0	0
-19	19	0	Native XML user group import	lib.pkp.plugins.importexport.users.filter.NativeXmlUserGroupFilter	0	0	0
+16	16	0	Native XML Publication export	plugins.importexport.native.filter.PublicationNativeXmlFilter	0	0	0
+17	17	0	Native XML publication import	plugins.importexport.native.filter.NativeXmlPublicationFilter	0	0	0
+18	18	0	Native XML chapter export	plugins.importexport.native.filter.ChapterNativeXmlFilter	0	0	0
+19	19	0	Native XML Chapter import	plugins.importexport.native.filter.NativeXmlChapterFilter	0	0	0
 \.
 
 
@@ -8846,7 +8861,7 @@ COPY public.new_releases (submission_id, assoc_type, assoc_id) FROM stdin;
 --
 
 COPY public.notes (note_id, assoc_type, assoc_id, user_id, date_created, date_modified, title, contents) FROM stdin;
-1	1048586	1	6	2026-12-14 22:20:55	2026-12-14 22:20:55	Recommendation	<p>Daniel Barnes, David Buskins:<br><br>The recommendation regarding the submission to Public Knowledge Press, "The Information Literacy User’s Guide" is: Send to External Review</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
+1	1048586	1	6	2026-12-16 01:11:49	2026-12-16 01:11:49	Recommendation	<p>Daniel Barnes, David Buskins:<br><br>The recommendation regarding the submission to Public Knowledge Press, "The Information Literacy User’s Guide" is: Send to External Review</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="{$ldelim}$contextUrl{$rdelim}">{$ldelim}$contextName{$rdelim}</a>
 \.
 
 
@@ -8895,124 +8910,124 @@ COPY public.notification_subscription_settings (setting_id, setting_name, settin
 --
 
 COPY public.notifications (notification_id, context_id, user_id, level, type, date_created, date_read, assoc_type, assoc_id) FROM stdin;
-40	1	20	2	16777231	2026-12-14 22:17:15	\N	1048585	2
-39	1	0	2	16777236	2026-12-14 22:17:14	2026-12-14 22:17:16	523	2
-41	1	11	3	16777227	2026-12-14 22:17:20	\N	517	2
-78	1	22	2	16777235	2026-12-14 22:18:52	\N	1048585	4
-43	1	12	3	16777227	2026-12-14 22:17:24	\N	517	3
-79	1	3	2	16777254	2026-12-14 22:18:52	\N	1048585	4
-238	1	3	2	16777217	2026-12-14 22:26:20	\N	1048585	13
-66	1	0	2	16777245	2026-12-14 22:18:29	2026-12-14 22:18:53	1048585	4
-143	1	0	2	16777236	2026-12-14 22:21:57	2026-12-14 22:21:58	523	8
-145	1	10	3	16777227	2026-12-14 22:22:02	\N	517	8
-50	1	3	2	16777217	2026-12-14 22:17:50	\N	1048585	3
-11	1	3	2	16777217	2026-12-14 22:16:06	\N	1048585	1
-12	1	0	2	16777243	2026-12-14 22:16:06	\N	1048585	1
-13	1	0	2	16777245	2026-12-14 22:16:06	\N	1048585	1
-51	1	0	2	16777243	2026-12-14 22:17:50	\N	1048585	3
-14	1	0	2	16777236	2026-12-14 22:16:10	2026-12-14 22:16:11	523	1
-16	1	12	3	16777227	2026-12-14 22:16:14	\N	517	1
-52	1	0	2	16777245	2026-12-14 22:17:50	\N	1048585	3
-147	1	25	2	16777230	2026-12-14 22:22:04	\N	1048585	7
-18	1	19	2	16777230	2026-12-14 22:16:16	\N	1048585	1
-19	1	3	2	16777251	2026-12-14 22:16:16	2026-12-14 22:16:17	1048585	1
-148	1	3	2	16777251	2026-12-14 22:22:04	2026-12-14 22:22:05	1048585	7
-150	1	3	2	16777217	2026-12-14 22:22:15	\N	1048585	8
-151	1	0	2	16777243	2026-12-14 22:22:15	\N	1048585	8
-152	1	0	2	16777245	2026-12-14 22:22:15	\N	1048585	8
-140	1	3	2	16777217	2026-12-14 22:21:51	\N	1048585	7
-141	1	0	2	16777243	2026-12-14 22:21:51	\N	1048585	7
-142	1	0	2	16777245	2026-12-14 22:21:51	\N	1048585	7
-172	1	26	2	16777229	2026-12-14 22:23:08	\N	1048585	9
-87	1	3	2	16777217	2026-12-14 22:19:25	\N	1048585	5
-64	1	3	2	16777217	2026-12-14 22:18:29	\N	1048585	4
-65	1	0	2	16777243	2026-12-14 22:18:29	\N	1048585	4
-67	1	0	2	16777236	2026-12-14 22:18:34	2026-12-14 22:18:35	523	3
-69	1	9	3	16777227	2026-12-14 22:18:39	\N	517	4
-171	1	0	2	16777236	2026-12-14 22:23:08	2026-12-14 22:23:10	523	9
-36	1	3	2	16777217	2026-12-14 22:17:09	\N	1048585	2
-37	1	0	2	16777243	2026-12-14 22:17:09	\N	1048585	2
-38	1	0	2	16777245	2026-12-14 22:17:09	\N	1048585	2
-71	1	0	2	16777236	2026-12-14 22:18:40	2026-12-14 22:18:42	523	4
-73	1	11	3	16777227	2026-12-14 22:18:45	\N	517	5
-188	1	0	2	16777243	2026-12-14 22:24:04	\N	1048585	11
-90	1	0	2	16777236	2026-12-14 22:19:30	2026-12-14 22:19:31	523	5
-92	1	8	3	16777227	2026-12-14 22:19:34	\N	517	6
-94	1	0	2	16777236	2026-12-14 22:19:35	2026-12-14 22:19:36	523	6
-96	1	12	3	16777227	2026-12-14 22:19:40	\N	517	7
-167	1	3	2	16777217	2026-12-14 22:23:02	\N	1048585	9
-168	1	4	2	16777217	2026-12-14 22:23:03	\N	1048585	9
-169	1	0	2	16777243	2026-12-14 22:23:03	\N	1048585	9
-170	1	0	2	16777245	2026-12-14 22:23:03	\N	1048585	9
-101	1	23	2	16777235	2026-12-14 22:19:47	\N	1048585	5
-102	1	3	2	16777254	2026-12-14 22:19:47	\N	1048585	5
-189	1	0	2	16777245	2026-12-14 22:24:04	\N	1048585	11
-105	1	0	2	16777246	2026-12-14 22:20:03	\N	1048585	5
-182	1	3	2	16777217	2026-12-14 22:23:51	\N	1048585	10
-183	1	0	2	16777243	2026-12-14 22:23:51	\N	1048585	10
-184	1	0	2	16777245	2026-12-14 22:23:51	\N	1048585	10
-117	1	3	2	16777217	2026-12-14 22:20:39	\N	1048585	6
-118	1	4	2	16777217	2026-12-14 22:20:39	\N	1048585	6
-119	1	0	2	16777243	2026-12-14 22:20:40	\N	1048585	6
-120	1	0	2	16777245	2026-12-14 22:20:40	\N	1048585	6
-122	1	24	2	16777229	2026-12-14 22:20:44	\N	1048585	6
-121	1	0	2	16777236	2026-12-14 22:20:44	2026-12-14 22:20:46	523	7
-124	1	3	3	16777249	2026-12-14 22:20:55	\N	1048586	1
-125	1	4	3	16777249	2026-12-14 22:20:55	\N	1048586	1
-190	1	0	2	16777236	2026-12-14 22:24:08	2026-12-14 22:24:09	523	10
-187	1	3	2	16777217	2026-12-14 22:24:04	\N	1048585	11
-192	1	9	3	16777227	2026-12-14 22:24:12	\N	517	9
-194	1	0	2	16777236	2026-12-14 22:24:13	2026-12-14 22:24:14	523	11
-201	1	3	2	16777219	2026-12-14 22:24:33	\N	517	11
-200	1	3	2	16777219	2026-12-14 22:24:27	\N	517	10
-202	1	28	2	16777230	2026-12-14 22:24:39	\N	1048585	11
-203	1	3	2	16777251	2026-12-14 22:24:39	2026-12-14 22:24:40	1048585	11
-217	1	3	2	16777217	2026-12-14 22:25:23	\N	1048585	12
-218	1	0	2	16777243	2026-12-14 22:25:23	\N	1048585	12
-219	1	0	2	16777245	2026-12-14 22:25:23	\N	1048585	12
-221	1	29	2	16777229	2026-12-14 22:25:28	\N	1048585	12
-220	1	0	2	16777236	2026-12-14 22:25:28	2026-12-14 22:25:29	523	12
-222	1	7	3	16777227	2026-12-14 22:25:33	\N	517	12
-239	1	0	2	16777243	2026-12-14 22:26:20	\N	1048585	13
-240	1	0	2	16777245	2026-12-14 22:26:20	\N	1048585	13
-226	1	9	3	16777227	2026-12-14 22:25:41	\N	517	14
-228	1	3	2	16777219	2026-12-14 22:25:49	\N	517	13
-241	1	0	2	16777236	2026-12-14 22:26:25	2026-12-14 22:26:26	523	13
-243	1	8	3	16777227	2026-12-14 22:26:30	\N	517	15
-245	1	0	2	16777236	2026-12-14 22:26:31	2026-12-14 22:26:32	523	14
-249	1	11	3	16777227	2026-12-14 22:26:40	\N	517	17
-285	1	0	2	16777246	2026-12-14 22:28:41	\N	1048585	14
-253	1	3	2	16777219	2026-12-14 22:26:51	\N	517	16
-254	1	3	2	16777219	2026-12-14 22:26:58	\N	517	18
-255	1	30	2	16777230	2026-12-14 22:27:05	\N	1048585	13
-256	1	3	2	16777251	2026-12-14 22:27:05	2026-12-14 22:27:07	1048585	13
-289	1	3	2	16777217	2026-12-14 22:28:59	\N	1048585	15
-290	1	0	2	16777243	2026-12-14 22:28:59	\N	1048585	15
-291	1	0	2	16777245	2026-12-14 22:28:59	\N	1048585	15
-293	1	32	2	16777231	2026-12-14 22:29:04	\N	1048585	15
-267	1	3	2	16777217	2026-12-14 22:27:43	\N	1048585	14
-270	1	0	2	16777236	2026-12-14 22:27:49	2026-12-14 22:27:50	523	15
-272	1	7	3	16777227	2026-12-14 22:27:54	\N	517	19
-292	1	0	2	16777236	2026-12-14 22:29:04	2026-12-14 22:29:05	523	17
-274	1	0	2	16777236	2026-12-14 22:27:55	2026-12-14 22:27:56	523	16
-276	1	11	3	16777227	2026-12-14 22:28:00	\N	517	20
-281	1	31	2	16777235	2026-12-14 22:28:07	\N	1048585	14
-282	1	3	2	16777254	2026-12-14 22:28:07	\N	1048585	14
-299	1	3	2	16777217	2026-12-14 22:29:29	\N	1048585	16
-300	1	0	2	16777243	2026-12-14 22:29:29	\N	1048585	16
-301	1	0	2	16777245	2026-12-14 22:29:29	\N	1048585	16
-303	1	33	2	16777231	2026-12-14 22:29:33	\N	1048585	16
-302	1	0	2	16777236	2026-12-14 22:29:33	2026-12-14 22:29:35	523	18
-306	1	11	3	16777227	2026-12-14 22:29:41	\N	517	22
-308	1	12	3	16777227	2026-12-14 22:29:45	\N	517	23
-310	1	3	2	16777219	2026-12-14 22:29:52	\N	517	21
-330	1	3	2	16777217	2026-12-14 22:30:56	\N	1048585	17
-331	1	0	2	16777243	2026-12-14 22:30:56	\N	1048585	17
-332	1	0	2	16777245	2026-12-14 22:30:56	\N	1048585	17
-334	1	34	2	16777229	2026-12-14 22:31:03	\N	1048585	17
-333	1	0	2	16777236	2026-12-14 22:31:02	2026-12-14 22:31:04	523	19
-335	1	7	3	16777227	2026-12-14 22:31:08	\N	517	24
-337	1	8	3	16777227	2026-12-14 22:31:13	\N	517	25
+117	1	3	2	16777217	2026-12-16 01:11:24	\N	1048585	6
+118	1	4	2	16777217	2026-12-16 01:11:24	\N	1048585	6
+119	1	0	2	16777243	2026-12-16 01:11:24	\N	1048585	6
+105	1	0	2	16777246	2026-12-16 01:10:37	\N	1048585	5
+36	1	3	2	16777217	2026-12-16 01:06:33	\N	1048585	2
+37	1	0	2	16777243	2026-12-16 01:06:34	\N	1048585	2
+38	1	0	2	16777245	2026-12-16 01:06:34	\N	1048585	2
+40	1	20	2	16777231	2026-12-16 01:06:42	\N	1048585	2
+39	1	0	2	16777236	2026-12-16 01:06:42	2026-12-16 01:06:45	523	2
+41	1	11	3	16777227	2026-12-16 01:06:50	\N	517	2
+120	1	0	2	16777245	2026-12-16 01:11:24	\N	1048585	6
+43	1	12	3	16777227	2026-12-16 01:06:56	\N	517	3
+122	1	24	2	16777229	2026-12-16 01:11:32	\N	1048585	6
+121	1	0	2	16777236	2026-12-16 01:11:32	2026-12-16 01:11:35	523	7
+228	1	3	2	16777219	2026-12-16 01:18:30	\N	517	13
+78	1	22	2	16777235	2026-12-16 01:08:56	\N	1048585	4
+140	1	3	2	16777217	2026-12-16 01:13:04	\N	1048585	7
+79	1	3	2	16777254	2026-12-16 01:08:56	\N	1048585	4
+11	1	3	2	16777217	2026-12-16 01:05:07	\N	1048585	1
+12	1	0	2	16777243	2026-12-16 01:05:07	\N	1048585	1
+13	1	0	2	16777245	2026-12-16 01:05:07	\N	1048585	1
+124	1	3	3	16777249	2026-12-16 01:11:49	\N	1048586	1
+14	1	0	2	16777236	2026-12-16 01:05:13	2026-12-16 01:05:15	523	1
+16	1	12	3	16777227	2026-12-16 01:05:18	\N	517	1
+66	1	0	2	16777245	2026-12-16 01:08:19	2026-12-16 01:08:58	1048585	4
+125	1	4	3	16777249	2026-12-16 01:11:49	\N	1048586	1
+18	1	19	2	16777230	2026-12-16 01:05:20	\N	1048585	1
+19	1	3	2	16777251	2026-12-16 01:05:20	2026-12-16 01:05:21	1048585	1
+141	1	0	2	16777243	2026-12-16 01:13:04	\N	1048585	7
+50	1	3	2	16777217	2026-12-16 01:07:27	\N	1048585	3
+51	1	0	2	16777243	2026-12-16 01:07:27	\N	1048585	3
+52	1	0	2	16777245	2026-12-16 01:07:27	\N	1048585	3
+142	1	0	2	16777245	2026-12-16 01:13:04	\N	1048585	7
+143	1	0	2	16777236	2026-12-16 01:13:13	2026-12-16 01:13:16	523	8
+145	1	10	3	16777227	2026-12-16 01:13:21	\N	517	8
+172	1	26	2	16777229	2026-12-16 01:14:53	\N	1048585	9
+147	1	25	2	16777230	2026-12-16 01:13:24	\N	1048585	7
+148	1	3	2	16777251	2026-12-16 01:13:24	2026-12-16 01:13:26	1048585	7
+64	1	3	2	16777217	2026-12-16 01:08:19	\N	1048585	4
+65	1	0	2	16777243	2026-12-16 01:08:19	\N	1048585	4
+67	1	0	2	16777236	2026-12-16 01:08:27	2026-12-16 01:08:29	523	3
+69	1	9	3	16777227	2026-12-16 01:08:34	\N	517	4
+171	1	0	2	16777236	2026-12-16 01:14:52	2026-12-16 01:14:55	523	9
+150	1	3	2	16777217	2026-12-16 01:13:41	\N	1048585	8
+71	1	0	2	16777236	2026-12-16 01:08:36	2026-12-16 01:08:39	523	4
+73	1	11	3	16777227	2026-12-16 01:08:43	\N	517	5
+151	1	0	2	16777243	2026-12-16 01:13:41	\N	1048585	8
+87	1	3	2	16777217	2026-12-16 01:09:38	\N	1048585	5
+152	1	0	2	16777245	2026-12-16 01:13:41	\N	1048585	8
+90	1	0	2	16777236	2026-12-16 01:09:45	2026-12-16 01:09:46	523	5
+92	1	8	3	16777227	2026-12-16 01:09:51	\N	517	6
+94	1	0	2	16777236	2026-12-16 01:09:53	2026-12-16 01:09:55	523	6
+96	1	12	3	16777227	2026-12-16 01:10:00	\N	517	7
+188	1	0	2	16777243	2026-12-16 01:16:01	\N	1048585	11
+101	1	23	2	16777235	2026-12-16 01:10:11	\N	1048585	5
+102	1	3	2	16777254	2026-12-16 01:10:11	\N	1048585	5
+189	1	0	2	16777245	2026-12-16 01:16:01	\N	1048585	11
+167	1	3	2	16777217	2026-12-16 01:14:43	\N	1048585	9
+168	1	4	2	16777217	2026-12-16 01:14:44	\N	1048585	9
+169	1	0	2	16777243	2026-12-16 01:14:44	\N	1048585	9
+170	1	0	2	16777245	2026-12-16 01:14:44	\N	1048585	9
+182	1	3	2	16777217	2026-12-16 01:15:44	\N	1048585	10
+183	1	0	2	16777243	2026-12-16 01:15:44	\N	1048585	10
+184	1	0	2	16777245	2026-12-16 01:15:44	\N	1048585	10
+190	1	0	2	16777236	2026-12-16 01:16:07	2026-12-16 01:16:08	523	10
+187	1	3	2	16777217	2026-12-16 01:16:01	\N	1048585	11
+192	1	9	3	16777227	2026-12-16 01:16:12	\N	517	9
+194	1	0	2	16777236	2026-12-16 01:16:14	2026-12-16 01:16:15	523	11
+201	1	3	2	16777219	2026-12-16 01:16:42	\N	517	11
+200	1	3	2	16777219	2026-12-16 01:16:33	\N	517	10
+202	1	28	2	16777230	2026-12-16 01:16:52	\N	1048585	11
+203	1	3	2	16777251	2026-12-16 01:16:52	2026-12-16 01:16:53	1048585	11
+217	1	3	2	16777217	2026-12-16 01:17:52	\N	1048585	12
+218	1	0	2	16777243	2026-12-16 01:17:52	\N	1048585	12
+219	1	0	2	16777245	2026-12-16 01:17:52	\N	1048585	12
+221	1	29	2	16777229	2026-12-16 01:18:01	\N	1048585	12
+220	1	0	2	16777236	2026-12-16 01:18:01	2026-12-16 01:18:03	523	12
+222	1	7	3	16777227	2026-12-16 01:18:08	\N	517	12
+308	1	12	3	16777227	2026-12-16 01:24:17	\N	517	23
+226	1	9	3	16777227	2026-12-16 01:18:19	\N	517	14
+274	1	0	2	16777236	2026-12-16 01:21:34	2026-12-16 01:21:37	523	16
+276	1	11	3	16777227	2026-12-16 01:21:42	\N	517	20
+330	1	3	2	16777217	2026-12-16 01:25:56	\N	1048585	17
+331	1	0	2	16777243	2026-12-16 01:25:56	\N	1048585	17
+332	1	0	2	16777245	2026-12-16 01:25:56	\N	1048585	17
+238	1	3	2	16777217	2026-12-16 01:19:12	\N	1048585	13
+239	1	0	2	16777243	2026-12-16 01:19:12	\N	1048585	13
+240	1	0	2	16777245	2026-12-16 01:19:12	\N	1048585	13
+241	1	0	2	16777236	2026-12-16 01:19:21	2026-12-16 01:19:23	523	13
+243	1	8	3	16777227	2026-12-16 01:19:28	\N	517	15
+334	1	34	2	16777229	2026-12-16 01:26:08	\N	1048585	17
+333	1	0	2	16777236	2026-12-16 01:26:08	2026-12-16 01:26:11	523	19
+335	1	7	3	16777227	2026-12-16 01:26:17	\N	517	24
+245	1	0	2	16777236	2026-12-16 01:19:30	2026-12-16 01:19:32	523	14
+337	1	8	3	16777227	2026-12-16 01:26:23	\N	517	25
+249	1	11	3	16777227	2026-12-16 01:19:42	\N	517	17
+310	1	3	2	16777219	2026-12-16 01:24:26	\N	517	21
+281	1	31	2	16777235	2026-12-16 01:21:54	\N	1048585	14
+253	1	3	2	16777219	2026-12-16 01:19:59	\N	517	16
+254	1	3	2	16777219	2026-12-16 01:20:10	\N	517	18
+255	1	30	2	16777230	2026-12-16 01:20:23	\N	1048585	13
+256	1	3	2	16777251	2026-12-16 01:20:23	2026-12-16 01:20:25	1048585	13
+282	1	3	2	16777254	2026-12-16 01:21:54	\N	1048585	14
+285	1	0	2	16777246	2026-12-16 01:22:54	\N	1048585	14
+267	1	3	2	16777217	2026-12-16 01:21:15	\N	1048585	14
+270	1	0	2	16777236	2026-12-16 01:21:25	2026-12-16 01:21:27	523	15
+272	1	7	3	16777227	2026-12-16 01:21:32	\N	517	19
+289	1	3	2	16777217	2026-12-16 01:23:16	\N	1048585	15
+290	1	0	2	16777243	2026-12-16 01:23:16	\N	1048585	15
+291	1	0	2	16777245	2026-12-16 01:23:16	\N	1048585	15
+293	1	32	2	16777231	2026-12-16 01:23:23	\N	1048585	15
+292	1	0	2	16777236	2026-12-16 01:23:23	2026-12-16 01:23:25	523	17
+299	1	3	2	16777217	2026-12-16 01:23:53	\N	1048585	16
+300	1	0	2	16777243	2026-12-16 01:23:54	\N	1048585	16
+301	1	0	2	16777245	2026-12-16 01:23:54	\N	1048585	16
+303	1	33	2	16777231	2026-12-16 01:24:02	\N	1048585	16
+302	1	0	2	16777236	2026-12-16 01:24:02	2026-12-16 01:24:03	523	18
+306	1	11	3	16777227	2026-12-16 01:24:12	\N	517	22
 \.
 
 
@@ -9029,48 +9044,48 @@ COPY public.oai_resumption_tokens (token, expire, record_offset, params) FROM st
 --
 
 COPY public.plugin_settings (plugin_name, context_id, setting_name, setting_value, setting_type) FROM stdin;
+defaultthemeplugin	0	enabled	1	bool
+usageeventplugin	0	enabled	1	bool
+tinymceplugin	0	enabled	1	bool
+acronplugin	0	enabled	1	bool
 usagestatsplugin	0	enabled	1	bool
 usagestatsplugin	0	createLogFiles	1	bool
 usagestatsplugin	0	accessLogFileParseRegex	/^(?P<ip>\\S+) \\S+ \\S+ \\[(?P<date>.*?)\\] "\\S+ (?P<url>\\S+).*?" (?P<returnCode>\\S+) \\S+ ".*?" "(?P<userAgent>.*?)"/	string
 usagestatsplugin	0	optionalColumns	["city","region"]	object
 usagestatsplugin	0	chartType	bar	string
 usagestatsplugin	0	datasetMaxCount	4	string
-defaultthemeplugin	0	enabled	1	bool
-usageeventplugin	0	enabled	1	bool
-acronplugin	0	enabled	1	bool
-tinymceplugin	0	enabled	1	bool
-developedbyblockplugin	0	enabled	0	bool
-developedbyblockplugin	0	seq	0	int
-developedbyblockplugin	0	context	1	int
 languagetoggleblockplugin	0	enabled	1	bool
 languagetoggleblockplugin	0	seq	4	int
 languagetoggleblockplugin	0	context	1	int
+developedbyblockplugin	0	enabled	0	bool
+developedbyblockplugin	0	seq	0	int
+developedbyblockplugin	0	context	1	int
 acronplugin	0	crontab	[{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"lib.pkp.classes.task.ReviewReminder","frequency":{"hour":24},"args":[]},{"className":"lib.pkp.classes.task.PublishSubmissions","frequency":{"hour":24},"args":[]},{"className":"lib.pkp.classes.task.StatisticsReport","frequency":{"day":"1"},"args":[]}]	object
-defaultthemeplugin	1	enabled	1	bool
 tinymceplugin	1	enabled	1	bool
-informationblockplugin	1	enabled	1	bool
-informationblockplugin	1	seq	7	int
-informationblockplugin	1	context	1	int
+defaultthemeplugin	1	enabled	1	bool
 browseblockplugin	1	enabled	1	bool
 browseblockplugin	1	seq	1	int
 browseblockplugin	1	context	1	int
 browseblockplugin	1	browseNewReleases	1	bool
 browseblockplugin	1	browseCategories	1	bool
 browseblockplugin	1	browseSeries	1	bool
-developedbyblockplugin	1	enabled	0	bool
-developedbyblockplugin	1	seq	0	int
-developedbyblockplugin	1	context	1	int
 languagetoggleblockplugin	1	enabled	1	bool
 languagetoggleblockplugin	1	seq	4	int
 languagetoggleblockplugin	1	context	1	int
+developedbyblockplugin	1	enabled	0	bool
+developedbyblockplugin	1	seq	0	int
+developedbyblockplugin	1	context	1	int
+informationblockplugin	1	enabled	1	bool
+informationblockplugin	1	seq	7	int
+informationblockplugin	1	context	1	int
+htmlmonographfileplugin	1	enabled	1	bool
 webfeedplugin	1	enabled	1	bool
 webfeedplugin	1	displayPage	homepage	string
 webfeedplugin	1	displayItems	1	bool
-googlescholarplugin	1	enabled	1	bool
 pdfjsviewerplugin	1	enabled	1	bool
-htmlmonographfileplugin	1	enabled	1	bool
 dublincoremetaplugin	1	enabled	1	bool
-usageeventplugin	0	uniqueSiteId	6b2069de5beb5	string
+googlescholarplugin	1	enabled	1	bool
+usageeventplugin	0	uniqueSiteId	6b21e2bec8289	string
 defaultthemeplugin	1	typography	notoSans	string
 defaultthemeplugin	1	useHomepageImageAsHeader	false	string
 defaultthemeplugin	1	baseColour	#1E6292	string
@@ -9342,23 +9357,23 @@ COPY public.publication_settings (publication_id, locale, setting_name, setting_
 --
 
 COPY public.publications (publication_id, date_published, last_modified, locale, primary_contact_id, publication_date_type, publication_type, seq, series_id, series_position, submission_id, status, url_path, version) FROM stdin;
-1	\N	2026-12-14 22:16:06	\N	1	pub	publication	0	\N	\N	1	1	\N	1
-12	\N	2026-12-14 22:25:22	\N	33	pub	publication	0	\N	\N	12	1	\N	1
-2	\N	2026-12-14 22:17:08	\N	2	pub	publication	0	\N	\N	2	1	\N	1
-3	\N	2026-12-14 22:17:49	\N	10	pub	publication	0	\N	\N	3	1	\N	1
-13	\N	2026-12-14 22:26:19	\N	41	pub	publication	0	\N	\N	13	1	\N	1
-4	\N	2026-12-14 22:18:28	\N	11	pub	publication	0	3	\N	4	1	\N	1
-5	2026-12-14	2026-12-14 22:20:03	\N	15	pub	publication	0	\N	\N	5	3	\N	1
-14	2026-12-14	2026-12-14 22:28:41	\N	45	pub	publication	0	5	\N	14	3	\N	1
-6	\N	2026-12-14 22:20:39	\N	16	pub	publication	0	1	\N	6	1	\N	1
-15	\N	2026-12-14 22:28:58	\N	48	pub	publication	0	\N	\N	15	1	\N	1
-7	\N	2026-12-14 22:21:51	\N	20	pub	publication	0	4	\N	7	1	\N	1
-16	\N	2026-12-14 22:29:28	\N	49	pub	publication	0	\N	\N	16	1	\N	1
-8	\N	2026-12-14 22:22:14	\N	25	pub	publication	0	\N	\N	8	1	\N	1
-9	\N	2026-12-14 22:23:02	\N	26	pub	publication	0	1	\N	9	1	\N	1
-10	\N	2026-12-14 22:23:50	\N	31	pub	publication	0	\N	\N	10	1	\N	1
-17	\N	2026-12-14 22:30:55	\N	50	pub	publication	0	\N	\N	17	1	\N	1
-11	\N	2026-12-14 22:24:04	\N	32	pub	publication	0	\N	\N	11	1	\N	1
+1	\N	2026-12-16 01:05:06	\N	1	pub	publication	0	\N	\N	1	1	\N	1
+12	\N	2026-12-16 01:17:50	\N	33	pub	publication	0	\N	\N	12	1	\N	1
+2	\N	2026-12-16 01:06:32	\N	2	pub	publication	0	\N	\N	2	1	\N	1
+3	\N	2026-12-16 01:07:26	\N	10	pub	publication	0	\N	\N	3	1	\N	1
+13	\N	2026-12-16 01:19:11	\N	41	pub	publication	0	\N	\N	13	1	\N	1
+4	\N	2026-12-16 01:08:18	\N	11	pub	publication	0	3	\N	4	1	\N	1
+5	2026-12-16	2026-12-16 01:10:36	\N	15	pub	publication	0	\N	\N	5	3	\N	1
+14	2026-12-16	2026-12-16 01:22:54	\N	45	pub	publication	0	5	\N	14	3	\N	1
+6	\N	2026-12-16 01:11:23	\N	16	pub	publication	0	1	\N	6	1	\N	1
+15	\N	2026-12-16 01:23:15	\N	48	pub	publication	0	\N	\N	15	1	\N	1
+7	\N	2026-12-16 01:13:03	\N	20	pub	publication	0	4	\N	7	1	\N	1
+16	\N	2026-12-16 01:23:53	\N	49	pub	publication	0	\N	\N	16	1	\N	1
+8	\N	2026-12-16 01:13:40	\N	25	pub	publication	0	\N	\N	8	1	\N	1
+9	\N	2026-12-16 01:14:42	\N	26	pub	publication	0	1	\N	9	1	\N	1
+10	\N	2026-12-16 01:15:43	\N	31	pub	publication	0	\N	\N	10	1	\N	1
+17	\N	2026-12-16 01:25:55	\N	50	pub	publication	0	\N	\N	17	1	\N	1
+11	\N	2026-12-16 01:16:00	\N	32	pub	publication	0	\N	\N	11	1	\N	1
 \.
 
 
@@ -9402,31 +9417,31 @@ COPY public.representatives (representative_id, submission_id, role, representat
 --
 
 COPY public.review_assignments (review_id, submission_id, reviewer_id, competing_interests, recommendation, date_assigned, date_notified, date_confirmed, date_completed, date_acknowledged, date_due, date_response_due, last_modified, reminder_was_automatic, declined, cancelled, reviewer_file_id, date_rated, date_reminded, quality, review_round_id, stage_id, review_method, round, step, review_form_id, unconsidered) FROM stdin;
-15	13	8	\N	\N	2026-12-14 22:26:30	2026-12-14 22:26:30	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:26:30	0	0	0	\N	\N	\N	\N	13	2	2	1	1	\N	0
-1	1	12	\N	\N	2026-12-14 22:16:14	2026-12-14 22:16:14	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:16:14	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
-2	2	11	\N	\N	2026-12-14 22:17:20	2026-12-14 22:17:20	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:17:20	0	0	0	\N	\N	\N	\N	2	3	2	1	1	\N	0
-3	2	12	\N	\N	2026-12-14 22:17:24	2026-12-14 22:17:24	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:17:24	0	0	0	\N	\N	\N	\N	2	3	2	1	1	\N	0
-24	17	7	\N	\N	2026-12-14 22:31:08	2026-12-14 22:31:08	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:31:08	0	0	0	\N	\N	\N	\N	19	2	2	1	1	\N	0
-4	4	9	\N	\N	2026-12-14 22:18:39	2026-12-14 22:18:39	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:18:39	0	0	0	\N	\N	\N	\N	3	2	2	1	1	\N	0
-5	4	11	\N	\N	2026-12-14 22:18:45	2026-12-14 22:18:45	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:18:45	0	0	0	\N	\N	\N	\N	4	3	2	1	1	\N	0
-6	5	8	\N	\N	2026-12-14 22:19:34	2026-12-14 22:19:34	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:19:34	0	0	0	\N	\N	\N	\N	5	2	2	1	1	\N	0
-17	13	11	\N	\N	2026-12-14 22:26:40	2026-12-14 22:26:40	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:26:40	0	0	0	\N	\N	\N	\N	14	3	2	1	1	\N	0
-7	5	12	\N	\N	2026-12-14 22:19:40	2026-12-14 22:19:40	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:19:40	0	0	0	\N	\N	\N	\N	6	3	2	1	1	\N	0
-8	7	10	\N	\N	2026-12-14 22:22:02	2026-12-14 22:22:02	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:22:02	0	0	0	\N	\N	\N	\N	8	3	2	1	1	\N	0
-9	11	9	\N	\N	2026-12-14 22:24:12	2026-12-14 22:24:12	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:24:12	0	0	0	\N	\N	\N	\N	10	2	2	1	1	\N	0
-25	17	8	\N	\N	2026-12-14 22:31:13	2026-12-14 22:31:13	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:31:13	0	0	0	\N	\N	\N	\N	19	2	2	1	1	\N	0
-16	13	10	\N	0	2026-12-14 22:26:36	2026-12-14 22:26:36	2026-12-14 22:26:48	2026-12-14 22:26:51	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:26:51	0	0	0	\N	\N	\N	0	14	3	2	1	4	\N	0
-10	11	10	\N	0	2026-12-14 22:24:18	2026-12-14 22:24:18	2026-12-14 22:24:24	2026-12-14 22:24:27	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:24:27	0	0	0	\N	\N	\N	0	11	3	2	1	4	\N	0
-18	13	12	\N	0	2026-12-14 22:26:44	2026-12-14 22:26:44	2026-12-14 22:26:55	2026-12-14 22:26:58	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:26:58	0	0	0	\N	\N	\N	0	14	3	2	1	4	\N	0
-11	11	12	\N	0	2026-12-14 22:24:21	2026-12-14 22:24:21	2026-12-14 22:24:31	2026-12-14 22:24:33	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:24:33	0	0	0	\N	\N	\N	0	11	3	2	1	4	\N	0
-12	12	7	\N	\N	2026-12-14 22:25:33	2026-12-14 22:25:33	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:25:33	0	0	0	\N	\N	\N	\N	12	2	2	1	1	\N	0
-19	14	7	\N	\N	2026-12-14 22:27:54	2026-12-14 22:27:54	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:27:54	0	0	0	\N	\N	\N	\N	15	2	2	1	1	\N	0
-14	12	9	\N	\N	2026-12-14 22:25:41	2026-12-14 22:25:41	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:25:41	0	0	0	\N	\N	\N	\N	12	2	2	1	1	\N	0
-20	14	11	\N	\N	2026-12-14 22:28:00	2026-12-14 22:28:00	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:28:00	0	0	0	\N	\N	\N	\N	16	3	2	1	1	\N	0
-13	12	8	\N	0	2026-12-14 22:25:37	2026-12-14 22:25:37	2026-12-14 22:25:46	2026-12-14 22:25:49	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:25:49	0	0	0	\N	\N	\N	0	12	2	2	1	4	\N	0
-22	16	11	\N	\N	2026-12-14 22:29:41	2026-12-14 22:29:41	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:29:41	0	0	0	\N	\N	\N	\N	18	3	2	1	1	\N	0
-23	16	12	\N	\N	2026-12-14 22:29:45	2026-12-14 22:29:45	\N	\N	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:29:45	0	0	0	\N	\N	\N	\N	18	3	2	1	1	\N	0
-21	16	10	\N	0	2026-12-14 22:29:38	2026-12-14 22:29:38	2026-12-14 22:29:49	2026-12-14 22:29:52	\N	2027-01-11 00:00:00	2027-01-11 00:00:00	2026-12-14 22:29:52	0	0	0	\N	\N	\N	0	18	3	2	1	4	\N	0
+15	13	8	\N	\N	2026-12-16 01:19:28	2026-12-16 01:19:28	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:19:28	0	0	0	\N	\N	\N	\N	13	2	2	1	1	\N	0
+1	1	12	\N	\N	2026-12-16 01:05:18	2026-12-16 01:05:18	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:05:18	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
+2	2	11	\N	\N	2026-12-16 01:06:50	2026-12-16 01:06:50	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:06:50	0	0	0	\N	\N	\N	\N	2	3	2	1	1	\N	0
+3	2	12	\N	\N	2026-12-16 01:06:56	2026-12-16 01:06:56	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:06:56	0	0	0	\N	\N	\N	\N	2	3	2	1	1	\N	0
+24	17	7	\N	\N	2026-12-16 01:26:17	2026-12-16 01:26:17	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:26:17	0	0	0	\N	\N	\N	\N	19	2	2	1	1	\N	0
+4	4	9	\N	\N	2026-12-16 01:08:34	2026-12-16 01:08:34	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:08:34	0	0	0	\N	\N	\N	\N	3	2	2	1	1	\N	0
+5	4	11	\N	\N	2026-12-16 01:08:43	2026-12-16 01:08:43	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:08:43	0	0	0	\N	\N	\N	\N	4	3	2	1	1	\N	0
+6	5	8	\N	\N	2026-12-16 01:09:51	2026-12-16 01:09:51	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:09:51	0	0	0	\N	\N	\N	\N	5	2	2	1	1	\N	0
+17	13	11	\N	\N	2026-12-16 01:19:42	2026-12-16 01:19:42	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:19:42	0	0	0	\N	\N	\N	\N	14	3	2	1	1	\N	0
+7	5	12	\N	\N	2026-12-16 01:10:00	2026-12-16 01:10:00	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:10:00	0	0	0	\N	\N	\N	\N	6	3	2	1	1	\N	0
+8	7	10	\N	\N	2026-12-16 01:13:21	2026-12-16 01:13:21	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:13:21	0	0	0	\N	\N	\N	\N	8	3	2	1	1	\N	0
+9	11	9	\N	\N	2026-12-16 01:16:12	2026-12-16 01:16:12	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:16:12	0	0	0	\N	\N	\N	\N	10	2	2	1	1	\N	0
+25	17	8	\N	\N	2026-12-16 01:26:23	2026-12-16 01:26:23	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:26:23	0	0	0	\N	\N	\N	\N	19	2	2	1	1	\N	0
+16	13	10	\N	0	2026-12-16 01:19:37	2026-12-16 01:19:37	2026-12-16 01:19:55	2026-12-16 01:19:59	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:19:59	0	0	0	\N	\N	\N	0	14	3	2	1	4	\N	0
+10	11	10	\N	0	2026-12-16 01:16:19	2026-12-16 01:16:19	2026-12-16 01:16:29	2026-12-16 01:16:33	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:16:33	0	0	0	\N	\N	\N	0	11	3	2	1	4	\N	0
+18	13	12	\N	0	2026-12-16 01:19:48	2026-12-16 01:19:48	2026-12-16 01:20:06	2026-12-16 01:20:10	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:20:10	0	0	0	\N	\N	\N	0	14	3	2	1	4	\N	0
+11	11	12	\N	0	2026-12-16 01:16:24	2026-12-16 01:16:24	2026-12-16 01:16:38	2026-12-16 01:16:42	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:16:42	0	0	0	\N	\N	\N	0	11	3	2	1	4	\N	0
+12	12	7	\N	\N	2026-12-16 01:18:08	2026-12-16 01:18:08	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:18:08	0	0	0	\N	\N	\N	\N	12	2	2	1	1	\N	0
+19	14	7	\N	\N	2026-12-16 01:21:32	2026-12-16 01:21:32	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:21:32	0	0	0	\N	\N	\N	\N	15	2	2	1	1	\N	0
+14	12	9	\N	\N	2026-12-16 01:18:19	2026-12-16 01:18:19	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:18:19	0	0	0	\N	\N	\N	\N	12	2	2	1	1	\N	0
+20	14	11	\N	\N	2026-12-16 01:21:41	2026-12-16 01:21:42	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:21:42	0	0	0	\N	\N	\N	\N	16	3	2	1	1	\N	0
+13	12	8	\N	0	2026-12-16 01:18:13	2026-12-16 01:18:13	2026-12-16 01:18:26	2026-12-16 01:18:30	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:18:30	0	0	0	\N	\N	\N	0	12	2	2	1	4	\N	0
+22	16	11	\N	\N	2026-12-16 01:24:12	2026-12-16 01:24:12	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:24:12	0	0	0	\N	\N	\N	\N	18	3	2	1	1	\N	0
+23	16	12	\N	\N	2026-12-16 01:24:17	2026-12-16 01:24:17	\N	\N	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:24:17	0	0	0	\N	\N	\N	\N	18	3	2	1	1	\N	0
+21	16	10	\N	0	2026-12-16 01:24:07	2026-12-16 01:24:07	2026-12-16 01:24:22	2026-12-16 01:24:26	\N	2027-01-13 00:00:00	2027-01-13 00:00:00	2026-12-16 01:24:26	0	0	0	\N	\N	\N	0	18	3	2	1	4	\N	0
 \.
 
 
@@ -9454,39 +9469,40 @@ COPY public.review_files (review_id, submission_file_id) FROM stdin;
 8	38
 8	39
 8	40
-12	57
+9	54
 12	58
 12	59
-13	57
+12	60
 13	58
 13	59
-14	57
+13	60
 14	58
 14	59
-15	63
+14	60
 15	64
 15	65
-19	72
+15	66
 19	73
 19	74
 19	75
 19	76
 19	77
-21	87
-22	87
-23	87
-24	94
+19	78
+21	88
+22	88
+23	88
 24	95
 24	96
 24	97
 24	98
 24	99
-25	94
+24	100
 25	95
 25	96
 25	97
 25	98
 25	99
+25	100
 \.
 
 
@@ -9559,26 +9575,27 @@ COPY public.review_round_files (submission_id, review_round_id, stage_id, submis
 9	9	2	49
 9	9	2	50
 9	9	2	51
-12	12	2	57
+11	10	2	54
 12	12	2	58
 12	12	2	59
-13	13	2	63
+12	12	2	60
 13	13	2	64
 13	13	2	65
-14	15	2	72
+13	13	2	66
 14	15	2	73
 14	15	2	74
 14	15	2	75
 14	15	2	76
 14	15	2	77
-15	17	3	85
-16	18	3	87
-17	19	2	94
+14	15	2	78
+15	17	3	86
+16	18	3	88
 17	19	2	95
 17	19	2	96
 17	19	2	97
 17	19	2	98
 17	19	2	99
+17	19	2	100
 \.
 
 
@@ -9622,10 +9639,10 @@ COPY public.sales_rights (sales_rights_id, publication_format_id, type, row_sett
 --
 
 COPY public.scheduled_tasks (class_name, last_run) FROM stdin;
-plugins.generic.usageStats.UsageStatsLoader	2026-12-14 22:12:35
-lib.pkp.classes.task.ReviewReminder	2026-12-14 22:12:35
-lib.pkp.classes.task.PublishSubmissions	2026-12-14 22:12:35
-lib.pkp.classes.task.StatisticsReport	2026-12-14 22:12:35
+plugins.generic.usageStats.UsageStatsLoader	2026-12-16 01:00:32
+lib.pkp.classes.task.ReviewReminder	2026-12-16 01:00:32
+lib.pkp.classes.task.PublishSubmissions	2026-12-16 01:00:32
+lib.pkp.classes.task.StatisticsReport	2026-12-16 01:00:32
 \.
 
 
@@ -9718,31 +9735,31 @@ COPY public.series_settings (series_id, locale, setting_name, setting_value, set
 --
 
 COPY public.sessions (session_id, user_id, ip_address, user_agent, created, last_used, remember, data, domain) FROM stdin;
-p0f0r79flubh172q55611c6rsq	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286354	1797286354	0		localhost
-h7bq493404d59opnokd6ldev2l	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286378	1797286384	1	csrf|a:2:{s:9:"timestamp";i:1797286384;s:5:"token";s:32:"db30c6352528bda7f20b6f1d4d726399";}userId|i:1;username|s:5:"admin";	localhost
-h9357anjlgikh9kvhrmncthsoe	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286930	1797286935	1	csrf|a:2:{s:9:"timestamp";i:1797286935;s:5:"token";s:32:"ff0305a9cccdb6976ba2613e21e9b5eb";}userId|i:3;username|s:7:"dbarnes";	localhost
-u28g0bq3ooih7gqceb06u0m7v9	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286862	1797286928	1	csrf|a:2:{s:9:"timestamp";i:1797286928;s:5:"token";s:32:"2d3a59a39c0ee2acd213b626bddbf0d3";}username|s:7:"dbarnes";userId|i:3;	localhost
-qq4hb7imjqt690j62ld9qc66lb	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286365	1797286374	1	csrf|a:2:{s:9:"timestamp";i:1797286374;s:5:"token";s:32:"0445b03d278de7c97e3077d53838bd3a";}userId|i:1;username|s:5:"admin";	localhost
-l3l792qefhp6kesgedcqab5qk9	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286388	1797286534	0	csrf|a:2:{s:9:"timestamp";i:1797286534;s:5:"token";s:32:"7824539c815ed649b1ff09b1811d73cd";}username|s:5:"rvaca";	localhost
-nm380vkv1506jm6kc88ujm3opo	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286355	1797286365	1	csrf|a:2:{s:9:"timestamp";i:1797286365;s:5:"token";s:32:"9db1a641b2f765a02925ef9f92bf719e";}userId|i:1;username|s:5:"admin";	localhost
-t6dhcoqaqs7gg00876srsk12rv	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286374	1797286378	1	csrf|a:2:{s:9:"timestamp";i:1797286378;s:5:"token";s:32:"1310f492f2f24dec34060ff6a3956f62";}userId|i:1;username|s:5:"admin";	localhost
-735dlpjgrc4c2u5p5n6j7lpv9n	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286936	1797286990	1	csrf|a:2:{s:9:"timestamp";i:1797286990;s:5:"token";s:32:"881b6aac6012cbef239bf32d800dc3d5";}username|s:7:"dbarnes";userId|i:3;	localhost
-hta2lktl3si2v9ts6c9cklusoj	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286671	1797286736	1	csrf|a:2:{s:9:"timestamp";i:1797286736;s:5:"token";s:32:"f152c15e7dd8d273597ca377d2f62df1";}username|s:7:"dbarnes";userId|i:3;	localhost
-m8uvmvv1ap3eg851p9kvel83bf	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286384	1797286387	1	csrf|a:2:{s:9:"timestamp";i:1797286387;s:5:"token";s:32:"edc1afc99abad3fb82c0a025052a0440";}userId|i:1;username|s:5:"admin";	localhost
-u70h0npec3kh1r0gt2h2r068g8	27	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286991	1797287031	0	csrf|a:2:{s:9:"timestamp";i:1797287031;s:5:"token";s:32:"66ca78d7b29e333eb71f2fb73e9e90ca";}username|s:7:"jbrower";userId|i:27;	localhost
-laoidm8i1cv6uev2hiodsanupu	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286536	1797286549	1	csrf|a:2:{s:9:"timestamp";i:1797286549;s:5:"token";s:32:"41cb1ba399508cec43eceed88a0e82ba";}userId|i:1;username|s:5:"admin";	localhost
-nt7u7d8sgmsb2s4ohfmhmj97cb	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286580	1797286644	1	csrf|a:2:{s:9:"timestamp";i:1797286644;s:5:"token";s:32:"b5ee600b65a6b2cf16edf91c5c6a94b8";}username|s:7:"dbarnes";userId|i:3;	localhost
-6pru5tv6hpcrnq52o4tapa1758	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286550	1797286579	1	csrf|a:2:{s:9:"timestamp";i:1797286579;s:5:"token";s:32:"62eb6a6a258576c4c9fae6d1baceb110";}username|s:7:"dbarnes";userId|i:3;	localhost
-h05kqsj82herjfc7rha8lqpcek	21	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286646	1797286670	0	csrf|a:2:{s:9:"timestamp";i:1797286670;s:5:"token";s:32:"d0d274bf9d81ceb7900879d3c1a152e9";}username|s:10:"bbarnetson";userId|i:21;	localhost
-uv4tvfvkpuq7r2aaf4a5qnlnop	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797287032	1797287081	0	csrf|a:2:{s:9:"timestamp";i:1797287081;s:5:"token";s:32:"e661d1f449d91b5a01c9d9dbde6643d5";}username|s:7:"dbarnes";	localhost
-o88lj8rvnliao2sumbnl4j4l5s	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286737	1797286803	1	csrf|a:2:{s:9:"timestamp";i:1797286803;s:5:"token";s:32:"e96fe23474b34d98b6505401dc53ef0a";}username|s:7:"dbarnes";userId|i:3;	localhost
-4k1br05unnejuci59npev483le	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797287082	1797287149	0	csrf|a:2:{s:9:"timestamp";i:1797287149;s:5:"token";s:32:"43a3e5a968e9de45b6ef92024b4980f7";}username|s:7:"phudson";	localhost
-b0bu8e1q7qrs53pn0g5l9latmt	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797286804	1797286861	1	csrf|a:2:{s:9:"timestamp";i:1797286861;s:5:"token";s:32:"420146eba4a2bcdfa8da8677bbc8df39";}username|s:7:"dbarnes";userId|i:3;	localhost
-km8s56ou283dv5phnbugee53gi	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797287228	1797287321	1	csrf|a:2:{s:9:"timestamp";i:1797287321;s:5:"token";s:32:"2456b597c66512d5052b928caf40e9f5";}username|s:7:"dbarnes";userId|i:3;	localhost
-tj5ai6l1hf40n1gog60fom62l5	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797287393	1797287473	1	csrf|a:2:{s:9:"timestamp";i:1797287473;s:5:"token";s:32:"3d08574dc85ef389145148e286487357";}username|s:7:"dbarnes";userId|i:3;	localhost
-s4iucjp73ob27lh690qpntco1t	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797287150	1797287227	1	csrf|a:2:{s:9:"timestamp";i:1797287227;s:5:"token";s:32:"e7c217c58442409556ffdcda64d6e94b";}username|s:7:"dbarnes";userId|i:3;	localhost
-58jq2tcldcfsmsbd069mfonfit	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797287346	1797287392	0	csrf|a:2:{s:9:"timestamp";i:1797287392;s:5:"token";s:32:"a8f482830aec965fb53cf3e41050736e";}username|s:8:"agallego";	localhost
-721hqqt5qp2gp7uk99oh0j927s	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797287322	1797287345	1	csrf|a:2:{s:9:"timestamp";i:1797287345;s:5:"token";s:32:"25cef3866562e595ac53e0c24de03f78";}username|s:7:"dbarnes";userId|i:3;	localhost
+rtou7ia7edfj4ur1d4f7fjt7i5	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797382831	1797382831	0		localhost
+qpj9cj53octj6etthnjppsufti	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383519	1797383612	1	csrf|a:2:{s:9:"timestamp";i:1797383612;s:5:"token";s:32:"50d9acfae11a8719df2547b3d4d40f84";}username|s:7:"dbarnes";userId|i:3;	localhost
+oqi779hkaafu0urp5t31g7kscc	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797382863	1797382870	1	csrf|a:2:{s:9:"timestamp";i:1797382870;s:5:"token";s:32:"77046143b7e9b1b75972f6f93235ce76";}userId|i:1;username|s:5:"admin";	localhost
+1ab5ir52e0l93d32lihkb6ec2c	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383614	1797383621	1	csrf|a:2:{s:9:"timestamp";i:1797383621;s:5:"token";s:32:"a7904549f076b9dd3529605748f6b5b7";}userId|i:3;username|s:7:"dbarnes";	localhost
+2e0mik9vn4deihmc54a40a74nn	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797382845	1797382857	1	csrf|a:2:{s:9:"timestamp";i:1797382857;s:5:"token";s:32:"6d88d1002fc77cd181442418d13b6449";}userId|i:1;username|s:5:"admin";	localhost
+3bu6ood3rtl0qtpk3hjji2g0v4	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797382832	1797382845	1	csrf|a:2:{s:9:"timestamp";i:1797382845;s:5:"token";s:32:"b3d680640a14bbc90e8754e1002d4387";}userId|i:1;username|s:5:"admin";	localhost
+dc6imdnqhn1de2cil9qfv9ht9v	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797382875	1797383069	0	csrf|a:2:{s:9:"timestamp";i:1797383069;s:5:"token";s:32:"ec6c9ef6f60d9221a4d27d7f2b8984f4";}username|s:5:"rvaca";	localhost
+7rqehkphbjvtttn0o8pltmkc2g	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797382857	1797382863	1	csrf|a:2:{s:9:"timestamp";i:1797382863;s:5:"token";s:32:"03dedd982edd1ad407c65dd977aab005";}userId|i:1;username|s:5:"admin";	localhost
+fo92ikefa768oj8fev20hdl56c	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383623	1797383696	1	csrf|a:2:{s:9:"timestamp";i:1797383696;s:5:"token";s:32:"2a76868e25dbf137fabb36d7e530d479";}username|s:7:"dbarnes";userId|i:3;	localhost
+fm3darjv556f5qr08q972vfln6	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797382870	1797382874	1	csrf|a:2:{s:9:"timestamp";i:1797382874;s:5:"token";s:32:"482178f8e78dd956435ecd4e10afb641";}userId|i:1;username|s:5:"admin";	localhost
+8m4d7rjva3vesurs4kdkrh1d0o	27	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383697	1797383744	0	csrf|a:2:{s:9:"timestamp";i:1797383744;s:5:"token";s:32:"0272a9c9fd79a956130988d013593e7a";}username|s:7:"jbrower";userId|i:27;	localhost
+414mc5mtkm32s6rfb3s6re30m6	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383072	1797383087	1	csrf|a:2:{s:9:"timestamp";i:1797383087;s:5:"token";s:32:"9735a6ffe505a775e340c4c68e75df41";}userId|i:1;username|s:5:"admin";	localhost
+iuf7qj7jmgr7eppgu3v8753cov	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383127	1797383216	1	csrf|a:2:{s:9:"timestamp";i:1797383216;s:5:"token";s:32:"40132e43ff229d08f97995e1b7443762";}username|s:7:"dbarnes";userId|i:3;	localhost
+of41uartl4oc01gregla47qa15	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383088	1797383125	1	csrf|a:2:{s:9:"timestamp";i:1797383125;s:5:"token";s:32:"6c3624cc6170796ad7b1ac57823b6d32";}username|s:7:"dbarnes";userId|i:3;	localhost
+as7r0eusc1gp6278634ftgn26e	21	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383219	1797383247	0	csrf|a:2:{s:9:"timestamp";i:1797383247;s:5:"token";s:32:"b5d9f539f1216433c8fccdb53c224882";}username|s:10:"bbarnetson";userId|i:21;	localhost
+reb2m3dp16rp9d1p5f81bu7mph	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383249	1797383343	1	csrf|a:2:{s:9:"timestamp";i:1797383344;s:5:"token";s:32:"bf225eb9cb35f4f51564d96f28e5b4b0";}username|s:7:"dbarnes";userId|i:3;	localhost
+g5mbnu42ufc8d5g6lru5ngppsd	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383746	1797383814	0	csrf|a:2:{s:9:"timestamp";i:1797383815;s:5:"token";s:32:"a2b9043e9a43b6aa52211b71335a89c4";}username|s:7:"dbarnes";	localhost
+nklbhini4fg0u5d7efk1d70lt8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383816	1797383911	0	csrf|a:2:{s:9:"timestamp";i:1797383911;s:5:"token";s:32:"2d5926a4f5b1226344ed7c20b8bb56cf";}username|s:7:"phudson";	localhost
+avpskar4gdhjpoirm2c528m41e	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383345	1797383438	1	csrf|a:2:{s:9:"timestamp";i:1797383438;s:5:"token";s:32:"7bb153ca780484f59c5e885aa8422223";}username|s:7:"dbarnes";userId|i:3;	localhost
+vg3vre535uajj5pcktp8b4b2u3	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383438	1797383517	1	csrf|a:2:{s:9:"timestamp";i:1797383517;s:5:"token";s:32:"6b55374637e25de1b06796fcc63fd380";}username|s:7:"dbarnes";userId|i:3;	localhost
+ama2q39oicjras7tao7gieqmd9	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797384207	1797384267	0	csrf|a:2:{s:9:"timestamp";i:1797384267;s:5:"token";s:32:"cd93c683584ba8f333fd0f4cc89b76d9";}username|s:8:"agallego";	localhost
+ce8ase4fd6j159kqtvogq1sapl	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797384028	1797384175	1	csrf|a:2:{s:9:"timestamp";i:1797384176;s:5:"token";s:32:"22e68ff9e631c5c4fa835cd9fce912dc";}username|s:7:"dbarnes";userId|i:3;	localhost
+hr8g0b3n6nql3t3b5i7flkaq2s	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797383913	1797384026	1	csrf|a:2:{s:9:"timestamp";i:1797384026;s:5:"token";s:32:"a49e0fe7be11e61ad650642f3820a30e";}username|s:7:"dbarnes";userId|i:3;	localhost
+p0fd5s4u76e2p5231s9f4hordp	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797384176	1797384205	1	csrf|a:2:{s:9:"timestamp";i:1797384206;s:5:"token";s:32:"a7ec9f3e7e92a33e69692be3e966f498";}username|s:7:"dbarnes";userId|i:3;	localhost
+8bn2hs8vkmuo8v744pp1skdg4f	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1797384268	1797384383	1	csrf|a:2:{s:9:"timestamp";i:1797384383;s:5:"token";s:32:"38601a39118a8f5a92c203af8a7e778f";}username|s:7:"dbarnes";userId|i:3;	localhost
 \.
 
 
@@ -9788,53 +9805,53 @@ COPY public.spotlights (spotlight_id, assoc_type, assoc_id, press_id) FROM stdin
 --
 
 COPY public.stage_assignments (stage_assignment_id, submission_id, user_group_id, user_id, date_assigned, recommend_only, can_change_metadata) FROM stdin;
-1	1	13	19	2026-12-14 22:15:54	0	0
-2	1	3	3	2026-12-14 22:16:06	0	1
-3	1	6	14	2026-12-14 22:16:19	0	0
-4	2	14	20	2026-12-14 22:16:24	0	0
-5	2	3	3	2026-12-14 22:17:09	0	1
-6	3	13	21	2026-12-14 22:17:30	0	0
-7	3	3	3	2026-12-14 22:17:50	0	1
-8	4	14	22	2026-12-14 22:17:55	0	0
-9	4	3	3	2026-12-14 22:18:29	0	1
-10	4	6	13	2026-12-14 22:18:50	0	0
-11	4	10	15	2026-12-14 22:18:56	0	0
-12	5	13	23	2026-12-14 22:19:01	0	0
-13	5	3	3	2026-12-14 22:19:25	0	1
-14	5	6	14	2026-12-14 22:19:45	0	0
-15	5	10	16	2026-12-14 22:19:50	0	0
-16	5	12	17	2026-12-14 22:19:52	0	0
-17	6	14	24	2026-12-14 22:20:08	0	0
-18	6	3	3	2026-12-14 22:20:39	0	1
-19	6	5	4	2026-12-14 22:20:39	0	1
-20	6	5	6	2026-12-14 22:20:49	1	1
-21	7	14	25	2026-12-14 22:21:07	0	0
-22	7	3	3	2026-12-14 22:21:51	0	1
-23	7	6	13	2026-12-14 22:22:08	0	0
-24	8	13	3	2026-12-14 22:22:13	0	0
-25	8	3	3	2026-12-14 22:22:15	0	1
-26	9	14	26	2026-12-14 22:22:20	0	0
-27	9	3	3	2026-12-14 22:23:02	0	1
-28	9	5	4	2026-12-14 22:23:02	0	1
-29	10	13	27	2026-12-14 22:23:15	0	0
-30	10	3	3	2026-12-14 22:23:51	0	1
-31	11	13	28	2026-12-14 22:23:56	0	0
-32	11	3	3	2026-12-14 22:24:04	0	1
-33	12	14	29	2026-12-14 22:24:46	0	0
-34	12	3	3	2026-12-14 22:25:23	0	1
-35	13	14	30	2026-12-14 22:25:54	0	0
-36	13	3	3	2026-12-14 22:26:20	0	1
-37	14	14	31	2026-12-14 22:27:12	0	0
-38	14	3	3	2026-12-14 22:27:43	0	1
-39	14	6	13	2026-12-14 22:28:04	0	0
-40	14	10	15	2026-12-14 22:28:11	0	0
-41	14	12	18	2026-12-14 22:28:13	0	0
-42	15	13	32	2026-12-14 22:28:46	0	0
-43	15	3	3	2026-12-14 22:28:59	0	1
-44	16	13	33	2026-12-14 22:29:09	0	0
-45	16	3	3	2026-12-14 22:29:29	0	1
-46	17	14	34	2026-12-14 22:29:57	0	0
-47	17	3	3	2026-12-14 22:30:56	0	1
+1	1	13	19	2026-12-16 01:04:53	0	0
+2	1	3	3	2026-12-16 01:05:07	0	1
+3	1	6	14	2026-12-16 01:05:24	0	0
+4	2	14	20	2026-12-16 01:05:31	0	0
+5	2	3	3	2026-12-16 01:06:33	0	1
+6	3	13	21	2026-12-16 01:07:03	0	0
+7	3	3	3	2026-12-16 01:07:27	0	1
+8	4	14	22	2026-12-16 01:07:34	0	0
+9	4	3	3	2026-12-16 01:08:19	0	1
+10	4	6	13	2026-12-16 01:08:53	0	0
+11	4	10	15	2026-12-16 01:09:03	0	0
+12	5	13	23	2026-12-16 01:09:10	0	0
+13	5	3	3	2026-12-16 01:09:38	0	1
+14	5	6	14	2026-12-16 01:10:08	0	0
+15	5	10	16	2026-12-16 01:10:16	0	0
+16	5	12	17	2026-12-16 01:10:20	0	0
+17	6	14	24	2026-12-16 01:10:43	0	0
+18	6	3	3	2026-12-16 01:11:24	0	1
+19	6	5	4	2026-12-16 01:11:24	0	1
+20	6	5	6	2026-12-16 01:11:39	1	1
+21	7	14	25	2026-12-16 01:12:04	0	0
+22	7	3	3	2026-12-16 01:13:04	0	1
+23	7	6	13	2026-12-16 01:13:31	0	0
+24	8	13	3	2026-12-16 01:13:38	0	0
+25	8	3	3	2026-12-16 01:13:41	0	1
+26	9	14	26	2026-12-16 01:13:47	0	0
+27	9	3	3	2026-12-16 01:14:43	0	1
+28	9	5	4	2026-12-16 01:14:43	0	1
+29	10	13	27	2026-12-16 01:15:02	0	0
+30	10	3	3	2026-12-16 01:15:44	0	1
+31	11	13	28	2026-12-16 01:15:50	0	0
+32	11	3	3	2026-12-16 01:16:01	0	1
+33	12	14	29	2026-12-16 01:17:01	0	0
+34	12	3	3	2026-12-16 01:17:52	0	1
+35	13	14	30	2026-12-16 01:18:37	0	0
+36	13	3	3	2026-12-16 01:19:12	0	1
+37	14	14	31	2026-12-16 01:20:33	0	0
+38	14	3	3	2026-12-16 01:21:15	0	1
+39	14	6	13	2026-12-16 01:21:51	0	0
+40	14	10	15	2026-12-16 01:22:00	0	0
+41	14	12	18	2026-12-16 01:22:05	0	0
+42	15	13	32	2026-12-16 01:23:01	0	0
+43	15	3	3	2026-12-16 01:23:16	0	1
+44	16	13	33	2026-12-16 01:23:31	0	0
+45	16	3	3	2026-12-16 01:23:53	0	1
+46	17	14	34	2026-12-16 01:24:33	0	0
+47	17	3	3	2026-12-16 01:25:56	0	1
 \.
 
 
@@ -10464,68 +10481,68 @@ COPY public.submission_chapters (chapter_id, primary_contact_id, publication_id,
 1	\N	1	1
 2	\N	1	2
 3	\N	1	3
-51	\N	13	1
-52	\N	13	2
-53	\N	13	3
+58	\N	15	1
 4	\N	2	1
 5	\N	2	2
 6	\N	2	3
-17	\N	5	1
 7	\N	2	4
-18	\N	5	2
-19	\N	5	3
-20	\N	5	4
-21	\N	5	5
-22	\N	5	6
+23	\N	6	1
+24	\N	6	2
+25	\N	6	3
+59	\N	15	2
+26	\N	6	4
+60	\N	15	3
 8	\N	3	1
 9	\N	3	2
 10	\N	3	3
 11	\N	3	4
 12	\N	3	5
-23	\N	6	1
 13	\N	4	1
 14	\N	4	2
 15	\N	4	3
-24	\N	6	2
 16	\N	4	4
-25	\N	6	3
-26	\N	6	4
-54	\N	14	1
-55	\N	14	2
-56	\N	14	3
-57	\N	14	4
 27	\N	7	1
 28	\N	7	2
 29	\N	7	3
 30	\N	7	4
 31	\N	7	5
-58	\N	15	1
-59	\N	15	2
-60	\N	15	3
+17	\N	5	1
+18	\N	5	2
+19	\N	5	3
+20	\N	5	4
+21	\N	5	5
+22	\N	5	6
+61	\N	16	1
+62	\N	16	2
 37	\N	10	1
 38	\N	10	2
 39	\N	10	3
 40	\N	10	4
 41	\N	10	5
 42	\N	10	6
+43	\N	10	7
+44	\N	10	8
 32	\N	9	1
 33	\N	9	2
 34	\N	9	3
 35	\N	9	4
-43	\N	10	7
-36	\N	9	5
-44	\N	10	8
 45	\N	10	9
+36	\N	9	5
+63	\N	16	3
 46	\N	11	1
 47	\N	11	2
+64	\N	16	4
+65	\N	16	5
 48	\N	12	1
 49	\N	12	2
 50	\N	12	3
-61	\N	16	1
-62	\N	16	2
-63	\N	16	3
-64	\N	16	4
-65	\N	16	5
+51	\N	13	1
+52	\N	13	2
+53	\N	13	3
+54	\N	14	1
+55	\N	14	2
+56	\N	14	3
+57	\N	14	4
 66	\N	17	1
 67	\N	17	2
 68	\N	17	3
@@ -10540,12 +10557,12 @@ COPY public.submission_chapters (chapter_id, primary_contact_id, publication_id,
 --
 
 COPY public.submission_comments (comment_id, comment_type, role_id, submission_id, assoc_id, author_id, comment_title, comments, date_posted, date_modified, viewable) FROM stdin;
-1	1	4096	11	10	10		<p>I recommend that the author revise this submission.</p>	2026-12-14 22:24:27	\N	1
-2	1	4096	11	11	12		<p>I recommend that the author resubmit this submission.</p>	2026-12-14 22:24:33	\N	1
-3	1	4096	12	13	8		<p>I recommend declining this submission.</p>	2026-12-14 22:25:49	\N	1
-4	1	4096	13	16	10		<p>I recommend requiring revisions.</p>	2026-12-14 22:26:51	\N	1
-5	1	4096	13	18	12		<p>I recommend resubmitting.</p>	2026-12-14 22:26:58	\N	1
-6	1	4096	16	21	10		<p>I recommend that the author revise this submission.</p>	2026-12-14 22:29:52	\N	1
+1	1	4096	11	10	10		<p>I recommend that the author revise this submission.</p>	2026-12-16 01:16:33	\N	1
+2	1	4096	11	11	12		<p>I recommend that the author resubmit this submission.</p>	2026-12-16 01:16:42	\N	1
+3	1	4096	12	13	8		<p>I recommend declining this submission.</p>	2026-12-16 01:18:30	\N	1
+4	1	4096	13	16	10		<p>I recommend requiring revisions.</p>	2026-12-16 01:19:59	\N	1
+5	1	4096	13	18	12		<p>I recommend resubmitting.</p>	2026-12-16 01:20:10	\N	1
+6	1	4096	16	21	10		<p>I recommend that the author revise this submission.</p>	2026-12-16 01:24:26	\N	1
 \.
 
 
@@ -10607,52 +10624,53 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 51	51	26
 52	52	27
 53	53	28
-54	54	29
-55	55	30
-56	56	31
-57	57	29
-58	58	30
-59	59	31
-60	60	32
-61	61	33
-62	62	34
-63	63	32
-64	64	33
-65	65	34
-66	66	35
-67	67	36
-68	68	37
-69	69	38
-70	70	39
-71	71	40
-72	72	35
-73	73	36
-74	74	37
-75	75	38
-76	76	39
-77	77	40
-78	78	35
-79	79	36
-80	80	37
-81	81	38
-82	82	39
-83	83	40
-84	84	41
+54	54	28
+55	55	29
+56	56	30
+57	57	31
+58	58	29
+59	59	30
+60	60	31
+61	61	32
+62	62	33
+63	63	34
+64	64	32
+65	65	33
+66	66	34
+67	67	35
+68	68	36
+69	69	37
+70	70	38
+71	71	39
+72	72	40
+73	73	35
+74	74	36
+75	75	37
+76	76	38
+77	77	39
+78	78	40
+79	79	35
+80	80	36
+81	81	37
+82	82	38
+83	83	39
+84	84	40
 85	85	41
-86	86	42
+86	86	41
 87	87	42
-88	88	43
-89	89	44
-90	90	45
-91	91	46
-92	92	47
-93	93	48
-94	94	43
-95	95	44
-96	96	45
-97	97	46
-98	98	47
-99	99	48
+88	88	42
+89	89	43
+90	90	44
+91	91	45
+92	92	46
+93	93	47
+94	94	48
+95	95	43
+96	96	44
+97	97	45
+98	98	46
+99	99	47
+100	100	48
 \.
 
 
@@ -10758,88 +10776,89 @@ COPY public.submission_file_settings (submission_file_id, locale, setting_name, 
 51		chapterId	36	string
 52	en_US	name	Lost Tracks: Buffalo National Park, 1909-1939.pdf	string
 53	en_US	name	Dreamwork.pdf	string
-54	en_US	name	Catalyzing Access through Social and Tec.pdf	string
-55	en_US	name	Catalyzing Access via Telecommunications.pdf	string
-56	en_US	name	Access to Knowledge as a New Paradigm fo.pdf	string
-54		chapterId	48	string
-55		chapterId	49	string
-56		chapterId	50	string
-57	en_US	name	Catalyzing Access through Social and Tec.pdf	string
-57		chapterId	48	string
-58	en_US	name	Catalyzing Access via Telecommunications.pdf	string
-58		chapterId	49	string
-59	en_US	name	Access to Knowledge as a New Paradigm fo.pdf	string
-59		chapterId	50	string
-60	en_US	name	Current State of Mobile Learning.pdf	string
-61	en_US	name	A Model for Framing Mobile Learning.pdf	string
-62	en_US	name	Mobile Distance Learning with PDAs: Deve.pdf	string
-60		chapterId	51	string
-61		chapterId	52	string
-62		chapterId	53	string
-63	en_US	name	Current State of Mobile Learning.pdf	string
-63		chapterId	51	string
-64	en_US	name	A Model for Framing Mobile Learning.pdf	string
-64		chapterId	52	string
-65	en_US	name	Mobile Distance Learning with PDAs: Deve.pdf	string
-65		chapterId	53	string
-66	en_US	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
-67	en_US	name	Chapter 2: Classical Music and the Class.pdf	string
-68	en_US	name	Chapter 3: Situated Cognition and Bricol.pdf	string
-69	en_US	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
-70	en_US	name	Segmentation of Vascular Ultrasound Imag.pdf	string
-71	en_US	name	The Canadian Nutrient File: Nutrient Val.pdf	string
-66		chapterId	54	string
-67		chapterId	55	string
-68		chapterId	56	string
-69		chapterId	57	string
-72	en_US	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
-72		chapterId	54	string
-73	en_US	name	Chapter 2: Classical Music and the Class.pdf	string
-73		chapterId	55	string
-74	en_US	name	Chapter 3: Situated Cognition and Bricol.pdf	string
-74		chapterId	56	string
-75	en_US	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
-75		chapterId	57	string
-76	en_US	name	Segmentation of Vascular Ultrasound Imag.pdf	string
-77	en_US	name	The Canadian Nutrient File: Nutrient Val.pdf	string
-84	en_US	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
+54	en_US	name	Dreamwork.pdf	string
+55	en_US	name	Catalyzing Access through Social and Tec.pdf	string
+56	en_US	name	Catalyzing Access via Telecommunications.pdf	string
+57	en_US	name	Access to Knowledge as a New Paradigm fo.pdf	string
+55		chapterId	48	string
+56		chapterId	49	string
+57		chapterId	50	string
+58	en_US	name	Catalyzing Access through Social and Tec.pdf	string
+58		chapterId	48	string
+59	en_US	name	Catalyzing Access via Telecommunications.pdf	string
+59		chapterId	49	string
+60	en_US	name	Access to Knowledge as a New Paradigm fo.pdf	string
+60		chapterId	50	string
+61	en_US	name	Current State of Mobile Learning.pdf	string
+62	en_US	name	A Model for Framing Mobile Learning.pdf	string
+63	en_US	name	Mobile Distance Learning with PDAs: Deve.pdf	string
+61		chapterId	51	string
+62		chapterId	52	string
+63		chapterId	53	string
+64	en_US	name	Current State of Mobile Learning.pdf	string
+64		chapterId	51	string
+65	en_US	name	A Model for Framing Mobile Learning.pdf	string
+65		chapterId	52	string
+66	en_US	name	Mobile Distance Learning with PDAs: Deve.pdf	string
+66		chapterId	53	string
+67	en_US	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
+68	en_US	name	Chapter 2: Classical Music and the Class.pdf	string
+69	en_US	name	Chapter 3: Situated Cognition and Bricol.pdf	string
+70	en_US	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+71	en_US	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+72	en_US	name	The Canadian Nutrient File: Nutrient Val.pdf	string
+67		chapterId	54	string
+68		chapterId	55	string
+69		chapterId	56	string
+70		chapterId	57	string
+73	en_US	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
+73		chapterId	54	string
+74	en_US	name	Chapter 2: Classical Music and the Class.pdf	string
+74		chapterId	55	string
+75	en_US	name	Chapter 3: Situated Cognition and Bricol.pdf	string
+75		chapterId	56	string
+76	en_US	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+76		chapterId	57	string
+77	en_US	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+78	en_US	name	The Canadian Nutrient File: Nutrient Val.pdf	string
 85	en_US	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
-78	en_US	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
-78		chapterId	54	string
-86	en_US	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
-79	en_US	name	Chapter 2: Classical Music and the Class.pdf	string
-79		chapterId	55	string
+86	en_US	name	Expansive Discourses: Urban Sprawl in Calgary, 1945-1978.pdf	string
+79	en_US	name	Chapter 1: Mind Control—Internal or Exte.pdf	string
+79		chapterId	54	string
 87	en_US	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
-80	en_US	name	Chapter 3: Situated Cognition and Bricol.pdf	string
-80		chapterId	56	string
-88	en_US	name	Preface.pdf	string
-81	en_US	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
-81		chapterId	57	string
-89	en_US	name	Introduction.pdf	string
-82	en_US	name	Segmentation of Vascular Ultrasound Imag.pdf	string
-83	en_US	name	The Canadian Nutrient File: Nutrient Val.pdf	string
-90	en_US	name	The Emergence of Open Development in a N.pdf	string
-91	en_US	name	Enacting Openness in ICT4D Research.pdf	string
-92	en_US	name	Transparency and Development: Ethical Co.pdf	string
-93	en_US	name	Open Educational Resources: Opportunitie.pdf	string
-88		chapterId	66	string
-89		chapterId	67	string
-90		chapterId	68	string
-91		chapterId	69	string
-92		chapterId	70	string
-93		chapterId	71	string
-94	en_US	name	Preface.pdf	string
-94		chapterId	66	string
-95	en_US	name	Introduction.pdf	string
-95		chapterId	67	string
-96	en_US	name	The Emergence of Open Development in a N.pdf	string
-96		chapterId	68	string
-97	en_US	name	Enacting Openness in ICT4D Research.pdf	string
-97		chapterId	69	string
-98	en_US	name	Transparency and Development: Ethical Co.pdf	string
-98		chapterId	70	string
-99	en_US	name	Open Educational Resources: Opportunitie.pdf	string
-99		chapterId	71	string
+80	en_US	name	Chapter 2: Classical Music and the Class.pdf	string
+80		chapterId	55	string
+88	en_US	name	A Designer's Log: Case Studies in Instructional Design.pdf	string
+81	en_US	name	Chapter 3: Situated Cognition and Bricol.pdf	string
+81		chapterId	56	string
+89	en_US	name	Preface.pdf	string
+82	en_US	name	Chapter 4: Braitenberg’s Vehicle 2.pdf	string
+82		chapterId	57	string
+90	en_US	name	Introduction.pdf	string
+83	en_US	name	Segmentation of Vascular Ultrasound Imag.pdf	string
+84	en_US	name	The Canadian Nutrient File: Nutrient Val.pdf	string
+91	en_US	name	The Emergence of Open Development in a N.pdf	string
+92	en_US	name	Enacting Openness in ICT4D Research.pdf	string
+93	en_US	name	Transparency and Development: Ethical Co.pdf	string
+94	en_US	name	Open Educational Resources: Opportunitie.pdf	string
+89		chapterId	66	string
+90		chapterId	67	string
+91		chapterId	68	string
+92		chapterId	69	string
+93		chapterId	70	string
+94		chapterId	71	string
+95	en_US	name	Preface.pdf	string
+95		chapterId	66	string
+96	en_US	name	Introduction.pdf	string
+96		chapterId	67	string
+97	en_US	name	The Emergence of Open Development in a N.pdf	string
+97		chapterId	68	string
+98	en_US	name	Enacting Openness in ICT4D Research.pdf	string
+98		chapterId	69	string
+99	en_US	name	Transparency and Development: Ethical Co.pdf	string
+99		chapterId	70	string
+100	en_US	name	Open Educational Resources: Opportunitie.pdf	string
+100		chapterId	71	string
 \.
 
 
@@ -10848,105 +10867,106 @@ COPY public.submission_file_settings (submission_file_id, locale, setting_name, 
 --
 
 COPY public.submission_files (submission_file_id, submission_id, file_id, source_submission_file_id, genre_id, file_stage, direct_sales_price, sales_type, viewable, created_at, updated_at, uploader_user_id, assoc_type, assoc_id) FROM stdin;
-1	1	1	\N	3	2	\N	\N	\N	2026-12-14 22:15:55	2026-12-14 22:15:55	19	\N	\N
-2	1	1	1	3	4	\N	\N	\N	2026-12-14 22:16:10	2026-12-14 22:16:10	19	\N	\N
-3	2	2	\N	4	2	\N	\N	\N	2026-12-14 22:16:25	2026-12-14 22:16:25	20	\N	\N
-4	2	3	\N	4	2	\N	\N	\N	2026-12-14 22:16:25	2026-12-14 22:16:25	20	\N	\N
-5	2	4	\N	4	2	\N	\N	\N	2026-12-14 22:16:25	2026-12-14 22:16:25	20	\N	\N
-6	2	5	\N	4	2	\N	\N	\N	2026-12-14 22:16:25	2026-12-14 22:16:26	20	\N	\N
-7	2	2	3	4	4	\N	\N	\N	2026-12-14 22:17:14	2026-12-14 22:17:14	20	\N	\N
-8	2	3	4	4	4	\N	\N	\N	2026-12-14 22:17:14	2026-12-14 22:17:14	20	\N	\N
-9	2	4	5	4	4	\N	\N	\N	2026-12-14 22:17:14	2026-12-14 22:17:14	20	\N	\N
-10	2	5	6	4	4	\N	\N	\N	2026-12-14 22:17:15	2026-12-14 22:17:15	20	\N	\N
-11	3	6	\N	3	2	\N	\N	\N	2026-12-14 22:17:30	2026-12-14 22:17:30	21	\N	\N
-12	4	7	\N	4	2	\N	\N	\N	2026-12-14 22:17:56	2026-12-14 22:17:56	22	\N	\N
-13	4	8	\N	4	2	\N	\N	\N	2026-12-14 22:17:56	2026-12-14 22:17:56	22	\N	\N
-14	4	9	\N	4	2	\N	\N	\N	2026-12-14 22:17:56	2026-12-14 22:17:57	22	\N	\N
-15	4	10	\N	4	2	\N	\N	\N	2026-12-14 22:17:57	2026-12-14 22:17:57	22	\N	\N
-16	4	7	12	4	19	\N	\N	\N	2026-12-14 22:18:34	2026-12-14 22:18:34	22	\N	\N
-17	4	8	13	4	19	\N	\N	\N	2026-12-14 22:18:34	2026-12-14 22:18:34	22	\N	\N
-18	4	9	14	4	19	\N	\N	\N	2026-12-14 22:18:34	2026-12-14 22:18:34	22	\N	\N
-19	4	10	15	4	19	\N	\N	\N	2026-12-14 22:18:34	2026-12-14 22:18:34	22	\N	\N
-20	5	11	\N	3	2	\N	\N	\N	2026-12-14 22:19:02	2026-12-14 22:19:02	23	\N	\N
-21	5	11	20	3	19	\N	\N	\N	2026-12-14 22:19:30	2026-12-14 22:19:30	23	\N	\N
-47	9	22	42	4	19	\N	\N	\N	2026-12-14 22:23:08	2026-12-14 22:23:08	26	\N	\N
-22	5	11	20	3	10	0	openAccess	1	2026-12-14 22:19:57	2026-12-14 22:20:00	23	521	1
-23	6	12	\N	4	2	\N	\N	\N	2026-12-14 22:20:08	2026-12-14 22:20:08	24	\N	\N
-24	6	13	\N	4	2	\N	\N	\N	2026-12-14 22:20:09	2026-12-14 22:20:09	24	\N	\N
-25	6	14	\N	4	2	\N	\N	\N	2026-12-14 22:20:09	2026-12-14 22:20:09	24	\N	\N
-26	6	15	\N	4	2	\N	\N	\N	2026-12-14 22:20:09	2026-12-14 22:20:09	24	\N	\N
-27	6	12	23	4	19	\N	\N	\N	2026-12-14 22:20:44	2026-12-14 22:20:44	24	\N	\N
-28	6	13	24	4	19	\N	\N	\N	2026-12-14 22:20:44	2026-12-14 22:20:44	24	\N	\N
-29	6	14	25	4	19	\N	\N	\N	2026-12-14 22:20:44	2026-12-14 22:20:44	24	\N	\N
-30	6	15	26	4	19	\N	\N	\N	2026-12-14 22:20:44	2026-12-14 22:20:44	24	\N	\N
-31	7	16	\N	4	2	\N	\N	\N	2026-12-14 22:21:07	2026-12-14 22:21:07	25	\N	\N
-32	7	17	\N	4	2	\N	\N	\N	2026-12-14 22:21:07	2026-12-14 22:21:08	25	\N	\N
-33	7	18	\N	4	2	\N	\N	\N	2026-12-14 22:21:08	2026-12-14 22:21:08	25	\N	\N
-34	7	19	\N	4	2	\N	\N	\N	2026-12-14 22:21:08	2026-12-14 22:21:08	25	\N	\N
-35	7	20	\N	4	2	\N	\N	\N	2026-12-14 22:21:08	2026-12-14 22:21:08	25	\N	\N
-36	7	16	31	4	4	\N	\N	\N	2026-12-14 22:21:57	2026-12-14 22:21:57	25	\N	\N
-37	7	17	32	4	4	\N	\N	\N	2026-12-14 22:21:57	2026-12-14 22:21:57	25	\N	\N
-38	7	18	33	4	4	\N	\N	\N	2026-12-14 22:21:57	2026-12-14 22:21:57	25	\N	\N
-39	7	19	34	4	4	\N	\N	\N	2026-12-14 22:21:57	2026-12-14 22:21:57	25	\N	\N
-40	7	20	35	4	4	\N	\N	\N	2026-12-14 22:21:57	2026-12-14 22:21:57	25	\N	\N
-41	8	21	\N	3	2	\N	\N	\N	2026-12-14 22:22:13	2026-12-14 22:22:14	3	\N	\N
-42	9	22	\N	4	2	\N	\N	\N	2026-12-14 22:22:21	2026-12-14 22:22:21	26	\N	\N
-43	9	23	\N	4	2	\N	\N	\N	2026-12-14 22:22:21	2026-12-14 22:22:21	26	\N	\N
-44	9	24	\N	4	2	\N	\N	\N	2026-12-14 22:22:21	2026-12-14 22:22:21	26	\N	\N
-45	9	25	\N	4	2	\N	\N	\N	2026-12-14 22:22:22	2026-12-14 22:22:22	26	\N	\N
-46	9	26	\N	4	2	\N	\N	\N	2026-12-14 22:22:22	2026-12-14 22:22:22	26	\N	\N
-48	9	23	43	4	19	\N	\N	\N	2026-12-14 22:23:08	2026-12-14 22:23:08	26	\N	\N
-49	9	24	44	4	19	\N	\N	\N	2026-12-14 22:23:08	2026-12-14 22:23:08	26	\N	\N
-50	9	25	45	4	19	\N	\N	\N	2026-12-14 22:23:08	2026-12-14 22:23:08	26	\N	\N
-51	9	26	46	4	19	\N	\N	\N	2026-12-14 22:23:08	2026-12-14 22:23:08	26	\N	\N
-52	10	27	\N	3	2	\N	\N	\N	2026-12-14 22:23:16	2026-12-14 22:23:16	27	\N	\N
-53	11	28	\N	3	2	\N	\N	\N	2026-12-14 22:23:56	2026-12-14 22:23:57	28	\N	\N
-54	12	29	\N	4	2	\N	\N	\N	2026-12-14 22:24:46	2026-12-14 22:24:46	29	\N	\N
-55	12	30	\N	4	2	\N	\N	\N	2026-12-14 22:24:46	2026-12-14 22:24:47	29	\N	\N
-56	12	31	\N	4	2	\N	\N	\N	2026-12-14 22:24:47	2026-12-14 22:24:47	29	\N	\N
-57	12	29	54	4	19	\N	\N	\N	2026-12-14 22:25:28	2026-12-14 22:25:28	29	\N	\N
-58	12	30	55	4	19	\N	\N	\N	2026-12-14 22:25:28	2026-12-14 22:25:28	29	\N	\N
-59	12	31	56	4	19	\N	\N	\N	2026-12-14 22:25:28	2026-12-14 22:25:28	29	\N	\N
-60	13	32	\N	4	2	\N	\N	\N	2026-12-14 22:25:55	2026-12-14 22:25:55	30	\N	\N
-61	13	33	\N	4	2	\N	\N	\N	2026-12-14 22:25:55	2026-12-14 22:25:55	30	\N	\N
-62	13	34	\N	4	2	\N	\N	\N	2026-12-14 22:25:55	2026-12-14 22:25:56	30	\N	\N
-63	13	32	60	4	19	\N	\N	\N	2026-12-14 22:26:25	2026-12-14 22:26:25	30	\N	\N
-64	13	33	61	4	19	\N	\N	\N	2026-12-14 22:26:25	2026-12-14 22:26:25	30	\N	\N
-65	13	34	62	4	19	\N	\N	\N	2026-12-14 22:26:25	2026-12-14 22:26:25	30	\N	\N
-66	14	35	\N	4	2	\N	\N	\N	2026-12-14 22:27:13	2026-12-14 22:27:13	31	\N	\N
-67	14	36	\N	4	2	\N	\N	\N	2026-12-14 22:27:13	2026-12-14 22:27:13	31	\N	\N
-68	14	37	\N	4	2	\N	\N	\N	2026-12-14 22:27:13	2026-12-14 22:27:13	31	\N	\N
-69	14	38	\N	4	2	\N	\N	\N	2026-12-14 22:27:14	2026-12-14 22:27:14	31	\N	\N
-70	14	39	\N	13	2	\N	\N	\N	2026-12-14 22:27:14	2026-12-14 22:27:14	31	\N	\N
-71	14	40	\N	9	2	\N	\N	\N	2026-12-14 22:27:14	2026-12-14 22:27:15	31	\N	\N
-72	14	35	66	4	19	\N	\N	\N	2026-12-14 22:27:49	2026-12-14 22:27:49	31	\N	\N
-73	14	36	67	4	19	\N	\N	\N	2026-12-14 22:27:49	2026-12-14 22:27:49	31	\N	\N
-74	14	37	68	4	19	\N	\N	\N	2026-12-14 22:27:49	2026-12-14 22:27:49	31	\N	\N
-75	14	38	69	4	19	\N	\N	\N	2026-12-14 22:27:49	2026-12-14 22:27:49	31	\N	\N
-76	14	39	70	13	19	\N	\N	\N	2026-12-14 22:27:49	2026-12-14 22:27:49	31	\N	\N
-77	14	40	71	9	19	\N	\N	\N	2026-12-14 22:27:49	2026-12-14 22:27:49	31	\N	\N
-78	14	35	66	4	10	0	openAccess	1	2026-12-14 22:28:21	2026-12-14 22:28:24	31	521	2
-79	14	36	67	4	10	0	openAccess	1	2026-12-14 22:28:21	2026-12-14 22:28:27	31	521	2
-80	14	37	68	4	10	0	openAccess	1	2026-12-14 22:28:21	2026-12-14 22:28:29	31	521	2
-81	14	38	69	4	10	0	openAccess	1	2026-12-14 22:28:21	2026-12-14 22:28:32	31	521	2
-82	14	39	70	13	10	0	openAccess	1	2026-12-14 22:28:21	2026-12-14 22:28:35	31	521	2
-83	14	40	71	9	10	0	openAccess	1	2026-12-14 22:28:21	2026-12-14 22:28:37	31	521	2
-84	15	41	\N	3	2	\N	\N	\N	2026-12-14 22:28:47	2026-12-14 22:28:47	32	\N	\N
-85	15	41	84	3	4	\N	\N	\N	2026-12-14 22:29:04	2026-12-14 22:29:04	32	\N	\N
-86	16	42	\N	3	2	\N	\N	\N	2026-12-14 22:29:10	2026-12-14 22:29:10	33	\N	\N
-87	16	42	86	3	4	\N	\N	\N	2026-12-14 22:29:33	2026-12-14 22:29:33	33	\N	\N
-88	17	43	\N	4	2	\N	\N	\N	2026-12-14 22:29:57	2026-12-14 22:29:58	34	\N	\N
-89	17	44	\N	4	2	\N	\N	\N	2026-12-14 22:29:58	2026-12-14 22:29:58	34	\N	\N
-90	17	45	\N	4	2	\N	\N	\N	2026-12-14 22:29:58	2026-12-14 22:29:58	34	\N	\N
-91	17	46	\N	4	2	\N	\N	\N	2026-12-14 22:29:58	2026-12-14 22:29:58	34	\N	\N
-92	17	47	\N	4	2	\N	\N	\N	2026-12-14 22:29:59	2026-12-14 22:29:59	34	\N	\N
-93	17	48	\N	4	2	\N	\N	\N	2026-12-14 22:29:59	2026-12-14 22:29:59	34	\N	\N
-94	17	43	88	4	19	\N	\N	\N	2026-12-14 22:31:02	2026-12-14 22:31:02	34	\N	\N
-95	17	44	89	4	19	\N	\N	\N	2026-12-14 22:31:02	2026-12-14 22:31:02	34	\N	\N
-96	17	45	90	4	19	\N	\N	\N	2026-12-14 22:31:02	2026-12-14 22:31:02	34	\N	\N
-97	17	46	91	4	19	\N	\N	\N	2026-12-14 22:31:02	2026-12-14 22:31:02	34	\N	\N
-98	17	47	92	4	19	\N	\N	\N	2026-12-14 22:31:02	2026-12-14 22:31:02	34	\N	\N
-99	17	48	93	4	19	\N	\N	\N	2026-12-14 22:31:02	2026-12-14 22:31:02	34	\N	\N
+1	1	1	\N	3	2	\N	\N	\N	2026-12-16 01:04:54	2026-12-16 01:04:54	19	\N	\N
+2	1	1	1	3	4	\N	\N	\N	2026-12-16 01:05:13	2026-12-16 01:05:13	19	\N	\N
+3	2	2	\N	4	2	\N	\N	\N	2026-12-16 01:05:32	2026-12-16 01:05:32	20	\N	\N
+4	2	3	\N	4	2	\N	\N	\N	2026-12-16 01:05:32	2026-12-16 01:05:33	20	\N	\N
+5	2	4	\N	4	2	\N	\N	\N	2026-12-16 01:05:33	2026-12-16 01:05:33	20	\N	\N
+6	2	5	\N	4	2	\N	\N	\N	2026-12-16 01:05:33	2026-12-16 01:05:34	20	\N	\N
+7	2	2	3	4	4	\N	\N	\N	2026-12-16 01:06:42	2026-12-16 01:06:42	20	\N	\N
+8	2	3	4	4	4	\N	\N	\N	2026-12-16 01:06:42	2026-12-16 01:06:42	20	\N	\N
+9	2	4	5	4	4	\N	\N	\N	2026-12-16 01:06:42	2026-12-16 01:06:42	20	\N	\N
+10	2	5	6	4	4	\N	\N	\N	2026-12-16 01:06:42	2026-12-16 01:06:42	20	\N	\N
+11	3	6	\N	3	2	\N	\N	\N	2026-12-16 01:07:04	2026-12-16 01:07:04	21	\N	\N
+12	4	7	\N	4	2	\N	\N	\N	2026-12-16 01:07:35	2026-12-16 01:07:35	22	\N	\N
+13	4	8	\N	4	2	\N	\N	\N	2026-12-16 01:07:35	2026-12-16 01:07:35	22	\N	\N
+14	4	9	\N	4	2	\N	\N	\N	2026-12-16 01:07:36	2026-12-16 01:07:36	22	\N	\N
+15	4	10	\N	4	2	\N	\N	\N	2026-12-16 01:07:36	2026-12-16 01:07:36	22	\N	\N
+16	4	7	12	4	19	\N	\N	\N	2026-12-16 01:08:27	2026-12-16 01:08:27	22	\N	\N
+17	4	8	13	4	19	\N	\N	\N	2026-12-16 01:08:27	2026-12-16 01:08:27	22	\N	\N
+18	4	9	14	4	19	\N	\N	\N	2026-12-16 01:08:27	2026-12-16 01:08:27	22	\N	\N
+19	4	10	15	4	19	\N	\N	\N	2026-12-16 01:08:27	2026-12-16 01:08:27	22	\N	\N
+20	5	11	\N	3	2	\N	\N	\N	2026-12-16 01:09:11	2026-12-16 01:09:11	23	\N	\N
+21	5	11	20	3	19	\N	\N	\N	2026-12-16 01:09:45	2026-12-16 01:09:45	23	\N	\N
+47	9	22	42	4	19	\N	\N	\N	2026-12-16 01:14:52	2026-12-16 01:14:52	26	\N	\N
+22	5	11	20	3	10	0	openAccess	1	2026-12-16 01:10:28	2026-12-16 01:10:33	23	521	1
+23	6	12	\N	4	2	\N	\N	\N	2026-12-16 01:10:44	2026-12-16 01:10:44	24	\N	\N
+24	6	13	\N	4	2	\N	\N	\N	2026-12-16 01:10:44	2026-12-16 01:10:45	24	\N	\N
+25	6	14	\N	4	2	\N	\N	\N	2026-12-16 01:10:45	2026-12-16 01:10:45	24	\N	\N
+26	6	15	\N	4	2	\N	\N	\N	2026-12-16 01:10:45	2026-12-16 01:10:46	24	\N	\N
+27	6	12	23	4	19	\N	\N	\N	2026-12-16 01:11:32	2026-12-16 01:11:32	24	\N	\N
+28	6	13	24	4	19	\N	\N	\N	2026-12-16 01:11:32	2026-12-16 01:11:32	24	\N	\N
+29	6	14	25	4	19	\N	\N	\N	2026-12-16 01:11:32	2026-12-16 01:11:32	24	\N	\N
+30	6	15	26	4	19	\N	\N	\N	2026-12-16 01:11:32	2026-12-16 01:11:32	24	\N	\N
+31	7	16	\N	4	2	\N	\N	\N	2026-12-16 01:12:05	2026-12-16 01:12:05	25	\N	\N
+32	7	17	\N	4	2	\N	\N	\N	2026-12-16 01:12:06	2026-12-16 01:12:06	25	\N	\N
+33	7	18	\N	4	2	\N	\N	\N	2026-12-16 01:12:06	2026-12-16 01:12:06	25	\N	\N
+34	7	19	\N	4	2	\N	\N	\N	2026-12-16 01:12:06	2026-12-16 01:12:07	25	\N	\N
+35	7	20	\N	4	2	\N	\N	\N	2026-12-16 01:12:07	2026-12-16 01:12:07	25	\N	\N
+36	7	16	31	4	4	\N	\N	\N	2026-12-16 01:13:13	2026-12-16 01:13:13	25	\N	\N
+37	7	17	32	4	4	\N	\N	\N	2026-12-16 01:13:13	2026-12-16 01:13:13	25	\N	\N
+38	7	18	33	4	4	\N	\N	\N	2026-12-16 01:13:13	2026-12-16 01:13:13	25	\N	\N
+39	7	19	34	4	4	\N	\N	\N	2026-12-16 01:13:13	2026-12-16 01:13:13	25	\N	\N
+40	7	20	35	4	4	\N	\N	\N	2026-12-16 01:13:13	2026-12-16 01:13:13	25	\N	\N
+41	8	21	\N	3	2	\N	\N	\N	2026-12-16 01:13:39	2026-12-16 01:13:39	3	\N	\N
+42	9	22	\N	4	2	\N	\N	\N	2026-12-16 01:13:48	2026-12-16 01:13:48	26	\N	\N
+43	9	23	\N	4	2	\N	\N	\N	2026-12-16 01:13:49	2026-12-16 01:13:49	26	\N	\N
+44	9	24	\N	4	2	\N	\N	\N	2026-12-16 01:13:49	2026-12-16 01:13:49	26	\N	\N
+45	9	25	\N	4	2	\N	\N	\N	2026-12-16 01:13:50	2026-12-16 01:13:50	26	\N	\N
+46	9	26	\N	4	2	\N	\N	\N	2026-12-16 01:13:50	2026-12-16 01:13:50	26	\N	\N
+48	9	23	43	4	19	\N	\N	\N	2026-12-16 01:14:52	2026-12-16 01:14:52	26	\N	\N
+49	9	24	44	4	19	\N	\N	\N	2026-12-16 01:14:52	2026-12-16 01:14:52	26	\N	\N
+50	9	25	45	4	19	\N	\N	\N	2026-12-16 01:14:52	2026-12-16 01:14:52	26	\N	\N
+51	9	26	46	4	19	\N	\N	\N	2026-12-16 01:14:53	2026-12-16 01:14:53	26	\N	\N
+52	10	27	\N	3	2	\N	\N	\N	2026-12-16 01:15:03	2026-12-16 01:15:03	27	\N	\N
+53	11	28	\N	3	2	\N	\N	\N	2026-12-16 01:15:51	2026-12-16 01:15:51	28	\N	\N
+54	11	28	53	3	19	\N	\N	\N	2026-12-16 01:16:07	2026-12-16 01:16:07	28	\N	\N
+55	12	29	\N	4	2	\N	\N	\N	2026-12-16 01:17:02	2026-12-16 01:17:02	29	\N	\N
+56	12	30	\N	4	2	\N	\N	\N	2026-12-16 01:17:02	2026-12-16 01:17:02	29	\N	\N
+57	12	31	\N	4	2	\N	\N	\N	2026-12-16 01:17:03	2026-12-16 01:17:03	29	\N	\N
+58	12	29	55	4	19	\N	\N	\N	2026-12-16 01:18:01	2026-12-16 01:18:01	29	\N	\N
+59	12	30	56	4	19	\N	\N	\N	2026-12-16 01:18:01	2026-12-16 01:18:01	29	\N	\N
+60	12	31	57	4	19	\N	\N	\N	2026-12-16 01:18:01	2026-12-16 01:18:01	29	\N	\N
+61	13	32	\N	4	2	\N	\N	\N	2026-12-16 01:18:38	2026-12-16 01:18:38	30	\N	\N
+62	13	33	\N	4	2	\N	\N	\N	2026-12-16 01:18:39	2026-12-16 01:18:39	30	\N	\N
+63	13	34	\N	4	2	\N	\N	\N	2026-12-16 01:18:39	2026-12-16 01:18:39	30	\N	\N
+64	13	32	61	4	19	\N	\N	\N	2026-12-16 01:19:21	2026-12-16 01:19:21	30	\N	\N
+65	13	33	62	4	19	\N	\N	\N	2026-12-16 01:19:21	2026-12-16 01:19:21	30	\N	\N
+66	13	34	63	4	19	\N	\N	\N	2026-12-16 01:19:21	2026-12-16 01:19:21	30	\N	\N
+67	14	35	\N	4	2	\N	\N	\N	2026-12-16 01:20:34	2026-12-16 01:20:34	31	\N	\N
+68	14	36	\N	4	2	\N	\N	\N	2026-12-16 01:20:34	2026-12-16 01:20:35	31	\N	\N
+69	14	37	\N	4	2	\N	\N	\N	2026-12-16 01:20:35	2026-12-16 01:20:35	31	\N	\N
+70	14	38	\N	4	2	\N	\N	\N	2026-12-16 01:20:35	2026-12-16 01:20:36	31	\N	\N
+71	14	39	\N	13	2	\N	\N	\N	2026-12-16 01:20:36	2026-12-16 01:20:36	31	\N	\N
+72	14	40	\N	9	2	\N	\N	\N	2026-12-16 01:20:37	2026-12-16 01:20:37	31	\N	\N
+73	14	35	67	4	19	\N	\N	\N	2026-12-16 01:21:25	2026-12-16 01:21:25	31	\N	\N
+74	14	36	68	4	19	\N	\N	\N	2026-12-16 01:21:25	2026-12-16 01:21:25	31	\N	\N
+75	14	37	69	4	19	\N	\N	\N	2026-12-16 01:21:25	2026-12-16 01:21:25	31	\N	\N
+76	14	38	70	4	19	\N	\N	\N	2026-12-16 01:21:25	2026-12-16 01:21:25	31	\N	\N
+77	14	39	71	13	19	\N	\N	\N	2026-12-16 01:21:25	2026-12-16 01:21:25	31	\N	\N
+78	14	40	72	9	19	\N	\N	\N	2026-12-16 01:21:25	2026-12-16 01:21:25	31	\N	\N
+79	14	35	67	4	10	0	openAccess	1	2026-12-16 01:22:17	2026-12-16 01:22:23	31	521	2
+80	14	36	68	4	10	0	openAccess	1	2026-12-16 01:22:17	2026-12-16 01:22:28	31	521	2
+81	14	37	69	4	10	0	openAccess	1	2026-12-16 01:22:17	2026-12-16 01:22:33	31	521	2
+82	14	38	70	4	10	0	openAccess	1	2026-12-16 01:22:17	2026-12-16 01:22:38	31	521	2
+83	14	39	71	13	10	0	openAccess	1	2026-12-16 01:22:17	2026-12-16 01:22:43	31	521	2
+84	14	40	72	9	10	0	openAccess	1	2026-12-16 01:22:17	2026-12-16 01:22:49	31	521	2
+85	15	41	\N	3	2	\N	\N	\N	2026-12-16 01:23:02	2026-12-16 01:23:02	32	\N	\N
+86	15	41	85	3	4	\N	\N	\N	2026-12-16 01:23:23	2026-12-16 01:23:23	32	\N	\N
+87	16	42	\N	3	2	\N	\N	\N	2026-12-16 01:23:32	2026-12-16 01:23:32	33	\N	\N
+88	16	42	87	3	4	\N	\N	\N	2026-12-16 01:24:02	2026-12-16 01:24:02	33	\N	\N
+89	17	43	\N	4	2	\N	\N	\N	2026-12-16 01:24:34	2026-12-16 01:24:34	34	\N	\N
+90	17	44	\N	4	2	\N	\N	\N	2026-12-16 01:24:34	2026-12-16 01:24:34	34	\N	\N
+91	17	45	\N	4	2	\N	\N	\N	2026-12-16 01:24:34	2026-12-16 01:24:35	34	\N	\N
+92	17	46	\N	4	2	\N	\N	\N	2026-12-16 01:24:35	2026-12-16 01:24:35	34	\N	\N
+93	17	47	\N	4	2	\N	\N	\N	2026-12-16 01:24:35	2026-12-16 01:24:36	34	\N	\N
+94	17	48	\N	4	2	\N	\N	\N	2026-12-16 01:24:36	2026-12-16 01:24:36	34	\N	\N
+95	17	43	89	4	19	\N	\N	\N	2026-12-16 01:26:08	2026-12-16 01:26:08	34	\N	\N
+96	17	44	90	4	19	\N	\N	\N	2026-12-16 01:26:08	2026-12-16 01:26:08	34	\N	\N
+97	17	45	91	4	19	\N	\N	\N	2026-12-16 01:26:08	2026-12-16 01:26:08	34	\N	\N
+98	17	46	92	4	19	\N	\N	\N	2026-12-16 01:26:08	2026-12-16 01:26:08	34	\N	\N
+99	17	47	93	4	19	\N	\N	\N	2026-12-16 01:26:08	2026-12-16 01:26:08	34	\N	\N
+100	17	48	94	4	19	\N	\N	\N	2026-12-16 01:26:08	2026-12-16 01:26:08	34	\N	\N
 \.
 
 
@@ -11262,23 +11282,23 @@ COPY public.submission_settings (submission_id, locale, setting_name, setting_va
 --
 
 COPY public.submissions (submission_id, context_id, current_publication_id, date_last_activity, date_submitted, last_modified, stage_id, locale, status, submission_progress, work_type) FROM stdin;
-8	1	8	2026-12-14 22:22:15	2026-12-14 22:22:15	2026-12-14 22:22:15	1	en_US	1	0	2
-11	1	11	2026-12-14 22:24:39	2026-12-14 22:24:04	2026-12-14 22:24:04	4	en_US	1	0	2
-1	1	1	2026-12-14 22:16:19	2026-12-14 22:16:06	2026-12-14 22:16:06	4	en_US	1	0	2
-6	1	6	2026-12-14 22:20:55	2026-12-14 22:20:39	2026-12-14 22:20:39	2	en_US	1	0	1
-14	1	14	2026-12-14 22:28:41	2026-12-14 22:27:43	2026-12-14 22:27:43	5	en_US	3	0	1
-13	1	13	2026-12-14 22:27:05	2026-12-14 22:26:20	2026-12-14 22:26:20	4	en_US	1	0	1
-4	1	4	2026-12-14 22:18:56	2026-12-14 22:18:29	2026-12-14 22:18:29	5	en_US	1	0	1
-9	1	9	2026-12-14 22:23:08	2026-12-14 22:23:02	2026-12-14 22:23:02	2	en_US	1	0	1
-15	1	15	2026-12-14 22:29:04	2026-12-14 22:28:59	2026-12-14 22:28:59	3	en_US	1	0	2
-2	1	2	2026-12-14 22:17:24	2026-12-14 22:17:09	2026-12-14 22:17:09	3	en_US	1	0	1
-12	1	12	2026-12-14 22:25:49	2026-12-14 22:25:23	2026-12-14 22:25:23	2	en_US	1	0	1
-10	1	10	2026-12-14 22:23:51	2026-12-14 22:23:51	2026-12-14 22:23:51	1	en_US	1	0	2
-17	1	17	2026-12-14 22:31:13	2026-12-14 22:30:56	2026-12-14 22:30:56	2	en_US	1	0	1
-3	1	3	2026-12-14 22:17:50	2026-12-14 22:17:50	2026-12-14 22:17:50	1	en_US	1	0	2
-7	1	7	2026-12-14 22:22:08	2026-12-14 22:21:51	2026-12-14 22:21:51	4	en_US	1	0	1
-5	1	5	2026-12-14 22:20:03	2026-12-14 22:19:25	2026-12-14 22:19:25	5	en_US	3	0	2
-16	1	16	2026-12-14 22:29:52	2026-12-14 22:29:29	2026-12-14 22:29:29	3	en_US	1	0	2
+12	1	12	2026-12-16 01:18:30	2026-12-16 01:17:52	2026-12-16 01:17:52	2	en_US	1	0	1
+3	1	3	2026-12-16 01:07:27	2026-12-16 01:07:27	2026-12-16 01:07:27	1	en_US	1	0	2
+10	1	10	2026-12-16 01:15:44	2026-12-16 01:15:44	2026-12-16 01:15:44	1	en_US	1	0	2
+5	1	5	2026-12-16 01:10:37	2026-12-16 01:09:38	2026-12-16 01:09:38	5	en_US	3	0	2
+1	1	1	2026-12-16 01:05:24	2026-12-16 01:05:07	2026-12-16 01:05:07	4	en_US	1	0	2
+7	1	7	2026-12-16 01:13:31	2026-12-16 01:13:04	2026-12-16 01:13:04	4	en_US	1	0	1
+16	1	16	2026-12-16 01:24:26	2026-12-16 01:23:53	2026-12-16 01:23:53	3	en_US	1	0	2
+8	1	8	2026-12-16 01:13:41	2026-12-16 01:13:41	2026-12-16 01:13:41	1	en_US	1	0	2
+6	1	6	2026-12-16 01:11:49	2026-12-16 01:11:24	2026-12-16 01:11:24	2	en_US	1	0	1
+11	1	11	2026-12-16 01:16:51	2026-12-16 01:16:01	2026-12-16 01:16:01	4	en_US	1	0	2
+4	1	4	2026-12-16 01:09:03	2026-12-16 01:08:19	2026-12-16 01:08:19	5	en_US	1	0	1
+2	1	2	2026-12-16 01:06:56	2026-12-16 01:06:33	2026-12-16 01:06:33	3	en_US	1	0	1
+13	1	13	2026-12-16 01:20:23	2026-12-16 01:19:12	2026-12-16 01:19:12	4	en_US	1	0	1
+14	1	14	2026-12-16 01:22:54	2026-12-16 01:21:15	2026-12-16 01:21:15	5	en_US	3	0	1
+9	1	9	2026-12-16 01:14:53	2026-12-16 01:14:43	2026-12-16 01:14:43	2	en_US	1	0	1
+15	1	15	2026-12-16 01:23:23	2026-12-16 01:23:16	2026-12-16 01:23:16	3	en_US	1	0	2
+17	1	17	2026-12-16 01:26:23	2026-12-16 01:25:56	2026-12-16 01:25:56	2	en_US	1	0	1
 \.
 
 
@@ -11844,40 +11864,40 @@ COPY public.user_user_groups (user_group_id, user_id) FROM stdin;
 --
 
 COPY public.users (user_id, username, password, email, url, phone, mailing_address, billing_address, country, locales, gossip, date_last_email, date_registered, date_validated, date_last_login, must_change_password, auth_id, auth_str, disabled, disabled_reason, inline_help) FROM stdin;
-33	mpower	$2y$10$aPXzmddgMc8G3GggQCF8S.UyKmMM/WIR7aax7vf6k3YJo.JUAxRmC	mpower@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:29:08	\N	2026-12-14 22:29:08	0	\N	\N	0	\N	1
-6	minoue	$2y$10$SkVCSNdcdt6k8jD0.EoheuFLHPXIMToXXY.NisGXjChdJVeJFQlom	minoue@mailinator.com				\N	JP		\N	\N	2026-12-14 22:13:38	\N	2026-12-14 22:20:51	0	\N	\N	0	\N	1
-8	phudson	$2y$10$/1duosCHVs4OgY8nQXt7nOl..lBtQkuEKNBNxtEsA7q6R9vvdFPZa	phudson@mailinator.com				\N	CA		\N	\N	2026-12-14 22:13:52	\N	2026-12-14 22:25:44	0	\N	\N	0	\N	1
-25	dkennepohl	$2y$10$VkvkEr64g8QTcZmgQ2N02uewy7BUrEyjHbMfgjiRpxuHuVBqTjbae	dkennepohl@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:21:05	\N	2026-12-14 22:21:05	0	\N	\N	0	\N	1
-4	dbuskins	$2y$10$uNEwAoSiil0N6HviKNqCMOtw0vKCszAcxRSs3gIBg4KAyDFhCt/S6	dbuskins@mailinator.com				\N	US		\N	\N	2026-12-14 22:13:25	\N	2026-12-14 22:13:25	0	\N	\N	0	\N	1
-5	sberardo	$2y$10$L9DU4.j06/qbHTXperIoE.1lAAEYLkiM1TA5XPjhzZf0vqmx2Uvre	sberardo@mailinator.com				\N	CA		\N	\N	2026-12-14 22:13:32	\N	2026-12-14 22:13:32	0	\N	\N	0	\N	1
-7	jjanssen	$2y$10$g9XsMiyxwkB.fWbIzE99Bu7JXLxS/Cwgi/1zXZzdi7GY93HU.36TC	jjanssen@mailinator.com				\N	NL		\N	\N	2026-12-14 22:13:44	\N	2026-12-14 22:13:44	0	\N	\N	0	\N	1
-9	amccrae	$2y$10$VqvGB6X2ACBKTXbunfwyLu8eMlAZL/baPqV/GqAM0etysOwGG9G3C	amccrae@mailinator.com				\N	CA		\N	\N	2026-12-14 22:13:59	\N	2026-12-14 22:13:59	0	\N	\N	0	\N	1
-11	alzacharia	$2y$10$GNjbne45I.smMmUv2rfK7.S36OLOZPcXQIv7WRyGZQPP4rDHSN7Um	alzacharia@mailinator.com				\N	GH		\N	\N	2026-12-14 22:14:15	\N	2026-12-14 22:14:15	0	\N	\N	0	\N	1
-13	mfritz	$2y$10$.v4ts29ZXalgpGFrOI3QqeH4qxo2bKuvfxXTmvjsiDxAhVNOttW2i	mfritz@mailinator.com				\N	BE		\N	\N	2026-12-14 22:14:33	\N	2026-12-14 22:14:33	0	\N	\N	0	\N	1
-14	svogt	$2y$10$aaJSMDQJfwlHHrwhOuBrPe/tUqdjtPlgazMRHS/2feBiwK0xHobmy	svogt@mailinator.com				\N	CL		\N	\N	2026-12-14 22:14:43	\N	2026-12-14 22:14:43	0	\N	\N	0	\N	1
-15	gcox	$2y$10$ixmKA0CgyDaFBY4V1Qnys.xKwpvcJIGaheZXNHAMxoKCTv9YTg6we	gcox@mailinator.com				\N	US		\N	\N	2026-12-14 22:14:52	\N	2026-12-14 22:14:52	0	\N	\N	0	\N	1
-16	shellier	$2y$10$h4KvVp.1Onr5pMZzfhWtfOBgYx497bBl.v4cws7PW4deX8/4s4MtO	shellier@mailinator.com				\N	ZA		\N	\N	2026-12-14 22:15:04	\N	2026-12-14 22:15:04	0	\N	\N	0	\N	1
-17	cturner	$2y$10$CNiGgNj1vvzrThQsIKfGOuOTVA2obEnJtTUWgaCdqujMXBNBVHnZi	cturner@mailinator.com				\N	GB		\N	\N	2026-12-14 22:15:15	\N	2026-12-14 22:15:15	0	\N	\N	0	\N	1
-18	skumar	$2y$10$jsSVyGMGt9/Em76j7Q9T2O92lavGTO5D6hH401Q7nh9pVsndY4wXG	skumar@mailinator.com				\N	SG		\N	\N	2026-12-14 22:15:27	\N	2026-12-14 22:15:27	0	\N	\N	0	\N	1
-30	mally	$2y$10$0u7qvgZThhNUMfL50R1Uxehpc91SyfbOr2GgdKNSvUQ9r4juJAHJO	mally@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:25:52	\N	2026-12-14 22:25:52	0	\N	\N	0	\N	1
-2	rvaca	$2y$10$etotFnIiog8HmFi2/fKH6.RiynViAQ5N13rDgglGDL0bCq3LP5f/m	rvaca@mailinator.com				\N	MX		\N	\N	2026-12-14 22:13:14	\N	2026-12-14 22:15:34	0	\N	\N	0	\N	1
-1	admin	$2y$10$DqWPqFU0w5NknjLd5gjCU.GkTHQGOcPTOldhzCUUti7HFTzfTuSoi	pkpadmin@mailinator.com	\N	\N	\N	\N	\N		\N	\N	2026-12-14 22:12:34	\N	2026-12-14 22:15:36	0	\N	\N	0	\N	1
-19	aclark	$2y$10$FaQTFl7h0FcxZaOWKJ5tsOpb8OMyFVUI/fU6dfSol2n6sCbYykD1u	aclark@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:15:52	\N	2026-12-14 22:15:52	0	\N	\N	0	\N	1
-26	fperini	$2y$10$lpFhDXLBSNAUkCwiCRJIsefcZWOB6pBfuGH/SkO3y2tiq8b4IKxB2	fperini@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:22:18	\N	2026-12-14 22:22:18	0	\N	\N	0	\N	1
-20	afinkel	$2y$10$ylcZ7aX8waYhwr47FfuRfOnznd8IhNIaMqnjZNEJOB915GlG1Lw/e	afinkel@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:16:22	\N	2026-12-14 22:16:22	0	\N	\N	0	\N	1
-21	bbarnetson	$2y$10$sAL65TCet6pd5uOabL6YGuVL0LMhBMr/2Bk6FUErAMK7KP.TA3gIa	bbarnetson@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:17:28	\N	2026-12-14 22:17:28	0	\N	\N	0	\N	1
-22	bbeaty	$2y$10$9is/NFqdIJOSrYCJKInEH.1De.h/tN39hSN33ercJXR/.8uW/i30y	bbeaty@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:17:53	\N	2026-12-14 22:17:54	0	\N	\N	0	\N	1
-23	callan	$2y$10$d74YAVGluH1k4DImJC7KqeTC7OkKe6522GTCtNy48P0Yp5/MlmJzC	callan@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:19:00	\N	2026-12-14 22:19:00	0	\N	\N	0	\N	1
-24	dbernnard	$2y$10$V.0mxl/lRHhLzyMqtcEYu.PSlPJp4nTLv7DPSRX1I4bVTfZ4JB/eO	dbernnard@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-14 22:20:06	\N	2026-12-14 22:20:06	0	\N	\N	0	\N	1
-27	jbrower	$2y$10$OIonr5g.5KUxKY1/4zHR8uoPz456lPsji86y4maLIa44zk.Gxs/BC	jbrower@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:23:14	\N	2026-12-14 22:23:14	0	\N	\N	0	\N	1
-28	jlockehart	$2y$10$lzeYg3eWccFC2I9YtuTHyuHTmD4I9g3OTlTLDkv9PDhTLHqf4aiN6	jlockehart@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:23:54	\N	2026-12-14 22:23:54	0	\N	\N	0	\N	1
-12	gfavio	$2y$10$zZs5TA10hD3MJz6goJoSweUYZdHVPDSOEaM5SqpfrdMThfVnvTuCm	gfavio@mailinator.com				\N	ES		\N	\N	2026-12-14 22:14:24	\N	2026-12-14 22:26:53	0	\N	\N	0	\N	1
-10	agallego	$2y$10$Z//4wWIZFkKNVETHyxd9BOG.j6AfdzoMNaZKzOElBO9wymTARM.HS	agallego@mailinator.com				\N	US		\N	\N	2026-12-14 22:14:07	\N	2026-12-14 22:29:47	0	\N	\N	0	\N	1
-34	msmith	$2y$10$g2uN0Nm9VRiz9nEDGXPPdeKzd4I3Y6vy6fbLMUGcF6GqPKYmuAbD2	msmith@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:29:55	\N	2026-12-14 22:29:55	0	\N	\N	0	\N	1
-29	lelder	$2y$10$Om/khLHmbI44/wTm9CvOf.PxeE88rng8s.ZhkmAUiaX6331TWMbiy	lelder@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:24:44	\N	2026-12-14 22:24:44	0	\N	\N	0	\N	1
-3	dbarnes	$2y$10$YS.pyU7jazo5P3RXcZD/H.tnbIkYcPoVMQKs5gCOytVDbVurTRFqe	dbarnes@mailinator.com				\N	AU		\N	\N	2026-12-14 22:13:20	\N	2026-12-14 22:30:58	0	\N	\N	0	\N	1
-31	mdawson	$2y$10$Og6IBrzoqwPn5LO0GEIsFeznfVQUx/4hLsjQNovwdHS3BT.Q3CNGG	mdawson@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:27:10	\N	2026-12-14 22:27:10	0	\N	\N	0	\N	1
-32	mforan	$2y$10$GnGuFG7BvwLSzINw1OTw2.BlG796dyAZhUCafKtrTQy8B0TIAjkMq	mforan@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-14 22:28:44	\N	2026-12-14 22:28:44	0	\N	\N	0	\N	1
+33	mpower	$2y$10$b1FutB9AbH.SpqvmVsBKveEBc1R8nLCn0Yg1HK9DQVOUtw7fAFrhu	mpower@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:23:29	\N	2026-12-16 01:23:29	0	\N	\N	0	\N	1
+6	minoue	$2y$10$YwkpP0ZcYDHT3jOp.fGLU.weH3jUapmq5ojmTyUtuQYYtbsYVuLfm	minoue@mailinator.com				\N	JP		\N	\N	2026-12-16 01:01:50	\N	2026-12-16 01:11:43	0	\N	\N	0	\N	1
+8	phudson	$2y$10$GO.L.o8o3uw2SUBWGgdfIeV7abBf7RNkgby2uHLvAmfnbi3SOwIv6	phudson@mailinator.com				\N	CA		\N	\N	2026-12-16 01:02:08	\N	2026-12-16 01:18:23	0	\N	\N	0	\N	1
+25	dkennepohl	$2y$10$VfVQWDeVqK4yF1t9MHWZFOOY5wTPZTg2.2hASK7/h6F3OaCHLO0SO	dkennepohl@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:12:02	\N	2026-12-16 01:12:02	0	\N	\N	0	\N	1
+4	dbuskins	$2y$10$/3EOyGAkCo9OwSgeVmSLfO9peRMhYToAXaaLJfLZI3i1OG1uVq8fC	dbuskins@mailinator.com				\N	US		\N	\N	2026-12-16 01:01:35	\N	2026-12-16 01:01:35	0	\N	\N	0	\N	1
+5	sberardo	$2y$10$KnW9T1j7BxRE4lhxv7/MQ.b1sMAG7lDh33EDoBLzVWLVYGJ4ihHyy	sberardo@mailinator.com				\N	CA		\N	\N	2026-12-16 01:01:43	\N	2026-12-16 01:01:43	0	\N	\N	0	\N	1
+7	jjanssen	$2y$10$nY8ouaaJelBTAKHxwcbS2uWRgJfe6DQp8VuDzXWebLznaFv/rG4wy	jjanssen@mailinator.com				\N	NL		\N	\N	2026-12-16 01:01:59	\N	2026-12-16 01:01:59	0	\N	\N	0	\N	1
+9	amccrae	$2y$10$HMpLGDt/xS9X1MyvYgtmq.qxgIrvllNEo10AzbCptklmID8qnwhIW	amccrae@mailinator.com				\N	CA		\N	\N	2026-12-16 01:02:18	\N	2026-12-16 01:02:18	0	\N	\N	0	\N	1
+11	alzacharia	$2y$10$LsQWDs49TGsmxoeBNS1cOe5W.XgpGLH3w2.TFC24QFOk0HaMAzvSy	alzacharia@mailinator.com				\N	GH		\N	\N	2026-12-16 01:02:40	\N	2026-12-16 01:02:40	0	\N	\N	0	\N	1
+13	mfritz	$2y$10$vJ1jclCl5x5NUxiFH8W6QOyxEXyejpehMUDwLBaxCCUBowE0tocym	mfritz@mailinator.com				\N	BE		\N	\N	2026-12-16 01:03:03	\N	2026-12-16 01:03:03	0	\N	\N	0	\N	1
+14	svogt	$2y$10$bUarmWS8WRAqD/9XzOXu3.pzLJG/wXHZK8DE74Oiqa2qiS18eqQ6S	svogt@mailinator.com				\N	CL		\N	\N	2026-12-16 01:03:16	\N	2026-12-16 01:03:16	0	\N	\N	0	\N	1
+15	gcox	$2y$10$NaW9AsBfAGYVDQkdiOlVOeG5XDBxM3WtmvUe8tNfebh47GbeoXMPy	gcox@mailinator.com				\N	US		\N	\N	2026-12-16 01:03:29	\N	2026-12-16 01:03:29	0	\N	\N	0	\N	1
+16	shellier	$2y$10$y5QtfEuxrKklYMV8OZSu0O9wCHCqe7x0wAlWWiCvOyUW9BruxjYRq	shellier@mailinator.com				\N	ZA		\N	\N	2026-12-16 01:03:45	\N	2026-12-16 01:03:45	0	\N	\N	0	\N	1
+17	cturner	$2y$10$5zWV/xqMq144wLgcyk4/d.TwVOoSq/PQBbrlofhqR8ik80JmFjWS6	cturner@mailinator.com				\N	GB		\N	\N	2026-12-16 01:04:02	\N	2026-12-16 01:04:02	0	\N	\N	0	\N	1
+18	skumar	$2y$10$MUAUSZF3bXQSD8A06CnfnuF0kmrPv1iVwBXRHVkP7TQD.54wghg.i	skumar@mailinator.com				\N	SG		\N	\N	2026-12-16 01:04:18	\N	2026-12-16 01:04:18	0	\N	\N	0	\N	1
+30	mally	$2y$10$YMXbJLDg085L3A3jBHVovObxpqMlaWlp1LTh1ubtNmanZakwUqiL2	mally@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:18:35	\N	2026-12-16 01:18:35	0	\N	\N	0	\N	1
+2	rvaca	$2y$10$glUxbThPmfgqGtwUuVVm1uQbFKGkulStiXRtJ.j1YKgiVz6IeWS.u	rvaca@mailinator.com				\N	MX		\N	\N	2026-12-16 01:01:22	\N	2026-12-16 01:04:28	0	\N	\N	0	\N	1
+1	admin	$2y$10$fSmWF5f3Z9t3Ed/nq6MxUe4ZDSeeKu5WpDK59f2PG0bbka91HnbJW	pkpadmin@mailinator.com	\N	\N	\N	\N	\N		\N	\N	2026-12-16 01:00:30	\N	2026-12-16 01:04:33	0	\N	\N	0	\N	1
+19	aclark	$2y$10$ejbtGI4FA5ocqz19G33kveKdUkU0dOrZkZMuCPTaOXh/LDjvfS.g2	aclark@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:04:50	\N	2026-12-16 01:04:50	0	\N	\N	0	\N	1
+26	fperini	$2y$10$of/fmqtqlmu1minDQe.I7uV/Oonh1IGvQO6HFnBeiWrRZzNxr1cza	fperini@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:13:45	\N	2026-12-16 01:13:45	0	\N	\N	0	\N	1
+20	afinkel	$2y$10$dgHAq76Hz4oBaou2NebMM.IkaHb4V73FA0ZTdOAWvEjPF1svAOy6K	afinkel@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:05:29	\N	2026-12-16 01:05:29	0	\N	\N	0	\N	1
+21	bbarnetson	$2y$10$964.HtnF2FwTLaZtClaGCOEoV2kEL727xzNxG8NocYT4agv7wynJS	bbarnetson@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:07:01	\N	2026-12-16 01:07:01	0	\N	\N	0	\N	1
+22	bbeaty	$2y$10$4hrWipfwgMAHyF3011IyN.91D/gLpjhTi758xUZnAEoYptMEj0bgi	bbeaty@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:07:31	\N	2026-12-16 01:07:31	0	\N	\N	0	\N	1
+23	callan	$2y$10$PPHaF4JNFWRLQ5dnox25Ou09T9cmLMuku7MjGHZqe70VZN2x1F.7u	callan@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:09:08	\N	2026-12-16 01:09:08	0	\N	\N	0	\N	1
+24	dbernnard	$2y$10$wsVlr8itbHr3bHDty2IYe.AktrRsRdgRuqMu2/2anub44Z9qZr10.	dbernnard@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-16 01:10:41	\N	2026-12-16 01:10:41	0	\N	\N	0	\N	1
+27	jbrower	$2y$10$.I8h0SI/Wvy727u1zK07Gu634UM4AUPkCxLJSq5E6E3bHzb46JDE6	jbrower@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:15:00	\N	2026-12-16 01:15:00	0	\N	\N	0	\N	1
+28	jlockehart	$2y$10$vIh4N23BGZK3Nh3uf1oGSuMW9THnP5qex/RBM8VA6oDvoAGOVFHa.	jlockehart@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:15:48	\N	2026-12-16 01:15:48	0	\N	\N	0	\N	1
+12	gfavio	$2y$10$2LAKX4Z2orfK4PFLulOY9uwSQSjDliFEUzrPSb2PWzev1n9DgzgUe	gfavio@mailinator.com				\N	ES		\N	\N	2026-12-16 01:02:51	\N	2026-12-16 01:20:02	0	\N	\N	0	\N	1
+10	agallego	$2y$10$ZHY4TU/fF7VJ6dMQmjOiTugaILs/wNeCVuRM8QRNK9cTB7wrANsoq	agallego@mailinator.com				\N	US		\N	\N	2026-12-16 01:02:28	\N	2026-12-16 01:24:20	0	\N	\N	0	\N	1
+34	msmith	$2y$10$qeEh6LaTFiPJ6ZnkgcTCouYoghZi./ljWwQMICfUu/b.z5tATa4Ka	msmith@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:24:30	\N	2026-12-16 01:24:31	0	\N	\N	0	\N	1
+29	lelder	$2y$10$GTaYMg0OgDc2D0fybiQFhOnr0hxPa/xunIpn0fkxrcyBtyl73ocRG	lelder@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:16:59	\N	2026-12-16 01:16:59	0	\N	\N	0	\N	1
+3	dbarnes	$2y$10$biZ8V7.cOjpFWyI02ugM9eBf3.QsTj3G1V01Yo1ll7u3V49i8bwDu	dbarnes@mailinator.com				\N	AU		\N	\N	2026-12-16 01:01:29	\N	2026-12-16 01:26:00	0	\N	\N	0	\N	1
+31	mdawson	$2y$10$/jOnGrja749POP7ygCjAMu.EpI5BdI.0HeOyDbmnK5dvFWXR4IQ5i	mdawson@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:20:31	\N	2026-12-16 01:20:31	0	\N	\N	0	\N	1
+32	mforan	$2y$10$xOMfvpj2PAWXEzgCZMwADO0e.vditj09yaYSuOn6Lx.FiJoz1AS82	mforan@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-16 01:22:59	\N	2026-12-16 01:22:59	0	\N	\N	0	\N	1
 \.
 
 
@@ -11886,37 +11906,37 @@ COPY public.users (user_id, username, password, email, url, phone, mailing_addre
 --
 
 COPY public.versions (major, minor, revision, build, date_installed, current, product_type, product, product_class_name, lazy_load, sitewide) FROM stdin;
-1	0	0	0	2026-12-14 22:12:34	1	plugins.metadata	dc11		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.pubIds	doi	DOIPubIdPlugin	0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.pubIds	urn	URNPubIdPlugin	0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.blocks	information	InformationBlockPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.blocks	makeSubmission	MakeSubmissionBlockPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	usageStats	UsageStatsPlugin	0	1
-1	2	0	0	2026-12-14 22:12:34	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	webFeed	WebFeedPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	usageEvent		0	1
-1	2	0	0	2026-12-14 22:12:34	1	plugins.generic	staticPages	StaticPagesPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	acron		0	1
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	htmlMonographFile	HtmlMonographFilePlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.generic	dublinCoreMeta	DublinCoreMetaPlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.themes	default	DefaultThemePlugin	1	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.importexport	native		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.importexport	csv		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.importexport	onix30		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.importexport	users		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.oaiMetadataFormats	dc		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.paymethod	paypal		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.paymethod	manual		0	0
-2	0	0	0	2026-12-14 22:12:34	1	plugins.reports	reviewReport		0	0
-1	0	0	0	2026-12-14 22:12:34	1	plugins.reports	monographReport		0	0
-3	3	0	25	2026-12-14 22:12:33	1	core	omp		0	1
+1	0	0	0	2026-12-16 01:00:30	1	plugins.metadata	dc11		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.pubIds	urn	URNPubIdPlugin	0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.pubIds	doi	DOIPubIdPlugin	0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.blocks	information	InformationBlockPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.blocks	makeSubmission	MakeSubmissionBlockPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	htmlMonographFile	HtmlMonographFilePlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	webFeed	WebFeedPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
+1	2	0	0	2026-12-16 01:00:30	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	usageEvent		0	1
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	dublinCoreMeta	DublinCoreMetaPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	acron		0	1
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	usageStats	UsageStatsPlugin	0	1
+1	2	0	0	2026-12-16 01:00:30	1	plugins.generic	staticPages	StaticPagesPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.themes	default	DefaultThemePlugin	1	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.importexport	csv		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.importexport	onix30		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.importexport	users		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.importexport	native		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.oaiMetadataFormats	dc		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.paymethod	paypal		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.paymethod	manual		0	0
+1	0	0	0	2026-12-16 01:00:30	1	plugins.reports	monographReport		0	0
+2	0	0	0	2026-12-16 01:00:30	1	plugins.reports	reviewReport		0	0
+3	3	0	25	2026-12-16 01:00:29	1	core	omp		0	1
 \.
 
 
@@ -12036,7 +12056,7 @@ SELECT pg_catalog.setval('public.email_templates_email_id_seq', 1, false);
 -- Name: event_log_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: omp-ci
 --
 
-SELECT pg_catalog.setval('public.event_log_log_id_seq', 509, true);
+SELECT pg_catalog.setval('public.event_log_log_id_seq', 511, true);
 
 
 --
@@ -12281,14 +12301,14 @@ SELECT pg_catalog.setval('public.submission_comments_comment_id_seq', 6, true);
 -- Name: submission_file_revisions_revision_id_seq; Type: SEQUENCE SET; Schema: public; Owner: omp-ci
 --
 
-SELECT pg_catalog.setval('public.submission_file_revisions_revision_id_seq', 99, true);
+SELECT pg_catalog.setval('public.submission_file_revisions_revision_id_seq', 100, true);
 
 
 --
 -- Name: submission_files_submission_file_id_seq; Type: SEQUENCE SET; Schema: public; Owner: omp-ci
 --
 
-SELECT pg_catalog.setval('public.submission_files_submission_file_id_seq', 99, true);
+SELECT pg_catalog.setval('public.submission_files_submission_file_id_seq', 100, true);
 
 
 --
@@ -14068,5 +14088,5 @@ ALTER TABLE ONLY public.submission_files
 -- PostgreSQL database dump complete
 --
 
-\unrestrict wfx82xgcDUM6aqAqk7qjoWAoeJxlOjPfabDiHqoRdY47a8ap8gbmkzhXc6AR1GS
+\unrestrict G6GfLWQv6HkOkUNllPzEgVcgHdw2vdHPMeCHHou9EOSgafhhzpYSlGRsDqWoCdm
 
