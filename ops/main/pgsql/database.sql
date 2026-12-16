@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict 5Gfjg54XCXA6ykuMObKTLLrXwpwON2z1kCGBfH6TTnu2e7ecp5wEmOZrM4U6mGy
+\restrict 2YwIXVyIXiM7PixzJXr9LpgpRxanQzognTu205N6FtNhA6gHbCr2MMSd92lLrd5
 
 -- Dumped from database version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
 -- Dumped by pg_dump version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
@@ -9072,30 +9072,30 @@ COPY public.dois (doi_id, context_id, doi, status) FROM stdin;
 --
 
 COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, stage_id, round, editor_id, decision, date_decided) FROM stdin;
-1	2	\N	5	\N	3	33	2026-12-14 22:29:39
-2	3	\N	5	\N	3	33	2026-12-14 22:30:02
-3	3	\N	6	\N	3	34	2026-12-14 22:30:07
-4	3	\N	5	\N	3	33	2026-12-14 22:30:09
-5	4	\N	5	\N	3	8	2026-12-14 22:30:40
-6	4	\N	5	\N	3	16	2026-12-14 22:30:44
-7	4	\N	5	\N	3	8	2026-12-14 22:30:49
-8	5	\N	5	\N	3	33	2026-12-14 22:31:14
-9	5	\N	6	\N	3	34	2026-12-14 22:31:17
-10	5	\N	5	\N	3	33	2026-12-14 22:31:23
-11	6	\N	5	\N	3	33	2026-12-14 22:31:46
-12	7	\N	5	\N	3	33	2026-12-14 22:32:09
-13	8	\N	5	\N	3	33	2026-12-14 22:32:32
-14	9	\N	5	\N	3	33	2026-12-14 22:32:55
-15	10	\N	5	\N	3	33	2026-12-14 22:33:18
-16	11	\N	5	\N	3	33	2026-12-14 22:33:41
-17	12	\N	5	\N	3	33	2026-12-14 22:34:04
-18	13	\N	5	\N	3	33	2026-12-14 22:34:27
-19	14	\N	5	\N	3	33	2026-12-14 22:34:51
-20	15	\N	5	\N	3	33	2026-12-14 22:35:14
-21	16	\N	5	\N	3	33	2026-12-14 22:35:37
-22	17	\N	5	\N	3	33	2026-12-14 22:36:00
-23	18	\N	5	\N	3	33	2026-12-14 22:36:23
-24	19	\N	5	\N	3	33	2026-12-14 22:36:46
+1	2	\N	5	\N	3	33	2026-12-16 01:11:52
+2	3	\N	5	\N	3	33	2026-12-16 01:12:14
+3	3	\N	6	\N	3	34	2026-12-16 01:12:19
+4	3	\N	5	\N	3	33	2026-12-16 01:12:21
+5	4	\N	5	\N	3	8	2026-12-16 01:12:50
+6	4	\N	5	\N	3	16	2026-12-16 01:12:55
+7	4	\N	5	\N	3	8	2026-12-16 01:12:59
+8	5	\N	5	\N	3	33	2026-12-16 01:13:23
+9	5	\N	6	\N	3	34	2026-12-16 01:13:26
+10	5	\N	5	\N	3	33	2026-12-16 01:13:32
+11	6	\N	5	\N	3	33	2026-12-16 01:13:54
+12	7	\N	5	\N	3	33	2026-12-16 01:14:17
+13	8	\N	5	\N	3	33	2026-12-16 01:14:39
+14	9	\N	5	\N	3	33	2026-12-16 01:15:02
+15	10	\N	5	\N	3	33	2026-12-16 01:15:25
+16	11	\N	5	\N	3	33	2026-12-16 01:15:47
+17	12	\N	5	\N	3	33	2026-12-16 01:16:10
+18	13	\N	5	\N	3	33	2026-12-16 01:16:32
+19	14	\N	5	\N	3	33	2026-12-16 01:16:55
+20	15	\N	5	\N	3	33	2026-12-16 01:17:18
+21	16	\N	5	\N	3	33	2026-12-16 01:17:40
+22	17	\N	5	\N	3	33	2026-12-16 01:18:03
+23	18	\N	5	\N	3	33	2026-12-16 01:18:26
+24	19	\N	5	\N	3	33	2026-12-16 01:18:49
 \.
 
 
@@ -9144,8 +9144,8 @@ COPY public.edit_task_template_user_groups (edit_task_template_id, user_group_id
 --
 
 COPY public.edit_task_templates (edit_task_template_id, stage_id, context_id, include, due_interval, type, restrict_to_user_groups, key, created_at, updated_at) FROM stdin;
-1	5	1	f	\N	1	f	DISCUSSION_NOTIFICATION_PRODUCTION	2026-12-14 22:25:24	2026-12-14 22:25:24
-2	5	1	f	\N	1	f	EDITOR_ASSIGN_PRODUCTION	2026-12-14 22:25:24	2026-12-14 22:25:24
+1	5	1	f	\N	1	f	DISCUSSION_NOTIFICATION_PRODUCTION	2026-12-16 01:07:45	2026-12-16 01:07:45
+2	5	1	f	\N	1	f	EDITOR_ASSIGN_PRODUCTION	2026-12-16 01:07:45	2026-12-16 01:07:45
 \.
 
 
@@ -9162,32 +9162,32 @@ COPY public.edit_tasks (edit_task_id, assoc_type, assoc_id, stage_id, seq, creat
 --
 
 COPY public.email_log (log_id, assoc_type, assoc_id, sender_id, date_sent, event_type, from_address, recipients, cc_recipients, bcc_recipients, subject, body) FROM stdin;
-1	1048585	1	\N	2026-12-14 22:28:35	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Carlo Corino" <ccorino@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Carlo Corino,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The influence of lactation on the quantity and quality of cashmere production, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=1">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=1</a></p><p>If you have been logged out, you can login again with the username ccorino.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=1">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-2	1048585	2	\N	2026-12-14 22:29:31	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Catherine Kwantes,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=2">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=2</a></p><p>If you have been logged out, you can login again with the username ckwantes.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=2">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-3	1048585	2	\N	2026-12-14 22:29:31	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Urho Kekkonen" <notanemailukk@mailinator.com>			Submission Acknowledgement	<p>Dear Urho Kekkonen,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Catherine Kwantes, provided the following details:</p><p>The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence<br>Catherine Kwantes, University of Windsor<br>Urho Kekkonen, </p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-4	1048585	3	\N	2026-12-14 22:29:58	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Craig Montgomerie" <cmontgomerie@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Craig Montgomerie,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=3">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=3</a></p><p>If you have been logged out, you can login again with the username cmontgomerie.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=3">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-5	1048585	3	\N	2026-12-14 22:29:58	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Mark Irvine" <mirvine@mailinator.com>			Submission Acknowledgement	<p>Dear Mark Irvine,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Craig Montgomerie, provided the following details:</p><p>Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice<br>Craig Montgomerie, University of Alberta<br>Mark Irvine, University of Victoria</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-6	1048585	4	\N	2026-12-14 22:30:34	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Diaga Diouf,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Genetic transformation of forest trees, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4</a></p><p>If you have been logged out, you can login again with the username ddiouf.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-7	1048585	4	3	2026-12-14 22:30:40	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, "Genetic transformation of forest trees", the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-8	1048585	4	3	2026-12-14 22:30:44	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			We have reversed the decision to decline your submission	<p>Dear Diaga Diouf,</p>\n<p>The decision to decline your submission, Genetic transformation of forest trees, has been reversed. \nA moderator will look further at your submission before deciding whether to decline \nor post the submission.</p>\n<p>Occasionally, a decision to decline a submission will be recorded accidentally in \nour system and must be reverted. I apologize for any confusion this may have caused.</p>\n<p>We will contact you if we need any further assistance.</p>\n<p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4">submission dashboard</a>.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
-9	1048585	4	3	2026-12-14 22:30:49	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, "Genetic transformation of forest trees", the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-10	1048585	5	\N	2026-12-14 22:31:09	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Dana Phillips,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=5">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=5</a></p><p>If you have been logged out, you can login again with the username dphillips.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=5">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-11	1048585	6	\N	2026-12-14 22:31:41	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Domatilia Sokoloff" <dsokoloff@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Domatilia Sokoloff,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=6">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=6</a></p><p>If you have been logged out, you can login again with the username dsokoloff.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=6">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-12	1048585	7	\N	2026-12-14 22:32:05	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Elinor Ostrom" <eostrom@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Elinor Ostrom,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=7">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=7</a></p><p>If you have been logged out, you can login again with the username eostrom.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=7">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-13	1048585	7	\N	2026-12-14 22:32:05	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank van Laerhoven" <fvanlaerhoven@mailinator.com>			Submission Acknowledgement	<p>Dear Frank van Laerhoven,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Elinor Ostrom, provided the following details:</p><p>Developing efficacy beliefs in the classroom<br>Elinor Ostrom, Indiana University<br>Frank van Laerhoven, Indiana University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-14	1048585	8	\N	2026-12-14 22:32:27	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Fabio Paglieri,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hansen & Pinto: Reason Reclaimed, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=8">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=8</a></p><p>If you have been logged out, you can login again with the username fpaglieri.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=8">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-15	1048585	9	\N	2026-12-14 22:32:50	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Mwandenga" <jmwandenga@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Mwandenga,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=9">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=9</a></p><p>If you have been logged out, you can login again with the username jmwandenga.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=9">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-16	1048585	10	\N	2026-12-14 22:33:13	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Novak" <jnovak@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Novak,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Condensing Water Availability Models to Focus on Specific Water Management Systems, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=10">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=10</a></p><p>If you have been logged out, you can login again with the username jnovak.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=10">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-17	1048585	11	\N	2026-12-14 22:33:37	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Karim Al-Khafaji" <kalkhafaji@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Karim Al-Khafaji,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Learning Sustainable Design through Service, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=11">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=11</a></p><p>If you have been logged out, you can login again with the username kalkhafaji.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=11">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-18	1048585	11	\N	2026-12-14 22:33:37	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Margaret Morse" <mmorse@mailinator.com>			Submission Acknowledgement	<p>Dear Margaret Morse,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Karim Al-Khafaji, provided the following details:</p><p>Learning Sustainable Design through Service<br>Karim Al-Khafaji, Stanford University<br>Margaret Morse, Stanford University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-19	1048585	12	\N	2026-12-14 22:34:00	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Leo Christopher" <lchristopher@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Leo Christopher,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Sodium butyrate improves growth performance of weaned piglets during the first period after weaning, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=12">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=12</a></p><p>If you have been logged out, you can login again with the username lchristopher.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=12">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-20	1048585	13	\N	2026-12-14 22:34:23	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Lise Kumiega,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=13">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=13</a></p><p>If you have been logged out, you can login again with the username lkumiega.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=13">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-21	1048585	14	\N	2026-12-14 22:34:46	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Patricia Daniel" <pdaniel@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Patricia Daniel,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=14">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=14</a></p><p>If you have been logged out, you can login again with the username pdaniel.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=14">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-22	1048585	15	\N	2026-12-14 22:35:09	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rana Baiyewu,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Yam diseases and its management in Nigeria, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=15">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=15</a></p><p>If you have been logged out, you can login again with the username rbaiyewu.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=15">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-23	1048585	16	\N	2026-12-14 22:35:32	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rosanna Rossi" <rrossi@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rosanna Rossi,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=16">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=16</a></p><p>If you have been logged out, you can login again with the username rrossi.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=16">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-24	1048585	17	\N	2026-12-14 22:35:56	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Vajiheh Karbasizaed,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=17">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=17</a></p><p>If you have been logged out, you can login again with the username vkarbasizaed.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=17">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-25	1048585	18	\N	2026-12-14 22:36:19	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Valerie Williamson,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Self-Organization in Multi-Level Institutions in Networked Environments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=18">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=18</a></p><p>If you have been logged out, you can login again with the username vwilliamson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=18">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
-26	1048585	19	\N	2026-12-14 22:36:42	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Zita Woods,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Finocchiaro: Arguments About Arguments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=19">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=19</a></p><p>If you have been logged out, you can login again with the username zwoods.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=19">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+1	1048585	1	\N	2026-12-16 01:10:49	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Carlo Corino" <ccorino@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Carlo Corino,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The influence of lactation on the quantity and quality of cashmere production, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=1">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=1</a></p><p>If you have been logged out, you can login again with the username ccorino.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=1">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+2	1048585	2	\N	2026-12-16 01:11:44	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Catherine Kwantes,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=2">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=2</a></p><p>If you have been logged out, you can login again with the username ckwantes.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=2">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+3	1048585	2	\N	2026-12-16 01:11:44	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Urho Kekkonen" <notanemailukk@mailinator.com>			Submission Acknowledgement	<p>Dear Urho Kekkonen,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Catherine Kwantes, provided the following details:</p><p>The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence<br>Catherine Kwantes, University of Windsor<br>Urho Kekkonen, </p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+4	1048585	3	\N	2026-12-16 01:12:10	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Craig Montgomerie" <cmontgomerie@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Craig Montgomerie,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=3">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=3</a></p><p>If you have been logged out, you can login again with the username cmontgomerie.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=3">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+5	1048585	3	\N	2026-12-16 01:12:10	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Mark Irvine" <mirvine@mailinator.com>			Submission Acknowledgement	<p>Dear Mark Irvine,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Craig Montgomerie, provided the following details:</p><p>Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice<br>Craig Montgomerie, University of Alberta<br>Mark Irvine, University of Victoria</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+6	1048585	4	\N	2026-12-16 01:12:45	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Diaga Diouf,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Genetic transformation of forest trees, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4</a></p><p>If you have been logged out, you can login again with the username ddiouf.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+7	1048585	4	3	2026-12-16 01:12:51	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, "Genetic transformation of forest trees", the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+8	1048585	4	3	2026-12-16 01:12:55	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			We have reversed the decision to decline your submission	<p>Dear Diaga Diouf,</p>\n<p>The decision to decline your submission, Genetic transformation of forest trees, has been reversed. \nA moderator will look further at your submission before deciding whether to decline \nor post the submission.</p>\n<p>Occasionally, a decision to decline a submission will be recorded accidentally in \nour system and must be reverted. I apologize for any confusion this may have caused.</p>\n<p>We will contact you if we need any further assistance.</p>\n<p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=4">submission dashboard</a>.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
+9	1048585	4	3	2026-12-16 01:12:59	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>			Your submission has been declined	<p>Dear Diaga Diouf,</p><p>I’m sorry to inform you that, after reviewing your submission, "Genetic transformation of forest trees", the editor has found that it does not meet our requirements for publication in Public Knowledge Preprint Server.</p><p>I wish you success if you consider submitting your work elsewhere.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+10	1048585	5	\N	2026-12-16 01:13:19	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Dana Phillips,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=5">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=5</a></p><p>If you have been logged out, you can login again with the username dphillips.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=5">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+11	1048585	6	\N	2026-12-16 01:13:50	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Domatilia Sokoloff" <dsokoloff@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Domatilia Sokoloff,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=6">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=6</a></p><p>If you have been logged out, you can login again with the username dsokoloff.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=6">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+12	1048585	7	\N	2026-12-16 01:14:12	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Elinor Ostrom" <eostrom@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Elinor Ostrom,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Developing efficacy beliefs in the classroom, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=7">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=7</a></p><p>If you have been logged out, you can login again with the username eostrom.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=7">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+13	1048585	7	\N	2026-12-16 01:14:12	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank van Laerhoven" <fvanlaerhoven@mailinator.com>			Submission Acknowledgement	<p>Dear Frank van Laerhoven,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Elinor Ostrom, provided the following details:</p><p>Developing efficacy beliefs in the classroom<br>Elinor Ostrom, Indiana University<br>Frank van Laerhoven, Indiana University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+14	1048585	8	\N	2026-12-16 01:14:35	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Fabio Paglieri,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hansen & Pinto: Reason Reclaimed, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=8">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=8</a></p><p>If you have been logged out, you can login again with the username fpaglieri.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=8">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+15	1048585	9	\N	2026-12-16 01:14:57	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Mwandenga" <jmwandenga@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Mwandenga,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=9">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=9</a></p><p>If you have been logged out, you can login again with the username jmwandenga.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=9">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+16	1048585	10	\N	2026-12-16 01:15:20	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Novak" <jnovak@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear John Novak,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Condensing Water Availability Models to Focus on Specific Water Management Systems, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=10">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=10</a></p><p>If you have been logged out, you can login again with the username jnovak.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=10">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+17	1048585	11	\N	2026-12-16 01:15:43	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Karim Al-Khafaji" <kalkhafaji@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Karim Al-Khafaji,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Learning Sustainable Design through Service, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=11">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=11</a></p><p>If you have been logged out, you can login again with the username kalkhafaji.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=11">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+18	1048585	11	\N	2026-12-16 01:15:43	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Margaret Morse" <mmorse@mailinator.com>			Submission Acknowledgement	<p>Dear Margaret Morse,</p><p>You have been named as a co-author on a preprint submitted to Public Knowledge Preprint Server. The submitter, Karim Al-Khafaji, provided the following details:</p><p>Learning Sustainable Design through Service<br>Karim Al-Khafaji, Stanford University<br>Margaret Morse, Stanford University</p><p>If any of these details are incorrect, or you do not wish to be named on this preprint, please contact me.</p><p>Thank you for considering this server as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+19	1048585	12	\N	2026-12-16 01:16:05	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Leo Christopher" <lchristopher@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Leo Christopher,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Sodium butyrate improves growth performance of weaned piglets during the first period after weaning, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=12">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=12</a></p><p>If you have been logged out, you can login again with the username lchristopher.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=12">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+20	1048585	13	\N	2026-12-16 01:16:28	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Lise Kumiega,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=13">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=13</a></p><p>If you have been logged out, you can login again with the username lkumiega.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=13">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+21	1048585	14	\N	2026-12-16 01:16:50	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Patricia Daniel" <pdaniel@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Patricia Daniel,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=14">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=14</a></p><p>If you have been logged out, you can login again with the username pdaniel.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=14">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+22	1048585	15	\N	2026-12-16 01:17:13	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rana Baiyewu,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Yam diseases and its management in Nigeria, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=15">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=15</a></p><p>If you have been logged out, you can login again with the username rbaiyewu.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=15">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+23	1048585	16	\N	2026-12-16 01:17:36	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Rosanna Rossi" <rrossi@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Rosanna Rossi,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=16">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=16</a></p><p>If you have been logged out, you can login again with the username rrossi.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=16">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+24	1048585	17	\N	2026-12-16 01:17:58	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Vajiheh Karbasizaed,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=17">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=17</a></p><p>If you have been logged out, you can login again with the username vkarbasizaed.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=17">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+25	1048585	18	\N	2026-12-16 01:18:21	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Valerie Williamson,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Self-Organization in Multi-Level Institutions in Networked Environments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=18">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=18</a></p><p>If you have been logged out, you can login again with the username vwilliamson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=18">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
+26	1048585	19	\N	2026-12-16 01:18:44	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>			Thank you for your submission to Public Knowledge Preprint Server	<p>Dear Zita Woods,</p><p>Thank you for your submission to Public Knowledge Preprint Server. We have received your preprint, Finocchiaro: Arguments About Arguments, and a moderator  will see it soon. Once the moderator has reviewed your submission, they will post your preprint or contact you.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=19">http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=19</a></p><p>If you have been logged out, you can login again with the username zwoods.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/en/dashboard/mySubmissions?workflowSubmissionId=19">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Preprint Server as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
 \.
 
 
@@ -9304,230 +9304,230 @@ COPY public.email_templates_settings (email_template_setting_id, email_id, local
 --
 
 COPY public.event_log (log_id, assoc_type, assoc_id, user_id, impersonated_user_id, date_logged, event_type, message, is_translated) FROM stdin;
-1	1048585	1	7	\N	2026-12-14 22:28:23	268435458	submission.event.general.metadataUpdated	f
-2	1048585	1	7	\N	2026-12-14 22:28:23	268435458	submission.event.general.metadataUpdated	f
-3	515	1	7	\N	2026-12-14 22:28:32	1342177281	submission.event.fileUploaded	f
-4	1048585	1	7	\N	2026-12-14 22:28:32	1342177288	submission.event.fileRevised	f
-5	515	1	7	\N	2026-12-14 22:28:35	1342177296	submission.event.fileEdited	f
-6	1048585	1	7	\N	2026-12-14 22:28:35	1342177296	submission.event.fileEdited	f
-7	515	1	7	\N	2026-12-14 22:28:35	1342177296	submission.event.fileEdited	f
-8	1048585	1	7	\N	2026-12-14 22:28:35	1342177296	submission.event.fileEdited	f
-9	1048585	1	7	\N	2026-12-14 22:28:35	268435457	submission.event.submissionSubmitted	f
-10	1048585	2	8	\N	2026-12-14 22:28:43	268435458	submission.event.general.metadataUpdated	f
-11	1048585	2	8	\N	2026-12-14 22:28:43	268435458	submission.event.general.metadataUpdated	f
-12	515	2	8	\N	2026-12-14 22:28:53	1342177281	submission.event.fileUploaded	f
-13	1048585	2	8	\N	2026-12-14 22:28:53	1342177288	submission.event.fileRevised	f
-14	515	2	8	\N	2026-12-14 22:28:55	1342177296	submission.event.fileEdited	f
-15	1048585	2	8	\N	2026-12-14 22:28:55	1342177296	submission.event.fileEdited	f
-16	515	2	8	\N	2026-12-14 22:28:55	1342177296	submission.event.fileEdited	f
-17	1048585	2	8	\N	2026-12-14 22:28:55	1342177296	submission.event.fileEdited	f
-18	1048585	2	8	\N	2026-12-14 22:29:11	268435458	submission.event.general.metadataUpdated	f
-19	1048585	2	8	\N	2026-12-14 22:29:31	268435457	submission.event.submissionSubmitted	f
-20	1048585	2	3	\N	2026-12-14 22:29:39	268435462	publication.event.published	f
-21	1048585	2	3	\N	2026-12-14 22:29:39	805306371	editor.submission.decision.moveToDone.log	f
-22	1048585	3	9	\N	2026-12-14 22:29:45	268435458	submission.event.general.metadataUpdated	f
-23	1048585	3	9	\N	2026-12-14 22:29:45	268435458	submission.event.general.metadataUpdated	f
-24	515	3	9	\N	2026-12-14 22:29:55	1342177281	submission.event.fileUploaded	f
-25	1048585	3	9	\N	2026-12-14 22:29:55	1342177288	submission.event.fileRevised	f
-26	515	3	9	\N	2026-12-14 22:29:57	1342177296	submission.event.fileEdited	f
-27	1048585	3	9	\N	2026-12-14 22:29:57	1342177296	submission.event.fileEdited	f
-28	515	3	9	\N	2026-12-14 22:29:57	1342177296	submission.event.fileEdited	f
-29	1048585	3	9	\N	2026-12-14 22:29:57	1342177296	submission.event.fileEdited	f
-30	1048585	3	9	\N	2026-12-14 22:29:58	268435457	submission.event.submissionSubmitted	f
-31	1048585	3	3	\N	2026-12-14 22:30:02	268435462	publication.event.published	f
-32	1048585	3	3	\N	2026-12-14 22:30:02	805306371	editor.submission.decision.moveToDone.log	f
-33	1048585	3	3	\N	2026-12-14 22:30:07	268435463	publication.event.unpublished	f
-34	1048585	3	3	\N	2026-12-14 22:30:07	805306371	editor.submission.decision.returnToWorkflow.log	f
-35	1048585	3	3	\N	2026-12-14 22:30:08	268435458	submission.event.general.metadataUpdated	f
-36	1048585	3	3	\N	2026-12-14 22:30:09	268435462	publication.event.published	f
-37	1048585	3	3	\N	2026-12-14 22:30:09	805306371	editor.submission.decision.moveToDone.log	f
-38	1048585	3	3	\N	2026-12-14 22:30:12	268435458	submission.event.general.metadataUpdated	f
-39	1048585	3	3	\N	2026-12-14 22:30:12	268435464	publication.event.versionCreated	f
-40	515	4	3	\N	2026-12-14 22:30:12	1342177281	submission.event.fileUploaded	f
-41	1048585	3	3	\N	2026-12-14 22:30:12	1342177288	submission.event.fileRevised	f
-42	1048585	3	3	\N	2026-12-14 22:30:14	268435458	submission.event.general.metadataUpdated	f
-43	1048585	3	3	\N	2026-12-14 22:30:16	268435462	publication.event.versionPublished	f
-44	1048585	4	10	\N	2026-12-14 22:30:22	268435458	submission.event.general.metadataUpdated	f
-45	1048585	4	10	\N	2026-12-14 22:30:22	268435458	submission.event.general.metadataUpdated	f
-46	515	5	10	\N	2026-12-14 22:30:31	1342177281	submission.event.fileUploaded	f
-47	1048585	4	10	\N	2026-12-14 22:30:31	1342177288	submission.event.fileRevised	f
-48	515	5	10	\N	2026-12-14 22:30:33	1342177296	submission.event.fileEdited	f
-49	1048585	4	10	\N	2026-12-14 22:30:33	1342177296	submission.event.fileEdited	f
-50	515	5	10	\N	2026-12-14 22:30:34	1342177296	submission.event.fileEdited	f
-51	1048585	4	10	\N	2026-12-14 22:30:34	1342177296	submission.event.fileEdited	f
-52	1048585	4	10	\N	2026-12-14 22:30:34	268435457	submission.event.submissionSubmitted	f
-53	1048585	4	3	\N	2026-12-14 22:30:40	805306371	editor.submission.decision.decline.log	f
-54	1048585	4	3	\N	2026-12-14 22:30:44	805306371	editor.submission.decision.revertDecline.log	f
-55	1048585	4	3	\N	2026-12-14 22:30:49	805306371	editor.submission.decision.decline.log	f
-56	1048585	5	11	\N	2026-12-14 22:30:57	268435458	submission.event.general.metadataUpdated	f
-57	1048585	5	11	\N	2026-12-14 22:30:57	268435458	submission.event.general.metadataUpdated	f
-58	515	6	11	\N	2026-12-14 22:31:06	1342177281	submission.event.fileUploaded	f
-59	1048585	5	11	\N	2026-12-14 22:31:06	1342177288	submission.event.fileRevised	f
-60	515	6	11	\N	2026-12-14 22:31:09	1342177296	submission.event.fileEdited	f
-61	1048585	5	11	\N	2026-12-14 22:31:09	1342177296	submission.event.fileEdited	f
-62	515	6	11	\N	2026-12-14 22:31:09	1342177296	submission.event.fileEdited	f
-63	1048585	5	11	\N	2026-12-14 22:31:09	1342177296	submission.event.fileEdited	f
-64	1048585	5	11	\N	2026-12-14 22:31:09	268435457	submission.event.submissionSubmitted	f
-65	1048585	5	3	\N	2026-12-14 22:31:14	268435462	publication.event.published	f
-66	1048585	5	3	\N	2026-12-14 22:31:14	805306371	editor.submission.decision.moveToDone.log	f
-67	1048585	5	3	\N	2026-12-14 22:31:17	268435463	publication.event.unpublished	f
-68	1048585	5	3	\N	2026-12-14 22:31:17	805306371	editor.submission.decision.returnToWorkflow.log	f
-69	1048585	5	3	\N	2026-12-14 22:31:23	268435462	publication.event.published	f
-70	1048585	5	3	\N	2026-12-14 22:31:23	805306371	editor.submission.decision.moveToDone.log	f
-71	1048585	6	12	\N	2026-12-14 22:31:29	268435458	submission.event.general.metadataUpdated	f
-72	1048585	6	12	\N	2026-12-14 22:31:29	268435458	submission.event.general.metadataUpdated	f
-73	515	7	12	\N	2026-12-14 22:31:38	1342177281	submission.event.fileUploaded	f
-74	1048585	6	12	\N	2026-12-14 22:31:38	1342177288	submission.event.fileRevised	f
-75	515	7	12	\N	2026-12-14 22:31:40	1342177296	submission.event.fileEdited	f
-76	1048585	6	12	\N	2026-12-14 22:31:40	1342177296	submission.event.fileEdited	f
-77	515	7	12	\N	2026-12-14 22:31:41	1342177296	submission.event.fileEdited	f
-78	1048585	6	12	\N	2026-12-14 22:31:41	1342177296	submission.event.fileEdited	f
-79	1048585	6	12	\N	2026-12-14 22:31:41	268435457	submission.event.submissionSubmitted	f
-80	1048585	6	3	\N	2026-12-14 22:31:46	268435462	publication.event.published	f
-81	1048585	6	3	\N	2026-12-14 22:31:46	805306371	editor.submission.decision.moveToDone.log	f
-82	1048585	7	13	\N	2026-12-14 22:31:52	268435458	submission.event.general.metadataUpdated	f
-83	1048585	7	13	\N	2026-12-14 22:31:52	268435458	submission.event.general.metadataUpdated	f
-84	515	8	13	\N	2026-12-14 22:32:01	1342177281	submission.event.fileUploaded	f
-85	1048585	7	13	\N	2026-12-14 22:32:01	1342177288	submission.event.fileRevised	f
-86	515	8	13	\N	2026-12-14 22:32:04	1342177296	submission.event.fileEdited	f
-87	1048585	7	13	\N	2026-12-14 22:32:04	1342177296	submission.event.fileEdited	f
-88	515	8	13	\N	2026-12-14 22:32:04	1342177296	submission.event.fileEdited	f
-89	1048585	7	13	\N	2026-12-14 22:32:04	1342177296	submission.event.fileEdited	f
-90	1048585	7	13	\N	2026-12-14 22:32:04	268435457	submission.event.submissionSubmitted	f
-91	1048585	7	3	\N	2026-12-14 22:32:09	268435462	publication.event.published	f
-92	1048585	7	3	\N	2026-12-14 22:32:09	805306371	editor.submission.decision.moveToDone.log	f
-93	1048585	8	14	\N	2026-12-14 22:32:15	268435458	submission.event.general.metadataUpdated	f
-94	1048585	8	14	\N	2026-12-14 22:32:15	268435458	submission.event.general.metadataUpdated	f
-95	515	9	14	\N	2026-12-14 22:32:24	1342177281	submission.event.fileUploaded	f
-96	1048585	8	14	\N	2026-12-14 22:32:25	1342177288	submission.event.fileRevised	f
-97	515	9	14	\N	2026-12-14 22:32:27	1342177296	submission.event.fileEdited	f
-98	1048585	8	14	\N	2026-12-14 22:32:27	1342177296	submission.event.fileEdited	f
-99	515	9	14	\N	2026-12-14 22:32:27	1342177296	submission.event.fileEdited	f
-100	1048585	8	14	\N	2026-12-14 22:32:27	1342177296	submission.event.fileEdited	f
-101	1048585	8	14	\N	2026-12-14 22:32:27	268435457	submission.event.submissionSubmitted	f
-102	1048585	8	3	\N	2026-12-14 22:32:32	268435462	publication.event.published	f
-103	1048585	8	3	\N	2026-12-14 22:32:32	805306371	editor.submission.decision.moveToDone.log	f
-104	1048585	9	15	\N	2026-12-14 22:32:38	268435458	submission.event.general.metadataUpdated	f
-105	1048585	9	15	\N	2026-12-14 22:32:38	268435458	submission.event.general.metadataUpdated	f
-106	515	10	15	\N	2026-12-14 22:32:47	1342177281	submission.event.fileUploaded	f
-107	1048585	9	15	\N	2026-12-14 22:32:47	1342177288	submission.event.fileRevised	f
-108	515	10	15	\N	2026-12-14 22:32:49	1342177296	submission.event.fileEdited	f
-109	1048585	9	15	\N	2026-12-14 22:32:49	1342177296	submission.event.fileEdited	f
-110	515	10	15	\N	2026-12-14 22:32:50	1342177296	submission.event.fileEdited	f
-111	1048585	9	15	\N	2026-12-14 22:32:50	1342177296	submission.event.fileEdited	f
-112	1048585	9	15	\N	2026-12-14 22:32:50	268435457	submission.event.submissionSubmitted	f
-113	1048585	9	3	\N	2026-12-14 22:32:55	268435462	publication.event.published	f
-114	1048585	9	3	\N	2026-12-14 22:32:55	805306371	editor.submission.decision.moveToDone.log	f
-115	1048585	10	16	\N	2026-12-14 22:33:01	268435458	submission.event.general.metadataUpdated	f
-116	1048585	10	16	\N	2026-12-14 22:33:01	268435458	submission.event.general.metadataUpdated	f
-117	515	11	16	\N	2026-12-14 22:33:10	1342177281	submission.event.fileUploaded	f
-118	1048585	10	16	\N	2026-12-14 22:33:10	1342177288	submission.event.fileRevised	f
-119	515	11	16	\N	2026-12-14 22:33:13	1342177296	submission.event.fileEdited	f
-120	1048585	10	16	\N	2026-12-14 22:33:13	1342177296	submission.event.fileEdited	f
-121	515	11	16	\N	2026-12-14 22:33:13	1342177296	submission.event.fileEdited	f
-122	1048585	10	16	\N	2026-12-14 22:33:13	1342177296	submission.event.fileEdited	f
-123	1048585	10	16	\N	2026-12-14 22:33:13	268435457	submission.event.submissionSubmitted	f
-124	1048585	10	3	\N	2026-12-14 22:33:18	268435462	publication.event.published	f
-125	1048585	10	3	\N	2026-12-14 22:33:18	805306371	editor.submission.decision.moveToDone.log	f
-126	1048585	11	17	\N	2026-12-14 22:33:24	268435458	submission.event.general.metadataUpdated	f
-127	1048585	11	17	\N	2026-12-14 22:33:24	268435458	submission.event.general.metadataUpdated	f
-128	515	12	17	\N	2026-12-14 22:33:33	1342177281	submission.event.fileUploaded	f
-129	1048585	11	17	\N	2026-12-14 22:33:33	1342177288	submission.event.fileRevised	f
-130	515	12	17	\N	2026-12-14 22:33:36	1342177296	submission.event.fileEdited	f
-131	1048585	11	17	\N	2026-12-14 22:33:36	1342177296	submission.event.fileEdited	f
-132	515	12	17	\N	2026-12-14 22:33:36	1342177296	submission.event.fileEdited	f
-133	1048585	11	17	\N	2026-12-14 22:33:36	1342177296	submission.event.fileEdited	f
-134	1048585	11	17	\N	2026-12-14 22:33:37	268435457	submission.event.submissionSubmitted	f
-135	1048585	11	3	\N	2026-12-14 22:33:41	268435462	publication.event.published	f
-136	1048585	11	3	\N	2026-12-14 22:33:41	805306371	editor.submission.decision.moveToDone.log	f
-137	1048585	12	18	\N	2026-12-14 22:33:47	268435458	submission.event.general.metadataUpdated	f
-138	1048585	12	18	\N	2026-12-14 22:33:47	268435458	submission.event.general.metadataUpdated	f
-139	515	13	18	\N	2026-12-14 22:33:57	1342177281	submission.event.fileUploaded	f
-140	1048585	12	18	\N	2026-12-14 22:33:57	1342177288	submission.event.fileRevised	f
-141	515	13	18	\N	2026-12-14 22:33:59	1342177296	submission.event.fileEdited	f
-142	1048585	12	18	\N	2026-12-14 22:33:59	1342177296	submission.event.fileEdited	f
-143	515	13	18	\N	2026-12-14 22:33:59	1342177296	submission.event.fileEdited	f
-144	1048585	12	18	\N	2026-12-14 22:33:59	1342177296	submission.event.fileEdited	f
-145	1048585	12	18	\N	2026-12-14 22:34:00	268435457	submission.event.submissionSubmitted	f
-146	1048585	12	3	\N	2026-12-14 22:34:04	268435462	publication.event.published	f
-147	1048585	12	3	\N	2026-12-14 22:34:04	805306371	editor.submission.decision.moveToDone.log	f
-148	1048585	13	19	\N	2026-12-14 22:34:10	268435458	submission.event.general.metadataUpdated	f
-149	1048585	13	19	\N	2026-12-14 22:34:11	268435458	submission.event.general.metadataUpdated	f
-150	515	14	19	\N	2026-12-14 22:34:20	1342177281	submission.event.fileUploaded	f
-151	1048585	13	19	\N	2026-12-14 22:34:20	1342177288	submission.event.fileRevised	f
-152	515	14	19	\N	2026-12-14 22:34:22	1342177296	submission.event.fileEdited	f
-153	1048585	13	19	\N	2026-12-14 22:34:22	1342177296	submission.event.fileEdited	f
-154	515	14	19	\N	2026-12-14 22:34:22	1342177296	submission.event.fileEdited	f
-155	1048585	13	19	\N	2026-12-14 22:34:22	1342177296	submission.event.fileEdited	f
-156	1048585	13	19	\N	2026-12-14 22:34:23	268435457	submission.event.submissionSubmitted	f
-157	1048585	13	3	\N	2026-12-14 22:34:27	268435462	publication.event.published	f
-158	1048585	13	3	\N	2026-12-14 22:34:27	805306371	editor.submission.decision.moveToDone.log	f
-159	1048585	14	20	\N	2026-12-14 22:34:33	268435458	submission.event.general.metadataUpdated	f
-160	1048585	14	20	\N	2026-12-14 22:34:34	268435458	submission.event.general.metadataUpdated	f
-161	515	15	20	\N	2026-12-14 22:34:43	1342177281	submission.event.fileUploaded	f
-162	1048585	14	20	\N	2026-12-14 22:34:43	1342177288	submission.event.fileRevised	f
-163	515	15	20	\N	2026-12-14 22:34:45	1342177296	submission.event.fileEdited	f
-164	1048585	14	20	\N	2026-12-14 22:34:45	1342177296	submission.event.fileEdited	f
-165	515	15	20	\N	2026-12-14 22:34:46	1342177296	submission.event.fileEdited	f
-166	1048585	14	20	\N	2026-12-14 22:34:46	1342177296	submission.event.fileEdited	f
-167	1048585	14	20	\N	2026-12-14 22:34:46	268435457	submission.event.submissionSubmitted	f
-168	1048585	14	3	\N	2026-12-14 22:34:51	268435462	publication.event.published	f
-169	1048585	14	3	\N	2026-12-14 22:34:51	805306371	editor.submission.decision.moveToDone.log	f
-170	1048585	15	21	\N	2026-12-14 22:34:57	268435458	submission.event.general.metadataUpdated	f
-171	1048585	15	21	\N	2026-12-14 22:34:57	268435458	submission.event.general.metadataUpdated	f
-172	515	16	21	\N	2026-12-14 22:35:06	1342177281	submission.event.fileUploaded	f
-173	1048585	15	21	\N	2026-12-14 22:35:06	1342177288	submission.event.fileRevised	f
-174	515	16	21	\N	2026-12-14 22:35:09	1342177296	submission.event.fileEdited	f
-175	1048585	15	21	\N	2026-12-14 22:35:09	1342177296	submission.event.fileEdited	f
-176	515	16	21	\N	2026-12-14 22:35:09	1342177296	submission.event.fileEdited	f
-177	1048585	15	21	\N	2026-12-14 22:35:09	1342177296	submission.event.fileEdited	f
-178	1048585	15	21	\N	2026-12-14 22:35:09	268435457	submission.event.submissionSubmitted	f
-179	1048585	15	3	\N	2026-12-14 22:35:14	268435462	publication.event.published	f
-180	1048585	15	3	\N	2026-12-14 22:35:14	805306371	editor.submission.decision.moveToDone.log	f
-181	1048585	16	22	\N	2026-12-14 22:35:20	268435458	submission.event.general.metadataUpdated	f
-182	1048585	16	22	\N	2026-12-14 22:35:20	268435458	submission.event.general.metadataUpdated	f
-183	515	17	22	\N	2026-12-14 22:35:30	1342177281	submission.event.fileUploaded	f
-184	1048585	16	22	\N	2026-12-14 22:35:30	1342177288	submission.event.fileRevised	f
-185	515	17	22	\N	2026-12-14 22:35:32	1342177296	submission.event.fileEdited	f
-186	1048585	16	22	\N	2026-12-14 22:35:32	1342177296	submission.event.fileEdited	f
-187	515	17	22	\N	2026-12-14 22:35:32	1342177296	submission.event.fileEdited	f
-188	1048585	16	22	\N	2026-12-14 22:35:32	1342177296	submission.event.fileEdited	f
-189	1048585	16	22	\N	2026-12-14 22:35:32	268435457	submission.event.submissionSubmitted	f
-190	1048585	16	3	\N	2026-12-14 22:35:37	268435462	publication.event.published	f
-191	1048585	16	3	\N	2026-12-14 22:35:37	805306371	editor.submission.decision.moveToDone.log	f
-192	1048585	17	23	\N	2026-12-14 22:35:43	268435458	submission.event.general.metadataUpdated	f
-193	1048585	17	23	\N	2026-12-14 22:35:43	268435458	submission.event.general.metadataUpdated	f
-194	515	18	23	\N	2026-12-14 22:35:53	1342177281	submission.event.fileUploaded	f
-195	1048585	17	23	\N	2026-12-14 22:35:53	1342177288	submission.event.fileRevised	f
-196	515	18	23	\N	2026-12-14 22:35:55	1342177296	submission.event.fileEdited	f
-197	1048585	17	23	\N	2026-12-14 22:35:55	1342177296	submission.event.fileEdited	f
-198	515	18	23	\N	2026-12-14 22:35:55	1342177296	submission.event.fileEdited	f
-199	1048585	17	23	\N	2026-12-14 22:35:55	1342177296	submission.event.fileEdited	f
-200	1048585	17	23	\N	2026-12-14 22:35:55	268435457	submission.event.submissionSubmitted	f
-201	1048585	17	3	\N	2026-12-14 22:36:00	268435462	publication.event.published	f
-202	1048585	17	3	\N	2026-12-14 22:36:00	805306371	editor.submission.decision.moveToDone.log	f
-203	1048585	18	24	\N	2026-12-14 22:36:06	268435458	submission.event.general.metadataUpdated	f
-204	1048585	18	24	\N	2026-12-14 22:36:06	268435458	submission.event.general.metadataUpdated	f
-205	515	19	24	\N	2026-12-14 22:36:16	1342177281	submission.event.fileUploaded	f
-206	1048585	18	24	\N	2026-12-14 22:36:16	1342177288	submission.event.fileRevised	f
-207	515	19	24	\N	2026-12-14 22:36:18	1342177296	submission.event.fileEdited	f
-208	1048585	18	24	\N	2026-12-14 22:36:18	1342177296	submission.event.fileEdited	f
-209	515	19	24	\N	2026-12-14 22:36:18	1342177296	submission.event.fileEdited	f
-210	1048585	18	24	\N	2026-12-14 22:36:18	1342177296	submission.event.fileEdited	f
-211	1048585	18	24	\N	2026-12-14 22:36:18	268435457	submission.event.submissionSubmitted	f
-212	1048585	18	3	\N	2026-12-14 22:36:23	268435462	publication.event.published	f
-213	1048585	18	3	\N	2026-12-14 22:36:23	805306371	editor.submission.decision.moveToDone.log	f
-214	1048585	19	25	\N	2026-12-14 22:36:29	268435458	submission.event.general.metadataUpdated	f
-215	1048585	19	25	\N	2026-12-14 22:36:29	268435458	submission.event.general.metadataUpdated	f
-216	515	20	25	\N	2026-12-14 22:36:39	1342177281	submission.event.fileUploaded	f
-217	1048585	19	25	\N	2026-12-14 22:36:39	1342177288	submission.event.fileRevised	f
-218	515	20	25	\N	2026-12-14 22:36:41	1342177296	submission.event.fileEdited	f
-219	1048585	19	25	\N	2026-12-14 22:36:41	1342177296	submission.event.fileEdited	f
-220	515	20	25	\N	2026-12-14 22:36:41	1342177296	submission.event.fileEdited	f
-221	1048585	19	25	\N	2026-12-14 22:36:41	1342177296	submission.event.fileEdited	f
-222	1048585	19	25	\N	2026-12-14 22:36:42	268435457	submission.event.submissionSubmitted	f
-223	1048585	19	3	\N	2026-12-14 22:36:46	268435462	publication.event.published	f
-224	1048585	19	3	\N	2026-12-14 22:36:46	805306371	editor.submission.decision.moveToDone.log	f
+1	1048585	1	7	\N	2026-12-16 01:10:37	268435458	submission.event.general.metadataUpdated	f
+2	1048585	1	7	\N	2026-12-16 01:10:37	268435458	submission.event.general.metadataUpdated	f
+3	515	1	7	\N	2026-12-16 01:10:46	1342177281	submission.event.fileUploaded	f
+4	1048585	1	7	\N	2026-12-16 01:10:46	1342177288	submission.event.fileRevised	f
+5	515	1	7	\N	2026-12-16 01:10:48	1342177296	submission.event.fileEdited	f
+6	1048585	1	7	\N	2026-12-16 01:10:48	1342177296	submission.event.fileEdited	f
+7	515	1	7	\N	2026-12-16 01:10:48	1342177296	submission.event.fileEdited	f
+8	1048585	1	7	\N	2026-12-16 01:10:48	1342177296	submission.event.fileEdited	f
+9	1048585	1	7	\N	2026-12-16 01:10:49	268435457	submission.event.submissionSubmitted	f
+10	1048585	2	8	\N	2026-12-16 01:10:57	268435458	submission.event.general.metadataUpdated	f
+11	1048585	2	8	\N	2026-12-16 01:10:57	268435458	submission.event.general.metadataUpdated	f
+12	515	2	8	\N	2026-12-16 01:11:06	1342177281	submission.event.fileUploaded	f
+13	1048585	2	8	\N	2026-12-16 01:11:06	1342177288	submission.event.fileRevised	f
+14	515	2	8	\N	2026-12-16 01:11:08	1342177296	submission.event.fileEdited	f
+15	1048585	2	8	\N	2026-12-16 01:11:08	1342177296	submission.event.fileEdited	f
+16	515	2	8	\N	2026-12-16 01:11:08	1342177296	submission.event.fileEdited	f
+17	1048585	2	8	\N	2026-12-16 01:11:08	1342177296	submission.event.fileEdited	f
+18	1048585	2	8	\N	2026-12-16 01:11:24	268435458	submission.event.general.metadataUpdated	f
+19	1048585	2	8	\N	2026-12-16 01:11:44	268435457	submission.event.submissionSubmitted	f
+20	1048585	2	3	\N	2026-12-16 01:11:51	268435462	publication.event.published	f
+21	1048585	2	3	\N	2026-12-16 01:11:52	805306371	editor.submission.decision.moveToDone.log	f
+22	1048585	3	9	\N	2026-12-16 01:11:57	268435458	submission.event.general.metadataUpdated	f
+23	1048585	3	9	\N	2026-12-16 01:11:57	268435458	submission.event.general.metadataUpdated	f
+24	515	3	9	\N	2026-12-16 01:12:07	1342177281	submission.event.fileUploaded	f
+25	1048585	3	9	\N	2026-12-16 01:12:07	1342177288	submission.event.fileRevised	f
+26	515	3	9	\N	2026-12-16 01:12:09	1342177296	submission.event.fileEdited	f
+27	1048585	3	9	\N	2026-12-16 01:12:09	1342177296	submission.event.fileEdited	f
+28	515	3	9	\N	2026-12-16 01:12:09	1342177296	submission.event.fileEdited	f
+29	1048585	3	9	\N	2026-12-16 01:12:09	1342177296	submission.event.fileEdited	f
+30	1048585	3	9	\N	2026-12-16 01:12:10	268435457	submission.event.submissionSubmitted	f
+31	1048585	3	3	\N	2026-12-16 01:12:14	268435462	publication.event.published	f
+32	1048585	3	3	\N	2026-12-16 01:12:14	805306371	editor.submission.decision.moveToDone.log	f
+33	1048585	3	3	\N	2026-12-16 01:12:18	268435463	publication.event.unpublished	f
+34	1048585	3	3	\N	2026-12-16 01:12:19	805306371	editor.submission.decision.returnToWorkflow.log	f
+35	1048585	3	3	\N	2026-12-16 01:12:20	268435458	submission.event.general.metadataUpdated	f
+36	1048585	3	3	\N	2026-12-16 01:12:21	268435462	publication.event.published	f
+37	1048585	3	3	\N	2026-12-16 01:12:21	805306371	editor.submission.decision.moveToDone.log	f
+38	1048585	3	3	\N	2026-12-16 01:12:23	268435458	submission.event.general.metadataUpdated	f
+39	1048585	3	3	\N	2026-12-16 01:12:23	268435464	publication.event.versionCreated	f
+40	515	4	3	\N	2026-12-16 01:12:23	1342177281	submission.event.fileUploaded	f
+41	1048585	3	3	\N	2026-12-16 01:12:23	1342177288	submission.event.fileRevised	f
+42	1048585	3	3	\N	2026-12-16 01:12:25	268435458	submission.event.general.metadataUpdated	f
+43	1048585	3	3	\N	2026-12-16 01:12:27	268435462	publication.event.versionPublished	f
+44	1048585	4	10	\N	2026-12-16 01:12:32	268435458	submission.event.general.metadataUpdated	f
+45	1048585	4	10	\N	2026-12-16 01:12:33	268435458	submission.event.general.metadataUpdated	f
+46	515	5	10	\N	2026-12-16 01:12:42	1342177281	submission.event.fileUploaded	f
+47	1048585	4	10	\N	2026-12-16 01:12:42	1342177288	submission.event.fileRevised	f
+48	515	5	10	\N	2026-12-16 01:12:44	1342177296	submission.event.fileEdited	f
+49	1048585	4	10	\N	2026-12-16 01:12:44	1342177296	submission.event.fileEdited	f
+50	515	5	10	\N	2026-12-16 01:12:44	1342177296	submission.event.fileEdited	f
+51	1048585	4	10	\N	2026-12-16 01:12:44	1342177296	submission.event.fileEdited	f
+52	1048585	4	10	\N	2026-12-16 01:12:45	268435457	submission.event.submissionSubmitted	f
+53	1048585	4	3	\N	2026-12-16 01:12:50	805306371	editor.submission.decision.decline.log	f
+54	1048585	4	3	\N	2026-12-16 01:12:55	805306371	editor.submission.decision.revertDecline.log	f
+55	1048585	4	3	\N	2026-12-16 01:12:59	805306371	editor.submission.decision.decline.log	f
+56	1048585	5	11	\N	2026-12-16 01:13:07	268435458	submission.event.general.metadataUpdated	f
+57	1048585	5	11	\N	2026-12-16 01:13:07	268435458	submission.event.general.metadataUpdated	f
+58	515	6	11	\N	2026-12-16 01:13:16	1342177281	submission.event.fileUploaded	f
+59	1048585	5	11	\N	2026-12-16 01:13:16	1342177288	submission.event.fileRevised	f
+60	515	6	11	\N	2026-12-16 01:13:18	1342177296	submission.event.fileEdited	f
+61	1048585	5	11	\N	2026-12-16 01:13:18	1342177296	submission.event.fileEdited	f
+62	515	6	11	\N	2026-12-16 01:13:18	1342177296	submission.event.fileEdited	f
+63	1048585	5	11	\N	2026-12-16 01:13:18	1342177296	submission.event.fileEdited	f
+64	1048585	5	11	\N	2026-12-16 01:13:19	268435457	submission.event.submissionSubmitted	f
+65	1048585	5	3	\N	2026-12-16 01:13:23	268435462	publication.event.published	f
+66	1048585	5	3	\N	2026-12-16 01:13:23	805306371	editor.submission.decision.moveToDone.log	f
+67	1048585	5	3	\N	2026-12-16 01:13:26	268435463	publication.event.unpublished	f
+68	1048585	5	3	\N	2026-12-16 01:13:26	805306371	editor.submission.decision.returnToWorkflow.log	f
+69	1048585	5	3	\N	2026-12-16 01:13:32	268435462	publication.event.published	f
+70	1048585	5	3	\N	2026-12-16 01:13:32	805306371	editor.submission.decision.moveToDone.log	f
+71	1048585	6	12	\N	2026-12-16 01:13:37	268435458	submission.event.general.metadataUpdated	f
+72	1048585	6	12	\N	2026-12-16 01:13:38	268435458	submission.event.general.metadataUpdated	f
+73	515	7	12	\N	2026-12-16 01:13:47	1342177281	submission.event.fileUploaded	f
+74	1048585	6	12	\N	2026-12-16 01:13:47	1342177288	submission.event.fileRevised	f
+75	515	7	12	\N	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	f
+76	1048585	6	12	\N	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	f
+77	515	7	12	\N	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	f
+78	1048585	6	12	\N	2026-12-16 01:13:49	1342177296	submission.event.fileEdited	f
+79	1048585	6	12	\N	2026-12-16 01:13:50	268435457	submission.event.submissionSubmitted	f
+80	1048585	6	3	\N	2026-12-16 01:13:54	268435462	publication.event.published	f
+81	1048585	6	3	\N	2026-12-16 01:13:54	805306371	editor.submission.decision.moveToDone.log	f
+82	1048585	7	13	\N	2026-12-16 01:14:00	268435458	submission.event.general.metadataUpdated	f
+83	1048585	7	13	\N	2026-12-16 01:14:00	268435458	submission.event.general.metadataUpdated	f
+84	515	8	13	\N	2026-12-16 01:14:09	1342177281	submission.event.fileUploaded	f
+85	1048585	7	13	\N	2026-12-16 01:14:09	1342177288	submission.event.fileRevised	f
+86	515	8	13	\N	2026-12-16 01:14:12	1342177296	submission.event.fileEdited	f
+87	1048585	7	13	\N	2026-12-16 01:14:12	1342177296	submission.event.fileEdited	f
+88	515	8	13	\N	2026-12-16 01:14:12	1342177296	submission.event.fileEdited	f
+89	1048585	7	13	\N	2026-12-16 01:14:12	1342177296	submission.event.fileEdited	f
+90	1048585	7	13	\N	2026-12-16 01:14:12	268435457	submission.event.submissionSubmitted	f
+91	1048585	7	3	\N	2026-12-16 01:14:17	268435462	publication.event.published	f
+92	1048585	7	3	\N	2026-12-16 01:14:17	805306371	editor.submission.decision.moveToDone.log	f
+93	1048585	8	14	\N	2026-12-16 01:14:23	268435458	submission.event.general.metadataUpdated	f
+94	1048585	8	14	\N	2026-12-16 01:14:23	268435458	submission.event.general.metadataUpdated	f
+95	515	9	14	\N	2026-12-16 01:14:32	1342177281	submission.event.fileUploaded	f
+96	1048585	8	14	\N	2026-12-16 01:14:32	1342177288	submission.event.fileRevised	f
+97	515	9	14	\N	2026-12-16 01:14:34	1342177296	submission.event.fileEdited	f
+98	1048585	8	14	\N	2026-12-16 01:14:34	1342177296	submission.event.fileEdited	f
+99	515	9	14	\N	2026-12-16 01:14:34	1342177296	submission.event.fileEdited	f
+100	1048585	8	14	\N	2026-12-16 01:14:34	1342177296	submission.event.fileEdited	f
+101	1048585	8	14	\N	2026-12-16 01:14:35	268435457	submission.event.submissionSubmitted	f
+102	1048585	8	3	\N	2026-12-16 01:14:39	268435462	publication.event.published	f
+103	1048585	8	3	\N	2026-12-16 01:14:40	805306371	editor.submission.decision.moveToDone.log	f
+104	1048585	9	15	\N	2026-12-16 01:14:45	268435458	submission.event.general.metadataUpdated	f
+105	1048585	9	15	\N	2026-12-16 01:14:46	268435458	submission.event.general.metadataUpdated	f
+106	515	10	15	\N	2026-12-16 01:14:55	1342177281	submission.event.fileUploaded	f
+107	1048585	9	15	\N	2026-12-16 01:14:55	1342177288	submission.event.fileRevised	f
+108	515	10	15	\N	2026-12-16 01:14:57	1342177296	submission.event.fileEdited	f
+109	1048585	9	15	\N	2026-12-16 01:14:57	1342177296	submission.event.fileEdited	f
+110	515	10	15	\N	2026-12-16 01:14:57	1342177296	submission.event.fileEdited	f
+111	1048585	9	15	\N	2026-12-16 01:14:57	1342177296	submission.event.fileEdited	f
+112	1048585	9	15	\N	2026-12-16 01:14:57	268435457	submission.event.submissionSubmitted	f
+113	1048585	9	3	\N	2026-12-16 01:15:02	268435462	publication.event.published	f
+114	1048585	9	3	\N	2026-12-16 01:15:02	805306371	editor.submission.decision.moveToDone.log	f
+115	1048585	10	16	\N	2026-12-16 01:15:08	268435458	submission.event.general.metadataUpdated	f
+116	1048585	10	16	\N	2026-12-16 01:15:08	268435458	submission.event.general.metadataUpdated	f
+117	515	11	16	\N	2026-12-16 01:15:17	1342177281	submission.event.fileUploaded	f
+118	1048585	10	16	\N	2026-12-16 01:15:17	1342177288	submission.event.fileRevised	f
+119	515	11	16	\N	2026-12-16 01:15:19	1342177296	submission.event.fileEdited	f
+120	1048585	10	16	\N	2026-12-16 01:15:19	1342177296	submission.event.fileEdited	f
+121	515	11	16	\N	2026-12-16 01:15:20	1342177296	submission.event.fileEdited	f
+122	1048585	10	16	\N	2026-12-16 01:15:20	1342177296	submission.event.fileEdited	f
+123	1048585	10	16	\N	2026-12-16 01:15:20	268435457	submission.event.submissionSubmitted	f
+124	1048585	10	3	\N	2026-12-16 01:15:24	268435462	publication.event.published	f
+125	1048585	10	3	\N	2026-12-16 01:15:25	805306371	editor.submission.decision.moveToDone.log	f
+126	1048585	11	17	\N	2026-12-16 01:15:30	268435458	submission.event.general.metadataUpdated	f
+127	1048585	11	17	\N	2026-12-16 01:15:30	268435458	submission.event.general.metadataUpdated	f
+128	515	12	17	\N	2026-12-16 01:15:40	1342177281	submission.event.fileUploaded	f
+129	1048585	11	17	\N	2026-12-16 01:15:40	1342177288	submission.event.fileRevised	f
+130	515	12	17	\N	2026-12-16 01:15:42	1342177296	submission.event.fileEdited	f
+131	1048585	11	17	\N	2026-12-16 01:15:42	1342177296	submission.event.fileEdited	f
+132	515	12	17	\N	2026-12-16 01:15:42	1342177296	submission.event.fileEdited	f
+133	1048585	11	17	\N	2026-12-16 01:15:42	1342177296	submission.event.fileEdited	f
+134	1048585	11	17	\N	2026-12-16 01:15:43	268435457	submission.event.submissionSubmitted	f
+135	1048585	11	3	\N	2026-12-16 01:15:47	268435462	publication.event.published	f
+136	1048585	11	3	\N	2026-12-16 01:15:47	805306371	editor.submission.decision.moveToDone.log	f
+137	1048585	12	18	\N	2026-12-16 01:15:53	268435458	submission.event.general.metadataUpdated	f
+138	1048585	12	18	\N	2026-12-16 01:15:53	268435458	submission.event.general.metadataUpdated	f
+139	515	13	18	\N	2026-12-16 01:16:03	1342177281	submission.event.fileUploaded	f
+140	1048585	12	18	\N	2026-12-16 01:16:03	1342177288	submission.event.fileRevised	f
+141	515	13	18	\N	2026-12-16 01:16:05	1342177296	submission.event.fileEdited	f
+142	1048585	12	18	\N	2026-12-16 01:16:05	1342177296	submission.event.fileEdited	f
+143	515	13	18	\N	2026-12-16 01:16:05	1342177296	submission.event.fileEdited	f
+144	1048585	12	18	\N	2026-12-16 01:16:05	1342177296	submission.event.fileEdited	f
+145	1048585	12	18	\N	2026-12-16 01:16:05	268435457	submission.event.submissionSubmitted	f
+146	1048585	12	3	\N	2026-12-16 01:16:10	268435462	publication.event.published	f
+147	1048585	12	3	\N	2026-12-16 01:16:10	805306371	editor.submission.decision.moveToDone.log	f
+148	1048585	13	19	\N	2026-12-16 01:16:15	268435458	submission.event.general.metadataUpdated	f
+149	1048585	13	19	\N	2026-12-16 01:16:16	268435458	submission.event.general.metadataUpdated	f
+150	515	14	19	\N	2026-12-16 01:16:25	1342177281	submission.event.fileUploaded	f
+151	1048585	13	19	\N	2026-12-16 01:16:25	1342177288	submission.event.fileRevised	f
+152	515	14	19	\N	2026-12-16 01:16:27	1342177296	submission.event.fileEdited	f
+153	1048585	13	19	\N	2026-12-16 01:16:27	1342177296	submission.event.fileEdited	f
+154	515	14	19	\N	2026-12-16 01:16:27	1342177296	submission.event.fileEdited	f
+155	1048585	13	19	\N	2026-12-16 01:16:27	1342177296	submission.event.fileEdited	f
+156	1048585	13	19	\N	2026-12-16 01:16:28	268435457	submission.event.submissionSubmitted	f
+157	1048585	13	3	\N	2026-12-16 01:16:32	268435462	publication.event.published	f
+158	1048585	13	3	\N	2026-12-16 01:16:32	805306371	editor.submission.decision.moveToDone.log	f
+159	1048585	14	20	\N	2026-12-16 01:16:38	268435458	submission.event.general.metadataUpdated	f
+160	1048585	14	20	\N	2026-12-16 01:16:38	268435458	submission.event.general.metadataUpdated	f
+161	515	15	20	\N	2026-12-16 01:16:48	1342177281	submission.event.fileUploaded	f
+162	1048585	14	20	\N	2026-12-16 01:16:48	1342177288	submission.event.fileRevised	f
+163	515	15	20	\N	2026-12-16 01:16:50	1342177296	submission.event.fileEdited	f
+164	1048585	14	20	\N	2026-12-16 01:16:50	1342177296	submission.event.fileEdited	f
+165	515	15	20	\N	2026-12-16 01:16:50	1342177296	submission.event.fileEdited	f
+166	1048585	14	20	\N	2026-12-16 01:16:50	1342177296	submission.event.fileEdited	f
+167	1048585	14	20	\N	2026-12-16 01:16:50	268435457	submission.event.submissionSubmitted	f
+168	1048585	14	3	\N	2026-12-16 01:16:55	268435462	publication.event.published	f
+169	1048585	14	3	\N	2026-12-16 01:16:55	805306371	editor.submission.decision.moveToDone.log	f
+170	1048585	15	21	\N	2026-12-16 01:17:01	268435458	submission.event.general.metadataUpdated	f
+171	1048585	15	21	\N	2026-12-16 01:17:01	268435458	submission.event.general.metadataUpdated	f
+172	515	16	21	\N	2026-12-16 01:17:10	1342177281	submission.event.fileUploaded	f
+173	1048585	15	21	\N	2026-12-16 01:17:10	1342177288	submission.event.fileRevised	f
+174	515	16	21	\N	2026-12-16 01:17:13	1342177296	submission.event.fileEdited	f
+175	1048585	15	21	\N	2026-12-16 01:17:13	1342177296	submission.event.fileEdited	f
+176	515	16	21	\N	2026-12-16 01:17:13	1342177296	submission.event.fileEdited	f
+177	1048585	15	21	\N	2026-12-16 01:17:13	1342177296	submission.event.fileEdited	f
+178	1048585	15	21	\N	2026-12-16 01:17:13	268435457	submission.event.submissionSubmitted	f
+179	1048585	15	3	\N	2026-12-16 01:17:18	268435462	publication.event.published	f
+180	1048585	15	3	\N	2026-12-16 01:17:18	805306371	editor.submission.decision.moveToDone.log	f
+181	1048585	16	22	\N	2026-12-16 01:17:23	268435458	submission.event.general.metadataUpdated	f
+182	1048585	16	22	\N	2026-12-16 01:17:24	268435458	submission.event.general.metadataUpdated	f
+183	515	17	22	\N	2026-12-16 01:17:33	1342177281	submission.event.fileUploaded	f
+184	1048585	16	22	\N	2026-12-16 01:17:33	1342177288	submission.event.fileRevised	f
+185	515	17	22	\N	2026-12-16 01:17:35	1342177296	submission.event.fileEdited	f
+186	1048585	16	22	\N	2026-12-16 01:17:35	1342177296	submission.event.fileEdited	f
+187	515	17	22	\N	2026-12-16 01:17:35	1342177296	submission.event.fileEdited	f
+188	1048585	16	22	\N	2026-12-16 01:17:35	1342177296	submission.event.fileEdited	f
+189	1048585	16	22	\N	2026-12-16 01:17:36	268435457	submission.event.submissionSubmitted	f
+190	1048585	16	3	\N	2026-12-16 01:17:40	268435462	publication.event.published	f
+191	1048585	16	3	\N	2026-12-16 01:17:40	805306371	editor.submission.decision.moveToDone.log	f
+192	1048585	17	23	\N	2026-12-16 01:17:46	268435458	submission.event.general.metadataUpdated	f
+193	1048585	17	23	\N	2026-12-16 01:17:46	268435458	submission.event.general.metadataUpdated	f
+194	515	18	23	\N	2026-12-16 01:17:56	1342177281	submission.event.fileUploaded	f
+195	1048585	17	23	\N	2026-12-16 01:17:56	1342177288	submission.event.fileRevised	f
+196	515	18	23	\N	2026-12-16 01:17:58	1342177296	submission.event.fileEdited	f
+197	1048585	17	23	\N	2026-12-16 01:17:58	1342177296	submission.event.fileEdited	f
+198	515	18	23	\N	2026-12-16 01:17:58	1342177296	submission.event.fileEdited	f
+199	1048585	17	23	\N	2026-12-16 01:17:58	1342177296	submission.event.fileEdited	f
+200	1048585	17	23	\N	2026-12-16 01:17:58	268435457	submission.event.submissionSubmitted	f
+201	1048585	17	3	\N	2026-12-16 01:18:03	268435462	publication.event.published	f
+202	1048585	17	3	\N	2026-12-16 01:18:03	805306371	editor.submission.decision.moveToDone.log	f
+203	1048585	18	24	\N	2026-12-16 01:18:09	268435458	submission.event.general.metadataUpdated	f
+204	1048585	18	24	\N	2026-12-16 01:18:09	268435458	submission.event.general.metadataUpdated	f
+205	515	19	24	\N	2026-12-16 01:18:18	1342177281	submission.event.fileUploaded	f
+206	1048585	18	24	\N	2026-12-16 01:18:18	1342177288	submission.event.fileRevised	f
+207	515	19	24	\N	2026-12-16 01:18:21	1342177296	submission.event.fileEdited	f
+208	1048585	18	24	\N	2026-12-16 01:18:21	1342177296	submission.event.fileEdited	f
+209	515	19	24	\N	2026-12-16 01:18:21	1342177296	submission.event.fileEdited	f
+210	1048585	18	24	\N	2026-12-16 01:18:21	1342177296	submission.event.fileEdited	f
+211	1048585	18	24	\N	2026-12-16 01:18:21	268435457	submission.event.submissionSubmitted	f
+212	1048585	18	3	\N	2026-12-16 01:18:26	268435462	publication.event.published	f
+213	1048585	18	3	\N	2026-12-16 01:18:26	805306371	editor.submission.decision.moveToDone.log	f
+214	1048585	19	25	\N	2026-12-16 01:18:32	268435458	submission.event.general.metadataUpdated	f
+215	1048585	19	25	\N	2026-12-16 01:18:32	268435458	submission.event.general.metadataUpdated	f
+216	515	20	25	\N	2026-12-16 01:18:41	1342177281	submission.event.fileUploaded	f
+217	1048585	19	25	\N	2026-12-16 01:18:41	1342177288	submission.event.fileRevised	f
+218	515	20	25	\N	2026-12-16 01:18:43	1342177296	submission.event.fileEdited	f
+219	1048585	19	25	\N	2026-12-16 01:18:43	1342177296	submission.event.fileEdited	f
+220	515	20	25	\N	2026-12-16 01:18:43	1342177296	submission.event.fileEdited	f
+221	1048585	19	25	\N	2026-12-16 01:18:43	1342177296	submission.event.fileEdited	f
+222	1048585	19	25	\N	2026-12-16 01:18:44	268435457	submission.event.submissionSubmitted	f
+223	1048585	19	3	\N	2026-12-16 01:18:48	268435462	publication.event.published	f
+224	1048585	19	3	\N	2026-12-16 01:18:49	805306371	editor.submission.decision.moveToDone.log	f
 \.
 
 
@@ -10272,25 +10272,25 @@ COPY public.failed_jobs (id, connection, queue, payload, exception, failed_at) F
 --
 
 COPY public.files (file_id, path, mimetype) FROM stdin;
-1	contexts/1/submissions/1/6b206d90d2292.pdf	application/pdf
-2	contexts/1/submissions/2/6b206da52af16.pdf	application/pdf
-3	contexts/1/submissions/3/6b206de322227.pdf	application/pdf
-4	contexts/1/submissions/4/6b206e07a4c95.pdf	application/pdf
-5	contexts/1/submissions/5/6b206e2acb8c5.pdf	application/pdf
-6	contexts/1/submissions/6/6b206e4a97e8b.pdf	application/pdf
-7	contexts/1/submissions/7/6b206e61d0542.pdf	application/pdf
-8	contexts/1/submissions/8/6b206e78f140d.pdf	application/pdf
-9	contexts/1/submissions/9/6b206e8f9ffa3.pdf	application/pdf
-10	contexts/1/submissions/10/6b206ea6b2ca9.pdf	application/pdf
-11	contexts/1/submissions/11/6b206ebde4dec.pdf	application/pdf
-12	contexts/1/submissions/12/6b206ed555031.pdf	application/pdf
-13	contexts/1/submissions/13/6b206eec6faf8.pdf	application/pdf
-14	contexts/1/submissions/14/6b206f03a3674.pdf	application/pdf
-15	contexts/1/submissions/15/6b206f1aef66f.pdf	application/pdf
-16	contexts/1/submissions/16/6b206f31f2dd1.pdf	application/pdf
-17	contexts/1/submissions/17/6b206f4939e91.pdf	application/pdf
-18	contexts/1/submissions/18/6b206f603e142.pdf	application/pdf
-19	contexts/1/submissions/19/6b206f77420b9.pdf	application/pdf
+1	contexts/1/submissions/1/6b21e516a593a.pdf	application/pdf
+2	contexts/1/submissions/2/6b21e52a7d744.pdf	application/pdf
+3	contexts/1/submissions/3/6b21e56747a48.pdf	application/pdf
+4	contexts/1/submissions/4/6b21e58a5df33.pdf	application/pdf
+5	contexts/1/submissions/5/6b21e5ac7b903.pdf	application/pdf
+6	contexts/1/submissions/6/6b21e5cb7a0bd.pdf	application/pdf
+7	contexts/1/submissions/7/6b21e5e1c1e10.pdf	application/pdf
+8	contexts/1/submissions/8/6b21e5f89ab8b.pdf	application/pdf
+9	contexts/1/submissions/9/6b21e60f40000.pdf	application/pdf
+10	contexts/1/submissions/10/6b21e625a4b7d.pdf	application/pdf
+11	contexts/1/submissions/11/6b21e63c32d74.pdf	application/pdf
+12	contexts/1/submissions/12/6b21e65302038.pdf	application/pdf
+13	contexts/1/submissions/13/6b21e66973201.pdf	application/pdf
+14	contexts/1/submissions/14/6b21e68022409.pdf	application/pdf
+15	contexts/1/submissions/15/6b21e696ba6c9.pdf	application/pdf
+16	contexts/1/submissions/16/6b21e6ad6ab47.pdf	application/pdf
+17	contexts/1/submissions/17/6b21e6c422309.pdf	application/pdf
+18	contexts/1/submissions/18/6b21e6dad348d.pdf	application/pdf
+19	contexts/1/submissions/19/6b21e6f18f45e.pdf	application/pdf
 \.
 
 
@@ -10455,11 +10455,11 @@ COPY public.institutions (institution_id, context_id, ror, deleted_at) FROM stdi
 --
 
 COPY public.invitations (invitation_id, key_hash, type, user_id, inviter_id, expiry_date, payload, status, email, context_id, created_at, updated_at) FROM stdin;
-1	$2y$10$u0121q8eUVMjn8ckMojsdOZPOJOa/nP3eozEJYXJavFr2m4L7TR.G	userRoleAssignment	\N	1	2026-12-17 22:26:10	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Ramiro","fr_CA":"Ramiro"},"familyName":{"en":"Vaca","fr_CA":"Vaca"},"affiliation":{"en":"Universidad Nacional Aut\\u00f3noma de M\\u00e9xico","fr_CA":"Mexico"},"userCountry":"MX","username":"rvaca","password":"$2y$12$WWJwadZNhqSKlVu1MouJf.QoOlBFmy0bNBK3rPq.M0YpUfQbyReyO","userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"rvaca@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"rvaca@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	rvaca@mailinator.com	1	2026-12-14 22:26:08	2026-12-14 22:26:18
-2	$2y$10$dow47TqH7ppRGbhP.o9o3O0ek41ABL595v7H24.y.v7MFdAQu7IpC	userRoleAssignment	\N	1	2026-12-17 22:26:29	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Daniel","fr_CA":"Daniel"},"familyName":{"en":"Barnes","fr_CA":"Barnes"},"affiliation":{"en":"University of Melbourne","fr_CA":"Australia"},"userCountry":"AU","username":"dbarnes","password":"$2y$12$6CqPMyeuTNnbp4eqVe2PJe5FHcu\\/Q2m49hpmlvEnlRkcQKy8jBwji","userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"dbarnes@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"dbarnes@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	dbarnes@mailinator.com	1	2026-12-14 22:26:27	2026-12-14 22:26:37
-3	$2y$10$FsnSVN890/p2btSmtLnSKe402qqw4RfSpRar7cbGsxJLm7nVuxU9K	userRoleAssignment	\N	1	2026-12-17 22:26:48	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"David","fr_CA":"David"},"familyName":{"en":"Buskins","fr_CA":"Buskins"},"affiliation":{"en":"University of Chicago","fr_CA":"United States"},"userCountry":"US","username":"dbuskins","password":"$2y$12$AQjmqffcDh6OhI3Gptj5SuuduRqAHcDx4XfDHYTzsPIurLl\\/7Z4Vq","userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"dbuskins@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"dbuskins@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	dbuskins@mailinator.com	1	2026-12-14 22:26:46	2026-12-14 22:26:57
-4	$2y$10$JTeNOfsFndn0/eMf9JvBbe9Jl9MJTPShJGeXd38Ot7xiFFLb4P4aO	userRoleAssignment	\N	1	2026-12-17 22:27:08	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Stephanie","fr_CA":"Stephanie"},"familyName":{"en":"Berardo","fr_CA":"Berardo"},"affiliation":{"en":"University of Toronto","fr_CA":"Canada"},"userCountry":"CA","username":"sberardo","password":"$2y$12$e0R8ZKcwCFbI3jrbpR9VleTjA6uEfPb4GnB8vsccu2RsXg2cIPXsK","userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"sberardo@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"sberardo@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	sberardo@mailinator.com	1	2026-12-14 22:27:06	2026-12-14 22:27:18
-5	$2y$10$swMfmMHCfPwuToS5WQirhu3NO.pcdV56qt1k6NxytYmZMKtyRyDim	userRoleAssignment	\N	1	2026-12-17 22:27:30	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Minoti","fr_CA":"Minoti"},"familyName":{"en":"Inoue","fr_CA":"Inoue"},"affiliation":{"en":"Kyoto University","fr_CA":"Japan"},"userCountry":"JP","username":"minoue","password":"$2y$12$9gqo9HkVKg6jbC31KY9Lne16JtdGuFoH7jzuaWNahC.veKsnE7WLm","userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"minoue@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-14","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"minoue@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	minoue@mailinator.com	1	2026-12-14 22:27:27	2026-12-14 22:27:39
+1	$2y$10$GP26H73SsXnJV7eZwxtR5..qjH0RVtgbU6SU7rpxKYtfgmR17qssO	userRoleAssignment	\N	1	2026-12-19 01:08:30	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Ramiro","fr_CA":"Ramiro"},"familyName":{"en":"Vaca","fr_CA":"Vaca"},"affiliation":{"en":"Universidad Nacional Aut\\u00f3noma de M\\u00e9xico","fr_CA":"Mexico"},"userCountry":"MX","username":"rvaca","password":"$2y$12$w5jfKpO.2yAWj.HUV8uv.O68u8DiGSE.nBKyRDqMMRDVCFSDXdb1.","userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"rvaca@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"rvaca@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	rvaca@mailinator.com	1	2026-12-16 01:08:28	2026-12-16 01:08:38
+2	$2y$10$qjlJ8xLf0Pln2Y58IkCwtOonK8KZ.inF9/LtfsYyCp80N/QFTtJU2	userRoleAssignment	\N	1	2026-12-19 01:08:48	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Daniel","fr_CA":"Daniel"},"familyName":{"en":"Barnes","fr_CA":"Barnes"},"affiliation":{"en":"University of Melbourne","fr_CA":"Australia"},"userCountry":"AU","username":"dbarnes","password":"$2y$12$uDZLFTBnSyoabp6CEpvnGuh42eft9.1MsOC2eGyYRdWGj6MIZ0kOq","userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"dbarnes@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":2,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"dbarnes@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	dbarnes@mailinator.com	1	2026-12-16 01:08:46	2026-12-16 01:08:56
+3	$2y$10$SMEBp/fgtRsmaNmthpRhIer8B15vAlsVkXAqxmRM8XEU/TUjA4qFG	userRoleAssignment	\N	1	2026-12-19 01:09:07	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"David","fr_CA":"David"},"familyName":{"en":"Buskins","fr_CA":"Buskins"},"affiliation":{"en":"University of Chicago","fr_CA":"United States"},"userCountry":"US","username":"dbuskins","password":"$2y$12$N.lS.tYoarn4eyaX0JVrne9jmkB1kcNtG0imhpWIFxPTIby4r3xkC","userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"dbuskins@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"dbuskins@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	dbuskins@mailinator.com	1	2026-12-16 01:09:05	2026-12-16 01:09:15
+4	$2y$10$kHC0AjGe9S4gftnMvt2xEuA2gLXhOR8dRmA6QjLTlf/sLXIQqmt0q	userRoleAssignment	\N	1	2026-12-19 01:09:26	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Stephanie","fr_CA":"Stephanie"},"familyName":{"en":"Berardo","fr_CA":"Berardo"},"affiliation":{"en":"University of Toronto","fr_CA":"Canada"},"userCountry":"CA","username":"sberardo","password":"$2y$12$lp86EW5BFXAF.r8DDu6NBO54Cd3MPi1Ndm7jBlnXFlrhCW5uOVodG","userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"sberardo@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"sberardo@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	sberardo@mailinator.com	1	2026-12-16 01:09:24	2026-12-16 01:09:35
+5	$2y$10$jFplYmNEEHAdzX2YHmKM7.dJvMgFgS7MMghfWD.0Qgf7YIOS/VOlm	userRoleAssignment	\N	1	2026-12-19 01:09:46	{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":{"en":"Minoti","fr_CA":"Minoti"},"familyName":{"en":"Inoue","fr_CA":"Inoue"},"affiliation":{"en":"Kyoto University","fr_CA":"Japan"},"userCountry":"JP","username":"minoue","password":"$2y$12$uj94vAddh6ppfzSH9phZfeZgmaMnGUXNGg1zkMuG67QnoqCN1XnOa","userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":true,"sendEmailAddress":"minoue@mailinator.com","inviteStagePayload":{"orcid":null,"orcidAccessDenied":null,"orcidAccessExpiresOn":null,"orcidAccessScope":null,"orcidAccessToken":null,"orcidIsVerified":null,"orcidRefreshToken":null,"givenName":null,"familyName":null,"affiliation":null,"userCountry":null,"username":null,"password":null,"userGroupsToAdd":[{"userGroupId":3,"dateStart":"2026-12-16","dateEnd":null,"masthead":true}],"passwordHashed":null,"sendEmailAddress":"minoue@mailinator.com","inviteStagePayload":null,"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}},"shouldUseInviteData":null,"emailComposer":{"body":"<div class='email-container'>    <div class='email-header'>        <h2>Invitation to New Role<\\/h2>    <\\/div>    <div class='email-content'>        <p>Dear {$recipientName},<\\/p>        <p>In light of your expertise, you have been invited by {$inviterName} to take on new roles at Public Knowledge Preprint Server<\\/p>        <p>At Public Knowledge Preprint Server, we value your privacy. As such, we have taken steps to ensure that we are fully GDPR compliant. These steps include you being accountable to enter your own data and choosing who can see what information. For additional information on how we handled your data, please refer to our Privacy Policy.<\\/p>        <div>{$existingRoles}<\\/div>        <div>{$rolesAdded}<\\/div>        <p>On accepting the invite, you will be redirected to Public Knowledge Preprint Server.<\\/p>        <p>Feel free to contact me with any questions about the process.<\\/p>        <table class='btn-wrap' role='presentation' border='0' cellpadding='0' cellspacing='10'>            <tr><td class='btn-cell btn-accept'  bgcolor='#28a745'><a class='btn' href='{$acceptUrl}'>Accept Invitation<\\/a><\\/td><\\/tr>            <tr><td class='btn-cell btn-decline' bgcolor='#dc3545'><a class='btn' href='{$declineUrl}'>Decline Invitation<\\/a><\\/td><\\/tr>        <\\/table>        <p>Kind regards,<\\/p>        <p>Public Knowledge Preprint Server<\\/p>    <\\/div><\\/div>","subject":"You are invited to new roles"}}	ACCEPTED	minoue@mailinator.com	1	2026-12-16 01:09:44	2026-12-16 01:09:55
 \.
 
 
@@ -10721,161 +10721,161 @@ COPY public.notification_subscription_settings (setting_id, setting_name, settin
 --
 
 COPY public.notifications (notification_id, context_id, user_id, level, type, date_created, date_read, assoc_type, assoc_id) FROM stdin;
-74	1	14	3	16777263	2026-12-14 22:32:32	\N	1048588	9
-75	1	\N	3	16777220	2026-12-14 22:32:50	\N	1048585	9
-76	1	\N	3	16777222	2026-12-14 22:32:50	\N	1048585	9
-77	1	\N	3	16777223	2026-12-14 22:32:50	\N	1048585	9
-5	1	\N	3	16777220	2026-12-14 22:28:35	\N	1048585	1
-6	1	\N	3	16777222	2026-12-14 22:28:35	\N	1048585	1
-7	1	\N	3	16777223	2026-12-14 22:28:35	\N	1048585	1
-8	1	4	2	16777217	2026-12-14 22:28:35	\N	1048585	1
-9	1	5	2	16777217	2026-12-14 22:28:35	\N	1048585	1
-10	1	\N	2	16777243	2026-12-14 22:28:35	\N	1048585	1
-11	1	\N	2	16777245	2026-12-14 22:28:35	\N	1048585	1
-12	1	\N	3	16777220	2026-12-14 22:29:31	\N	1048585	2
-13	1	\N	3	16777222	2026-12-14 22:29:31	\N	1048585	2
-14	1	\N	3	16777223	2026-12-14 22:29:31	\N	1048585	2
-15	1	4	2	16777217	2026-12-14 22:29:31	\N	1048585	2
-16	1	5	2	16777217	2026-12-14 22:29:31	\N	1048585	2
-17	1	\N	2	16777243	2026-12-14 22:29:31	\N	1048585	2
-18	1	\N	2	16777245	2026-12-14 22:29:31	\N	1048585	2
-19	1	8	3	16777263	2026-12-14 22:29:39	\N	1048588	2
-20	1	\N	3	16777220	2026-12-14 22:29:58	\N	1048585	3
-21	1	\N	3	16777222	2026-12-14 22:29:58	\N	1048585	3
-22	1	\N	3	16777223	2026-12-14 22:29:58	\N	1048585	3
-23	1	4	2	16777217	2026-12-14 22:29:58	\N	1048585	3
-24	1	5	2	16777217	2026-12-14 22:29:58	\N	1048585	3
-25	1	\N	2	16777243	2026-12-14 22:29:58	\N	1048585	3
-26	1	\N	2	16777245	2026-12-14 22:29:58	\N	1048585	3
-28	1	9	3	16777263	2026-12-14 22:30:09	\N	1048588	3
-29	1	4	3	16777259	2026-12-14 22:30:12	\N	1048585	3
-30	1	5	3	16777259	2026-12-14 22:30:12	\N	1048585	3
-31	1	9	3	16777259	2026-12-14 22:30:12	\N	1048585	3
-32	1	9	3	16777263	2026-12-14 22:30:16	\N	1048588	4
-33	1	\N	3	16777220	2026-12-14 22:30:34	\N	1048585	4
-34	1	\N	3	16777222	2026-12-14 22:30:34	\N	1048585	4
-35	1	\N	3	16777223	2026-12-14 22:30:34	\N	1048585	4
-36	1	4	2	16777217	2026-12-14 22:30:34	\N	1048585	4
-37	1	5	2	16777217	2026-12-14 22:30:34	\N	1048585	4
-38	1	\N	2	16777243	2026-12-14 22:30:34	\N	1048585	4
-39	1	\N	2	16777245	2026-12-14 22:30:34	\N	1048585	4
-41	1	10	2	16777234	2026-12-14 22:30:49	\N	1048585	4
-42	1	\N	3	16777220	2026-12-14 22:31:09	\N	1048585	5
-43	1	\N	3	16777222	2026-12-14 22:31:09	\N	1048585	5
-44	1	\N	3	16777223	2026-12-14 22:31:09	\N	1048585	5
-45	1	4	2	16777217	2026-12-14 22:31:09	\N	1048585	5
-46	1	5	2	16777217	2026-12-14 22:31:09	\N	1048585	5
-47	1	\N	2	16777243	2026-12-14 22:31:09	\N	1048585	5
-48	1	\N	2	16777245	2026-12-14 22:31:09	\N	1048585	5
-50	1	11	3	16777263	2026-12-14 22:31:23	\N	1048588	6
-51	1	\N	3	16777220	2026-12-14 22:31:41	\N	1048585	6
-52	1	\N	3	16777222	2026-12-14 22:31:41	\N	1048585	6
-53	1	\N	3	16777223	2026-12-14 22:31:41	\N	1048585	6
-54	1	4	2	16777217	2026-12-14 22:31:41	\N	1048585	6
-55	1	5	2	16777217	2026-12-14 22:31:41	\N	1048585	6
-56	1	\N	2	16777243	2026-12-14 22:31:41	\N	1048585	6
-57	1	\N	2	16777245	2026-12-14 22:31:41	\N	1048585	6
-58	1	12	3	16777263	2026-12-14 22:31:46	\N	1048588	7
-59	1	\N	3	16777220	2026-12-14 22:32:04	\N	1048585	7
-60	1	\N	3	16777222	2026-12-14 22:32:04	\N	1048585	7
-61	1	\N	3	16777223	2026-12-14 22:32:04	\N	1048585	7
-62	1	4	2	16777217	2026-12-14 22:32:04	\N	1048585	7
-63	1	5	2	16777217	2026-12-14 22:32:04	\N	1048585	7
-64	1	\N	2	16777243	2026-12-14 22:32:05	\N	1048585	7
-65	1	\N	2	16777245	2026-12-14 22:32:05	\N	1048585	7
-66	1	13	3	16777263	2026-12-14 22:32:09	\N	1048588	8
-67	1	\N	3	16777220	2026-12-14 22:32:27	\N	1048585	8
-68	1	\N	3	16777222	2026-12-14 22:32:27	\N	1048585	8
-69	1	\N	3	16777223	2026-12-14 22:32:27	\N	1048585	8
-70	1	4	2	16777217	2026-12-14 22:32:27	\N	1048585	8
-71	1	5	2	16777217	2026-12-14 22:32:27	\N	1048585	8
-72	1	\N	2	16777243	2026-12-14 22:32:27	\N	1048585	8
-73	1	\N	2	16777245	2026-12-14 22:32:27	\N	1048585	8
-78	1	4	2	16777217	2026-12-14 22:32:50	\N	1048585	9
-79	1	5	2	16777217	2026-12-14 22:32:50	\N	1048585	9
-80	1	\N	2	16777243	2026-12-14 22:32:50	\N	1048585	9
-81	1	\N	2	16777245	2026-12-14 22:32:50	\N	1048585	9
-82	1	15	3	16777263	2026-12-14 22:32:55	\N	1048588	10
-83	1	\N	3	16777220	2026-12-14 22:33:13	\N	1048585	10
-84	1	\N	3	16777222	2026-12-14 22:33:13	\N	1048585	10
-85	1	\N	3	16777223	2026-12-14 22:33:13	\N	1048585	10
-86	1	4	2	16777217	2026-12-14 22:33:13	\N	1048585	10
-87	1	5	2	16777217	2026-12-14 22:33:13	\N	1048585	10
-88	1	\N	2	16777243	2026-12-14 22:33:13	\N	1048585	10
-89	1	\N	2	16777245	2026-12-14 22:33:13	\N	1048585	10
-90	1	16	3	16777263	2026-12-14 22:33:18	\N	1048588	11
-91	1	\N	3	16777220	2026-12-14 22:33:37	\N	1048585	11
-92	1	\N	3	16777222	2026-12-14 22:33:37	\N	1048585	11
-93	1	\N	3	16777223	2026-12-14 22:33:37	\N	1048585	11
-94	1	4	2	16777217	2026-12-14 22:33:37	\N	1048585	11
-95	1	5	2	16777217	2026-12-14 22:33:37	\N	1048585	11
-96	1	\N	2	16777243	2026-12-14 22:33:37	\N	1048585	11
-97	1	\N	2	16777245	2026-12-14 22:33:37	\N	1048585	11
-98	1	17	3	16777263	2026-12-14 22:33:41	\N	1048588	12
-99	1	\N	3	16777220	2026-12-14 22:34:00	\N	1048585	12
-100	1	\N	3	16777222	2026-12-14 22:34:00	\N	1048585	12
-101	1	\N	3	16777223	2026-12-14 22:34:00	\N	1048585	12
-102	1	4	2	16777217	2026-12-14 22:34:00	\N	1048585	12
-103	1	5	2	16777217	2026-12-14 22:34:00	\N	1048585	12
-104	1	\N	2	16777243	2026-12-14 22:34:00	\N	1048585	12
-105	1	\N	2	16777245	2026-12-14 22:34:00	\N	1048585	12
-106	1	18	3	16777263	2026-12-14 22:34:04	\N	1048588	13
-107	1	\N	3	16777220	2026-12-14 22:34:23	\N	1048585	13
-108	1	\N	3	16777222	2026-12-14 22:34:23	\N	1048585	13
-109	1	\N	3	16777223	2026-12-14 22:34:23	\N	1048585	13
-110	1	4	2	16777217	2026-12-14 22:34:23	\N	1048585	13
-111	1	5	2	16777217	2026-12-14 22:34:23	\N	1048585	13
-112	1	\N	2	16777243	2026-12-14 22:34:23	\N	1048585	13
-113	1	\N	2	16777245	2026-12-14 22:34:23	\N	1048585	13
-114	1	19	3	16777263	2026-12-14 22:34:27	\N	1048588	14
-115	1	\N	3	16777220	2026-12-14 22:34:46	\N	1048585	14
-116	1	\N	3	16777222	2026-12-14 22:34:46	\N	1048585	14
-117	1	\N	3	16777223	2026-12-14 22:34:46	\N	1048585	14
-118	1	4	2	16777217	2026-12-14 22:34:46	\N	1048585	14
-119	1	5	2	16777217	2026-12-14 22:34:46	\N	1048585	14
-120	1	\N	2	16777243	2026-12-14 22:34:46	\N	1048585	14
-121	1	\N	2	16777245	2026-12-14 22:34:46	\N	1048585	14
-122	1	20	3	16777263	2026-12-14 22:34:51	\N	1048588	15
-123	1	\N	3	16777220	2026-12-14 22:35:09	\N	1048585	15
-124	1	\N	3	16777222	2026-12-14 22:35:09	\N	1048585	15
-125	1	\N	3	16777223	2026-12-14 22:35:09	\N	1048585	15
-126	1	4	2	16777217	2026-12-14 22:35:09	\N	1048585	15
-127	1	5	2	16777217	2026-12-14 22:35:09	\N	1048585	15
-128	1	\N	2	16777243	2026-12-14 22:35:09	\N	1048585	15
-129	1	\N	2	16777245	2026-12-14 22:35:09	\N	1048585	15
-130	1	21	3	16777263	2026-12-14 22:35:14	\N	1048588	16
-131	1	\N	3	16777220	2026-12-14 22:35:32	\N	1048585	16
-132	1	\N	3	16777222	2026-12-14 22:35:32	\N	1048585	16
-133	1	\N	3	16777223	2026-12-14 22:35:32	\N	1048585	16
-134	1	4	2	16777217	2026-12-14 22:35:32	\N	1048585	16
-135	1	5	2	16777217	2026-12-14 22:35:32	\N	1048585	16
-136	1	\N	2	16777243	2026-12-14 22:35:32	\N	1048585	16
-137	1	\N	2	16777245	2026-12-14 22:35:32	\N	1048585	16
-138	1	22	3	16777263	2026-12-14 22:35:37	\N	1048588	17
-139	1	\N	3	16777220	2026-12-14 22:35:55	\N	1048585	17
-140	1	\N	3	16777222	2026-12-14 22:35:55	\N	1048585	17
-141	1	\N	3	16777223	2026-12-14 22:35:55	\N	1048585	17
-142	1	4	2	16777217	2026-12-14 22:35:55	\N	1048585	17
-143	1	5	2	16777217	2026-12-14 22:35:55	\N	1048585	17
-144	1	\N	2	16777243	2026-12-14 22:35:56	\N	1048585	17
-145	1	\N	2	16777245	2026-12-14 22:35:56	\N	1048585	17
-146	1	23	3	16777263	2026-12-14 22:36:00	\N	1048588	18
-147	1	\N	3	16777220	2026-12-14 22:36:18	\N	1048585	18
-148	1	\N	3	16777222	2026-12-14 22:36:18	\N	1048585	18
-149	1	\N	3	16777223	2026-12-14 22:36:18	\N	1048585	18
-150	1	4	2	16777217	2026-12-14 22:36:18	\N	1048585	18
-151	1	5	2	16777217	2026-12-14 22:36:18	\N	1048585	18
-152	1	\N	2	16777243	2026-12-14 22:36:19	\N	1048585	18
-153	1	\N	2	16777245	2026-12-14 22:36:19	\N	1048585	18
-154	1	24	3	16777263	2026-12-14 22:36:23	\N	1048588	19
-155	1	\N	3	16777220	2026-12-14 22:36:42	\N	1048585	19
-156	1	\N	3	16777222	2026-12-14 22:36:42	\N	1048585	19
-157	1	\N	3	16777223	2026-12-14 22:36:42	\N	1048585	19
-158	1	4	2	16777217	2026-12-14 22:36:42	\N	1048585	19
-159	1	5	2	16777217	2026-12-14 22:36:42	\N	1048585	19
-160	1	\N	2	16777243	2026-12-14 22:36:42	\N	1048585	19
-161	1	\N	2	16777245	2026-12-14 22:36:42	\N	1048585	19
-162	1	25	3	16777263	2026-12-14 22:36:46	\N	1048588	20
+74	1	14	3	16777263	2026-12-16 01:14:39	\N	1048588	9
+75	1	\N	3	16777220	2026-12-16 01:14:57	\N	1048585	9
+76	1	\N	3	16777222	2026-12-16 01:14:57	\N	1048585	9
+77	1	\N	3	16777223	2026-12-16 01:14:57	\N	1048585	9
+5	1	\N	3	16777220	2026-12-16 01:10:49	\N	1048585	1
+6	1	\N	3	16777222	2026-12-16 01:10:49	\N	1048585	1
+7	1	\N	3	16777223	2026-12-16 01:10:49	\N	1048585	1
+8	1	4	2	16777217	2026-12-16 01:10:49	\N	1048585	1
+9	1	5	2	16777217	2026-12-16 01:10:49	\N	1048585	1
+10	1	\N	2	16777243	2026-12-16 01:10:49	\N	1048585	1
+11	1	\N	2	16777245	2026-12-16 01:10:49	\N	1048585	1
+12	1	\N	3	16777220	2026-12-16 01:11:44	\N	1048585	2
+13	1	\N	3	16777222	2026-12-16 01:11:44	\N	1048585	2
+14	1	\N	3	16777223	2026-12-16 01:11:44	\N	1048585	2
+15	1	4	2	16777217	2026-12-16 01:11:44	\N	1048585	2
+16	1	5	2	16777217	2026-12-16 01:11:44	\N	1048585	2
+17	1	\N	2	16777243	2026-12-16 01:11:44	\N	1048585	2
+18	1	\N	2	16777245	2026-12-16 01:11:44	\N	1048585	2
+19	1	8	3	16777263	2026-12-16 01:11:51	\N	1048588	2
+20	1	\N	3	16777220	2026-12-16 01:12:10	\N	1048585	3
+21	1	\N	3	16777222	2026-12-16 01:12:10	\N	1048585	3
+22	1	\N	3	16777223	2026-12-16 01:12:10	\N	1048585	3
+23	1	4	2	16777217	2026-12-16 01:12:10	\N	1048585	3
+24	1	5	2	16777217	2026-12-16 01:12:10	\N	1048585	3
+25	1	\N	2	16777243	2026-12-16 01:12:10	\N	1048585	3
+26	1	\N	2	16777245	2026-12-16 01:12:10	\N	1048585	3
+28	1	9	3	16777263	2026-12-16 01:12:21	\N	1048588	3
+29	1	4	3	16777259	2026-12-16 01:12:23	\N	1048585	3
+30	1	5	3	16777259	2026-12-16 01:12:23	\N	1048585	3
+31	1	9	3	16777259	2026-12-16 01:12:23	\N	1048585	3
+32	1	9	3	16777263	2026-12-16 01:12:27	\N	1048588	4
+33	1	\N	3	16777220	2026-12-16 01:12:44	\N	1048585	4
+34	1	\N	3	16777222	2026-12-16 01:12:44	\N	1048585	4
+35	1	\N	3	16777223	2026-12-16 01:12:44	\N	1048585	4
+36	1	4	2	16777217	2026-12-16 01:12:44	\N	1048585	4
+37	1	5	2	16777217	2026-12-16 01:12:44	\N	1048585	4
+38	1	\N	2	16777243	2026-12-16 01:12:45	\N	1048585	4
+39	1	\N	2	16777245	2026-12-16 01:12:45	\N	1048585	4
+41	1	10	2	16777234	2026-12-16 01:12:59	\N	1048585	4
+42	1	\N	3	16777220	2026-12-16 01:13:19	\N	1048585	5
+43	1	\N	3	16777222	2026-12-16 01:13:19	\N	1048585	5
+44	1	\N	3	16777223	2026-12-16 01:13:19	\N	1048585	5
+45	1	4	2	16777217	2026-12-16 01:13:19	\N	1048585	5
+46	1	5	2	16777217	2026-12-16 01:13:19	\N	1048585	5
+47	1	\N	2	16777243	2026-12-16 01:13:19	\N	1048585	5
+48	1	\N	2	16777245	2026-12-16 01:13:19	\N	1048585	5
+50	1	11	3	16777263	2026-12-16 01:13:32	\N	1048588	6
+51	1	\N	3	16777220	2026-12-16 01:13:50	\N	1048585	6
+52	1	\N	3	16777222	2026-12-16 01:13:50	\N	1048585	6
+53	1	\N	3	16777223	2026-12-16 01:13:50	\N	1048585	6
+54	1	4	2	16777217	2026-12-16 01:13:50	\N	1048585	6
+55	1	5	2	16777217	2026-12-16 01:13:50	\N	1048585	6
+56	1	\N	2	16777243	2026-12-16 01:13:50	\N	1048585	6
+57	1	\N	2	16777245	2026-12-16 01:13:50	\N	1048585	6
+58	1	12	3	16777263	2026-12-16 01:13:54	\N	1048588	7
+59	1	\N	3	16777220	2026-12-16 01:14:12	\N	1048585	7
+60	1	\N	3	16777222	2026-12-16 01:14:12	\N	1048585	7
+61	1	\N	3	16777223	2026-12-16 01:14:12	\N	1048585	7
+62	1	4	2	16777217	2026-12-16 01:14:12	\N	1048585	7
+63	1	5	2	16777217	2026-12-16 01:14:12	\N	1048585	7
+64	1	\N	2	16777243	2026-12-16 01:14:13	\N	1048585	7
+65	1	\N	2	16777245	2026-12-16 01:14:13	\N	1048585	7
+66	1	13	3	16777263	2026-12-16 01:14:17	\N	1048588	8
+67	1	\N	3	16777220	2026-12-16 01:14:35	\N	1048585	8
+68	1	\N	3	16777222	2026-12-16 01:14:35	\N	1048585	8
+69	1	\N	3	16777223	2026-12-16 01:14:35	\N	1048585	8
+70	1	4	2	16777217	2026-12-16 01:14:35	\N	1048585	8
+71	1	5	2	16777217	2026-12-16 01:14:35	\N	1048585	8
+72	1	\N	2	16777243	2026-12-16 01:14:35	\N	1048585	8
+73	1	\N	2	16777245	2026-12-16 01:14:35	\N	1048585	8
+78	1	4	2	16777217	2026-12-16 01:14:57	\N	1048585	9
+79	1	5	2	16777217	2026-12-16 01:14:57	\N	1048585	9
+80	1	\N	2	16777243	2026-12-16 01:14:58	\N	1048585	9
+81	1	\N	2	16777245	2026-12-16 01:14:58	\N	1048585	9
+82	1	15	3	16777263	2026-12-16 01:15:02	\N	1048588	10
+83	1	\N	3	16777220	2026-12-16 01:15:20	\N	1048585	10
+84	1	\N	3	16777222	2026-12-16 01:15:20	\N	1048585	10
+85	1	\N	3	16777223	2026-12-16 01:15:20	\N	1048585	10
+86	1	4	2	16777217	2026-12-16 01:15:20	\N	1048585	10
+87	1	5	2	16777217	2026-12-16 01:15:20	\N	1048585	10
+88	1	\N	2	16777243	2026-12-16 01:15:20	\N	1048585	10
+89	1	\N	2	16777245	2026-12-16 01:15:20	\N	1048585	10
+90	1	16	3	16777263	2026-12-16 01:15:24	\N	1048588	11
+91	1	\N	3	16777220	2026-12-16 01:15:43	\N	1048585	11
+92	1	\N	3	16777222	2026-12-16 01:15:43	\N	1048585	11
+93	1	\N	3	16777223	2026-12-16 01:15:43	\N	1048585	11
+94	1	4	2	16777217	2026-12-16 01:15:43	\N	1048585	11
+95	1	5	2	16777217	2026-12-16 01:15:43	\N	1048585	11
+96	1	\N	2	16777243	2026-12-16 01:15:43	\N	1048585	11
+97	1	\N	2	16777245	2026-12-16 01:15:43	\N	1048585	11
+98	1	17	3	16777263	2026-12-16 01:15:47	\N	1048588	12
+99	1	\N	3	16777220	2026-12-16 01:16:05	\N	1048585	12
+100	1	\N	3	16777222	2026-12-16 01:16:05	\N	1048585	12
+101	1	\N	3	16777223	2026-12-16 01:16:05	\N	1048585	12
+102	1	4	2	16777217	2026-12-16 01:16:05	\N	1048585	12
+103	1	5	2	16777217	2026-12-16 01:16:05	\N	1048585	12
+104	1	\N	2	16777243	2026-12-16 01:16:05	\N	1048585	12
+105	1	\N	2	16777245	2026-12-16 01:16:05	\N	1048585	12
+106	1	18	3	16777263	2026-12-16 01:16:10	\N	1048588	13
+107	1	\N	3	16777220	2026-12-16 01:16:28	\N	1048585	13
+108	1	\N	3	16777222	2026-12-16 01:16:28	\N	1048585	13
+109	1	\N	3	16777223	2026-12-16 01:16:28	\N	1048585	13
+110	1	4	2	16777217	2026-12-16 01:16:28	\N	1048585	13
+111	1	5	2	16777217	2026-12-16 01:16:28	\N	1048585	13
+112	1	\N	2	16777243	2026-12-16 01:16:28	\N	1048585	13
+113	1	\N	2	16777245	2026-12-16 01:16:28	\N	1048585	13
+114	1	19	3	16777263	2026-12-16 01:16:32	\N	1048588	14
+115	1	\N	3	16777220	2026-12-16 01:16:50	\N	1048585	14
+116	1	\N	3	16777222	2026-12-16 01:16:50	\N	1048585	14
+117	1	\N	3	16777223	2026-12-16 01:16:50	\N	1048585	14
+118	1	4	2	16777217	2026-12-16 01:16:50	\N	1048585	14
+119	1	5	2	16777217	2026-12-16 01:16:50	\N	1048585	14
+120	1	\N	2	16777243	2026-12-16 01:16:50	\N	1048585	14
+121	1	\N	2	16777245	2026-12-16 01:16:50	\N	1048585	14
+122	1	20	3	16777263	2026-12-16 01:16:55	\N	1048588	15
+123	1	\N	3	16777220	2026-12-16 01:17:13	\N	1048585	15
+124	1	\N	3	16777222	2026-12-16 01:17:13	\N	1048585	15
+125	1	\N	3	16777223	2026-12-16 01:17:13	\N	1048585	15
+126	1	4	2	16777217	2026-12-16 01:17:13	\N	1048585	15
+127	1	5	2	16777217	2026-12-16 01:17:13	\N	1048585	15
+128	1	\N	2	16777243	2026-12-16 01:17:13	\N	1048585	15
+129	1	\N	2	16777245	2026-12-16 01:17:13	\N	1048585	15
+130	1	21	3	16777263	2026-12-16 01:17:18	\N	1048588	16
+131	1	\N	3	16777220	2026-12-16 01:17:36	\N	1048585	16
+132	1	\N	3	16777222	2026-12-16 01:17:36	\N	1048585	16
+133	1	\N	3	16777223	2026-12-16 01:17:36	\N	1048585	16
+134	1	4	2	16777217	2026-12-16 01:17:36	\N	1048585	16
+135	1	5	2	16777217	2026-12-16 01:17:36	\N	1048585	16
+136	1	\N	2	16777243	2026-12-16 01:17:36	\N	1048585	16
+137	1	\N	2	16777245	2026-12-16 01:17:36	\N	1048585	16
+138	1	22	3	16777263	2026-12-16 01:17:40	\N	1048588	17
+139	1	\N	3	16777220	2026-12-16 01:17:58	\N	1048585	17
+140	1	\N	3	16777222	2026-12-16 01:17:58	\N	1048585	17
+141	1	\N	3	16777223	2026-12-16 01:17:58	\N	1048585	17
+142	1	4	2	16777217	2026-12-16 01:17:58	\N	1048585	17
+143	1	5	2	16777217	2026-12-16 01:17:58	\N	1048585	17
+144	1	\N	2	16777243	2026-12-16 01:17:58	\N	1048585	17
+145	1	\N	2	16777245	2026-12-16 01:17:58	\N	1048585	17
+146	1	23	3	16777263	2026-12-16 01:18:03	\N	1048588	18
+147	1	\N	3	16777220	2026-12-16 01:18:21	\N	1048585	18
+148	1	\N	3	16777222	2026-12-16 01:18:21	\N	1048585	18
+149	1	\N	3	16777223	2026-12-16 01:18:21	\N	1048585	18
+150	1	4	2	16777217	2026-12-16 01:18:21	\N	1048585	18
+151	1	5	2	16777217	2026-12-16 01:18:21	\N	1048585	18
+152	1	\N	2	16777243	2026-12-16 01:18:21	\N	1048585	18
+153	1	\N	2	16777245	2026-12-16 01:18:21	\N	1048585	18
+154	1	24	3	16777263	2026-12-16 01:18:26	\N	1048588	19
+155	1	\N	3	16777220	2026-12-16 01:18:44	\N	1048585	19
+156	1	\N	3	16777222	2026-12-16 01:18:44	\N	1048585	19
+157	1	\N	3	16777223	2026-12-16 01:18:44	\N	1048585	19
+158	1	4	2	16777217	2026-12-16 01:18:44	\N	1048585	19
+159	1	5	2	16777217	2026-12-16 01:18:44	\N	1048585	19
+160	1	\N	2	16777243	2026-12-16 01:18:44	\N	1048585	19
+161	1	\N	2	16777245	2026-12-16 01:18:44	\N	1048585	19
+162	1	25	3	16777263	2026-12-16 01:18:48	\N	1048588	20
 \.
 
 
@@ -11143,26 +11143,26 @@ COPY public.publication_settings (publication_setting_id, publication_id, locale
 --
 
 COPY public.publications (publication_id, access_status, date_published, last_modified, primary_contact_id, section_id, submission_id, status, url_path, doi_id, version_stage, version_minor, version_major, update_type, created_at, source_publication_id) FROM stdin;
-1	0	\N	2026-12-14 22:28:23	1	1	1	1	\N	\N	\N	\N	\N	new_version	2026-12-14 22:28:23	\N
-2	0	2026-12-14	2026-12-14 22:29:39	2	1	2	3	\N	\N	AO	0	1	new_version	2026-12-14 22:28:43	\N
-16	0	2026-12-14	2026-12-14 22:35:14	22	1	15	3	\N	\N	AO	0	1	new_version	2026-12-14 22:34:57	\N
-3	0	2026-12-14	2026-12-14 22:30:09	5	1	3	3	\N	\N	AO	0	1	new_version	2026-12-14 22:29:45	\N
-17	0	2026-12-14	2026-12-14 22:35:37	23	1	16	3	\N	\N	AO	0	1	new_version	2026-12-14 22:35:20	\N
-4	0	2026-12-14	2026-12-14 22:30:16	7	1	3	3	\N	\N	AO	0	2	new_version	2026-12-14 22:30:11	3
-5	0	\N	2026-12-14 22:30:22	9	1	4	1	\N	\N	\N	\N	\N	new_version	2026-12-14 22:30:22	\N
-6	0	2026-12-14	2026-12-14 22:31:23	10	1	5	3	\N	\N	AO	0	1	new_version	2026-12-14 22:30:57	\N
-18	0	2026-12-14	2026-12-14 22:36:00	24	1	17	3	\N	\N	AO	0	1	new_version	2026-12-14 22:35:43	\N
-7	0	2026-12-14	2026-12-14 22:31:46	11	1	6	3	\N	\N	AO	0	1	new_version	2026-12-14 22:31:29	\N
-8	0	2026-12-14	2026-12-14 22:32:09	12	1	7	3	\N	\N	AO	0	1	new_version	2026-12-14 22:31:52	\N
-9	0	2026-12-14	2026-12-14 22:32:32	14	1	8	3	\N	\N	AO	0	1	new_version	2026-12-14 22:32:15	\N
-10	0	2026-12-14	2026-12-14 22:32:54	15	1	9	3	\N	\N	AO	0	1	new_version	2026-12-14 22:32:38	\N
-19	0	2026-12-14	2026-12-14 22:36:23	25	1	18	3	\N	\N	AO	0	1	new_version	2026-12-14 22:36:06	\N
-11	0	2026-12-14	2026-12-14 22:33:18	16	1	10	3	\N	\N	AO	0	1	new_version	2026-12-14 22:33:01	\N
-12	0	2026-12-14	2026-12-14 22:33:41	17	1	11	3	\N	\N	AO	0	1	new_version	2026-12-14 22:33:24	\N
-13	0	2026-12-14	2026-12-14 22:34:04	19	1	12	3	\N	\N	AO	0	1	new_version	2026-12-14 22:33:47	\N
-14	0	2026-12-14	2026-12-14 22:34:27	20	1	13	3	\N	\N	AO	0	1	new_version	2026-12-14 22:34:10	\N
-20	0	2026-12-14	2026-12-14 22:36:46	26	1	19	3	\N	\N	AO	0	1	new_version	2026-12-14 22:36:29	\N
-15	0	2026-12-14	2026-12-14 22:34:51	21	1	14	3	\N	\N	AO	0	1	new_version	2026-12-14 22:34:33	\N
+1	0	\N	2026-12-16 01:10:37	1	1	1	1	\N	\N	\N	\N	\N	new_version	2026-12-16 01:10:37	\N
+2	0	2026-12-16	2026-12-16 01:11:51	2	1	2	3	\N	\N	AO	0	1	new_version	2026-12-16 01:10:57	\N
+16	0	2026-12-16	2026-12-16 01:17:17	22	1	15	3	\N	\N	AO	0	1	new_version	2026-12-16 01:17:01	\N
+3	0	2026-12-16	2026-12-16 01:12:21	5	1	3	3	\N	\N	AO	0	1	new_version	2026-12-16 01:11:57	\N
+17	0	2026-12-16	2026-12-16 01:17:40	23	1	16	3	\N	\N	AO	0	1	new_version	2026-12-16 01:17:23	\N
+4	0	2026-12-16	2026-12-16 01:12:27	7	1	3	3	\N	\N	AO	0	2	new_version	2026-12-16 01:12:23	3
+5	0	\N	2026-12-16 01:12:33	9	1	4	1	\N	\N	\N	\N	\N	new_version	2026-12-16 01:12:32	\N
+6	0	2026-12-16	2026-12-16 01:13:32	10	1	5	3	\N	\N	AO	0	1	new_version	2026-12-16 01:13:07	\N
+18	0	2026-12-16	2026-12-16 01:18:03	24	1	17	3	\N	\N	AO	0	1	new_version	2026-12-16 01:17:46	\N
+7	0	2026-12-16	2026-12-16 01:13:54	11	1	6	3	\N	\N	AO	0	1	new_version	2026-12-16 01:13:37	\N
+8	0	2026-12-16	2026-12-16 01:14:17	12	1	7	3	\N	\N	AO	0	1	new_version	2026-12-16 01:14:00	\N
+9	0	2026-12-16	2026-12-16 01:14:39	14	1	8	3	\N	\N	AO	0	1	new_version	2026-12-16 01:14:23	\N
+10	0	2026-12-16	2026-12-16 01:15:02	15	1	9	3	\N	\N	AO	0	1	new_version	2026-12-16 01:14:45	\N
+19	0	2026-12-16	2026-12-16 01:18:26	25	1	18	3	\N	\N	AO	0	1	new_version	2026-12-16 01:18:09	\N
+11	0	2026-12-16	2026-12-16 01:15:24	16	1	10	3	\N	\N	AO	0	1	new_version	2026-12-16 01:15:08	\N
+12	0	2026-12-16	2026-12-16 01:15:47	17	1	11	3	\N	\N	AO	0	1	new_version	2026-12-16 01:15:30	\N
+13	0	2026-12-16	2026-12-16 01:16:10	19	1	12	3	\N	\N	AO	0	1	new_version	2026-12-16 01:15:53	\N
+14	0	2026-12-16	2026-12-16 01:16:32	20	1	13	3	\N	\N	AO	0	1	new_version	2026-12-16 01:16:15	\N
+20	0	2026-12-16	2026-12-16 01:18:48	26	1	19	3	\N	\N	AO	0	1	new_version	2026-12-16 01:18:31	\N
+15	0	2026-12-16	2026-12-16 01:16:55	21	1	14	3	\N	\N	AO	0	1	new_version	2026-12-16 01:16:38	\N
 \.
 
 
@@ -372113,46 +372113,45 @@ COPY public.sections (section_id, server_id, review_form_id, seq, editor_restric
 --
 
 COPY public.server_settings (server_setting_id, server_id, locale, setting_name, setting_value) FROM stdin;
-10	1		contactEmail	rvaca@mailinator.com
+7	1	en	beginSubmissionHelp	<p>Thank you for posting your preprint at Public Knowledge Preprint Server. You will be asked to upload files, identify co-authors, and provide information such as the title and abstract.<p><p>Please read our <a href="http://localhost/index.php/publicknowledge/about/submissions" target="_blank">Submission Guidelines</a> if you have not done so already. When filling out the forms, provide as many details as possible in order to help our readers find your work.</p><p>Once you begin, you can save your submission and come back to it later. You will be able to review and correct any information before you submit.</p>
 11	1		contactName	Ramiro Vaca
+12	1	en	contributorsHelp	<p>Add details for all of the contributors to this submission. Contributors added here will be sent an email confirmation of the submission.</p><p> If a contributor can not be contacted by email, because they must remain anonymous or do not have an email account, please do not enter a fake email address. You can add information about this contributor in a message to the moderators at a later step in the submission process.</p>
 14	1		country	IS
 15	1		defaultReviewMode	2
-16	1	en	description	<p>The Public Knowledge Preprint Server is a preprint service on the subject of public access to science.</p>
 20	1		copySubmissionAckPrimaryContact	0
-30	1	fr_CA	forTheEditorsHelp	<p>S'il vous plaît, fournissez les détails suivants afin d'aider l'équipe éditoriale à gérer votre soumission.</p><p>Dans vos métadonnées, assurez vous de fournir des informations que vous pensez pouvoir être utile à la personne qui gérera votre soumission. Cette information peut être changée avant publication.</p>
+29	1	en	forTheEditorsHelp	<p>Please provide the following details in order to help readers discover your preprint.</p><p>When entering metadata such as keywords, provide entries that you think would be most helpful to readers looking for research like yours.</p>
 31	1		funders	request
+32	1		itemsPerPage	25
 35	1	fr_CA	librarianInformation	##default.contextSettings.forLibrarians##
 36	1	en	name	Public Knowledge Preprint Server
 37	1	fr_CA	name	Serveur de prépublication de la connaissance du public
 38	1		notifyAllAuthors	1
 1	1	en	acronym	JPKPKP
-6	1	fr_CA	authorInformation	##default.contextSettings.forAuthors##
-7	1	en	beginSubmissionHelp	<p>Thank you for posting your preprint at Public Knowledge Preprint Server. You will be asked to upload files, identify co-authors, and provide information such as the title and abstract.<p><p>Please read our <a href="http://localhost/index.php/publicknowledge/about/submissions" target="_blank">Submission Guidelines</a> if you have not done so already. When filling out the forms, provide as many details as possible in order to help our readers find your work.</p><p>Once you begin, you can save your submission and come back to it later. You will be able to review and correct any information before you submit.</p>
 9	1		citations	request
-12	1	en	contributorsHelp	<p>Add details for all of the contributors to this submission. Contributors added here will be sent an email confirmation of the submission.</p><p> If a contributor can not be contacted by email, because they must remain anonymous or do not have an email account, please do not enter a fake email address. You can add information about this contributor in a message to the moderators at a later step in the submission process.</p>
+10	1		contactEmail	rvaca@mailinator.com
 13	1	fr_CA	contributorsHelp	<p>Ajouter des informations relatives à tous les contributeurs.trices à cette soumission. Les contributeurs.trices ajouté.e.s ici se verront envoyer un courriel de confirmation de la soumission ainsi qu'une copie de toutes les décisions éditoriales enregistrées pour cette soumission.</p><p>Si un.e contributeur.trice ne peut être contacté.e par courriel parce qu'il ou elle doit demeurer anonyme ou n'a pas de compte de messagerie, veuillez ne pas entrer de courriel fictif. Vous pouvez ajouter des informations sur ce ou cette contributeur.trice à une étape ultérieure du processus de soumission.</p>
+16	1	en	description	<p>The Public Knowledge Preprint Server is a preprint service on the subject of public access to science.</p>
 17	1	fr_CA	description	<p>Le Serveur de prépublication de la connaissance du public est une service trimestrielle évaluée par les pairs sur le thème de l'accès du public à la science.</p>
 18	1	en	detailsHelp	<p>Please provide the following details to help us manage your submission in our system.</p>
+19	1	fr_CA	detailsHelp	<p>Veuillez fournir les informations suivantes afin de nous aider à gérer votre soumission dans notre système.</p>
 21	1		copySubmissionAckAddress	
 22	1		emailSignature	<br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Preprint Server</a>.</p>
 23	1		enableEnrollmentMasthead	1
 24	1		enableDois	1
-32	1		itemsPerPage	25
 33	1		keywords	request
 34	1	en	librarianInformation	We encourage research librarians to list this server among their library's holdings. As well, it may be worth noting that this server's open source system is suitable for libraries to host for their faculty members to use (see <a href="https://pkp.sfu.ca">Public Knowledge Project</a>).
 4	1	fr_CA	authorGuidelines	##default.contextSettings.authorGuidelines##
-19	1	fr_CA	detailsHelp	<p>Veuillez fournir les informations suivantes afin de nous aider à gérer votre soumission dans notre système.</p>
 25	1		doiSuffixType	default
-5	1	en	authorInformation	Interested in submitting to this server? We recommend that you review the <a href="http://localhost/index.php/publicknowledge/about">About</a> page for the policies, as well as the <a href="http://localhost/index.php/publicknowledge/about/submissions#authorGuidelines">Author Guidelines</a>. Authors need to <a href="http://localhost/index.php/publicknowledge/user/register">register</a> prior to submitting or, if already registered, can simply <a href="http://localhost/index.php/index/login">log in</a> and begin the process.
 26	1		registrationAgency	
+6	1	fr_CA	authorInformation	##default.contextSettings.forAuthors##
 27	1		disableSubmissions	0
+5	1	en	authorInformation	Interested in submitting to this server? We recommend that you review the <a href="http://localhost/index.php/publicknowledge/about">About</a> page for the policies, as well as the <a href="http://localhost/index.php/publicknowledge/about/submissions#authorGuidelines">Author Guidelines</a>. Authors need to <a href="http://localhost/index.php/publicknowledge/user/register">register</a> prior to submitting or, if already registered, can simply <a href="http://localhost/index.php/index/login">log in</a> and begin the process.
 28	1		editorialStatsEmail	1
-29	1	en	forTheEditorsHelp	<p>Please provide the following details in order to help readers discover your preprint.</p><p>When entering metadata such as keywords, provide entries that you think would be most helpful to readers looking for research like yours.</p>
+30	1	fr_CA	forTheEditorsHelp	<p>S'il vous plaît, fournissez les détails suivants afin d'aider l'équipe éditoriale à gérer votre soumission.</p><p>Dans vos métadonnées, assurez vous de fournir des informations que vous pensez pouvoir être utile à la personne qui gérera votre soumission. Cette information peut être changée avant publication.</p>
 39	1		numPageLinks	10
 40	1		numWeeksPerResponse	4
 45	1		orcidCity	
 46	1		orcidClientId	
-52	1	fr_CA	privacyStatement	##default.contextSettings.privacyStatement##
 53	1	en	readerInformation	We encourage readers to sign up for the posting notification service for this server. Use the <a href="http://localhost/index.php/publicknowledge/user/register">Register</a> link at the top of the home page. This list also allows the server to claim a certain level of support or readership. See the <a href="http://localhost/index.php/publicknowledge/about/submissions#privacyStatement">Privacy Statement</a>, which assures readers that their name and email address will not be used for other purposes.
 54	1	fr_CA	readerInformation	##default.contextSettings.forReaders##
 55	1	en	reviewHelp	<p>Review the information you have entered before you complete your submission. You can change any of the details displayed here by clicking the edit button at the top of each section.</p>
@@ -372162,6 +372161,7 @@ COPY public.server_settings (server_setting_id, server_id, locale, setting_name,
 59	1	fr_CA	submissionChecklist	##default.contextSettings.checklist##
 60	1		submitWithCategories	0
 61	1		supportedAddedSubmissionLocales	["en","fr_CA"]
+62	1		supportedDefaultSubmissionLocale	en
 66	1		supportedSubmissionMetadataLocales	["en","fr_CA"]
 67	1		themePluginPath	default
 68	1	en	uploadFilesHelp	<p>Upload the preprint you would like to share. In addition to the main work, you may wish to upload data sets or other supplementary files that will help researchers understand and evaluate your work.</p>
@@ -372179,17 +372179,17 @@ COPY public.server_settings (server_setting_id, server_id, locale, setting_name,
 48	1		orcidEnabled	0
 49	1		orcidLogLevel	ERROR
 50	1		orcidSendMailToAuthorsOnPublication	0
-62	1		supportedDefaultSubmissionLocale	en
 63	1		supportedFormLocales	["en","fr_CA"]
 64	1		supportedLocales	["en","fr_CA"]
+65	1		supportedSubmissionLocales	["en","fr_CA"]
 69	1	fr_CA	uploadFilesHelp	<p> Fournir tous les fichiers dont notre équipe éditoriale pourrait avoir besoin pour évaluer votre soumission. En plus du fichier principal, vous pouvez soumettre des ensembles de données, une déclaration relative au conflit d'intérêt ou tout autre fichier potentiellement utile pour nos éditeur.trice.s.</p>
 76	1		enableAuthorScreening	0
 77	1		enabledDoiTypes	["publication"]
 44	1	fr_CA	openAccessPolicy	##default.contextSettings.openAccessPolicy##
-51	1	en	privacyStatement	<p>The names and email addresses entered in this server site will be used exclusively for the stated purposes of this server and will not be made available for any other purpose or to any other party.</p>
-65	1		supportedSubmissionLocales	["en","fr_CA"]
+52	1	fr_CA	privacyStatement	##default.contextSettings.privacyStatement##
 78	1		postedAcknowledgement	1
 79	1		enableOai	1
+51	1	en	privacyStatement	<p>The names and email addresses entered in this server site will be used exclusively for the stated purposes of this server and will not be made available for any other purpose or to any other party.</p>
 8	1	fr_CA	beginSubmissionHelp	<p>Merci de votre soumission à la revue Public Knowledge Preprint Server. Il vous sera demandé de téléverser des fichiers, identifier des co-auteur.trice.s et fournir des informations comme le titre et le résumé.</p><p>Si vous ne l'avez pas encore fait, merci de consulter nos <a href="http://localhost/index.php/publicknowledge/about/submissions" target="_blank">Recommandations pour la soumission</a>. Lorsque vous remplissez les formulaires, merci de fournir autant de détails que possible pour aider nos éditeur.trice.s à évaluer votre travail. </p><p>Une fois que vous avez commencé, vous pouvez enregistrer votre soumission et y revenir plus tard. Vous pourrez alors réviser et modifier toutes les informations voulues avant de soumettre le tout.</p>
 82	1	en	customHeaders	<meta name="pkp" content="Test metatag.">
 85	1		mailingAddress	123 456th Street\nBurnaby, British Columbia\nCanada
@@ -372214,66 +372214,66 @@ COPY public.servers (server_id, path, seq, primary_locale, enabled) FROM stdin;
 --
 
 COPY public.sessions (id, user_id, ip_address, user_agent, last_activity, payload) FROM stdin;
-NjzhGN3KrX6tdPEQAs6afeceDr9siUpn6vsI8gWh	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287108	YToyOntzOjY6Il90b2tlbiI7czo0MDoiNXdING41c21kNEZyOURBODRNVTJScFI3VzBnTEJlNVpyRTFVSzJsQyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319fQ==
-KTY919TwoZeFloBitl6tVLc2Dwg9DibTuArllAwd	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287231	YTo2OntzOjY6Il90b2tlbiI7czo0MDoieENWR1RhbEs3ZkhCbzZrUWVQYkZRMngyclNxRGFDeVFIaDFaMVRudyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-pWVFKWig9u32mAk36dyf2hatyzScnleezY0E46K5	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287179	YTozOntzOjY6Il90b2tlbiI7czo0MDoiSUE5UGdtNFBDVVcwWE1tVzRPWDQ2M3VGdmg0Y1hkTll0T0psaTJWYSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-mln904i1gv9oKciiqORhzFG4zLTRexEj4u5fG429	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287110	YTozOntzOjY6Il90b2tlbiI7czo0MDoiTWdEeG4wSjRjaG5oR0JtNjhwalJ3M1RPZUo3b1lVV09OdFRDWlloZSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-OWwJsR24mLxIBBZBJuflgyp8wOnTSZQvKItPOiTE	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287172	YTo2OntzOjY6Il90b2tlbiI7czo0MDoidlU4Y1B3UGtENjlXR1JWQVlpd1gxc1JtNWtSa2p5SjFhRzhoU24zTiI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-ixow5XKuqLRq8TsUqYr91NLXUS0JV32dBUnstXkZ	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287147	YTo2OntzOjY6Il90b2tlbiI7czo0MDoidnFOV2hmN29rV2U2UlFhSEhVUXRpZTMyN3NVTjhQWnJmdVhqbUJLZCI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-B0wXL7vSugLcYg846z5xaBqkjFAnbpqzm0hbicOO	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287260	YTozOntzOjY6Il90b2tlbiI7czo0MDoiTGVUemJ0eVY3bGVwZUVJMGp2ZzlFc1Y0UVFHRXJsMlpaVm5IeTRURiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-aS30aEGJqfp2gxz3Mm8DGfiAe5fkwrGMY1vnH4HU	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287126	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiV25ZVGREVkNycXl2aFZWMGJuMG5wd1VlejBic2dtZlBCdzVmUGJOMCI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-0kQv4UkO2P40KsSDFlZYcjgr71GuYcGjrBAu2PwZ	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287140	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiVWZjMWRjVEFVOEJCNVI2alp3WlAwdVBXN1ZCdkVkSDNNajJyaENYbyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-UPQ8HKyH8j277MPPWxmPuEsr99kcrYJ7K4ruGe8i	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287191	YTo2OntzOjY6Il90b2tlbiI7czo0MDoibU9MbFRyR05nT3l4c0hHY1RlSVNVMFdIRWh2R3N4UzhsYjV5V3ZWMiI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-s9SDmryOtWsXivAmud8BtXikxujnnoXh828E7yTh	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287198	YTozOntzOjY6Il90b2tlbiI7czo0MDoiWXlwM1FJTUlnV1JIZ2NNclRUQnhFWWlITVlYZDYybTJZVzlSRUVTUyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-YAqdXqB3oCuIoerw7xxGyboTW2DfkL2mYVK9ThHC	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287153	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiS1dab0NaQXRXRG5uR0p5U2Q0dnBHSXJiQkVpZng4NzVMdlJOUXlnTCI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-zI6dg5auyh6gX2rGe8Ri8q0VOXntPtPJh21H2cK8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287210	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiMDhObkNaVlcyT2lTUGdjNlVHQ0xYcnRhNlJ6RVduTklCSlFSeVBQbCI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-rsF7nJOA9XnZujIzL420qMB15U4bMJyarJMyjkbe	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287160	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiUk5kVnpHNzNMdHg4eGYzVGlDa0tqbVZGTWxlRDUxUHNJVDZEd0FkNyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-71n2hDZyUzbMPVI24y3Ad6KH2TLBFbqUZjraYUh3	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287218	YTozOntzOjY6Il90b2tlbiI7czo0MDoiMXg1WjNHdVBMZUFGdmxicEI1WlU4VTJBYmlaS2pPV2ZQRmtVczhpdiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-VpVbTjiZkLx5GFacFVrn3g8CqxMU8yVRRDdioF80	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287238	YTozOntzOjY6Il90b2tlbiI7czo0MDoiTTN3czlWSXpDN0swUk43WUt1b3VzaXBDSGFhanFDMkFIeTRlZXZoWCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-U0Qt4qgHOK1aHrxBTfK70aFMyytDuyG6puZlCoPW	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287479	YTozOntzOjY6Il90b2tlbiI7czo0MDoiWXpJdzRKd0taaWNyQWFPOTBaa1ZHamZ3bTJwRmxLalJiOHd4R0twQiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-DAnPztAYz8gQkaIHddDeT9BSZ2cvHoB8W0RKlLQM	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287379	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiUUVublkxaTU5bGp2bkM1MUlaVGVseHF6Ynk0UjRtbEVBNUIxUEdwOCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-1zqDJa6Q2dm7JUl3lz6DQNiPzNUgh5nKSHDvePpL	8	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287375	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiVjdoOFMyblZGcTcyc3JPUGdKNjhFMm81SEVGZWFjMkJmRnltTkp0ZiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6ODtzOjY6InVzZXJJZCI7aTo4O3M6ODoidXNlcm5hbWUiO3M6ODoiY2t3YW50ZXMiO3M6NToiZW1haWwiO3M6MjM6ImNrd2FudGVzQG1haWxpbmF0b3IuY29tIjtzOjg6ImxvZ2luX2lwIjtzOjk6IjEyNy4wLjAuMSI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6IjUyZWQ2NzljZGRhMjAzY2Y2YjY1YzE5NjYzZjk2YzQxNGI1MWQzOThlZDQ1ZmZjODJkYjljODU0ZDdiMjdlYzYiO30=
-pH9NPSHTrg384MsJJU2y5blU34iW3I1wPtNLWpna	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287252	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiRlppaktRNWJWdnVndGJxRVBnUXBBTXNGS3lRb0M0RGdQRVpCMVZLQiI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-hHbk91sXaFhqeCivxa8DxZkW6oUtJm1RcgmqZaPL	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287269	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiTDY5NHlwTmttRUd5OGoxNlU3VGs5QnNUWVhhT2REWVBUczRuZEdGZyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MTtzOjY6InVzZXJJZCI7aToxO3M6ODoidXNlcm5hbWUiO3M6NToiYWRtaW4iO3M6NToiZW1haWwiO3M6MjM6InBrcGFkbWluQG1haWxpbmF0b3IuY29tIjtzOjg6ImxvZ2luX2lwIjtzOjk6IjEyNy4wLjAuMSI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6ImU5YWRlM2U3YWM2Mzg1YTAwNjBkOGIzNDJmNjA4YjUzZjg4NmU1NmU2YjQ1Yjg3MzM2YzFiM2NkM2I4ZDA0NTIiO30=
-KnEqZvnUXkGnEr08PtiVdSzI7TYpTB29wcOUnoAM	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287398	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiUmxwSWRTdzhUaVFpYTgxNTFQbHYwZFVqVUMzaTZqb1NJTzVrcDBDZSI7czo4OiJ1c2VybmFtZSI7czoxMjoiY21vbnRnb21lcmllIjtzOjU6ImVtYWlsIjtzOjI3OiJjbW9udGdvbWVyaWVAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-nAw0v48ZNEiGhOKPIkvL2RkWGx792HUHGqX4bAIP	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287295	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiTFVLOHg0QUNBMGFSbFJBYmhybUUyZGhLU3JKa2cwc2VOWVVlQ0dUOSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MTtzOjY6InVzZXJJZCI7aToxO3M6ODoidXNlcm5hbWUiO3M6NToiYWRtaW4iO3M6NToiZW1haWwiO3M6MjM6InBrcGFkbWluQG1haWxpbmF0b3IuY29tIjtzOjg6ImxvZ2luX2lwIjtzOjk6IjEyNy4wLjAuMSI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6ImU5YWRlM2U3YWM2Mzg1YTAwNjBkOGIzNDJmNjA4YjUzZjg4NmU1NmU2YjQ1Yjg3MzM2YzFiM2NkM2I4ZDA0NTIiO30=
-UJ5HepNPvOqeurWoDudmVm5X6llsgw3ySPcH7zhb	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287403	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiMmJtNGgxOHVXYm1Zd2N3OFJydlF0WFBDcmduZmFHTzRQMlVQd0VLTCI7czo4OiJ1c2VybmFtZSI7czo3OiJkYmFybmVzIjtzOjU6ImVtYWlsIjtzOjIyOiJkYmFybmVzQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
-eQh79PHl0scVej8lPZwWbctDWjgxB6WkW8fpO3fS	7	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287315	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiTlhzNWJ2RktaQzBkdHNWYzhBM3o5ZDJpOWlYcjNOd2lRcFU0T1ZoQyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6NztzOjY6InVzZXJJZCI7aTo3O3M6ODoidXNlcm5hbWUiO3M6NzoiY2NvcmlubyI7czo1OiJlbWFpbCI7czoyMjoiY2Nvcmlub0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiJmNmQ1MzVmZTM0ZjUwZWQ4YmUwZGRjZTM1Nzk0OTVkNzFjOTVjNzkxZTNkYzg0YmI0NGUxMTc0MGRiMzE4ZGFlIjt9
-jI1bbh3YEZKkiGkelm8fWshiJjLame7lMC09pdXa	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287416	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiWFhJME1KaUZ6bGhsdWxGQmZLNzdORlAwQ1pjM0Q1VjNPOFg5bUVTMSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-Am7zWDNsR0VDMbD8GORdWxUcOf4ruBBMPxeT9b4e	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287483	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiZHFqamg0ZGltbDZuajExMjBlc2dKRWhBbWpwUmlSWGVZbWd5b3BvViI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-8jTQfqB8XLTpdQNzNGl2I8K8zx8SnM849GwVHN0z	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287529	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiZDhCbmhjaHVwUHAyZ3I1a0NJalBOYTI4Wkt5Z1p5QXV2ZUc0dGdNYyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-MIU7u6R6az3yFdTma3Z0PML5OwKH6vQ8bBhorJ3p	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287470	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiVkxXbVI3b2hqS1lNT3UwOTh6ZnlmR3RvdmNtejVjUWJkWmFlSFRFbCI7czo4OiJ1c2VybmFtZSI7czo5OiJkcGhpbGxpcHMiO3M6NToiZW1haWwiO3M6MjQ6ImRwaGlsbGlwc0BtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-9TxprYRTjJnc1VQ6g9G8Cee4F3N3VejN4024ADbG	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287474	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiNWZxcm51c29PUFJGbUxHYm53N1hPTHVZekZrRlA3SFJLWEpERmZ4OCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-a2TTiUWYABXflzmBvTfpkQ0RSv322kNpmUpHh8wu	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287479	YTo2OntzOjY6Il90b2tlbiI7czo0MDoibGdmTEFjaEpZWmV5WGp4d1lzem1lelFRNlEwSkpHaVhKeFgxSUN3bCI7czo4OiJ1c2VybmFtZSI7czo3OiJkYmFybmVzIjtzOjU6ImVtYWlsIjtzOjIyOiJkYmFybmVzQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
-A5Ue102awSTH1Cy2vDI6xyRxAG3vehXl6wk5tgje	10	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287434	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiMVRHTVZlU1hBRXdIWEtYRUFYR1NNY3Z0SnM5bE9EdjVGZGwxaGhMZSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MTA7czo2OiJ1c2VySWQiO2k6MTA7czo4OiJ1c2VybmFtZSI7czo2OiJkZGlvdWYiO3M6NToiZW1haWwiO3M6MjE6ImRkaW91ZkBtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiJmYzY4YjE2OTFkMDM5MzdiYzU2MzM5MmMxMWMwM2Y0MzQxZDMyMWVjZWIwYTIwZDhhMGZmZGRlOGMwNjVkMTQ3Ijt9
-EGQ4yV3fT3iz0zPwz90rurdMZCW5HRA6NlQIPNGS	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287451	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiMU1JeDdJcU5YSkl6azRWSWh6aHpPTVd2SmsxNFJ5Y3ZQNTVJZHZNUiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-6bJ3ow9dRYUFoM5OXBvYU5ZmKEgwcKulvqdNqToe	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287501	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiV3NXQzRTd3AxMzFpTTJJOWI1SVJUT0IwQlowWnhzQW8zZjkzOHFGSCI7czo4OiJ1c2VybmFtZSI7czo5OiJkc29rb2xvZmYiO3M6NToiZW1haWwiO3M6MjQ6ImRzb2tvbG9mZkBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-TmdbYmIUeS36A610r1hXZO0daHHrrJoz6cLMcHyG	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287506	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiS3pPRHZiSndrZVA0MThIT081b2dzRTVubGNMWndrRTdmUW9CMVZ2OCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-WRFKJavI2ZdDZ56APaz60VzYPLBCSJtLocCh8svN	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287525	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiUzdWUzFJZXczV0gxRXVnbTEwT3F0bUdrdjhpUTBpaXdBMEpzMERHMyI7czo4OiJ1c2VybmFtZSI7czo3OiJlb3N0cm9tIjtzOjU6ImVtYWlsIjtzOjIyOiJlb3N0cm9tQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
-1W2Nkjtal6BtlIylbktu51xDd3YB4iYFrWkDqJj3	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287779	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiVjlzYnFBbVJxeVdScTZrZHU4SVQ3Q0Rqc0kxQnA1T2ZVQjY2UTRicyI7czo4OiJ1c2VybmFtZSI7czoxMToidndpbGxpYW1zb24iO3M6NToiZW1haWwiO3M6MjY6InZ3aWxsaWFtc29uQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
-jHVahN4VrIZzo3QrO5n7W7ZCUY1tHos42PjvU8WM	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287663	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiRHV2eTN3VkZtS0tLT3c5RkN3REU0THR6MkVKQTFzQkhxOVc4Z2JXWiI7czo4OiJ1c2VybmFtZSI7czo4OiJsa3VtaWVnYSI7czo1OiJlbWFpbCI7czoyMzoibGt1bWllZ2FAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-J1Te16IQWlb6dp5WBlZO0Hxan2JuajH7WE3MEGry	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287807	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiWFhIT0VndG1oREU4dHpqcHF4MVNiT2pSb0tPNXJTSzFVT1p3REFxbiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-xKJNOLtkYrEoWOWLDnDTVYOOHardO2SkRV1FCagJ	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287691	YTo5OntzOjY6Il90b2tlbiI7czo0MDoid2Z4M0xhN1RaSDRsRjE3NUplakZGaXdKbFd5cUNnV1JtUGwwM3lMZiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-Y9hzP4hhuYI10tNiuk2VbbCR6gPe8Yyioxn5Os7r	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287710	YTo2OntzOjY6Il90b2tlbiI7czo0MDoibmdjTXpBSzU5bFc2Z0ZqMUF3aWZNVFR1YkFLaE1Va1RmRklZeHF3YSI7czo4OiJ1c2VybmFtZSI7czo4OiJyYmFpeWV3dSI7czo1OiJlbWFpbCI7czoyMzoicmJhaXlld3VAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-kuKWP2lxBPO8O2Oha8YrtCc4jCHpClh42RVcpipk	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287737	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiWW5rZzRENm1Yd1k1c3hFME1tN2h6YXZsbThlZkVSS203Qlo1OXhzQyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-Kxw8GmnaO5qZeciRArWELcUHQputmYMasF258ai4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287756	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiRkkwb0ZjTzRoWEVzT1FUTHpkQXJQNEd4MmRQb2VPU0xlQUdpazl0YSI7czo4OiJ1c2VybmFtZSI7czoxMjoidmthcmJhc2l6YWVkIjtzOjU6ImVtYWlsIjtzOjI3OiJ2a2FyYmFzaXphZWRAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-5QZNKmsgcrAtMZdPpG6DwUFx2hc1k7xvptNDFxuo	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287552	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiM2xKYXlhb09TbFllZ3dxTnR3M0xsbUZmbWZjTzJNUXRIRjZwTHhjcyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-nH2VJ5dpmyuPDpBGXdm4H1WSBRi6tmL8z4UqMe61	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287548	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiTnlKRmJ5dTczVWZSenhnbHRDa1FTeGRuZHIySkJnQ1h2S2lnS25RdCI7czo4OiJ1c2VybmFtZSI7czo5OiJmcGFnbGllcmkiO3M6NToiZW1haWwiO3M6MjQ6ImZwYWdsaWVyaUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-BWDeXTUV6sPNJ0m5RtHnsgJ7d9ZaSAG91DJIL429	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287575	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiZ0c0WHc4QUlDMjB3WTVlZU82ZHpEM3g4TGxZYVI0ZjZseERWRTdrNSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-cbmWyxzumDvx4YqPWGT6n6F8Z4HgNiDOwGonzH2k	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287570	YTo2OntzOjY6Il90b2tlbiI7czo0MDoic0J4MW83Umw0cEZEWVhKTlNGcUlpRUdLMWZ6QTBST3RvekRqQUxyRiI7czo4OiJ1c2VybmFtZSI7czoxMDoiam13YW5kZW5nYSI7czo1OiJlbWFpbCI7czoyNToiam13YW5kZW5nYUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-fkPgqnZIXwjMyewkRYvtvswKtUUcbzIf4AYi9DkT	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287593	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiNzVUenBIbE5XcEFUeThMVE1QMWFDYjNuSExESk5TSmg4amQzakxNYSI7czo4OiJ1c2VybmFtZSI7czo2OiJqbm92YWsiO3M6NToiZW1haWwiO3M6MjE6Impub3Zha0BtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-Lp096O6YVbSXuNeeCRfBQ2mj0VMb6vAL6cm0edhe	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287598	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiSEgwV3Z5NGtHQk5ldGR0amM3a3NQWjA1TGJRcWRTNUYzSnlxMWRqaiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-7v9pwvuxSlWSfDaRJmxDpwWw17AxStTxYngSk21s	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287617	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiS0FDUWg5WlpEYzFFcFlFSTYyYVpoYThubXZyczRiUXIwYjRjTFJQYSI7czo4OiJ1c2VybmFtZSI7czoxMDoia2Fsa2hhZmFqaSI7czo1OiJlbWFpbCI7czoyNToia2Fsa2hhZmFqaUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-FV43oYdbu9nLbAJ82HgnSmVrLRMwiIyfqR11EzIi	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287621	YTo5OntzOjY6Il90b2tlbiI7czo0MDoibVluMHVMb0dJQkkza1FzUWpVb1JYUnpMamxSTmRKd2lIQXJJQ09SQiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-dqukF7xSqFx0zSPVfwT4yH38iavuqLfyKfXo9DXh	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287640	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiMGppQlYwTFhod3lMRmlpb2FwYTIxV3B1RnZQdVJRTHljdzYwYk9jYyI7czo4OiJ1c2VybmFtZSI7czoxMjoibGNocmlzdG9waGVyIjtzOjU6ImVtYWlsIjtzOjI3OiJsY2hyaXN0b3BoZXJAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
-qXMrwa1RiEz79bvlwAjYFPuFEe1jqUtHbDqhdDpU	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287645	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiZnZFQTJrdkxXWmZUQmhXTHVTZTBkQnE0eDl5TURUVXVLMU9leHNvdyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-MZ0ilFAQiAc0K6tQ7WoFWit7k1qehQCyNC7lg2Lg	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287783	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiZ1dERnVWRHhIYlhjSW0wN0toTERQYjNaVElxRUpSWE5xS01ySjJEViI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-ewlNoqGT3RMBicN8dMk7oNCfAysFkgYhbbdEAyhf	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287802	YTo2OntzOjY6Il90b2tlbiI7czo0MDoibjRsY2VYWmNEemY5VUZNaGhudmlBOXY1QVdTSk5od1BFd1FRWnVPVyI7czo4OiJ1c2VybmFtZSI7czo2OiJ6d29vZHMiO3M6NToiZW1haWwiO3M6MjE6Inp3b29kc0BtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-77tS2oidmy9qmhAdUV5Tj2BFawkgQENxNsAQrO1b	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287687	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiM3JzVDJEZ2NuNlFzVDdsM1FSendDRVJESDhQN0lkRDMwRXN5ODV0OCI7czo4OiJ1c2VybmFtZSI7czo3OiJwZGFuaWVsIjtzOjU6ImVtYWlsIjtzOjIyOiJwZGFuaWVsQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
-l7bH5PTKxsMwhINuYHxM0TIimALARoIK2LK39ENG	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287668	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiYmE5OURNdW1ZSVpnaUJaRUNFVjJLUDZNMUhQNjVpVElrT05IR0ZSZiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-LsU0JJ0AinuMynmALI3g3b5BxQJPIl4dj1j6eTNc	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287733	YTo2OntzOjY6Il90b2tlbiI7czo0MDoidk5uR2lCMmhHZFZzcnMyb2hjYTQ4ZEc2YWs5blg5MW82Qno4RVo3SiI7czo4OiJ1c2VybmFtZSI7czo2OiJycm9zc2kiO3M6NToiZW1haWwiO3M6MjE6InJyb3NzaUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
-0oP6eY2m3z6goqmrPQ8D2LEfShln2E0QxrFgOdo2	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287714	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiZWFQblN6SmdqTUxsM3FSY1FZZWJyT0dXMWtpSWk3MnRlNDNXcWxCbSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
-PWQ269UpyskRUSfZLYKftZ4VXl4Y1xy6A7ujKl4H	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797287760	YTo5OntzOjY6Il90b2tlbiI7czo0MDoicnBNT1JRVTg0QmM2Z3hPdEt3UVFJUTdrako3WTA4bElOZVpva29aaiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI3YjI0YzFjZGNjOTk1ZmY1MDgzMWJlOWQyNmI5MTRhNWNjZjVhNmFjNmY4ZWM1MzFlZmUwMjQwZWZkZjM2MzZiIjt9
+pbhuFbyCHdF1RR2T3jUby4uopcJj3PZI6oTMi2Yv	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383250	YToyOntzOjY6Il90b2tlbiI7czo0MDoibXVpM0R4Y0I1UUwzTTh3Wkw0UFhjb1g5b09KZGN6aDYwc2NFYWo1WiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319fQ==
+1dFTt7vC6c6VJnGjoc4NJy7kjwLZZMHUavZRKvFz	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383356	YTozOntzOjY6Il90b2tlbiI7czo0MDoiMm5pdXlteFU0Q0FCOUhkZ0xPR21TeUhvSnNxV2xoYW9yYzFqMW1ubCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+zlrppbVBAlaySyojRzGnL82d9Kcifl6ujmhRYsNX	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383252	YTozOntzOjY6Il90b2tlbiI7czo0MDoibk55djdzSGVTUEpZRGVyQ05ScG0zTm1xb09ObHlCOUZIYlBKSnMzOSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+K0KFENhpvkvHCONxEjPHYflhRnzsLiFG9lPSiDqY	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383368	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiUHdIWFF6ZTBCMmFpb0MxTEd3aDhJY29LRFBUU3BJTzRyMGNhdFFlUSI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+OZfh7BA8OpONj2JLNmHKVTIqbmNzEtJA3JAZnAF0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383267	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiaWlFWlN2M2w2aVlmVHo5YTVQWEM0ODBDZEw4Y05GY3d1NHpGTWpNMyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+d1SWfALSg2NEuxbLi883v8OCI0lebZWCSnEHL102	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383287	YTo2OntzOjY6Il90b2tlbiI7czo0MDoic2Zqa1cybGRpMWhQbm1FdUxKbVR1UVJOQTFDREU2bDg1NGVvVEdQZSI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+I4atsBeeuCRtg1mWIwFyi92bJTm08CRTWBVynNJy	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383280	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiSGZjYUMwSks3RTMyVGVpYXNKb3d5TENzVzJ1Nk5yYVplT1NxaXlrUyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+rSpYiCMcre70hSGnwEZfmku14ZFrSpq5oY4jy1Fp	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383293	YTo2OntzOjY6Il90b2tlbiI7czo0MDoic201WmFCSVRrMkZjMnlZNWZITndCQmp4V0RCdDBscW9qZFc1YnpYbiI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+GZF2dwDsk4NqzJmSWghQZYQ674PwQcV8MX31cBfh	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383300	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiWGpvbkdaeVM0ZXJ6TG5LZmoxdnJzY3pkVGFSZjJWTEsyUklhOXlWQyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+BYVY5JkxZUGfEODZshLwIvysOQIwQn5y6gVcwHyr	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383312	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiZ0FvbnpjZjMxaEZQdHRFWlUxY3d1UlZXNHJ6VFgwYmh5RWZyVWlsTCI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+QOvWDoOalRAVOvKiXFC92XSGj1FfWmDrfvQdYpDl	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383318	YTozOntzOjY6Il90b2tlbiI7czo0MDoiS1VmVU4wY2lORGZwbk9rVjUyanJCeVFJNzZQMnp5d1U3aXc5WjZUNiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+amAz6EcAnw2MQBmesEjPWYrQsqSgZaSAOMmYavt5	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383337	YTozOntzOjY6Il90b2tlbiI7czo0MDoiUEl0MGhpR3BhN3VvemVWVk9Ycjl5dVVvMlo2NDB1N0ZxbVh4YjJ0UiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+V2vgTuKqMc5d3K1eC3bxNP34Hp3AR79nJlEcbC1n	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383330	YTo2OntzOjY6Il90b2tlbiI7czo0MDoicjhuSkw5S0pFWDFYdGg3OVc1eUZ5bGFSek5jM3d6dE5vamNMMGNIMyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+Gvz9AWdDbf60vpbbv4dLyjyrrJCsC9p3ETOyPTvA	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383349	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiVkU4QzJqRGVBRVRCdFptelVBWkdBUU9hVDc2RmplTmlEemRqSjczTCI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+4R0qQH1f4mM9BEOCPabvKSdRZ7TDdf7r8LjLGyOV	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383603	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiRktXS21sNzIzanoxSXJHVENIajNrblR2WlZCcWxMRHdYRkpIT3RrSSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+mpkJiYxb6wtZeh2O0GBaeowYv7N6FdnEygOf87iO	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383599	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiNHdmaXlFV0htc3RKMGhoS2IyWExzd3BSeUx1RllPOWF0b00wVGxiSyI7czo4OiJ1c2VybmFtZSI7czo5OiJkcGhpbGxpcHMiO3M6NToiZW1haWwiO3M6MjQ6ImRwaGlsbGlwc0BtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+BFd7m6EStze6c51r5eHkwgWREsRrkDgpKybfLGu8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383530	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiZWk3NFhPYnN6NlQxMzB5NzZOMjJUZ2FVSHNuU2h0ZDN4dFZBaUhiciI7czo4OiJ1c2VybmFtZSI7czoxMjoiY21vbnRnb21lcmllIjtzOjU6ImVtYWlsIjtzOjI3OiJjbW9udGdvbWVyaWVAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+FzusOGDL4wcxjgLy6KGCmaVefg1Ux3jcGY6dZSA7	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383608	YTozOntzOjY6Il90b2tlbiI7czo0MDoiN2xuM2lyQ3h6eDd1dnF3UGJQaUdxNW9IM2xsUVA4T2xQM3ozT0hQMSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+eCoxyIaCZ8385GMnVBOCJRsxKaZkTPfMEsH643q7	10	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383565	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiVUV2cU9SWjhQd1ppMklKMDR0SjNSb21XRDRqWmNKamZJRUhSMlQ2ciI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MTA7czo2OiJ1c2VySWQiO2k6MTA7czo4OiJ1c2VybmFtZSI7czo2OiJkZGlvdWYiO3M6NToiZW1haWwiO3M6MjE6ImRkaW91ZkBtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiIwMTM5NTAzZjcxN2VlNmFkZDFhZmRlNGM1NzMyMWNmNzdjYTY4OGRmOTlhNGUyNDZhMGM4N2ZiMDk3MjBiYjg0Ijt9
+GofzaBQF0wFnzdyZbhdiNsYbLi4ObX7nfQtp9Lfw	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383612	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiU1diQU1UUlN0WGw5c29kdnEwdmN1ZE5hVnVjN3ZqTjQxdjNkeFYzVSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+w4zHspNPcqHwTn5Jcntq68KqUIzA6fn2bL0SASA7	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383581	YTo5OntzOjY6Il90b2tlbiI7czo0MDoid3BqY0I3b1RubWN6Y0pwSHhiZktFcm5jRGpkQjAyWmV5WFREQ2liTCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+4H9bULvOWMco5ualQ60lGGA5ybG5MkJZtBLhkmKh	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383630	YTo2OntzOjY6Il90b2tlbiI7czo0MDoicERLTkF2cUMzUUNWN2o1dHpJQjBLYlV3SG1ZWE5FZTRGTXZHZzNBNyI7czo4OiJ1c2VybmFtZSI7czo5OiJkc29rb2xvZmYiO3M6NToiZW1haWwiO3M6MjQ6ImRzb2tvbG9mZkBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+MyxtUXEnqUyEWlWtx8Gfdk1Z65ajFpjeDyslBpXc	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383634	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiaDRjdEF2dEVpV2l5N2dlakEyWkdLVnF5N1pIek1CMDAyWXdLRXNMUyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+hKVNtDtWp6THiQsUWzrpUuy9sRuMoqetgu7t3LyQ	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383653	YTo2OntzOjY6Il90b2tlbiI7czo0MDoicWpUdWMxcmhjNURKam5QQnNXMWJwUDlwTDRReThnanNWZ3lFbHhwZiI7czo4OiJ1c2VybmFtZSI7czo3OiJlb3N0cm9tIjtzOjU6ImVtYWlsIjtzOjIyOiJlb3N0cm9tQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
+7PQHKadwC2FNlhezimfKmzkn97b0sVAtwFLdCuSo	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383675	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiclRDVEtsbXlxNFhQU2NXdkpzN25nRlJ5OTZjdGtkdkUwV1BmSldyMSI7czo4OiJ1c2VybmFtZSI7czo5OiJmcGFnbGllcmkiO3M6NToiZW1haWwiO3M6MjQ6ImZwYWdsaWVyaUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+Jm3uEe3m2quoLlM9WNWlEk0lB7uxYwaQ60X2y9m0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383535	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiRVpaVnZaMjhHQk4xMmpoTXNoOUx3aU1jZ1hlU21XcGY2NTVPV3JtaiI7czo4OiJ1c2VybmFtZSI7czo3OiJkYmFybmVzIjtzOjU6ImVtYWlsIjtzOjIyOiJkYmFybmVzQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
+gj8Jrdq6eJzjYeuhJiC7BI5UJYsRI6i7OAkmuQvp	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383375	YTozOntzOjY6Il90b2tlbiI7czo0MDoiNU12b0k3U3hCOGgzTDhlNzhPd01FTDNjY08xUGZMWUg4SVA3Qm40MyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+Wx0RE5L3RMzeCnY7pzYAg1XwT5X1o4uTl3ejpho1	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383608	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiYnpCWlQ3RGlWOGVnTkhEdWZnRWFSc05qdVNmS2x4b0FzQ092YWpMOSI7czo4OiJ1c2VybmFtZSI7czo3OiJkYmFybmVzIjtzOjU6ImVtYWlsIjtzOjIyOiJkYmFybmVzQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
+h2Ja5Ew5zQ9fZ6vssDxby6GiDs4LeG0EAskPQVTa	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383429	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiWHdBSFVadlJCYmMwTDB2V0xHMzJpUzVvZGpMaURWdUlGV0o5WlpEaiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MTtzOjY6InVzZXJJZCI7aToxO3M6ODoidXNlcm5hbWUiO3M6NToiYWRtaW4iO3M6NToiZW1haWwiO3M6MjM6InBrcGFkbWluQG1haWxpbmF0b3IuY29tIjtzOjg6ImxvZ2luX2lwIjtzOjk6IjEyNy4wLjAuMSI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6ImM1ZWE5ZGI2MWM0ZjQzNGJhZGI4Y2M3ZjA4N2JjZWRmYTBjNjJlZjdiYTA3MGExYzZhZmY3NDY0MjI3NDViNWQiO30=
+JYrFDfXBTM6xUHKc5gQgzWSnSviS464Vbpid3KkZ	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383547	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiYlhzQUZWZFVxR2lJdjNRR2lDZXFrUHY3NkczakVuUTEyWXBzdTFoYSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+RaTkU48JE4f0Jn1AJnucftSwg11ojcfPLIonTjjT	7	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383449	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiNGZ5SE02MlZaRDlKeUh1VGxTeXB5V211Y2xpYUZ4M2loN3BDN1puWiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6NztzOjY6InVzZXJJZCI7aTo3O3M6ODoidXNlcm5hbWUiO3M6NzoiY2NvcmlubyI7czo1OiJlbWFpbCI7czoyMjoiY2Nvcmlub0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiIzMTk5YzRhYzZmNjZmODI4OTNjZWNlN2FiZmNiYmY2MjJiNjljNTkyZTAxZWM2Yjc1ZjkxYTgzZmJlZmUwNTUxIjt9
+Zf4FKFp2ELRZdAmO75epEsQsF2Vg0LlROYeYh07k	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383388	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiN0Y3R1NmZjltaVg2S1ZMUElFSGJ2T1FwSDl5djRTVHRiMnNWd3oxVyI7czo4OiJ1c2VybmFtZSI7czo1OiJhZG1pbiI7czo1OiJlbWFpbCI7czoyMzoicGtwYWRtaW5AbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+MLyn8EIbOahAYQ8XsfvtKYSMbODsVcMRHdOG4ed2	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383395	YTozOntzOjY6Il90b2tlbiI7czo0MDoic00yRFRPMm9OdTR1QWhhZDB2Uk5iUXRaTEo2d3VsbThMaHRHbnFSVyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+ppT54rRe6IMoP1dZgnfu4y0fxu1wFAQwmmDJNUSX	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383404	YTo5OntzOjY6Il90b2tlbiI7czo0MDoickdxMmdGREFNQ1RmRGExV3g1Nm1IU0pGOTF4cU5KV0dsZ2phOUpBSyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MTtzOjY6InVzZXJJZCI7aToxO3M6ODoidXNlcm5hbWUiO3M6NToiYWRtaW4iO3M6NToiZW1haWwiO3M6MjM6InBrcGFkbWluQG1haWxpbmF0b3IuY29tIjtzOjg6ImxvZ2luX2lwIjtzOjk6IjEyNy4wLjAuMSI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6ImM1ZWE5ZGI2MWM0ZjQzNGJhZGI4Y2M3ZjA4N2JjZWRmYTBjNjJlZjdiYTA3MGExYzZhZmY3NDY0MjI3NDViNWQiO30=
+zY7LMxwDJSodcKRqKt6lfDTwTntrdLIk3rEgOmCN	8	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383507	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiazdDd3VBRk01enR1aWhFZU9HRDdqS0p0cUFJT1EzNEN6dllkQmF1aCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6ODtzOjY6InVzZXJJZCI7aTo4O3M6ODoidXNlcm5hbWUiO3M6ODoiY2t3YW50ZXMiO3M6NToiZW1haWwiO3M6MjM6ImNrd2FudGVzQG1haWxpbmF0b3IuY29tIjtzOjg6ImxvZ2luX2lwIjtzOjk6IjEyNy4wLjAuMSI7czoxNzoicGFzc3dvcmRfaGFzaF93ZWIiO3M6NjQ6ImEzZTYxYjE2OTc4ZGI3MWNiNGM0NDY4MDNhMDQwNWQ4MWU4MDI1MmQ0YmQzMGIwOWUzZWZmYzU4ZTIxYzhlZTkiO30=
+0oHJZjBDtdGErcBWIRMMxewa6kpClhC3wmtGDsvd	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383512	YTo5OntzOjY6Il90b2tlbiI7czo0MDoidmdvSHAwRVkwUUdFaVZJZjJZd0hpakxhMFF2bG94SkFuSFBGN09icCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+GnKRMlRZJNsMqFRBY3B2mcgM3zXgDSneHrau5L7x	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383657	YTo5OntzOjY6Il90b2tlbiI7czo0MDoic0N0U2RWWlZPdmxVZjVXWnJLWjM0Y0E4bjBISloyM25yVEN4cUdZRiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+f6EEqXtYU5jlci2zmvk09TaYWg7Q69qJCQ8LlvDL	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383720	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiS1R2WXhPdkpvZGc2OXpYY1REN2JJNDQ3R1FSTzdkWGw2dXk4RVpmZSI7czo4OiJ1c2VybmFtZSI7czo2OiJqbm92YWsiO3M6NToiZW1haWwiO3M6MjE6Impub3Zha0BtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+Z6t10JI6KiJo9eAvRuQg5RRXbua4MAvw96XJNsoh	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383766	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiUWpoN3ZtNVlrU0N3MVp1RVVNQVpMNHZaMjhxUXkwQ3p0RVlQMGpvWSI7czo4OiJ1c2VybmFtZSI7czoxMjoibGNocmlzdG9waGVyIjtzOjU6ImVtYWlsIjtzOjI3OiJsY2hyaXN0b3BoZXJAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+CSUIC3wuRjQb5M1JsXlHhVUsabajI0LoEktCcz4f	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383902	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiMkttWHZlQVViU1g0Nml4b0F6N2lWU25US2hhek9NcGNIejBHbm5iSyI7czo4OiJ1c2VybmFtZSI7czoxMToidndpbGxpYW1zb24iO3M6NToiZW1haWwiO3M6MjY6InZ3aWxsaWFtc29uQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
+jYlUDNGKrAFCiinZGfxLlphcrKRdNUPV857ZmLHB	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383743	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiclFhV0ZoMmtET3JVYlFPVjdCaHFwRzMzMG5KYkxKVnIxTGxJTkdNRiI7czo4OiJ1c2VybmFtZSI7czoxMDoia2Fsa2hhZmFqaSI7czo1OiJlbWFpbCI7czoyNToia2Fsa2hhZmFqaUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+XXc6Gj4tyP6tkzxlFQ1mLgeL0XaEmx6EC3rtreGk	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383924	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiRVh3MGpFMjI4MkJIc0NJenNZM2hQZ1B1Mmg3bWlpaktTY0U1aGZrYiI7czo4OiJ1c2VybmFtZSI7czo2OiJ6d29vZHMiO3M6NToiZW1haWwiO3M6MjE6Inp3b29kc0BtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+StHdVkMRruLIOk8b6Dz7BybdBPxJWEg8vrSASfkK	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383811	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiaWdJanNHUDNQRVBUSnI5TkR2Z3ZNOHRrOTZ3MkllTkxhdVRiQkNaMyI7czo4OiJ1c2VybmFtZSI7czo3OiJwZGFuaWVsIjtzOjU6ImVtYWlsIjtzOjIyOiJwZGFuaWVsQG1haWxpbmF0b3IuY29tIjtzOjUwOiJsb2dpbl93ZWJfYzFhMjZiYzAwMjQ5ZGM2MjFmMDNjNDE3NzhkNTVmZTMzMWU3ZTkxMiI7TjtzOjY6Il9mbGFzaCI7YToyOntzOjM6Im9sZCI7YTowOnt9czozOiJuZXciO2E6MDp7fX1zOjEzOiJjdXJyZW50TG9jYWxlIjtzOjI6ImVuIjt9
+1deygjdWcD4ErNtB0qeB8mW02OFFiXRjzyKPPCIg	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383680	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiRkhUS0U3MzhBdHpoY0wza0tCWlltcGtQRmRsUHFSWUNMb214ZGhBQSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+Aej3dy1fv4cjmSwE1u0cG4cN1rnRUe0itiwHR3Kv	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383788	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiMlh5Tm1zRDVwbzRqNFduNlZlNE5tdHM3Rm5yRVo1WVE5aEd2UVZpaiI7czo4OiJ1c2VybmFtZSI7czo4OiJsa3VtaWVnYSI7czo1OiJlbWFpbCI7czoyMzoibGt1bWllZ2FAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+ktB52iu3YiHJzBc2GnzXNh3sQ2qMD2p9qFkHCuAD	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383879	YTo2OntzOjY6Il90b2tlbiI7czo0MDoibzBRblFtSE5ySUpIVWF3MWhCNzZKM2QwTDB4dkpmWFhuWnJ3bUhrUiI7czo4OiJ1c2VybmFtZSI7czoxMjoidmthcmJhc2l6YWVkIjtzOjU6ImVtYWlsIjtzOjI3OiJ2a2FyYmFzaXphZWRAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+qaoC4uEj2ux15ZelM2GIFwkS1MUc73WfVOn9xkIN	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383856	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiU09iWVNZZzF3RGNGUGpyWlZsNUVKMmV2NjFTQ1d6WHR6UlowQ1N1NSI7czo4OiJ1c2VybmFtZSI7czo2OiJycm9zc2kiO3M6NToiZW1haWwiO3M6MjE6InJyb3NzaUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+Bo6GnzQYRTxj7bBfyqxGQWUTJzr1yNlrulrOYtVa	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383833	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiWFh5MVc2VmVMNGFZMFRmQlF2TzJNYWp5dnVTOHloWEN6MzdNVU9PNCI7czo4OiJ1c2VybmFtZSI7czo4OiJyYmFpeWV3dSI7czo1OiJlbWFpbCI7czoyMzoicmJhaXlld3VAbWFpbGluYXRvci5jb20iO3M6NTA6ImxvZ2luX3dlYl9jMWEyNmJjMDAyNDlkYzYyMWYwM2M0MTc3OGQ1NWZlMzMxZTdlOTEyIjtOO3M6NjoiX2ZsYXNoIjthOjI6e3M6Mzoib2xkIjthOjA6e31zOjM6Im5ldyI7YTowOnt9fXM6MTM6ImN1cnJlbnRMb2NhbGUiO3M6MjoiZW4iO30=
+ZXsW9VuXWj5MfZwKjHZnG3dhUN5iZmBc2Hz3u9MF	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383906	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiODVnM2RNR2hLeXZIQnVNM3hnWHdDNk5iVlVBTmZZVnZNaDdoN3JKYyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+llH7Qs2AkKTdWNjzOQAXrvcQqlnbsLtiYFuR9rNQ	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383725	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiTGl4RDhZSXE5WWtRQWN4S0ZsV1RKS1dTdWp5WjF0Y2ZFSjVUZjF6NCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+g9w3b8dIny2jQ09YwvNrRauNyRPlk65LS1s9MeJd	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383929	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiSVZjV1YxM1ZVOFdKME5ZWGsxYk9EelJmUHlqZ0xDbUY4WWVvMkJtaCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+mt4MjLQkI6aRNd2anckKSomAaoXUB3AfTLUEMX2n	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383747	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiT2hocFlnYmxabGFrU1lmOUlZMDBmVUl3enFxUVd3NEM4cXppRTBPdyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+KHFUeYyEuNewkqQQeW08U603Xu42OR4YVjh1DD45	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383698	YTo2OntzOjY6Il90b2tlbiI7czo0MDoiM3hubm1Bc1BsdkpEbjh4R002aFJaYlRQUVdpWHEwN0ZxQnFxeVdhTiI7czo4OiJ1c2VybmFtZSI7czoxMDoiam13YW5kZW5nYSI7czo1OiJlbWFpbCI7czoyNToiam13YW5kZW5nYUBtYWlsaW5hdG9yLmNvbSI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO047czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7fQ==
+GLTO0jZWCv6RqoZ74i3jm4XgrmCs30jf7eKGNa0W	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383792	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiMGlWeXFIOEhybk9jM0VETUpCMmp2d0R5S2VpMDhJSHZKMEJTcGZSaSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+Up0pu3hmWOyng4x6TcN68mqwnisfZC8juYbgdWKy	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383770	YTo5OntzOjY6Il90b2tlbiI7czo0MDoib3YyZnFvYzM3Z0lWVGFSM0ZJVEZRSzhuN3NNempVelJkajkzVWxtNSI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+mWvY4f8jN6Y5gclEcDHawB3BWX9BvL4qwVm69eNr	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383702	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiaTB4VTF2enpkWllTT1pTS214QjVYOEFMSWlFcU9jM2ZnQTdQRkt2cyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+Bp2bwyIWP8t12UlYjWzAm4ygslBzmEhhgG0UHV8e	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383815	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiOTJ6NER4dnNzRWxSQkpvOGdldThweUlNUk9ORFJSQkpLUTVlY2tVbCI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+ft2vsbFx70iAjJeO10xCeAoUy3I8mzHSg7zSB42i	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383838	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiQWFRbnpMMlpFaU1vQVJQTlRSZFRkRjJlaVl3M3NqRXhlV1lUbXB0MyI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+Fd7wUZWqh8DR1pgy1r2jmJ3RONyyMt899sHdaULu	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383860	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiTkN3SnBJY1k1cVIyOWM0UzQ0RlcwOWR6WjRtejJmQmFVVHNpWTlBWiI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
+U0lH0FZrwz66MriMfGfSkvoXzdF0pggqY58hdpAr	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1797383883	YTo5OntzOjY6Il90b2tlbiI7czo0MDoiaTduNDBORnRFRGEwbVczeE5OS2NJUHBiaFJjanhjd0lqRkJhSzE3ciI7czo2OiJfZmxhc2giO2E6Mjp7czozOiJvbGQiO2E6MDp7fXM6MzoibmV3IjthOjA6e319czoxMzoiY3VycmVudExvY2FsZSI7czoyOiJlbiI7czo1MDoibG9naW5fd2ViX2MxYTI2YmMwMDI0OWRjNjIxZjAzYzQxNzc4ZDU1ZmUzMzFlN2U5MTIiO2k6MztzOjY6InVzZXJJZCI7aTozO3M6ODoidXNlcm5hbWUiO3M6NzoiZGJhcm5lcyI7czo1OiJlbWFpbCI7czoyMjoiZGJhcm5lc0BtYWlsaW5hdG9yLmNvbSI7czo4OiJsb2dpbl9pcCI7czo5OiIxMjcuMC4wLjEiO3M6MTc6InBhc3N3b3JkX2hhc2hfd2ViIjtzOjY0OiI1NjFkOTI0MTgxNWU2OTI5NzY2YzUyYWE2MzRjNGVkN2Y2NzNhOTA0OGE1NTQwMDY0MTJmOTFjZmFhYzdiOTk1Ijt9
 \.
 
 
@@ -372310,7 +372310,7 @@ COPY public.site_settings (site_setting_id, setting_name, locale, setting_value)
 17	orcidCustomRedirectBaseUrl		
 18	orcidEnabled		0
 19	themePluginPath		default
-20	uniqueSiteId		BD0B21FB-2560-41C9-8872-194894C2C7C1
+20	uniqueSiteId		EBC73B6D-F861-4A21-B741-F5064BA10F8D
 \.
 
 
@@ -372319,63 +372319,63 @@ COPY public.site_settings (site_setting_id, setting_name, locale, setting_value)
 --
 
 COPY public.stage_assignments (stage_assignment_id, submission_id, user_group_id, user_id, date_assigned, recommend_only, can_change_metadata) FROM stdin;
-2	1	3	4	2026-12-14 22:28:35	0	1
-3	1	3	5	2026-12-14 22:28:35	0	1
-1	1	4	7	2026-12-14 22:28:23	0	1
-5	2	3	4	2026-12-14 22:29:31	0	1
-6	2	3	5	2026-12-14 22:29:31	0	1
-4	2	4	8	2026-12-14 22:28:43	0	1
-8	3	3	4	2026-12-14 22:29:58	0	1
-9	3	3	5	2026-12-14 22:29:58	0	1
-7	3	4	9	2026-12-14 22:29:45	0	1
-11	4	3	4	2026-12-14 22:30:34	0	1
-12	4	3	5	2026-12-14 22:30:34	0	1
-10	4	4	10	2026-12-14 22:30:22	0	1
-14	5	3	4	2026-12-14 22:31:09	0	1
-15	5	3	5	2026-12-14 22:31:09	0	1
-13	5	4	11	2026-12-14 22:30:57	0	1
-17	6	3	4	2026-12-14 22:31:41	0	1
-18	6	3	5	2026-12-14 22:31:41	0	1
-16	6	4	12	2026-12-14 22:31:29	0	1
-20	7	3	4	2026-12-14 22:32:04	0	1
-21	7	3	5	2026-12-14 22:32:04	0	1
-19	7	4	13	2026-12-14 22:31:52	0	1
-23	8	3	4	2026-12-14 22:32:27	0	1
-24	8	3	5	2026-12-14 22:32:27	0	1
-22	8	4	14	2026-12-14 22:32:15	0	1
-26	9	3	4	2026-12-14 22:32:50	0	1
-27	9	3	5	2026-12-14 22:32:50	0	1
-25	9	4	15	2026-12-14 22:32:38	0	1
-29	10	3	4	2026-12-14 22:33:13	0	1
-30	10	3	5	2026-12-14 22:33:13	0	1
-28	10	4	16	2026-12-14 22:33:01	0	1
-32	11	3	4	2026-12-14 22:33:37	0	1
-33	11	3	5	2026-12-14 22:33:37	0	1
-31	11	4	17	2026-12-14 22:33:24	0	1
-35	12	3	4	2026-12-14 22:34:00	0	1
-36	12	3	5	2026-12-14 22:34:00	0	1
-34	12	4	18	2026-12-14 22:33:47	0	1
-38	13	3	4	2026-12-14 22:34:23	0	1
-39	13	3	5	2026-12-14 22:34:23	0	1
-37	13	4	19	2026-12-14 22:34:10	0	1
-41	14	3	4	2026-12-14 22:34:46	0	1
-42	14	3	5	2026-12-14 22:34:46	0	1
-40	14	4	20	2026-12-14 22:34:33	0	1
-44	15	3	4	2026-12-14 22:35:09	0	1
-45	15	3	5	2026-12-14 22:35:09	0	1
-43	15	4	21	2026-12-14 22:34:57	0	1
-47	16	3	4	2026-12-14 22:35:32	0	1
-48	16	3	5	2026-12-14 22:35:32	0	1
-46	16	4	22	2026-12-14 22:35:20	0	1
-50	17	3	4	2026-12-14 22:35:55	0	1
-51	17	3	5	2026-12-14 22:35:55	0	1
-49	17	4	23	2026-12-14 22:35:43	0	1
-53	18	3	4	2026-12-14 22:36:18	0	1
-54	18	3	5	2026-12-14 22:36:18	0	1
-52	18	4	24	2026-12-14 22:36:06	0	1
-56	19	3	4	2026-12-14 22:36:42	0	1
-57	19	3	5	2026-12-14 22:36:42	0	1
-55	19	4	25	2026-12-14 22:36:29	0	1
+2	1	3	4	2026-12-16 01:10:49	0	1
+3	1	3	5	2026-12-16 01:10:49	0	1
+1	1	4	7	2026-12-16 01:10:37	0	1
+5	2	3	4	2026-12-16 01:11:44	0	1
+6	2	3	5	2026-12-16 01:11:44	0	1
+4	2	4	8	2026-12-16 01:10:57	0	1
+8	3	3	4	2026-12-16 01:12:10	0	1
+9	3	3	5	2026-12-16 01:12:10	0	1
+7	3	4	9	2026-12-16 01:11:57	0	1
+11	4	3	4	2026-12-16 01:12:44	0	1
+12	4	3	5	2026-12-16 01:12:44	0	1
+10	4	4	10	2026-12-16 01:12:32	0	1
+14	5	3	4	2026-12-16 01:13:19	0	1
+15	5	3	5	2026-12-16 01:13:19	0	1
+13	5	4	11	2026-12-16 01:13:07	0	1
+17	6	3	4	2026-12-16 01:13:50	0	1
+18	6	3	5	2026-12-16 01:13:50	0	1
+16	6	4	12	2026-12-16 01:13:37	0	1
+20	7	3	4	2026-12-16 01:14:12	0	1
+21	7	3	5	2026-12-16 01:14:12	0	1
+19	7	4	13	2026-12-16 01:14:00	0	1
+23	8	3	4	2026-12-16 01:14:35	0	1
+24	8	3	5	2026-12-16 01:14:35	0	1
+22	8	4	14	2026-12-16 01:14:23	0	1
+26	9	3	4	2026-12-16 01:14:57	0	1
+27	9	3	5	2026-12-16 01:14:57	0	1
+25	9	4	15	2026-12-16 01:14:45	0	1
+29	10	3	4	2026-12-16 01:15:20	0	1
+30	10	3	5	2026-12-16 01:15:20	0	1
+28	10	4	16	2026-12-16 01:15:08	0	1
+32	11	3	4	2026-12-16 01:15:43	0	1
+33	11	3	5	2026-12-16 01:15:43	0	1
+31	11	4	17	2026-12-16 01:15:30	0	1
+35	12	3	4	2026-12-16 01:16:05	0	1
+36	12	3	5	2026-12-16 01:16:05	0	1
+34	12	4	18	2026-12-16 01:15:53	0	1
+38	13	3	4	2026-12-16 01:16:28	0	1
+39	13	3	5	2026-12-16 01:16:28	0	1
+37	13	4	19	2026-12-16 01:16:15	0	1
+41	14	3	4	2026-12-16 01:16:50	0	1
+42	14	3	5	2026-12-16 01:16:50	0	1
+40	14	4	20	2026-12-16 01:16:38	0	1
+44	15	3	4	2026-12-16 01:17:13	0	1
+45	15	3	5	2026-12-16 01:17:13	0	1
+43	15	4	21	2026-12-16 01:17:01	0	1
+47	16	3	4	2026-12-16 01:17:36	0	1
+48	16	3	5	2026-12-16 01:17:36	0	1
+46	16	4	22	2026-12-16 01:17:23	0	1
+50	17	3	4	2026-12-16 01:17:58	0	1
+51	17	3	5	2026-12-16 01:17:58	0	1
+49	17	4	23	2026-12-16 01:17:46	0	1
+53	18	3	4	2026-12-16 01:18:21	0	1
+54	18	3	5	2026-12-16 01:18:21	0	1
+52	18	4	24	2026-12-16 01:18:09	0	1
+56	19	3	4	2026-12-16 01:18:44	0	1
+57	19	3	5	2026-12-16 01:18:44	0	1
+55	19	4	25	2026-12-16 01:18:32	0	1
 \.
 
 
@@ -372458,26 +372458,26 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 --
 
 COPY public.submission_files (submission_file_id, submission_id, file_id, source_submission_file_id, genre_id, file_stage, direct_sales_price, sales_type, viewable, created_at, updated_at, uploader_user_id, assoc_type, assoc_id, variant_group_id, variant_type) FROM stdin;
-1	1	1	\N	1	10	\N	\N	\N	2026-12-14 22:28:32	2026-12-14 22:28:35	7	521	1	\N	\N
-2	2	2	\N	1	10	\N	\N	\N	2026-12-14 22:28:53	2026-12-14 22:28:55	8	521	2	\N	\N
-3	3	3	\N	1	10	\N	\N	\N	2026-12-14 22:29:55	2026-12-14 22:29:57	9	521	3	\N	\N
-4	3	3	\N	1	10	\N	\N	\N	2026-12-14 22:30:12	2026-12-14 22:30:12	9	521	4	\N	\N
-5	4	4	\N	1	10	\N	\N	\N	2026-12-14 22:30:31	2026-12-14 22:30:34	10	521	5	\N	\N
-6	5	5	\N	1	10	\N	\N	\N	2026-12-14 22:31:06	2026-12-14 22:31:09	11	521	6	\N	\N
-7	6	6	\N	1	10	\N	\N	\N	2026-12-14 22:31:38	2026-12-14 22:31:41	12	521	7	\N	\N
-8	7	7	\N	1	10	\N	\N	\N	2026-12-14 22:32:01	2026-12-14 22:32:04	13	521	8	\N	\N
-9	8	8	\N	1	10	\N	\N	\N	2026-12-14 22:32:24	2026-12-14 22:32:27	14	521	9	\N	\N
-10	9	9	\N	1	10	\N	\N	\N	2026-12-14 22:32:47	2026-12-14 22:32:50	15	521	10	\N	\N
-11	10	10	\N	1	10	\N	\N	\N	2026-12-14 22:33:10	2026-12-14 22:33:13	16	521	11	\N	\N
-12	11	11	\N	1	10	\N	\N	\N	2026-12-14 22:33:33	2026-12-14 22:33:36	17	521	12	\N	\N
-13	12	12	\N	1	10	\N	\N	\N	2026-12-14 22:33:57	2026-12-14 22:33:59	18	521	13	\N	\N
-14	13	13	\N	1	10	\N	\N	\N	2026-12-14 22:34:20	2026-12-14 22:34:22	19	521	14	\N	\N
-15	14	14	\N	1	10	\N	\N	\N	2026-12-14 22:34:43	2026-12-14 22:34:46	20	521	15	\N	\N
-16	15	15	\N	1	10	\N	\N	\N	2026-12-14 22:35:06	2026-12-14 22:35:09	21	521	16	\N	\N
-17	16	16	\N	1	10	\N	\N	\N	2026-12-14 22:35:30	2026-12-14 22:35:32	22	521	17	\N	\N
-18	17	17	\N	1	10	\N	\N	\N	2026-12-14 22:35:53	2026-12-14 22:35:55	23	521	18	\N	\N
-19	18	18	\N	1	10	\N	\N	\N	2026-12-14 22:36:16	2026-12-14 22:36:18	24	521	19	\N	\N
-20	19	19	\N	1	10	\N	\N	\N	2026-12-14 22:36:39	2026-12-14 22:36:41	25	521	20	\N	\N
+1	1	1	\N	1	10	\N	\N	\N	2026-12-16 01:10:46	2026-12-16 01:10:48	7	521	1	\N	\N
+2	2	2	\N	1	10	\N	\N	\N	2026-12-16 01:11:06	2026-12-16 01:11:08	8	521	2	\N	\N
+3	3	3	\N	1	10	\N	\N	\N	2026-12-16 01:12:07	2026-12-16 01:12:09	9	521	3	\N	\N
+4	3	3	\N	1	10	\N	\N	\N	2026-12-16 01:12:23	2026-12-16 01:12:23	9	521	4	\N	\N
+5	4	4	\N	1	10	\N	\N	\N	2026-12-16 01:12:42	2026-12-16 01:12:44	10	521	5	\N	\N
+6	5	5	\N	1	10	\N	\N	\N	2026-12-16 01:13:16	2026-12-16 01:13:18	11	521	6	\N	\N
+7	6	6	\N	1	10	\N	\N	\N	2026-12-16 01:13:47	2026-12-16 01:13:49	12	521	7	\N	\N
+8	7	7	\N	1	10	\N	\N	\N	2026-12-16 01:14:09	2026-12-16 01:14:12	13	521	8	\N	\N
+9	8	8	\N	1	10	\N	\N	\N	2026-12-16 01:14:32	2026-12-16 01:14:34	14	521	9	\N	\N
+10	9	9	\N	1	10	\N	\N	\N	2026-12-16 01:14:55	2026-12-16 01:14:57	15	521	10	\N	\N
+11	10	10	\N	1	10	\N	\N	\N	2026-12-16 01:15:17	2026-12-16 01:15:20	16	521	11	\N	\N
+12	11	11	\N	1	10	\N	\N	\N	2026-12-16 01:15:40	2026-12-16 01:15:42	17	521	12	\N	\N
+13	12	12	\N	1	10	\N	\N	\N	2026-12-16 01:16:03	2026-12-16 01:16:05	18	521	13	\N	\N
+14	13	13	\N	1	10	\N	\N	\N	2026-12-16 01:16:25	2026-12-16 01:16:27	19	521	14	\N	\N
+15	14	14	\N	1	10	\N	\N	\N	2026-12-16 01:16:48	2026-12-16 01:16:50	20	521	15	\N	\N
+16	15	15	\N	1	10	\N	\N	\N	2026-12-16 01:17:10	2026-12-16 01:17:13	21	521	16	\N	\N
+17	16	16	\N	1	10	\N	\N	\N	2026-12-16 01:17:33	2026-12-16 01:17:35	22	521	17	\N	\N
+18	17	17	\N	1	10	\N	\N	\N	2026-12-16 01:17:56	2026-12-16 01:17:58	23	521	18	\N	\N
+19	18	18	\N	1	10	\N	\N	\N	2026-12-16 01:18:18	2026-12-16 01:18:21	24	521	19	\N	\N
+20	19	19	\N	1	10	\N	\N	\N	2026-12-16 01:18:41	2026-12-16 01:18:43	25	521	20	\N	\N
 \.
 
 
@@ -372494,25 +372494,25 @@ COPY public.submission_settings (submission_setting_id, submission_id, locale, s
 --
 
 COPY public.submissions (submission_id, context_id, current_publication_id, date_last_activity, date_submitted, last_modified, stage_id, locale, status, submission_progress, work_type) FROM stdin;
-11	1	12	2026-12-14 22:33:41	2026-12-14 22:33:37	2026-12-14 22:33:37	6	en	3		0
-7	1	8	2026-12-14 22:32:09	2026-12-14 22:32:04	2026-12-14 22:32:04	6	en	3		0
-4	1	5	2026-12-14 22:30:34	2026-12-14 22:30:34	2026-12-14 22:30:34	5	en	4		0
-1	1	1	2026-12-14 22:28:35	2026-12-14 22:28:35	2026-12-14 22:28:35	5	en	1		0
-15	1	16	2026-12-14 22:35:14	2026-12-14 22:35:09	2026-12-14 22:35:09	6	en	3		0
-12	1	13	2026-12-14 22:34:04	2026-12-14 22:34:00	2026-12-14 22:34:00	6	en	3		0
-8	1	9	2026-12-14 22:32:32	2026-12-14 22:32:27	2026-12-14 22:32:27	6	en	3		0
-2	1	2	2026-12-14 22:29:39	2026-12-14 22:29:31	2026-12-14 22:29:31	6	en	3		0
-19	1	20	2026-12-14 22:36:46	2026-12-14 22:36:41	2026-12-14 22:36:41	6	en	3		0
-5	1	6	2026-12-14 22:31:23	2026-12-14 22:31:09	2026-12-14 22:31:09	6	en	3		0
-16	1	17	2026-12-14 22:35:37	2026-12-14 22:35:32	2026-12-14 22:35:32	6	en	3		0
-9	1	10	2026-12-14 22:32:55	2026-12-14 22:32:50	2026-12-14 22:32:50	6	en	3		0
-13	1	14	2026-12-14 22:34:27	2026-12-14 22:34:23	2026-12-14 22:34:23	6	en	3		0
-6	1	7	2026-12-14 22:31:46	2026-12-14 22:31:41	2026-12-14 22:31:41	6	en	3		0
-17	1	18	2026-12-14 22:36:00	2026-12-14 22:35:55	2026-12-14 22:35:55	6	en	3		0
-3	1	4	2026-12-14 22:30:16	2026-12-14 22:29:58	2026-12-14 22:29:58	6	en	3		0
-10	1	11	2026-12-14 22:33:18	2026-12-14 22:33:13	2026-12-14 22:33:13	6	en	3		0
-14	1	15	2026-12-14 22:34:51	2026-12-14 22:34:46	2026-12-14 22:34:46	6	en	3		0
-18	1	19	2026-12-14 22:36:23	2026-12-14 22:36:18	2026-12-14 22:36:18	6	en	3		0
+11	1	12	2026-12-16 01:15:47	2026-12-16 01:15:43	2026-12-16 01:15:43	6	en	3		0
+4	1	5	2026-12-16 01:12:45	2026-12-16 01:12:44	2026-12-16 01:12:44	5	en	4		0
+1	1	1	2026-12-16 01:10:49	2026-12-16 01:10:49	2026-12-16 01:10:49	5	en	1		0
+7	1	8	2026-12-16 01:14:17	2026-12-16 01:14:12	2026-12-16 01:14:12	6	en	3		0
+15	1	16	2026-12-16 01:17:18	2026-12-16 01:17:13	2026-12-16 01:17:13	6	en	3		0
+19	1	20	2026-12-16 01:18:48	2026-12-16 01:18:44	2026-12-16 01:18:44	6	en	3		0
+2	1	2	2026-12-16 01:11:51	2026-12-16 01:11:44	2026-12-16 01:11:44	6	en	3		0
+12	1	13	2026-12-16 01:16:10	2026-12-16 01:16:05	2026-12-16 01:16:05	6	en	3		0
+8	1	9	2026-12-16 01:14:39	2026-12-16 01:14:35	2026-12-16 01:14:35	6	en	3		0
+5	1	6	2026-12-16 01:13:32	2026-12-16 01:13:19	2026-12-16 01:13:19	6	en	3		0
+16	1	17	2026-12-16 01:17:40	2026-12-16 01:17:36	2026-12-16 01:17:36	6	en	3		0
+9	1	10	2026-12-16 01:15:02	2026-12-16 01:14:57	2026-12-16 01:14:57	6	en	3		0
+13	1	14	2026-12-16 01:16:32	2026-12-16 01:16:28	2026-12-16 01:16:28	6	en	3		0
+6	1	7	2026-12-16 01:13:54	2026-12-16 01:13:50	2026-12-16 01:13:50	6	en	3		0
+3	1	4	2026-12-16 01:12:27	2026-12-16 01:12:10	2026-12-16 01:12:10	6	en	3		0
+17	1	18	2026-12-16 01:18:03	2026-12-16 01:17:58	2026-12-16 01:17:58	6	en	3		0
+10	1	11	2026-12-16 01:15:24	2026-12-16 01:15:20	2026-12-16 01:15:20	6	en	3		0
+14	1	15	2026-12-16 01:16:55	2026-12-16 01:16:50	2026-12-16 01:16:50	6	en	3		0
+18	1	19	2026-12-16 01:18:26	2026-12-16 01:18:21	2026-12-16 01:18:21	6	en	3		0
 \.
 
 
@@ -372782,51 +372782,51 @@ COPY public.user_settings (user_setting_id, user_id, locale, setting_name, setti
 --
 
 COPY public.user_user_groups (user_user_group_id, user_group_id, user_id, date_start, date_end, masthead) FROM stdin;
-1	1	1	2026-12-14 22:23:31	\N	\N
+1	1	1	2026-12-16 01:05:38	\N	\N
 2	2	1	\N	\N	\N
-3	2	2	2026-12-14 00:00:00	\N	1
-4	2	3	2026-12-14 00:00:00	\N	1
-5	3	4	2026-12-14 00:00:00	\N	1
-6	3	5	2026-12-14 00:00:00	\N	1
-7	3	6	2026-12-14 00:00:00	\N	1
-8	5	7	2026-12-14 22:28:20	\N	\N
-9	4	7	2026-12-14 22:28:23	\N	\N
-10	5	8	2026-12-14 22:28:39	\N	\N
-11	4	8	2026-12-14 22:28:40	\N	\N
-12	5	9	2026-12-14 22:29:43	\N	\N
-13	4	9	2026-12-14 22:29:45	\N	\N
-14	5	10	2026-12-14 22:30:19	\N	\N
-15	4	10	2026-12-14 22:30:22	\N	\N
-16	5	11	2026-12-14 22:30:55	\N	\N
-17	4	11	2026-12-14 22:30:57	\N	\N
-18	5	12	2026-12-14 22:31:26	\N	\N
-19	4	12	2026-12-14 22:31:29	\N	\N
-20	5	13	2026-12-14 22:31:49	\N	\N
-21	4	13	2026-12-14 22:31:52	\N	\N
-22	5	14	2026-12-14 22:32:13	\N	\N
-23	4	14	2026-12-14 22:32:15	\N	\N
-24	5	15	2026-12-14 22:32:35	\N	\N
-25	4	15	2026-12-14 22:32:38	\N	\N
-26	5	16	2026-12-14 22:32:58	\N	\N
-27	4	16	2026-12-14 22:33:01	\N	\N
-28	5	17	2026-12-14 22:33:22	\N	\N
-29	4	17	2026-12-14 22:33:24	\N	\N
-30	5	18	2026-12-14 22:33:45	\N	\N
-31	4	18	2026-12-14 22:33:47	\N	\N
-32	5	19	2026-12-14 22:34:08	\N	\N
-33	4	19	2026-12-14 22:34:10	\N	\N
-34	5	20	2026-12-14 22:34:31	\N	\N
-35	4	20	2026-12-14 22:34:33	\N	\N
-36	5	21	2026-12-14 22:34:55	\N	\N
-37	4	21	2026-12-14 22:34:57	\N	\N
-38	5	22	2026-12-14 22:35:18	\N	\N
-39	4	22	2026-12-14 22:35:20	\N	\N
-40	5	23	2026-12-14 22:35:41	\N	\N
-41	4	23	2026-12-14 22:35:43	\N	\N
-42	5	24	2026-12-14 22:36:04	\N	\N
-43	4	24	2026-12-14 22:36:06	\N	\N
-44	5	25	2026-12-14 22:36:27	\N	\N
-45	4	25	2026-12-14 22:36:29	\N	\N
+3	2	2	2026-12-16 00:00:00	\N	1
+4	2	3	2026-12-16 00:00:00	\N	1
+5	3	4	2026-12-16 00:00:00	\N	1
+6	3	5	2026-12-16 00:00:00	\N	1
+7	3	6	2026-12-16 00:00:00	\N	1
+8	5	7	2026-12-16 01:10:34	\N	\N
+9	4	7	2026-12-16 01:10:37	\N	\N
+10	5	8	2026-12-16 01:10:53	\N	\N
+11	4	8	2026-12-16 01:10:53	\N	\N
+12	5	9	2026-12-16 01:11:55	\N	\N
+13	4	9	2026-12-16 01:11:57	\N	\N
+14	5	10	2026-12-16 01:12:30	\N	\N
+15	4	10	2026-12-16 01:12:32	\N	\N
+16	5	11	2026-12-16 01:13:04	\N	\N
+17	4	11	2026-12-16 01:13:06	\N	\N
+18	5	12	2026-12-16 01:13:35	\N	\N
+19	4	12	2026-12-16 01:13:37	\N	\N
+20	5	13	2026-12-16 01:13:58	\N	\N
+21	4	13	2026-12-16 01:14:00	\N	\N
+22	5	14	2026-12-16 01:14:20	\N	\N
+23	4	14	2026-12-16 01:14:23	\N	\N
+24	5	15	2026-12-16 01:14:43	\N	\N
+25	4	15	2026-12-16 01:14:45	\N	\N
+26	5	16	2026-12-16 01:15:06	\N	\N
+27	4	16	2026-12-16 01:15:08	\N	\N
+28	5	17	2026-12-16 01:15:28	\N	\N
+29	4	17	2026-12-16 01:15:30	\N	\N
+30	5	18	2026-12-16 01:15:51	\N	\N
+31	4	18	2026-12-16 01:15:53	\N	\N
+32	5	19	2026-12-16 01:16:13	\N	\N
+33	4	19	2026-12-16 01:16:15	\N	\N
+34	5	20	2026-12-16 01:16:36	\N	\N
+35	4	20	2026-12-16 01:16:38	\N	\N
+36	5	21	2026-12-16 01:16:59	\N	\N
+37	4	21	2026-12-16 01:17:01	\N	\N
+38	5	22	2026-12-16 01:17:21	\N	\N
+39	4	22	2026-12-16 01:17:23	\N	\N
+40	5	23	2026-12-16 01:17:44	\N	\N
+41	4	23	2026-12-16 01:17:46	\N	\N
+42	5	24	2026-12-16 01:18:07	\N	\N
+43	4	24	2026-12-16 01:18:09	\N	\N
+44	5	25	2026-12-16 01:18:29	\N	\N
+45	4	25	2026-12-16 01:18:31	\N	\N
 \.
 
 
@@ -372835,31 +372835,31 @@ COPY public.user_user_groups (user_user_group_id, user_group_id, user_id, date_s
 --
 
 COPY public.users (user_id, username, password, email, url, phone, mailing_address, billing_address, country, locales, gossip, date_last_email, date_registered, date_validated, date_last_login, must_change_password, auth_id, auth_str, disabled, disabled_reason, inline_help, remember_token) FROM stdin;
-9	cmontgomerie	$2y$12$eSqx/2i6XeBPaCIqDV16euDaj82MAx1xMNCbNeS81gdqIG9YRYZgm	cmontgomerie@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-14 22:29:43	\N	2026-12-14 22:29:43	\N	\N	\N	0	\N	1	\N
-17	kalkhafaji	$2y$12$pkdDdZSYEWfz4yB62yNGC.S6tyyAxdfgcoZr5F/Ibgdoj6uedtKlC	kalkhafaji@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-14 22:33:21	\N	2026-12-14 22:33:22	\N	\N	\N	0	\N	1	\N
-10	ddiouf	$2y$12$eBRXcRirWE5B4X9SUngOdOUywZYSQdCP6Q7StjdPImg8ESxGxMLiO	ddiouf@mailinator.com	\N	\N	\N	\N	EG	[]	\N	\N	2026-12-14 22:30:19	\N	2026-12-14 22:30:20	\N	\N	\N	0	\N	1	\N
-18	lchristopher	$2y$12$j2WZfQ9gyDx8hGHx6gikWuD21ckO.hb/zPHAoCPN.hA9Jcaa5LW5W	lchristopher@mailinator.com	\N	\N	\N	\N	AU	[]	\N	\N	2026-12-14 22:33:45	\N	2026-12-14 22:33:45	\N	\N	\N	0	\N	1	\N
-11	dphillips	$2y$12$t/NmLnwZUHNrmMh1LGgS8OvN6uuJ.Iw2AcYMrDBWleusJA.ZiOSo2	dphillips@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-14 22:30:54	\N	2026-12-14 22:30:55	\N	\N	\N	0	\N	1	\N
-25	zwoods	$2y$12$mF4cYayK7Eyn5cXDUyEAOOHn9xCZMTygX0zJ6kNd.sgUDZCtxUT4.	zwoods@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-14 22:36:27	\N	2026-12-14 22:36:27	\N	\N	\N	0	\N	1	\N
-19	lkumiega	$2y$12$008GNjdDi7LtfHPV8AloN.mK88t3ruTWXBjaXEr8twgW/5hMm8TNi	lkumiega@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-14 22:34:08	\N	2026-12-14 22:34:08	\N	\N	\N	0	\N	1	\N
-3	dbarnes	$2y$12$6CqPMyeuTNnbp4eqVe2PJe5FHcu/Q2m49hpmlvEnlRkcQKy8jBwji	dbarnes@mailinator.com	\N	\N	\N	\N	AU	[]	\N	\N	2026-12-14 22:26:37	\N	2026-12-14 22:36:43	\N	\N	\N	0	\N	1	ugHDllBXekhisTB3O99eeuOhRHhhF6AncDk3U6auScSIit4ErF9GlaeJZDvp
-2	rvaca	$2y$12$WWJwadZNhqSKlVu1MouJf.QoOlBFmy0bNBK3rPq.M0YpUfQbyReyO	rvaca@mailinator.com	\N	\N	\N	\N	MX	[]	\N	\N	2026-12-14 22:26:18	\N	\N	\N	\N	\N	0	\N	1	\N
-12	dsokoloff	$2y$12$r4or7FFQmAWGpxzeLw3LX.meHsMhUZ1.92WnzY3MxldP/84RRMWgi	dsokoloff@mailinator.com	\N	\N	\N	\N	IE	[]	\N	\N	2026-12-14 22:31:26	\N	2026-12-14 22:31:27	\N	\N	\N	0	\N	1	\N
-4	dbuskins	$2y$12$AQjmqffcDh6OhI3Gptj5SuuduRqAHcDx4XfDHYTzsPIurLl/7Z4Vq	dbuskins@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-14 22:26:57	\N	\N	\N	\N	\N	0	\N	1	\N
-13	eostrom	$2y$12$gIfNwH4QwqDs928Wej2pkO0xt4g.dHLD188PQD6hnm2U4/PEIqCSS	eostrom@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-14 22:31:49	\N	2026-12-14 22:31:50	\N	\N	\N	0	\N	1	\N
-20	pdaniel	$2y$12$8iUTEfWojLNjwQ9mDJq2G.3FZdR0anhTMA/ruVid/STMqUyqcm/Di	pdaniel@mailinator.com	\N	\N	\N	\N	GB	[]	\N	\N	2026-12-14 22:34:31	\N	2026-12-14 22:34:31	\N	\N	\N	0	\N	1	\N
-5	sberardo	$2y$12$e0R8ZKcwCFbI3jrbpR9VleTjA6uEfPb4GnB8vsccu2RsXg2cIPXsK	sberardo@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-14 22:27:18	\N	\N	\N	\N	\N	0	\N	1	\N
-14	fpaglieri	$2y$12$Tbgsu4XLGS4x/zRS64eRIuJmk11v10jHJPXqX2ktle7HcrkugiPeO	fpaglieri@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-14 22:32:13	\N	2026-12-14 22:32:13	\N	\N	\N	0	\N	1	\N
-6	minoue	$2y$12$9gqo9HkVKg6jbC31KY9Lne16JtdGuFoH7jzuaWNahC.veKsnE7WLm	minoue@mailinator.com	\N	\N	\N	\N	JP	[]	\N	\N	2026-12-14 22:27:39	\N	\N	\N	\N	\N	0	\N	1	\N
-1	admin	$2y$12$LwSRKbbSlOH5IY/4z4e1DOm3MO6PNoCVUkabeTrwewmB5.0xLsDoS	pkpadmin@mailinator.com	\N	\N	\N	\N	\N	[]	\N	\N	2026-12-14 22:23:31	\N	2026-12-14 22:27:50	\N	\N	\N	0	\N	1	Oe28tGGK8oFZYcvw5GI0OQ4m8PluJ2sDY6KdDEMqSeu53Yjuu89Hz73DGSIb
-7	ccorino	$2y$12$CD02kuj/uxkjw5uHklmDves01qw5YAVQVD5Z3g7RXdvRnD6Oqh/k6	ccorino@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-14 22:28:20	\N	2026-12-14 22:28:21	\N	\N	\N	0	\N	1	\N
-8	ckwantes	$2y$12$cWn5J.FqN0vadH1VQnPPnOCSQcToK2h9MVQyb9yUTj0MReLPkAKsa	ckwantes@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-14 22:28:39	\N	2026-12-14 22:28:39	\N	\N	\N	0	\N	1	\N
-15	jmwandenga	$2y$12$gwkADl722lv8khtZNAHd0uCxfsaHMLKwZzJZ5ex/srmbl1gs7nNuG	jmwandenga@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-14 22:32:35	\N	2026-12-14 22:32:36	\N	\N	\N	0	\N	1	\N
-21	rbaiyewu	$2y$12$WqbYk223IJSSaxfqEUzIv.O2LDj9axFy38va9HkQH0cW22MxuFkjC	rbaiyewu@mailinator.com	\N	\N	\N	\N	KE	[]	\N	\N	2026-12-14 22:34:54	\N	2026-12-14 22:34:55	\N	\N	\N	0	\N	1	\N
-16	jnovak	$2y$12$I4R0H5i6l/6J7xOOzRT8MuUGNMr9S52yeBiYKRs8tZ8UgWzlz5yee	jnovak@mailinator.com	\N	\N	\N	\N	DK	[]	\N	\N	2026-12-14 22:32:58	\N	2026-12-14 22:32:59	\N	\N	\N	0	\N	1	\N
-22	rrossi	$2y$12$qA75sViJYvCccBhYvyZLw.cSt90yeQMEX28s9bSbg4GK0hIzjTzMW	rrossi@mailinator.com	\N	\N	\N	\N	ES	[]	\N	\N	2026-12-14 22:35:17	\N	2026-12-14 22:35:18	\N	\N	\N	0	\N	1	\N
-23	vkarbasizaed	$2y$12$7HskC5KLYHUaYgsdNtYYEu36Alvj1gzYAy5R4AF9ll.gWMMDxV2nS	vkarbasizaed@mailinator.com	\N	\N	\N	\N	IR	[]	\N	\N	2026-12-14 22:35:41	\N	2026-12-14 22:35:41	\N	\N	\N	0	\N	1	\N
-24	vwilliamson	$2y$12$WjUW8pPT/oaQsmK3BQLib.YvAEoacOys.tFujq8F/shfSCEqSWlCW	vwilliamson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-14 22:36:04	\N	2026-12-14 22:36:04	\N	\N	\N	0	\N	1	\N
+9	cmontgomerie	$2y$12$PAktY3SlRveJuq0XHvX5.e7Fs7odlg8eeq7keUo69h39NV76VegqG	cmontgomerie@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-16 01:11:55	\N	2026-12-16 01:11:55	\N	\N	\N	0	\N	1	\N
+17	kalkhafaji	$2y$12$CdiT7AKyphI4.SyCUn3RlOywqkTYs3f5qnTkvThJ2EaeZLyXepMey	kalkhafaji@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-16 01:15:28	\N	2026-12-16 01:15:28	\N	\N	\N	0	\N	1	\N
+10	ddiouf	$2y$12$znz5CvXD2DSsor0ZnX9pSOPMn0OCrp4O.DMtSCenGFn.6ixrzR.gG	ddiouf@mailinator.com	\N	\N	\N	\N	EG	[]	\N	\N	2026-12-16 01:12:30	\N	2026-12-16 01:12:31	\N	\N	\N	0	\N	1	\N
+18	lchristopher	$2y$12$6z0EoQDJySkBE5m1h56JUOkSW2FqZmy0nHuztAlqcjErqePnFr2qy	lchristopher@mailinator.com	\N	\N	\N	\N	AU	[]	\N	\N	2026-12-16 01:15:51	\N	2026-12-16 01:15:51	\N	\N	\N	0	\N	1	\N
+11	dphillips	$2y$12$98e2fBBR8gsBv/ecSoiNd.kKfYODga3hlsrwJD0xn92kQzIbbI3me	dphillips@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-16 01:13:04	\N	2026-12-16 01:13:05	\N	\N	\N	0	\N	1	\N
+25	zwoods	$2y$12$f12WeomSvF2X9erHO6aE/OL.xXelzIVdacaTak95jGUVzlEeg.QES	zwoods@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-16 01:18:29	\N	2026-12-16 01:18:30	\N	\N	\N	0	\N	1	\N
+19	lkumiega	$2y$12$MOG4aB4fPQVvw50kldkqQevRSvL3MpKkqgzTbDJnB43HCDYiq8xgq	lkumiega@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-16 01:16:13	\N	2026-12-16 01:16:13	\N	\N	\N	0	\N	1	\N
+3	dbarnes	$2y$12$uDZLFTBnSyoabp6CEpvnGuh42eft9.1MsOC2eGyYRdWGj6MIZ0kOq	dbarnes@mailinator.com	\N	\N	\N	\N	AU	[]	\N	\N	2026-12-16 01:08:56	\N	2026-12-16 01:18:45	\N	\N	\N	0	\N	1	z7F97ODBSBUwnSGvt6KF3Wn9SibFA8OqiRe9ZjR8KZnwrNFt4dCavEuU5JQo
+2	rvaca	$2y$12$w5jfKpO.2yAWj.HUV8uv.O68u8DiGSE.nBKyRDqMMRDVCFSDXdb1.	rvaca@mailinator.com	\N	\N	\N	\N	MX	[]	\N	\N	2026-12-16 01:08:38	\N	\N	\N	\N	\N	0	\N	1	\N
+12	dsokoloff	$2y$12$OAwdWKaEL3vn/JNTjfa9.O1WQY2RqIhsClsAAxo57TWzlGVPV/wHO	dsokoloff@mailinator.com	\N	\N	\N	\N	IE	[]	\N	\N	2026-12-16 01:13:35	\N	2026-12-16 01:13:35	\N	\N	\N	0	\N	1	\N
+4	dbuskins	$2y$12$N.lS.tYoarn4eyaX0JVrne9jmkB1kcNtG0imhpWIFxPTIby4r3xkC	dbuskins@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-16 01:09:15	\N	\N	\N	\N	\N	0	\N	1	\N
+13	eostrom	$2y$12$c3gno1Vv/MuA.chKdoVs7.4x9dZ1.UEH19vQedJA8/J/6nFouuiQu	eostrom@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-16 01:13:57	\N	2026-12-16 01:13:58	\N	\N	\N	0	\N	1	\N
+20	pdaniel	$2y$12$.s5Lr5oQeh.cx5agGYI.iuvTNxIwOWuHJU9fJ3GiPriJn51g/p4be	pdaniel@mailinator.com	\N	\N	\N	\N	GB	[]	\N	\N	2026-12-16 01:16:36	\N	2026-12-16 01:16:36	\N	\N	\N	0	\N	1	\N
+5	sberardo	$2y$12$lp86EW5BFXAF.r8DDu6NBO54Cd3MPi1Ndm7jBlnXFlrhCW5uOVodG	sberardo@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-16 01:09:35	\N	\N	\N	\N	\N	0	\N	1	\N
+14	fpaglieri	$2y$12$2YUNKzx.tS5INc0Fc4iW8e8C8fAK8XsEJwBOk.IVYKn0Sy4k0OzN6	fpaglieri@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-16 01:14:20	\N	2026-12-16 01:14:21	\N	\N	\N	0	\N	1	\N
+6	minoue	$2y$12$uj94vAddh6ppfzSH9phZfeZgmaMnGUXNGg1zkMuG67QnoqCN1XnOa	minoue@mailinator.com	\N	\N	\N	\N	JP	[]	\N	\N	2026-12-16 01:09:55	\N	\N	\N	\N	\N	0	\N	1	\N
+1	admin	$2y$12$cnqXWm1m7xnQu3RwstAprebJaAa38MdKpvFidtV03uy.DI7maRoYS	pkpadmin@mailinator.com	\N	\N	\N	\N	\N	[]	\N	\N	2026-12-16 01:05:38	\N	2026-12-16 01:10:05	\N	\N	\N	0	\N	1	WjLo2hYbHP3Am4E2umS7Dy9qAJoEiMg7Yz8lwoDPXTlzl0WIqiL4Qowy0rBZ
+7	ccorino	$2y$12$eLPZnby6/ccg0Qaz4O4GheAN9jCEb3ehSPZD/JZG3pm/L4Oir0tlW	ccorino@mailinator.com	\N	\N	\N	\N	IT	[]	\N	\N	2026-12-16 01:10:34	\N	2026-12-16 01:10:35	\N	\N	\N	0	\N	1	\N
+8	ckwantes	$2y$12$Gf0fyJxpcWGdFrA84fqKdOk4bzjnY771fqMZ1VPcuKyA1w6G0cEI.	ckwantes@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-16 01:10:52	\N	2026-12-16 01:10:53	\N	\N	\N	0	\N	1	\N
+15	jmwandenga	$2y$12$u6lPpeDdgyUUNI1C10m8TOeN3Ms8nywVwHjwNaHs9s.gLJ5jgo78C	jmwandenga@mailinator.com	\N	\N	\N	\N	ZA	[]	\N	\N	2026-12-16 01:14:43	\N	2026-12-16 01:14:43	\N	\N	\N	0	\N	1	\N
+21	rbaiyewu	$2y$12$s4jjqi0qxrKVPQxEdmMzJO2By/UJyLkP1WFRPcGCxpApTGPt9wKRa	rbaiyewu@mailinator.com	\N	\N	\N	\N	KE	[]	\N	\N	2026-12-16 01:16:58	\N	2026-12-16 01:16:59	\N	\N	\N	0	\N	1	\N
+16	jnovak	$2y$12$frlSre94WFB7K2Ln2h13Jef.zkMFpyk/K98Fr.zi8pvgFSld6x1Aq	jnovak@mailinator.com	\N	\N	\N	\N	DK	[]	\N	\N	2026-12-16 01:15:05	\N	2026-12-16 01:15:06	\N	\N	\N	0	\N	1	\N
+22	rrossi	$2y$12$VyOzaknlOijCJa2rkDI3AurzZQX13cAGgHSGCk3O1HRi.QEx9VVlO	rrossi@mailinator.com	\N	\N	\N	\N	ES	[]	\N	\N	2026-12-16 01:17:21	\N	2026-12-16 01:17:21	\N	\N	\N	0	\N	1	\N
+23	vkarbasizaed	$2y$12$xSsQNUthWOQNnleqErq1BuyVtjbaCALjwrzPOyGTlFCHYBWauLWvi	vkarbasizaed@mailinator.com	\N	\N	\N	\N	IR	[]	\N	\N	2026-12-16 01:17:44	\N	2026-12-16 01:17:44	\N	\N	\N	0	\N	1	\N
+24	vwilliamson	$2y$12$BmUXVxtHLhgtglp/iTUFW.eDBCWaBTp4LSeVJZhTl.IiFllAtHsaK	vwilliamson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-16 01:18:06	\N	2026-12-16 01:18:07	\N	\N	\N	0	\N	1	\N
 \.
 
 
@@ -372876,23 +372876,23 @@ COPY public.variant_groups (variant_group_id) FROM stdin;
 --
 
 COPY public.versions (version_id, major, minor, revision, build, date_installed, current, product_type, product, product_class_name, lazy_load, sitewide) FROM stdin;
-1	1	0	0	0	2026-12-14 22:23:32	1	plugins.metadata	dc11		0	0
-2	1	0	1	0	2026-12-14 22:23:32	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
-3	1	0	0	0	2026-12-14 22:23:32	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
-4	1	0	0	0	2026-12-14 22:23:32	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
-5	1	2	0	0	2026-12-14 22:23:32	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
-6	1	0	0	0	2026-12-14 22:23:32	1	plugins.generic	webFeed	WebFeedPlugin	1	0
-7	1	0	0	0	2026-12-14 22:23:32	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
-8	1	0	0	0	2026-12-14 22:23:32	1	plugins.generic	usageEvent		0	0
-9	1	1	0	0	2026-12-14 22:23:32	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
-10	1	0	1	0	2026-12-14 22:23:32	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
-11	1	0	0	0	2026-12-14 22:23:32	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
-12	2	2	0	0	2026-12-14 22:23:32	1	plugins.generic	crossref		0	0
-13	1	0	0	0	2026-12-14 22:23:32	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
-14	1	0	0	0	2026-12-14 22:23:32	1	plugins.importexport	native		0	0
-15	1	0	0	0	2026-12-14 22:23:32	1	plugins.oaiMetadataFormats	dc		0	0
-16	1	0	0	0	2026-12-14 22:23:32	1	plugins.themes	default	DefaultThemePlugin	1	0
-17	3	6	0	0	2026-12-14 22:23:31	1	core	ops		0	1
+1	1	0	0	0	2026-12-16 01:05:38	1	plugins.metadata	dc11		0	0
+2	1	0	1	0	2026-12-16 01:05:38	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
+3	1	0	0	0	2026-12-16 01:05:38	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
+4	1	0	0	0	2026-12-16 01:05:38	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
+5	1	2	0	0	2026-12-16 01:05:38	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
+6	1	0	0	0	2026-12-16 01:05:38	1	plugins.generic	webFeed	WebFeedPlugin	1	0
+7	1	0	0	0	2026-12-16 01:05:38	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
+8	1	0	0	0	2026-12-16 01:05:38	1	plugins.generic	usageEvent		0	0
+9	1	1	0	0	2026-12-16 01:05:38	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
+10	1	0	1	0	2026-12-16 01:05:38	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
+11	1	0	0	0	2026-12-16 01:05:38	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
+12	2	2	0	0	2026-12-16 01:05:38	1	plugins.generic	crossref		0	0
+13	1	0	0	0	2026-12-16 01:05:38	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
+14	1	0	0	0	2026-12-16 01:05:38	1	plugins.importexport	native		0	0
+15	1	0	0	0	2026-12-16 01:05:38	1	plugins.oaiMetadataFormats	dc		0	0
+16	1	0	0	0	2026-12-16 01:05:38	1	plugins.themes	default	DefaultThemePlugin	1	0
+17	3	6	0	0	2026-12-16 01:05:37	1	core	ops		0	1
 \.
 
 
@@ -378783,5 +378783,5 @@ ALTER TABLE ONLY public.usage_stats_total_temporary_records
 -- PostgreSQL database dump complete
 --
 
-\unrestrict 5Gfjg54XCXA6ykuMObKTLLrXwpwON2z1kCGBfH6TTnu2e7ecp5wEmOZrM4U6mGy
+\unrestrict 2YwIXVyIXiM7PixzJXr9LpgpRxanQzognTu205N6FtNhA6gHbCr2MMSd92lLrd5
 
