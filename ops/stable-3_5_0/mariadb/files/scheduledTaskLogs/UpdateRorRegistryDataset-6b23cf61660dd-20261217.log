@@ -1,0 +1,10 @@
+[2026-12-17 12:02:41] http://localhost
+[2026-12-17 12:02:41] [Notice] Task process started.
+[2026-12-17 12:04:16] [Error] Server error: `GET https://zenodo.org/api/records/25205091/files/v2.17-2026-12-14-ror-data.zip/content` resulted in a `504 Gateway Time-out` response:
+<html>
+<head><title>504 Gateway Time-out</title></head>
+<body>
+<center><h1>504 Gateway Time-out</h1></center>
+<hr><c (truncated...)
+
+[2026-12-17 12:04:16] [Notice] Task process stopped.
