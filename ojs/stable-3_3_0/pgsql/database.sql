@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict V0YkBbpaA9dZbKtR5tAsozWKdhVl0oKQKxQA5jY2hdcPuUMgIOcq7ZiLnug5K0E
+\restrict agtMqlQxmasLj2TO4wa41h7nyZklsGUPnRwdAu14bp5LL3OZmED5qf0ARB7wUod
 
 -- Dumped from database version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
 -- Dumped by pg_dump version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
@@ -4811,36 +4811,36 @@ COPY public.data_object_tombstones (tombstone_id, data_object_id, date_deleted, 
 --
 
 COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, stage_id, round, editor_id, decision, date_decided) FROM stdin;
-1	1	0	1	0	3	8	2026-12-23 12:16:33
-2	1	1	3	1	3	1	2026-12-23 12:16:44
-3	1	0	4	0	3	7	2026-12-23 12:16:48
-4	2	0	1	0	3	8	2026-12-23 12:18:26
-5	2	2	3	1	6	11	2026-12-23 12:18:34
-6	3	0	1	0	3	8	2026-12-23 12:18:49
-7	3	3	3	1	3	1	2026-12-23 12:18:57
-8	5	0	1	0	3	8	2026-12-23 12:19:20
-9	5	4	3	1	3	1	2026-12-23 12:19:28
-10	5	0	4	0	3	7	2026-12-23 12:19:31
-11	6	0	1	0	3	8	2026-12-23 12:19:47
-12	6	5	3	1	3	1	2026-12-23 12:19:55
-13	6	0	4	0	3	7	2026-12-23 12:19:59
-14	7	0	1	0	3	8	2026-12-23 12:20:12
-15	9	0	1	0	3	8	2026-12-23 12:20:49
-16	9	7	3	1	3	1	2026-12-23 12:20:57
-17	9	0	4	0	3	7	2026-12-23 12:21:00
-18	10	0	1	0	3	8	2026-12-23 12:21:16
-19	12	0	1	0	3	8	2026-12-23 12:21:56
-20	13	0	1	0	3	8	2026-12-23 12:22:15
-21	13	10	3	1	3	2	2026-12-23 12:22:50
-22	15	0	1	0	3	8	2026-12-23 12:23:09
-23	15	11	3	1	3	1	2026-12-23 12:23:17
-24	15	0	4	0	3	7	2026-12-23 12:23:21
-25	17	0	1	0	3	8	2026-12-23 12:23:44
-26	17	12	3	1	3	1	2026-12-23 12:23:52
-27	17	0	4	0	3	7	2026-12-23 12:23:55
-28	18	0	1	0	3	9	2026-12-23 12:24:48
-29	19	0	1	0	3	8	2026-12-23 12:24:59
-30	19	13	3	1	3	1	2026-12-23 12:25:07
+1	1	0	1	0	3	8	2026-12-25 12:10:00
+2	1	1	3	1	3	1	2026-12-25 12:10:12
+3	1	0	4	0	3	7	2026-12-25 12:10:16
+4	2	0	1	0	3	8	2026-12-25 12:11:59
+5	2	2	3	1	6	11	2026-12-25 12:12:08
+6	3	0	1	0	3	8	2026-12-25 12:12:24
+7	3	3	3	1	3	1	2026-12-25 12:12:33
+8	5	0	1	0	3	8	2026-12-25 12:12:59
+9	5	4	3	1	3	1	2026-12-25 12:13:07
+10	5	0	4	0	3	7	2026-12-25 12:13:11
+11	6	0	1	0	3	8	2026-12-25 12:13:29
+12	6	5	3	1	3	1	2026-12-25 12:13:37
+13	6	0	4	0	3	7	2026-12-25 12:13:41
+14	7	0	1	0	3	8	2026-12-25 12:13:56
+15	9	0	1	0	3	8	2026-12-25 12:14:36
+16	9	7	3	1	3	1	2026-12-25 12:14:45
+17	9	0	4	0	3	7	2026-12-25 12:14:49
+18	10	0	1	0	3	8	2026-12-25 12:15:07
+19	12	0	1	0	3	8	2026-12-25 12:15:51
+20	13	0	1	0	3	8	2026-12-25 12:16:13
+21	13	10	3	1	3	2	2026-12-25 12:16:52
+22	15	0	1	0	3	8	2026-12-25 12:17:13
+23	15	11	3	1	3	1	2026-12-25 12:17:22
+24	15	0	4	0	3	7	2026-12-25 12:17:26
+25	17	0	1	0	3	8	2026-12-25 12:17:52
+26	17	12	3	1	3	1	2026-12-25 12:18:00
+27	17	0	4	0	3	7	2026-12-25 12:18:05
+28	18	0	1	0	3	9	2026-12-25 12:19:05
+29	19	0	1	0	3	8	2026-12-25 12:19:18
+30	19	13	3	1	3	1	2026-12-25 12:19:26
 \.
 
 
@@ -4849,78 +4849,78 @@ COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, st
 --
 
 COPY public.email_log (log_id, assoc_type, assoc_id, sender_id, date_sent, event_type, from_address, recipients, cc_recipients, bcc_recipients, subject, body) FROM stdin;
-1	1048585	1	17	2026-12-23 12:16:30	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Alan Mwandenga" <amwandenga@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Alan Mwandenga:<br />\n<br />\nThank you for submitting the manuscript, &quot;Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/1' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a><br />\nUsername: amwandenga<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-2	1048585	1	3	2026-12-23 12:16:36	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence"<br><br></p>\r\n<p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-3	1048585	1	3	2026-12-23 12:16:40	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence"<br><br></p>\r\n<p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-4	1048585	1	3	2026-12-23 12:16:43	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence"<br><br></p>\r\n<p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-5	1048585	1	3	2026-12-23 12:16:44	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Alan Mwandenga" <amwandenga@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Alan Mwandenga:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-6	1048585	1	3	2026-12-23 12:16:48	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Alan Mwandenga" <amwandenga@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Alan Mwandenga:<br><br>The editing of your submission, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-7	1048585	2	18	2026-12-23 12:18:23	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Carlo Corino" <ccorino@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Carlo Corino:<br />\n<br />\nThank you for submitting the manuscript, &quot;The influence of lactation on the quantity and quality of cashmere production&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/2' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/2</a><br />\nUsername: ccorino<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-8	1048585	2	6	2026-12-23 12:18:34	805306372	"Minoti Inoue" <minoue@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Editor Recommendation	<p>Daniel Barnes, David Buskins, Stephanie Berardo:<br><br>The recommendation regarding the submission to Journal of Public Knowledge, "The influence of lactation on the quantity and quality of cashmere production" is: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-9	1048585	3	19	2026-12-23 12:18:46	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Catherine Kwantes:<br />\n<br />\nThank you for submitting the manuscript, &quot;The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/3' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/3</a><br />\nUsername: ckwantes<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-10	1048585	3	3	2026-12-23 12:18:53	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence"<br><br></p>\r\n<p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-11	1048585	3	3	2026-12-23 12:18:56	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence"<br><br></p>\r\n<p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-12	1048585	3	3	2026-12-23 12:18:57	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Catherine Kwantes:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-13	1048585	4	20	2026-12-23 12:19:10	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Craig Montgomerie" <cmontgomerie@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Craig Montgomerie:<br />\n<br />\nThank you for submitting the manuscript, &quot;Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/4' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a><br />\nUsername: cmontgomerie<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-14	1048585	4	20	2026-12-23 12:19:10	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Mark Irvine" <mirvine@mailinator.com>	\N	\N	[JPKJPK] Submission Acknowledgement	Hello,<br />\n<br />\nCraig Montgomerie has submitted the manuscript, &quot;Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice&quot; to Journal of Public Knowledge. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-15	1048585	5	21	2026-12-23 12:19:17	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Diaga Diouf:<br />\n<br />\nThank you for submitting the manuscript, &quot;Genetic transformation of forest trees&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/5' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a><br />\nUsername: ddiouf<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-16	1048585	5	3	2026-12-23 12:19:24	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Genetic transformation of forest trees," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Genetic transformation of forest trees"<br><br></p>\r\n<p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-17	1048585	5	3	2026-12-23 12:19:27	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Genetic transformation of forest trees," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Genetic transformation of forest trees"<br><br></p>\r\n<p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-18	1048585	5	3	2026-12-23 12:19:28	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Diaga Diouf:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Genetic transformation of forest trees".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-19	1048585	5	3	2026-12-23 12:19:31	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Diaga Diouf:<br><br>The editing of your submission, "Genetic transformation of forest trees," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-20	1048585	6	22	2026-12-23 12:19:44	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Dana Phillips:<br />\n<br />\nThank you for submitting the manuscript, &quot;Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/6' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/6</a><br />\nUsername: dphillips<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-21	1048585	6	3	2026-12-23 12:19:51	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement"<br><br></p>\r\n<p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-22	1048585	6	3	2026-12-23 12:19:54	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement"<br><br></p>\r\n<p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-23	1048585	6	3	2026-12-23 12:19:55	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Dana Phillips:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-24	1048585	6	3	2026-12-23 12:19:59	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Dana Phillips:<br><br>The editing of your submission, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/6">http://localhost/index.php/publicknowledge/authorDashboard/submission/6</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-25	1048585	7	23	2026-12-23 12:20:09	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Domatilia Sokoloff" <dsokoloff@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Domatilia Sokoloff:<br />\n<br />\nThank you for submitting the manuscript, &quot;Developing efficacy beliefs in the classroom&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/7' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/7</a><br />\nUsername: dsokoloff<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-26	1048585	7	3	2026-12-23 12:20:16	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Developing efficacy beliefs in the classroom," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Developing efficacy beliefs in the classroom"<br><br></p>\r\n<p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-27	1048585	7	3	2026-12-23 12:20:19	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Developing efficacy beliefs in the classroom," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Developing efficacy beliefs in the classroom"<br><br></p>\r\n<p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-28	1048585	7	3	2026-12-23 12:20:22	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Developing efficacy beliefs in the classroom," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Developing efficacy beliefs in the classroom"<br><br></p>\r\n<p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-29	1048585	7	8	2026-12-23 12:20:25	1073741829	"Paul Hudson" <phudson@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Developing efficacy beliefs in the classroom,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-20, if not before.<br />\n<br />\nPaul Hudson<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-30	1048585	8	24	2026-12-23 12:20:38	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Elinor Ostrom" <eostrom@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Elinor Ostrom:<br />\n<br />\nThank you for submitting the manuscript, &quot;Traditions and Trends in the Study of the Commons&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/8' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/8</a><br />\nUsername: eostrom<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-31	1048585	8	24	2026-12-23 12:20:38	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank van Laerhoven" <fvanlaerhoven@mailinator.com>	\N	\N	[JPKJPK] Submission Acknowledgement	Hello,<br />\n<br />\nElinor Ostrom has submitted the manuscript, &quot;Traditions and Trends in the Study of the Commons&quot; to Journal of Public Knowledge. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-32	1048585	9	25	2026-12-23 12:20:45	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>	\N	minoue@mailinator.com	[JPKJPK] Submission Acknowledgement	Fabio Paglieri:<br />\n<br />\nThank you for submitting the manuscript, &quot;Hansen &amp; Pinto: Reason Reclaimed&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/9' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/9</a><br />\nUsername: fpaglieri<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-33	1048585	9	3	2026-12-23 12:20:53	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hansen &amp; Pinto: Reason Reclaimed," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hansen &amp; Pinto: Reason Reclaimed"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-34	1048585	9	3	2026-12-23 12:20:56	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hansen &amp; Pinto: Reason Reclaimed," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hansen &amp; Pinto: Reason Reclaimed"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-35	1048585	9	3	2026-12-23 12:20:57	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Fabio Paglieri:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Hansen &amp; Pinto: Reason Reclaimed".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-36	1048585	9	3	2026-12-23 12:21:00	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Fabio Paglieri:<br><br>The editing of your submission, "Hansen &amp; Pinto: Reason Reclaimed," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/9">http://localhost/index.php/publicknowledge/authorDashboard/submission/9</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-37	1048585	10	26	2026-12-23 12:21:12	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"John Novak" <jnovak@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	John Novak:<br />\n<br />\nThank you for submitting the manuscript, &quot;Condensing Water Availability Models to Focus on Specific Water Management Systems&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/10' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/10</a><br />\nUsername: jnovak<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-38	1048585	10	3	2026-12-23 12:21:20	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Condensing Water Availability Models to Focus on Specific Water Management Systems," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Condensing Water Availability Models to Focus on Specific Water Management Systems"<br><br></p>\r\n<p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-39	1048585	10	3	2026-12-23 12:21:23	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Condensing Water Availability Models to Focus on Specific Water Management Systems," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Condensing Water Availability Models to Focus on Specific Water Management Systems"<br><br></p>\r\n<p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-40	1048585	10	9	2026-12-23 12:21:26	1073741829	"Aisla McCrae" <amccrae@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Condensing Water Availability Models to Focus on Specific Water Management Systems,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-20, if not before.<br />\n<br />\nAisla McCrae<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-41	1048585	10	10	2026-12-23 12:21:32	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Condensing Water Availability Models to Focus on Specific Water Management Systems,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-20, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-42	1048585	11	27	2026-12-23 12:21:45	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Karim Al-Khafaji" <kalkhafaji@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Karim Al-Khafaji:<br />\n<br />\nThank you for submitting the manuscript, &quot;Learning Sustainable Design through Service&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/11' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a><br />\nUsername: kalkhafaji<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-43	1048585	11	27	2026-12-23 12:21:45	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Margaret Morse" <mmorse@mailinator.com>	\N	\N	[JPKJPK] Submission Acknowledgement	Hello,<br />\n<br />\nKarim Al-Khafaji has submitted the manuscript, &quot;Learning Sustainable Design through Service&quot; to Journal of Public Knowledge. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-44	1048585	12	28	2026-12-23 12:21:52	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Leo Christopher" <lchristopher@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Leo Christopher:<br />\n<br />\nThank you for submitting the manuscript, &quot;Sodium butyrate improves growth performance of weaned piglets during the first period after weaning&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/12' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/12</a><br />\nUsername: lchristopher<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-45	1048585	12	3	2026-12-23 12:22:00	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Sodium butyrate improves growth performance of weaned piglets during the first period after weaning," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Sodium butyrate improves growth performance of weaned piglets during the first period after weaning"<br><br></p>\r\n<p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-46	1048585	12	3	2026-12-23 12:22:03	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Sodium butyrate improves growth performance of weaned piglets during the first period after weaning," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Sodium butyrate improves growth performance of weaned piglets during the first period after weaning"<br><br></p>\r\n<p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-47	1048585	13	29	2026-12-23 12:22:11	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Lise Kumiega:<br />\n<br />\nThank you for submitting the manuscript, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/13' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a><br />\nUsername: lkumiega<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-48	1048585	13	3	2026-12-23 12:22:19	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions"<br><br></p>\r\n<p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-49	1048585	13	3	2026-12-23 12:22:22	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions"<br><br></p>\r\n<p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-50	1048585	13	3	2026-12-23 12:22:26	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions"<br><br></p>\r\n<p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-51	1048585	13	7	2026-12-23 12:22:29	1073741829	"Julie Janssen" <jjanssen@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-20, if not before.<br />\n<br />\nJulie Janssen<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-52	1048585	13	9	2026-12-23 12:22:35	1073741829	"Aisla McCrae" <amccrae@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-20, if not before.<br />\n<br />\nAisla McCrae<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-53	1048585	13	10	2026-12-23 12:22:41	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-20, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-54	1048585	13	3	2026-12-23 12:22:50	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	Lise Kumiega:<br />\r\n<br />\r\nWe have reached a decision regarding your submission to Journal of Public Knowledge, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions&quot;.<br />\r\n<br />\r\nOur decision is: Revisions Required<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-55	1048585	14	30	2026-12-23 12:22:58	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Patricia Daniel" <pdaniel@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Patricia Daniel:<br />\n<br />\nThank you for submitting the manuscript, &quot;Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/14' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a><br />\nUsername: pdaniel<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-56	1048585	15	31	2026-12-23 12:23:05	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Rana Baiyewu:<br />\n<br />\nThank you for submitting the manuscript, &quot;Yam diseases and its management in Nigeria&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/15' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/15</a><br />\nUsername: rbaiyewu<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-57	1048585	15	3	2026-12-23 12:23:13	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Yam diseases and its management in Nigeria," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Yam diseases and its management in Nigeria"<br><br></p>\r\n<p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-58	1048585	15	3	2026-12-23 12:23:17	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Yam diseases and its management in Nigeria," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Yam diseases and its management in Nigeria"<br><br></p>\r\n<p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-59	1048585	15	3	2026-12-23 12:23:17	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Rana Baiyewu:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Yam diseases and its management in Nigeria".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-60	1048585	15	3	2026-12-23 12:23:21	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Rana Baiyewu:<br><br>The editing of your submission, "Yam diseases and its management in Nigeria," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/15">http://localhost/index.php/publicknowledge/authorDashboard/submission/15</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-61	1048585	16	32	2026-12-23 12:23:32	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Rosanna Rossi" <rrossi@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Rosanna Rossi:<br />\n<br />\nThank you for submitting the manuscript, &quot;Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/16' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/16</a><br />\nUsername: rrossi<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-62	1048585	17	33	2026-12-23 12:23:40	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Vajiheh Karbasizaed:<br />\n<br />\nThank you for submitting the manuscript, &quot;Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/17' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/17</a><br />\nUsername: vkarbasizaed<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-63	1048585	17	3	2026-12-23 12:23:48	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran"<br><br></p>\r\n<p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-64	1048585	17	3	2026-12-23 12:23:51	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran"<br><br></p>\r\n<p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-65	1048585	17	3	2026-12-23 12:23:52	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Vajiheh Karbasizaed:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-66	1048585	17	3	2026-12-23 12:23:56	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Vajiheh Karbasizaed:<br><br>The editing of your submission, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/17">http://localhost/index.php/publicknowledge/authorDashboard/submission/17</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-67	1048585	18	34	2026-12-23 12:24:44	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Valerie Williamson:<br />\n<br />\nThank you for submitting the manuscript, &quot;Self-Organization in Multi-Level Institutions in Networked Environments&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/18' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/18</a><br />\nUsername: vwilliamson<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-68	1048585	18	3	2026-12-23 12:24:48	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	Valerie Williamson:<br />\r\n<br />\r\nWe have reached a decision regarding your submission to Journal of Public Knowledge, &quot;Self-Organization in Multi-Level Institutions in Networked Environments&quot;.<br />\r\n<br />\r\nOur decision is to: Decline Submission<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-69	1048585	19	35	2026-12-23 12:24:55	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>	\N	minoue@mailinator.com	[JPKJPK] Submission Acknowledgement	Zita Woods:<br />\n<br />\nThank you for submitting the manuscript, &quot;Finocchiaro: Arguments About Arguments&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/19' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/19</a><br />\nUsername: zwoods<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-70	1048585	19	3	2026-12-23 12:25:03	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Finocchiaro: Arguments About Arguments," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Finocchiaro: Arguments About Arguments"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-71	1048585	19	3	2026-12-23 12:25:06	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Finocchiaro: Arguments About Arguments," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-20 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-20.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Finocchiaro: Arguments About Arguments"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
-72	1048585	19	3	2026-12-23 12:25:07	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Zita Woods:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Finocchiaro: Arguments About Arguments".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+1	1048585	1	17	2026-12-25 12:09:57	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Alan Mwandenga" <amwandenga@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Alan Mwandenga:<br />\n<br />\nThank you for submitting the manuscript, &quot;Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/1' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a><br />\nUsername: amwandenga<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+2	1048585	1	3	2026-12-25 12:10:04	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence"<br><br></p>\r\n<p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+3	1048585	1	3	2026-12-25 12:10:07	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence"<br><br></p>\r\n<p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+4	1048585	1	3	2026-12-25 12:10:11	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence"<br><br></p>\r\n<p>The signaling theory suggests that dividends signal future prospects of a firm. However, recent empirical evidence from the US and the Uk does not offer a conclusive evidence on this issue. There are conflicting policy implications among financial economists so much that there is no practical dividend policy guidance to management, existing and potential investors in shareholding. Since corporate investment, financing and distribution decisions are a continuous function of management, the dividend decisions seem to rely on intuitive evaluation.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+5	1048585	1	3	2026-12-25 12:10:12	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Alan Mwandenga" <amwandenga@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Alan Mwandenga:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+6	1048585	1	3	2026-12-25 12:10:16	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Alan Mwandenga" <amwandenga@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Alan Mwandenga:<br><br>The editing of your submission, "Signalling Theory Dividends: A Review Of The Literature And Empirical Evidence," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">http://localhost/index.php/publicknowledge/authorDashboard/submission/1</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+7	1048585	2	18	2026-12-25 12:11:56	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Carlo Corino" <ccorino@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Carlo Corino:<br />\n<br />\nThank you for submitting the manuscript, &quot;The influence of lactation on the quantity and quality of cashmere production&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/2' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/2</a><br />\nUsername: ccorino<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+8	1048585	2	6	2026-12-25 12:12:08	805306372	"Minoti Inoue" <minoue@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Editor Recommendation	<p>Daniel Barnes, David Buskins, Stephanie Berardo:<br><br>The recommendation regarding the submission to Journal of Public Knowledge, "The influence of lactation on the quantity and quality of cashmere production" is: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+9	1048585	3	19	2026-12-25 12:12:21	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Catherine Kwantes:<br />\n<br />\nThank you for submitting the manuscript, &quot;The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/3' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/3</a><br />\nUsername: ckwantes<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+10	1048585	3	3	2026-12-25 12:12:28	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence"<br><br></p>\r\n<p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+11	1048585	3	3	2026-12-25 12:12:32	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=3</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence"<br><br></p>\r\n<p>Archival data from an attitude survey of employees in a single multinational organization were used to examine the degree to which national culture affects the nature of job satisfaction. Responses from nine countries were compiled to create a benchmark against which nations could be individually compared. Factor analysis revealed four factors: Organizational Communication, Organizational Efficiency/Effectiveness, Organizational Support, and Personal Benefit. Comparisons of factor structures indicated that Organizational Communication exhibited the most construct equivalence, and Personal Benefit the least. The most satisfied employees were those from China, and the least satisfied from Brazil, consistent with previous findings that individuals in collectivistic nations report higher satisfaction. The research findings suggest that national cultural context exerts an effect on the nature of job satisfaction.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+12	1048585	3	3	2026-12-25 12:12:33	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Catherine Kwantes" <ckwantes@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Catherine Kwantes:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "The Facets Of Job Satisfaction: A Nine-Nation Comparative Study Of Construct Equivalence".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+13	1048585	4	20	2026-12-25 12:12:48	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Craig Montgomerie" <cmontgomerie@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Craig Montgomerie:<br />\n<br />\nThank you for submitting the manuscript, &quot;Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/4' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/4</a><br />\nUsername: cmontgomerie<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+14	1048585	4	20	2026-12-25 12:12:48	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Mark Irvine" <mirvine@mailinator.com>	\N	\N	[JPKJPK] Submission Acknowledgement	Hello,<br />\n<br />\nCraig Montgomerie has submitted the manuscript, &quot;Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice&quot; to Journal of Public Knowledge. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+15	1048585	5	21	2026-12-25 12:12:56	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Diaga Diouf:<br />\n<br />\nThank you for submitting the manuscript, &quot;Genetic transformation of forest trees&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/5' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a><br />\nUsername: ddiouf<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+16	1048585	5	3	2026-12-25 12:13:03	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Genetic transformation of forest trees," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Genetic transformation of forest trees"<br><br></p>\r\n<p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+17	1048585	5	3	2026-12-25 12:13:06	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Genetic transformation of forest trees," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Genetic transformation of forest trees"<br><br></p>\r\n<p>In this review, the recent progress on genetic transformation of forest trees were discussed. Its described also, different applications of genetic engineering for improving forest trees or understanding the mechanisms governing genes expression in woody plants.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+18	1048585	5	3	2026-12-25 12:13:07	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Diaga Diouf:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Genetic transformation of forest trees".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+19	1048585	5	3	2026-12-25 12:13:11	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Diaga Diouf" <ddiouf@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Diaga Diouf:<br><br>The editing of your submission, "Genetic transformation of forest trees," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">http://localhost/index.php/publicknowledge/authorDashboard/submission/5</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+20	1048585	6	22	2026-12-25 12:13:25	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Dana Phillips:<br />\n<br />\nThank you for submitting the manuscript, &quot;Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/6' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/6</a><br />\nUsername: dphillips<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+21	1048585	6	3	2026-12-25 12:13:33	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement"<br><br></p>\r\n<p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+22	1048585	6	3	2026-12-25 12:13:36	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=6</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement"<br><br></p>\r\n<p>Robert Fogelin claims that interlocutors must share a framework of background beliefs and commitments in order to fruitfully pursue argument. I refute Fogelin’s claim by investigating more thoroughly the shared background required for productive argument. I find that this background consists not in any common beliefs regarding the topic at hand, but rather in certain shared pro-cedural commitments and competencies. I suggest that Fogelin and his supporters mistakenly view shared beliefs as part of the required background for productive argument because these procedural com-mitments become more difficult to uphold when people’s beliefs diverge widely regarding the topic at hand.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+23	1048585	6	3	2026-12-25 12:13:37	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Dana Phillips:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+24	1048585	6	3	2026-12-25 12:13:41	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dana Phillips" <dphillips@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Dana Phillips:<br><br>The editing of your submission, "Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/6">http://localhost/index.php/publicknowledge/authorDashboard/submission/6</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+25	1048585	7	23	2026-12-25 12:13:53	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Domatilia Sokoloff" <dsokoloff@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Domatilia Sokoloff:<br />\n<br />\nThank you for submitting the manuscript, &quot;Developing efficacy beliefs in the classroom&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/7' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/7</a><br />\nUsername: dsokoloff<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+26	1048585	7	3	2026-12-25 12:14:00	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Developing efficacy beliefs in the classroom," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Developing efficacy beliefs in the classroom"<br><br></p>\r\n<p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+27	1048585	7	3	2026-12-25 12:14:04	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Developing efficacy beliefs in the classroom," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Developing efficacy beliefs in the classroom"<br><br></p>\r\n<p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+28	1048585	7	3	2026-12-25 12:14:07	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Developing efficacy beliefs in the classroom," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Developing efficacy beliefs in the classroom"<br><br></p>\r\n<p>A major goal of education is to equip children with the knowledge, skills and self-belief to be confident and informed citizens - citizens who continue to see themselves as learners beyond graduation. This paper looks at the key role of nurturing efficacy beliefs in order to learn and participate in school and society. Research findings conducted within a social studies context are presented, showing how strategy instruction can enhance self-efficacy for learning. As part of this research, Creative Problem Solving (CPS) was taught to children as a means to motivate and support learning. It is shown that the use of CPS can have positive effects on self-efficacy for learning, and be a valuable framework to involve children in decision-making that leads to social action. Implications for enhancing self-efficacy and motivation to learn in the classroom are discussed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+29	1048585	7	8	2026-12-25 12:14:10	1073741829	"Paul Hudson" <phudson@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Developing efficacy beliefs in the classroom,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-22, if not before.<br />\n<br />\nPaul Hudson<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+30	1048585	8	24	2026-12-25 12:14:24	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Elinor Ostrom" <eostrom@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Elinor Ostrom:<br />\n<br />\nThank you for submitting the manuscript, &quot;Traditions and Trends in the Study of the Commons&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/8' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/8</a><br />\nUsername: eostrom<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+31	1048585	8	24	2026-12-25 12:14:24	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank van Laerhoven" <fvanlaerhoven@mailinator.com>	\N	\N	[JPKJPK] Submission Acknowledgement	Hello,<br />\n<br />\nElinor Ostrom has submitted the manuscript, &quot;Traditions and Trends in the Study of the Commons&quot; to Journal of Public Knowledge. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+32	1048585	9	25	2026-12-25 12:14:32	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>	\N	minoue@mailinator.com	[JPKJPK] Submission Acknowledgement	Fabio Paglieri:<br />\n<br />\nThank you for submitting the manuscript, &quot;Hansen &amp; Pinto: Reason Reclaimed&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/9' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/9</a><br />\nUsername: fpaglieri<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+33	1048585	9	3	2026-12-25 12:14:40	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hansen &amp; Pinto: Reason Reclaimed," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hansen &amp; Pinto: Reason Reclaimed"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+34	1048585	9	3	2026-12-25 12:14:44	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hansen &amp; Pinto: Reason Reclaimed," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=9</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hansen &amp; Pinto: Reason Reclaimed"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+35	1048585	9	3	2026-12-25 12:14:45	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Fabio Paglieri:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Hansen &amp; Pinto: Reason Reclaimed".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+36	1048585	9	3	2026-12-25 12:14:49	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Fabio Paglieri" <fpaglieri@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Fabio Paglieri:<br><br>The editing of your submission, "Hansen &amp; Pinto: Reason Reclaimed," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/9">http://localhost/index.php/publicknowledge/authorDashboard/submission/9</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+37	1048585	10	26	2026-12-25 12:15:03	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"John Novak" <jnovak@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	John Novak:<br />\n<br />\nThank you for submitting the manuscript, &quot;Condensing Water Availability Models to Focus on Specific Water Management Systems&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/10' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/10</a><br />\nUsername: jnovak<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+38	1048585	10	3	2026-12-25 12:15:11	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Condensing Water Availability Models to Focus on Specific Water Management Systems," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Condensing Water Availability Models to Focus on Specific Water Management Systems"<br><br></p>\r\n<p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+39	1048585	10	3	2026-12-25 12:15:14	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Condensing Water Availability Models to Focus on Specific Water Management Systems," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=10</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Condensing Water Availability Models to Focus on Specific Water Management Systems"<br><br></p>\r\n<p>The Texas Water Availability Modeling System is routinely applied in administration of the water rights permit system, regional and statewide planning, and an expanding variety of other endeavors. Modeling water management in the 23 river basins of the state reflects about 8,000 water right permits and 3,400 reservoirs. Datasets are necessarily large and complex to provide the decision-support capabilities for which the modeling system was developed. New modeling features are being added, and the different types of applications are growing. Certain applications are enhanced by simplifying the simulation input datasets to focus on particular water management systems. A methodology is presented for developing a condensed dataset for a selected reservoir system that reflects the impacts of all the water rights and accompanying reservoirs removed from the original complete dataset. A set of streamflows is developed that represents flows available to the selected system considering the effects of all the other water rights in the river basin contained in the original complete model input dataset that are not included in the condensed dataset. The methodology is applied to develop a condensed model of the Brazos River Authority reservoir system based on modifying the Texas Water Availability Modeling System dataset for the Brazos River Basin.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+40	1048585	10	9	2026-12-25 12:15:17	1073741829	"Aisla McCrae" <amccrae@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Condensing Water Availability Models to Focus on Specific Water Management Systems,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-22, if not before.<br />\n<br />\nAisla McCrae<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+41	1048585	10	10	2026-12-25 12:15:24	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Condensing Water Availability Models to Focus on Specific Water Management Systems,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-22, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+42	1048585	11	27	2026-12-25 12:15:38	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Karim Al-Khafaji" <kalkhafaji@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Karim Al-Khafaji:<br />\n<br />\nThank you for submitting the manuscript, &quot;Learning Sustainable Design through Service&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/11' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/11</a><br />\nUsername: kalkhafaji<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+43	1048585	11	27	2026-12-25 12:15:38	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Margaret Morse" <mmorse@mailinator.com>	\N	\N	[JPKJPK] Submission Acknowledgement	Hello,<br />\n<br />\nKarim Al-Khafaji has submitted the manuscript, &quot;Learning Sustainable Design through Service&quot; to Journal of Public Knowledge. <br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+44	1048585	12	28	2026-12-25 12:15:47	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Leo Christopher" <lchristopher@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Leo Christopher:<br />\n<br />\nThank you for submitting the manuscript, &quot;Sodium butyrate improves growth performance of weaned piglets during the first period after weaning&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/12' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/12</a><br />\nUsername: lchristopher<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+45	1048585	12	3	2026-12-25 12:15:56	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Sodium butyrate improves growth performance of weaned piglets during the first period after weaning," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Sodium butyrate improves growth performance of weaned piglets during the first period after weaning"<br><br></p>\r\n<p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+46	1048585	12	3	2026-12-25 12:15:59	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Sodium butyrate improves growth performance of weaned piglets during the first period after weaning," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Sodium butyrate improves growth performance of weaned piglets during the first period after weaning"<br><br></p>\r\n<p>The aim of this study was to assess the influence of long-term fat supplementation on the fatty acid profile of heavy pig adipose tissue. Fifty-four Large White barrows, averaging 25 kg LW, were randomized (matched weights) to one of three isoenergetic diets supplemented with either tallow (TA), maize oil (MO), or rapeseed oil (RO). The fats were supplement- ed at 3% as fed from 25 to 110 kg LW, and at 2.5 % from 110 kg to slaughtering. Following slaughter at about 160 kg LW, backfat samples were collected from ten animals per treatment and analyzed. Fatty acid composition of backfat close- ly reflected the fatty acid composition of the supplemented fats. The backfat of pigs fed TA had the highest saturated fatty acid content (SFA) (P&lt;0.01); those fed MO had the highest content in polyunsaturated fatty acid (PUFA) and the lowest in monounsaturated fatty acid (MUFA) content; those fed RO had the highest content of linolenic acid (C18:3) and cis 11- ecosenoic acid (C20:1). Only MO treatment had an effect on linoleic acid levels and the iodine value (IV) of backfat, result- ing in levels higher than those (IV = 70; C18:2 = 15%) accepted by the Parma Consortium for dry-cured ham. The IV and unsaturation index in both layers of subcutaneous backfat tissue differed significantly between treatments. These results show that long-term dietary supplementation with different fats changes the fatty acid profile of heavy pig adipose tissue. Supplementation with rapeseed oil increases the proportion of “healthy” fatty acids in pig fat, thereby improving the nutritional quality, however the effects on the technological quality of the fat must be carefully assessed.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+47	1048585	13	29	2026-12-25 12:16:08	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Lise Kumiega:<br />\n<br />\nThank you for submitting the manuscript, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/13' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/13</a><br />\nUsername: lkumiega<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+48	1048585	13	3	2026-12-25 12:16:17	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions"<br><br></p>\r\n<p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+49	1048585	13	3	2026-12-25 12:16:20	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions"<br><br></p>\r\n<p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+50	1048585	13	3	2026-12-25 12:16:24	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Adela Gallego:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions"<br><br></p>\r\n<p>The Edwards Aquifer serves as the primary water supply in South-Central Texas and is the source for several major springs. In developing a plan to protect endangered species immediately downstream of San Marcos Springs, questions have been raised regarding the established concept of a hydrologic divide between the San Antonio and Barton Springs segments of the Edwards Aquifer during drought conditions. To address these questions, a water-level data collection program and a hydrogeologic study was conducted. An analysis of groundwater-level data indicate that a groundwater divide exists in the vicinity of the surface drainage divide between Onion Creek and Blanco River during wet and normal hydrologic conditions. However, analysis of data collected during the 2009 drought suggests that the groundwater divide dissipated and no longer hydrologically separated the two segments. As a result, there is potential for groundwater to flow past San Marcos Springs toward Barton Springs during major droughts. The implications for this have bearings on the management and availability of groundwater in the Edwards Aquifer. Assessments of simulations from a numerical model suggest 5 cfs could be flowing past San Marcos toward Barton springs under drought conditions. The groundwater divide appears to be influenced by recharge along Onion Creek and Blanco River and appears to be vulnerable to extended periods of little or no recharge and extensive pumping in the vicinity of Kyle and Buda. The 2009 data set shows a very low gradient in the potentiometric surface between San Marcos Springs and Kyle with very little variation in levels between drought and non-drought periods. From Kyle toward Barton Springs, the potentiometric surface slopes significantly to the north and has dramatic changes in levels between drought and non-drought periods. The source and nature of the discontinuity of the change in potentiometric gradients and dynamic water level response at Kyle is unknown. Structural influences or hydraulic properties inherent in the aquifer could be the cause of this discontinuity and may also influence the degree of hydrologic connection between San Marcos and Barton Springs. Rapid population growth and increased water demands in the Kyle and Buda areas necessitates a continual groundwater level monitoring program between San Marcos Springs and Buda to provide data for future hydrogeologic and trend analyses.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+51	1048585	13	7	2026-12-25 12:16:27	1073741829	"Julie Janssen" <jjanssen@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-22, if not before.<br />\n<br />\nJulie Janssen<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+52	1048585	13	9	2026-12-25 12:16:34	1073741829	"Aisla McCrae" <amccrae@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-22, if not before.<br />\n<br />\nAisla McCrae<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+53	1048585	13	10	2026-12-25 12:16:42	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>, "Stephanie Berardo" <sberardo@mailinator.com>, "David Buskins" <dbuskins@mailinator.com>	\N	\N	[JPKJPK] Able to Review	Editors:<br />\n<br />\nI am able and willing to review the submission, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions,&quot; for Journal of Public Knowledge. Thank you for thinking of me, and I plan to have the review completed by its due date, 2027-01-22, if not before.<br />\n<br />\nAdela Gallego<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+54	1048585	13	3	2026-12-25 12:16:52	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Lise Kumiega" <lkumiega@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	Lise Kumiega:<br />\r\n<br />\r\nWe have reached a decision regarding your submission to Journal of Public Knowledge, &quot;Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions&quot;.<br />\r\n<br />\r\nOur decision is: Revisions Required<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+55	1048585	14	30	2026-12-25 12:17:01	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Patricia Daniel" <pdaniel@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Patricia Daniel:<br />\n<br />\nThank you for submitting the manuscript, &quot;Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/14' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/14</a><br />\nUsername: pdaniel<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+56	1048585	15	31	2026-12-25 12:17:09	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Rana Baiyewu:<br />\n<br />\nThank you for submitting the manuscript, &quot;Yam diseases and its management in Nigeria&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/15' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/15</a><br />\nUsername: rbaiyewu<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+57	1048585	15	3	2026-12-25 12:17:17	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Yam diseases and its management in Nigeria," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Yam diseases and its management in Nigeria"<br><br></p>\r\n<p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+58	1048585	15	3	2026-12-25 12:17:21	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Yam diseases and its management in Nigeria," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=15</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Yam diseases and its management in Nigeria"<br><br></p>\r\n<p>This review presents different diseases associated with yam and the management strategies employed in combating its menace in Nigeria. The field and storage diseases are presented, anthracnose is regarded as the most widely spread of all the field diseases, while yam mosaic virus disease is considered to cause the most severe losses in yams. Dry rot is considered as the most devastating of all the storage diseases of yam. Dry rot of yams alone causes a marked reduction in the quantity, marketable value and edible portions of tubers and those reductions are more severe in stored yams. The management strategies adopted and advocated for combating the field diseases includes the use of crop rotation, fallowing, planting of healthy material, the destruction of infected crop cultivars and the use of resistant cultivars. With regards to the storage diseases, the use of Tecto (Thiabendazole), locally made dry gins or wood ash before storage has been found to protect yam tubers against fungal infection in storage. Finally, processing of yam tubers into chips or cubes increases its shelf live for a period of between 6 months and one year.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+59	1048585	15	3	2026-12-25 12:17:22	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Rana Baiyewu:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Yam diseases and its management in Nigeria".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+60	1048585	15	3	2026-12-25 12:17:26	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Rana Baiyewu" <rbaiyewu@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Rana Baiyewu:<br><br>The editing of your submission, "Yam diseases and its management in Nigeria," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/15">http://localhost/index.php/publicknowledge/authorDashboard/submission/15</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+61	1048585	16	32	2026-12-25 12:17:38	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Rosanna Rossi" <rrossi@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Rosanna Rossi:<br />\n<br />\nThank you for submitting the manuscript, &quot;Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/16' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/16</a><br />\nUsername: rrossi<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+62	1048585	17	33	2026-12-25 12:17:47	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Vajiheh Karbasizaed:<br />\n<br />\nThank you for submitting the manuscript, &quot;Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/17' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/17</a><br />\nUsername: vkarbasizaed<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+63	1048585	17	3	2026-12-25 12:17:56	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Julie Janssen:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran"<br><br></p>\r\n<p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+64	1048585	17	3	2026-12-25 12:17:59	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran"<br><br></p>\r\n<p>The antimicrobial, heavy metal resistance patterns and plasmid profiles of Coliforms (Enterobacteriacea) isolated from nosocomial infections and healthy human faeces were compared. Fifteen of the 25 isolates from nosocomial infections were identified as Escherichia coli, and remaining as Kelebsiella pneumoniae. Seventy two percent of the strains isolated from nosocomial infections possess multiple resistance to antibiotics compared to 45% of strains from healthy human faeces. The difference between minimal inhibitory concentration (MIC) values of strains from clinical cases and from faeces for four heavy metals (Hg, Cu, Pb, Cd) was not significant. However most strains isolated from hospital were more tolerant to heavy metal than those from healthy persons. There was no consistent relationship between plasmid profile group and antimicrobial resistance pattern, although a conjugative plasmid (&gt;56.4 kb) encoding resistance to heavy metals and antibiotics was recovered from eight of the strains isolated from nosocomial infections. The results indicate multidrug-resistance coliforms as a potential cause of nosocomial infection in this region.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+65	1048585	17	3	2026-12-25 12:18:00	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Vajiheh Karbasizaed:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+66	1048585	17	3	2026-12-25 12:18:05	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Vajiheh Karbasizaed" <vkarbasizaed@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Vajiheh Karbasizaed:<br><br>The editing of your submission, "Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran," is complete. We are now sending it to production.<br><br>Submission URL: <a class="submissionUrl-style-class" href="http://localhost/index.php/publicknowledge/authorDashboard/submission/17">http://localhost/index.php/publicknowledge/authorDashboard/submission/17</a></p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+67	1048585	18	34	2026-12-25 12:19:01	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>	\N	dbuskins@mailinator.com, sberardo@mailinator.com	[JPKJPK] Submission Acknowledgement	Valerie Williamson:<br />\n<br />\nThank you for submitting the manuscript, &quot;Self-Organization in Multi-Level Institutions in Networked Environments&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/18' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/18</a><br />\nUsername: vwilliamson<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+68	1048585	18	3	2026-12-25 12:19:06	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Valerie Williamson" <vwilliamson@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Valerie Williamson:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Self-Organization in Multi-Level Institutions in Networked Environments".<br><br>Our decision is to: Decline Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+69	1048585	19	35	2026-12-25 12:19:13	\N	"Ramiro Vaca" <rvaca@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>	\N	minoue@mailinator.com	[JPKJPK] Submission Acknowledgement	Zita Woods:<br />\n<br />\nThank you for submitting the manuscript, &quot;Finocchiaro: Arguments About Arguments&quot; to Journal of Public Knowledge. With the online journal management system that we are using, you will be able to track its progress through the editorial process by logging in to the journal web site:<br />\n<br />\nSubmission URL: <a href='http://localhost/index.php/publicknowledge/authorDashboard/submission/19' class='submissionUrl-style-class'>http://localhost/index.php/publicknowledge/authorDashboard/submission/19</a><br />\nUsername: zwoods<br />\n<br />\nIf you have any questions, please contact me. Thank you for considering this journal as a venue for your work.<br />\n<br />\nRamiro Vaca<br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+70	1048585	19	3	2026-12-25 12:19:22	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Paul Hudson:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Finocchiaro: Arguments About Arguments," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Finocchiaro: Arguments About Arguments"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+71	1048585	19	3	2026-12-25 12:19:25	\N	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>	\N	\N	[JPKJPK] Article Review Request	<p>Aisla McCrae:<br><br>I believe that you would serve as an excellent reviewer of the manuscript, "Finocchiaro: Arguments About Arguments," which has been submitted to Journal of Public Knowledge. The submission's abstract is inserted below, and I hope that you will consider undertaking this important task for us.<br><br>Please log into the journal web site by 2027-01-22 to indicate whether you will undertake the review or not, as well as to access the submission and to record your review and recommendation. The web site is <a class="contextUrl-style-class" href="http://localhost/index.php/publicknowledge">http://localhost/index.php/publicknowledge</a><br><br>The review itself is due 2027-01-22.<br><br>If you do not have your username and password for the journal's web site, you can use this link to reset your password (which will then be emailed to you along with your username). <a class="passwordResetUrl-style-class" href="http://localhost/index.php/publicknowledge/login/lostPassword">http://localhost/index.php/publicknowledge/login/lostPassword</a><br><br>Submission URL: <a href='http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19' class='submissionReviewUrl-style-class'>http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=19</a><br><br>Thank you for considering this request.<br><br>Daniel Barnes<br>University of Melbourne<br>dbarnes@mailinator.com<br><br>"Finocchiaro: Arguments About Arguments"<br><br></p>\r\n<p>None.</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+72	1048585	19	3	2026-12-25 12:19:26	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Zita Woods" <zwoods@mailinator.com>	\N	\N	[JPKJPK] Editor Decision	<p>Zita Woods:<br><br>We have reached a decision regarding your submission to Journal of Public Knowledge, "Finocchiaro: Arguments About Arguments".<br><br>Our decision is to: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
 \.
 
 
@@ -5226,276 +5226,271 @@ COPY public.email_templates_settings (email_id, locale, setting_name, setting_va
 --
 
 COPY public.event_log (log_id, assoc_type, assoc_id, user_id, date_logged, event_type, message, is_translated) FROM stdin;
-1	1048585	1	17	2026-12-23 12:16:27	268435458	submission.event.general.metadataUpdated	0
-2	515	1	17	2026-12-23 12:16:28	1342177281	submission.event.fileUploaded	0
-3	1048585	1	17	2026-12-23 12:16:28	1342177288	submission.event.fileRevised	0
-4	515	1	17	2026-12-23 12:16:28	1342177296	submission.event.fileEdited	0
-5	1048585	1	17	2026-12-23 12:16:28	1342177296	submission.event.fileEdited	0
-6	1048585	1	17	2026-12-23 12:16:29	268435458	submission.event.general.metadataUpdated	0
-7	1048585	1	17	2026-12-23 12:16:30	268435457	submission.event.submissionSubmitted	0
-8	1048585	1	3	2026-12-23 12:16:33	805306371	log.editor.decision	0
-9	1048585	1	3	2026-12-23 12:16:36	1073741825	log.review.reviewerAssigned	0
-10	1048585	1	3	2026-12-23 12:16:39	1073741825	log.review.reviewerAssigned	0
-11	1048585	1	3	2026-12-23 12:16:43	1073741825	log.review.reviewerAssigned	0
-12	1048585	1	3	2026-12-23 12:16:44	805306371	log.editor.decision	0
-13	1048585	1	3	2026-12-23 12:16:46	268435459	submission.event.participantAdded	0
-14	1048585	1	3	2026-12-23 12:16:48	805306371	log.editor.decision	0
-15	1048585	1	3	2026-12-23 12:16:51	268435459	submission.event.participantAdded	0
-16	1048585	1	3	2026-12-23 12:16:53	268435459	submission.event.participantAdded	0
-17	1048585	1	3	2026-12-23 12:16:58	268435458	submission.event.general.metadataUpdated	0
-18	1048585	1	3	2026-12-23 12:17:00	268435458	submission.event.general.metadataUpdated	0
-19	1048585	1	3	2026-12-23 12:17:00	268435458	submission.event.general.metadataUpdated	0
-20	1048585	1	3	2026-12-23 12:17:02	268435458	submission.event.general.metadataUpdated	0
-21	1048585	1	3	2026-12-23 12:17:06	268435458	submission.event.general.metadataUpdated	0
-22	515	2	3	2026-12-23 12:17:09	1342177281	submission.event.fileUploaded	0
-23	1048585	1	3	2026-12-23 12:17:09	1342177288	submission.event.fileRevised	0
-24	515	2	3	2026-12-23 12:17:10	1342177296	submission.event.fileEdited	0
-25	1048585	1	3	2026-12-23 12:17:10	1342177296	submission.event.fileEdited	0
-26	1048585	1	3	2026-12-23 12:17:16	268435459	submission.event.participantAdded	0
-27	1048585	1	17	2026-12-23 12:17:21	268435458	submission.event.general.metadataUpdated	0
-28	1048585	1	3	2026-12-23 12:17:24	268435458	submission.event.general.metadataUpdated	0
-29	1048585	1	3	2026-12-23 12:17:25	268435462	publication.event.published	0
-30	1048585	1	3	2026-12-23 12:17:30	268435463	publication.event.unpublished	0
-31	1048585	1	3	2026-12-23 12:17:33	268435462	publication.event.published	0
-32	1048585	1	3	2026-12-23 12:17:35	268435458	submission.event.general.metadataUpdated	0
-33	515	3	3	2026-12-23 12:17:35	1342177281	submission.event.fileUploaded	0
-34	1048585	1	3	2026-12-23 12:17:35	1342177288	submission.event.fileRevised	0
-35	1048585	1	3	2026-12-23 12:17:35	268435464	publication.event.versionCreated	0
-36	1048585	1	3	2026-12-23 12:17:45	268435458	submission.event.general.metadataUpdated	0
-37	1048585	1	3	2026-12-23 12:17:49	268435458	submission.event.general.metadataUpdated	0
-38	1048585	1	3	2026-12-23 12:17:57	268435458	submission.event.general.metadataUpdated	0
-39	1048585	1	3	2026-12-23 12:17:58	268435462	publication.event.versionPublished	0
-40	1048585	1	3	2026-12-23 12:18:05	268435463	publication.event.versionUnpublished	0
-41	1048585	1	3	2026-12-23 12:18:09	268435459	submission.event.participantAdded	0
-42	1048585	1	3	2026-12-23 12:18:14	268435459	submission.event.participantAdded	0
-43	1048585	2	18	2026-12-23 12:18:20	268435458	submission.event.general.metadataUpdated	0
-44	515	4	18	2026-12-23 12:18:21	1342177281	submission.event.fileUploaded	0
-45	1048585	2	18	2026-12-23 12:18:21	1342177288	submission.event.fileRevised	0
-46	515	4	18	2026-12-23 12:18:21	1342177296	submission.event.fileEdited	0
-47	1048585	2	18	2026-12-23 12:18:21	1342177296	submission.event.fileEdited	0
-48	1048585	2	18	2026-12-23 12:18:23	268435458	submission.event.general.metadataUpdated	0
-49	1048585	2	18	2026-12-23 12:18:23	268435457	submission.event.submissionSubmitted	0
-50	1048585	2	3	2026-12-23 12:18:26	805306371	log.editor.decision	0
-51	1048585	2	3	2026-12-23 12:18:28	268435459	submission.event.participantAdded	0
-52	1048585	2	3	2026-12-23 12:18:31	268435458	submission.event.general.metadataUpdated	0
-53	1048585	2	6	2026-12-23 12:18:34	805306372	log.editor.recommendation	0
-54	1048585	3	19	2026-12-23 12:18:43	268435458	submission.event.general.metadataUpdated	0
-55	515	5	19	2026-12-23 12:18:44	1342177281	submission.event.fileUploaded	0
-56	1048585	3	19	2026-12-23 12:18:44	1342177288	submission.event.fileRevised	0
-57	515	5	19	2026-12-23 12:18:44	1342177296	submission.event.fileEdited	0
-58	1048585	3	19	2026-12-23 12:18:44	1342177296	submission.event.fileEdited	0
-59	1048585	3	19	2026-12-23 12:18:45	268435458	submission.event.general.metadataUpdated	0
-60	1048585	3	19	2026-12-23 12:18:46	268435457	submission.event.submissionSubmitted	0
-61	1048585	3	3	2026-12-23 12:18:49	805306371	log.editor.decision	0
-62	1048585	3	3	2026-12-23 12:18:53	1073741825	log.review.reviewerAssigned	0
-63	1048585	3	3	2026-12-23 12:18:56	1073741825	log.review.reviewerAssigned	0
-64	1048585	3	3	2026-12-23 12:18:57	805306371	log.editor.decision	0
-65	1048585	3	3	2026-12-23 12:18:59	268435459	submission.event.participantAdded	0
-66	1048585	4	20	2026-12-23 12:19:05	268435458	submission.event.general.metadataUpdated	0
-67	515	6	20	2026-12-23 12:19:05	1342177281	submission.event.fileUploaded	0
-68	1048585	4	20	2026-12-23 12:19:05	1342177288	submission.event.fileRevised	0
-69	515	6	20	2026-12-23 12:19:05	1342177296	submission.event.fileEdited	0
-70	1048585	4	20	2026-12-23 12:19:05	1342177296	submission.event.fileEdited	0
-71	1048585	4	20	2026-12-23 12:19:08	268435458	submission.event.general.metadataUpdated	0
-72	1048585	4	20	2026-12-23 12:19:09	268435458	submission.event.general.metadataUpdated	0
-73	1048585	4	20	2026-12-23 12:19:10	268435457	submission.event.submissionSubmitted	0
-74	1048585	5	21	2026-12-23 12:19:14	268435458	submission.event.general.metadataUpdated	0
-75	515	7	21	2026-12-23 12:19:15	1342177281	submission.event.fileUploaded	0
-76	1048585	5	21	2026-12-23 12:19:15	1342177288	submission.event.fileRevised	0
-77	515	7	21	2026-12-23 12:19:15	1342177296	submission.event.fileEdited	0
-78	1048585	5	21	2026-12-23 12:19:15	1342177296	submission.event.fileEdited	0
-79	1048585	5	21	2026-12-23 12:19:16	268435458	submission.event.general.metadataUpdated	0
-80	1048585	5	21	2026-12-23 12:19:17	268435457	submission.event.submissionSubmitted	0
-81	1048585	5	3	2026-12-23 12:19:20	805306371	log.editor.decision	0
-82	1048585	5	3	2026-12-23 12:19:24	1073741825	log.review.reviewerAssigned	0
-83	1048585	5	3	2026-12-23 12:19:27	1073741825	log.review.reviewerAssigned	0
-84	1048585	5	3	2026-12-23 12:19:28	805306371	log.editor.decision	0
-85	1048585	5	3	2026-12-23 12:19:30	268435459	submission.event.participantAdded	0
-86	1048585	5	3	2026-12-23 12:19:31	805306371	log.editor.decision	0
-87	1048585	5	3	2026-12-23 12:19:34	268435459	submission.event.participantAdded	0
-88	1048585	5	3	2026-12-23 12:19:36	268435459	submission.event.participantAdded	0
-89	1048585	6	22	2026-12-23 12:19:41	268435458	submission.event.general.metadataUpdated	0
-90	515	8	22	2026-12-23 12:19:42	1342177281	submission.event.fileUploaded	0
-91	1048585	6	22	2026-12-23 12:19:42	1342177288	submission.event.fileRevised	0
-92	515	8	22	2026-12-23 12:19:42	1342177296	submission.event.fileEdited	0
-93	1048585	6	22	2026-12-23 12:19:42	1342177296	submission.event.fileEdited	0
-94	1048585	6	22	2026-12-23 12:19:44	268435458	submission.event.general.metadataUpdated	0
-95	1048585	6	22	2026-12-23 12:19:44	268435457	submission.event.submissionSubmitted	0
-96	1048585	6	3	2026-12-23 12:19:47	805306371	log.editor.decision	0
-97	515	9	3	2026-12-23 12:19:47	1342177281	submission.event.fileUploaded	0
-98	1048585	6	3	2026-12-23 12:19:47	1342177288	submission.event.fileRevised	0
-99	1048585	6	3	2026-12-23 12:19:51	1073741825	log.review.reviewerAssigned	0
-100	1048585	6	3	2026-12-23 12:19:54	1073741825	log.review.reviewerAssigned	0
-101	1048585	6	3	2026-12-23 12:19:55	805306371	log.editor.decision	0
-102	1048585	6	3	2026-12-23 12:19:58	268435459	submission.event.participantAdded	0
-103	1048585	6	3	2026-12-23 12:19:59	805306371	log.editor.decision	0
-104	1048585	6	3	2026-12-23 12:20:01	268435459	submission.event.participantAdded	0
-105	1048585	7	23	2026-12-23 12:20:07	268435458	submission.event.general.metadataUpdated	0
-106	515	10	23	2026-12-23 12:20:07	1342177281	submission.event.fileUploaded	0
-107	1048585	7	23	2026-12-23 12:20:07	1342177288	submission.event.fileRevised	0
-108	515	10	23	2026-12-23 12:20:07	1342177296	submission.event.fileEdited	0
-109	1048585	7	23	2026-12-23 12:20:07	1342177296	submission.event.fileEdited	0
-110	1048585	7	23	2026-12-23 12:20:08	268435458	submission.event.general.metadataUpdated	0
-111	1048585	7	23	2026-12-23 12:20:09	268435457	submission.event.submissionSubmitted	0
-112	1048585	7	3	2026-12-23 12:20:12	805306371	log.editor.decision	0
-113	1048585	7	3	2026-12-23 12:20:16	1073741825	log.review.reviewerAssigned	0
-114	1048585	7	3	2026-12-23 12:20:19	1073741825	log.review.reviewerAssigned	0
-115	1048585	7	3	2026-12-23 12:20:22	1073741825	log.review.reviewerAssigned	0
-116	1048585	7	8	2026-12-23 12:20:25	1073741830	log.review.reviewAccepted	0
-117	1048585	7	8	2026-12-23 12:20:28	1073741848	log.review.reviewReady	0
-118	1048585	8	24	2026-12-23 12:20:33	268435458	submission.event.general.metadataUpdated	0
-119	515	11	24	2026-12-23 12:20:34	1342177281	submission.event.fileUploaded	0
-120	1048585	8	24	2026-12-23 12:20:34	1342177288	submission.event.fileRevised	0
-121	515	11	24	2026-12-23 12:20:34	1342177296	submission.event.fileEdited	0
-122	1048585	8	24	2026-12-23 12:20:34	1342177296	submission.event.fileEdited	0
-123	1048585	8	24	2026-12-23 12:20:37	268435458	submission.event.general.metadataUpdated	0
-124	1048585	8	24	2026-12-23 12:20:37	268435458	submission.event.general.metadataUpdated	0
-125	1048585	8	24	2026-12-23 12:20:38	268435457	submission.event.submissionSubmitted	0
-126	1048585	9	25	2026-12-23 12:20:43	268435458	submission.event.general.metadataUpdated	0
-127	515	12	25	2026-12-23 12:20:43	1342177281	submission.event.fileUploaded	0
-128	1048585	9	25	2026-12-23 12:20:43	1342177288	submission.event.fileRevised	0
-129	515	12	25	2026-12-23 12:20:44	1342177296	submission.event.fileEdited	0
-130	1048585	9	25	2026-12-23 12:20:44	1342177296	submission.event.fileEdited	0
-131	1048585	9	25	2026-12-23 12:20:45	268435458	submission.event.general.metadataUpdated	0
-132	1048585	9	25	2026-12-23 12:20:45	268435457	submission.event.submissionSubmitted	0
-133	1048585	9	3	2026-12-23 12:20:49	805306371	log.editor.decision	0
-134	1048585	9	3	2026-12-23 12:20:52	1073741825	log.review.reviewerAssigned	0
-135	1048585	9	3	2026-12-23 12:20:56	1073741825	log.review.reviewerAssigned	0
-136	1048585	9	3	2026-12-23 12:20:57	805306371	log.editor.decision	0
-137	1048585	9	3	2026-12-23 12:20:59	268435459	submission.event.participantAdded	0
-138	1048585	9	3	2026-12-23 12:21:00	805306371	log.editor.decision	0
-139	1048585	9	3	2026-12-23 12:21:03	268435459	submission.event.participantAdded	0
-140	1048585	10	26	2026-12-23 12:21:09	268435458	submission.event.general.metadataUpdated	0
-141	515	13	26	2026-12-23 12:21:10	1342177281	submission.event.fileUploaded	0
-142	1048585	10	26	2026-12-23 12:21:10	1342177288	submission.event.fileRevised	0
-143	515	13	26	2026-12-23 12:21:10	1342177296	submission.event.fileEdited	0
-144	1048585	10	26	2026-12-23 12:21:10	1342177296	submission.event.fileEdited	0
-145	1048585	10	26	2026-12-23 12:21:12	268435458	submission.event.general.metadataUpdated	0
-146	1048585	10	26	2026-12-23 12:21:12	268435457	submission.event.submissionSubmitted	0
-147	1048585	10	3	2026-12-23 12:21:16	805306371	log.editor.decision	0
-148	1048585	10	3	2026-12-23 12:21:20	1073741825	log.review.reviewerAssigned	0
-149	1048585	10	3	2026-12-23 12:21:23	1073741825	log.review.reviewerAssigned	0
-150	1048585	10	9	2026-12-23 12:21:26	1073741830	log.review.reviewAccepted	0
-151	1048585	10	9	2026-12-23 12:21:29	1073741848	log.review.reviewReady	0
-152	1048585	10	10	2026-12-23 12:21:32	1073741830	log.review.reviewAccepted	0
-153	1048585	10	10	2026-12-23 12:21:35	1073741848	log.review.reviewReady	0
-154	1048585	11	27	2026-12-23 12:21:40	268435458	submission.event.general.metadataUpdated	0
-155	515	14	27	2026-12-23 12:21:41	1342177281	submission.event.fileUploaded	0
-156	1048585	11	27	2026-12-23 12:21:41	1342177288	submission.event.fileRevised	0
-157	515	14	27	2026-12-23 12:21:41	1342177296	submission.event.fileEdited	0
-158	1048585	11	27	2026-12-23 12:21:41	1342177296	submission.event.fileEdited	0
-159	1048585	11	27	2026-12-23 12:21:43	268435458	submission.event.general.metadataUpdated	0
-160	1048585	11	27	2026-12-23 12:21:44	268435458	submission.event.general.metadataUpdated	0
-161	1048585	11	27	2026-12-23 12:21:45	268435457	submission.event.submissionSubmitted	0
-162	1048585	12	28	2026-12-23 12:21:50	268435458	submission.event.general.metadataUpdated	0
-163	515	15	28	2026-12-23 12:21:50	1342177281	submission.event.fileUploaded	0
-164	1048585	12	28	2026-12-23 12:21:50	1342177288	submission.event.fileRevised	0
-165	515	15	28	2026-12-23 12:21:50	1342177296	submission.event.fileEdited	0
-166	1048585	12	28	2026-12-23 12:21:50	1342177296	submission.event.fileEdited	0
-167	1048585	12	28	2026-12-23 12:21:52	268435458	submission.event.general.metadataUpdated	0
-168	1048585	12	28	2026-12-23 12:21:52	268435457	submission.event.submissionSubmitted	0
-169	1048585	12	3	2026-12-23 12:21:56	805306371	log.editor.decision	0
-170	1048585	12	3	2026-12-23 12:22:00	1073741825	log.review.reviewerAssigned	0
-171	1048585	12	3	2026-12-23 12:22:03	1073741825	log.review.reviewerAssigned	0
-172	1048585	13	29	2026-12-23 12:22:08	268435458	submission.event.general.metadataUpdated	0
-173	515	16	29	2026-12-23 12:22:09	1342177281	submission.event.fileUploaded	0
-174	1048585	13	29	2026-12-23 12:22:09	1342177288	submission.event.fileRevised	0
-175	515	16	29	2026-12-23 12:22:09	1342177296	submission.event.fileEdited	0
-176	1048585	13	29	2026-12-23 12:22:09	1342177296	submission.event.fileEdited	0
-177	1048585	13	29	2026-12-23 12:22:11	268435458	submission.event.general.metadataUpdated	0
-178	1048585	13	29	2026-12-23 12:22:11	268435457	submission.event.submissionSubmitted	0
-179	1048585	13	3	2026-12-23 12:22:15	805306371	log.editor.decision	0
-180	1048585	13	3	2026-12-23 12:22:19	1073741825	log.review.reviewerAssigned	0
-181	1048585	13	3	2026-12-23 12:22:22	1073741825	log.review.reviewerAssigned	0
-182	1048585	13	3	2026-12-23 12:22:26	1073741825	log.review.reviewerAssigned	0
-183	1048585	13	7	2026-12-23 12:22:29	1073741830	log.review.reviewAccepted	0
-184	1048585	13	7	2026-12-23 12:22:32	1073741848	log.review.reviewReady	0
-185	1048585	13	9	2026-12-23 12:22:35	1073741830	log.review.reviewAccepted	0
-186	1048585	13	9	2026-12-23 12:22:38	1073741848	log.review.reviewReady	0
-187	1048585	13	10	2026-12-23 12:22:41	1073741830	log.review.reviewAccepted	0
-188	1048585	13	10	2026-12-23 12:22:45	1073741848	log.review.reviewReady	0
-189	1048585	13	3	2026-12-23 12:22:50	805306371	log.editor.decision	0
-190	1048585	14	30	2026-12-23 12:22:55	268435458	submission.event.general.metadataUpdated	0
-191	515	17	30	2026-12-23 12:22:56	1342177281	submission.event.fileUploaded	0
-192	1048585	14	30	2026-12-23 12:22:56	1342177288	submission.event.fileRevised	0
-193	515	17	30	2026-12-23 12:22:56	1342177296	submission.event.fileEdited	0
-194	1048585	14	30	2026-12-23 12:22:56	1342177296	submission.event.fileEdited	0
-195	1048585	14	30	2026-12-23 12:22:57	268435458	submission.event.general.metadataUpdated	0
-196	1048585	14	30	2026-12-23 12:22:58	268435457	submission.event.submissionSubmitted	0
-197	1048585	15	31	2026-12-23 12:23:03	268435458	submission.event.general.metadataUpdated	0
-198	515	18	31	2026-12-23 12:23:03	1342177281	submission.event.fileUploaded	0
-199	1048585	15	31	2026-12-23 12:23:03	1342177288	submission.event.fileRevised	0
-200	515	18	31	2026-12-23 12:23:03	1342177296	submission.event.fileEdited	0
-201	1048585	15	31	2026-12-23 12:23:04	1342177296	submission.event.fileEdited	0
-202	1048585	15	31	2026-12-23 12:23:05	268435458	submission.event.general.metadataUpdated	0
-203	1048585	15	31	2026-12-23 12:23:05	268435457	submission.event.submissionSubmitted	0
-204	1048585	15	3	2026-12-23 12:23:09	805306371	log.editor.decision	0
-205	515	19	3	2026-12-23 12:23:09	1342177281	submission.event.fileUploaded	0
-206	1048585	15	3	2026-12-23 12:23:09	1342177288	submission.event.fileRevised	0
-207	1048585	15	3	2026-12-23 12:23:13	1073741825	log.review.reviewerAssigned	0
-208	1048585	15	3	2026-12-23 12:23:16	1073741825	log.review.reviewerAssigned	0
-209	1048585	15	3	2026-12-23 12:23:17	805306371	log.editor.decision	0
-210	1048585	15	3	2026-12-23 12:23:20	268435459	submission.event.participantAdded	0
-211	1048585	15	3	2026-12-23 12:23:21	805306371	log.editor.decision	0
-212	1048585	15	3	2026-12-23 12:23:24	268435459	submission.event.participantAdded	0
-213	1048585	16	32	2026-12-23 12:23:29	268435458	submission.event.general.metadataUpdated	0
-214	515	20	32	2026-12-23 12:23:29	1342177281	submission.event.fileUploaded	0
-215	1048585	16	32	2026-12-23 12:23:29	1342177288	submission.event.fileRevised	0
-216	515	20	32	2026-12-23 12:23:29	1342177296	submission.event.fileEdited	0
-217	1048585	16	32	2026-12-23 12:23:29	1342177296	submission.event.fileEdited	0
-218	1048585	16	32	2026-12-23 12:23:31	268435458	submission.event.general.metadataUpdated	0
-219	1048585	16	32	2026-12-23 12:23:32	268435457	submission.event.submissionSubmitted	0
-220	1048585	17	33	2026-12-23 12:23:37	268435458	submission.event.general.metadataUpdated	0
-221	515	21	33	2026-12-23 12:23:37	1342177281	submission.event.fileUploaded	0
-222	1048585	17	33	2026-12-23 12:23:37	1342177288	submission.event.fileRevised	0
-223	515	21	33	2026-12-23 12:23:37	1342177296	submission.event.fileEdited	0
-224	1048585	17	33	2026-12-23 12:23:37	1342177296	submission.event.fileEdited	0
-225	1048585	17	33	2026-12-23 12:23:39	268435458	submission.event.general.metadataUpdated	0
-226	1048585	17	33	2026-12-23 12:23:40	268435457	submission.event.submissionSubmitted	0
-227	1048585	17	3	2026-12-23 12:23:44	805306371	log.editor.decision	0
-228	515	22	3	2026-12-23 12:23:44	1342177281	submission.event.fileUploaded	0
-229	1048585	17	3	2026-12-23 12:23:44	1342177288	submission.event.fileRevised	0
-230	1048585	17	3	2026-12-23 12:23:48	1073741825	log.review.reviewerAssigned	0
-231	1048585	17	3	2026-12-23 12:23:51	1073741825	log.review.reviewerAssigned	0
-232	1048585	17	3	2026-12-23 12:23:52	805306371	log.editor.decision	0
-233	1048585	17	3	2026-12-23 12:23:54	268435459	submission.event.participantAdded	0
-234	1048585	17	3	2026-12-23 12:23:55	805306371	log.editor.decision	0
-235	1048585	17	3	2026-12-23 12:23:58	268435459	submission.event.participantAdded	0
-236	1048585	17	3	2026-12-23 12:24:00	268435459	submission.event.participantAdded	0
-237	515	23	3	2026-12-23 12:24:04	1342177281	submission.event.fileUploaded	0
-238	1048585	17	3	2026-12-23 12:24:04	1342177288	submission.event.fileRevised	0
-239	515	23	3	2026-12-23 12:24:04	1342177296	submission.event.fileEdited	0
-240	1048585	17	3	2026-12-23 12:24:04	1342177296	submission.event.fileEdited	0
-241	1048585	17	3	2026-12-23 12:24:09	268435458	submission.event.general.metadataUpdated	0
-242	1048585	17	3	2026-12-23 12:24:09	268435462	publication.event.scheduled	0
-243	1048585	17	3	2026-12-23 12:24:13	268435462	publication.event.published	0
-244	1048585	17	3	2026-12-23 12:24:17	268435463	publication.event.unpublished	0
-245	1048585	17	3	2026-12-23 12:24:18	268435462	publication.event.scheduled	0
-246	1048585	17	3	2026-12-23 12:24:22	268435462	publication.event.published	0
-247	1048585	17	3	2026-12-23 12:24:27	268435463	publication.event.unpublished	0
-248	1048585	17	3	2026-12-23 12:24:27	268435458	submission.event.general.metadataUpdated	0
-249	1048585	17	3	2026-12-23 12:24:34	268435458	submission.event.general.metadataUpdated	0
-250	1048585	17	3	2026-12-23 12:24:34	268435462	publication.event.published	0
-251	1048585	18	34	2026-12-23 12:24:41	268435458	submission.event.general.metadataUpdated	0
-252	515	24	34	2026-12-23 12:24:42	1342177281	submission.event.fileUploaded	0
-253	1048585	18	34	2026-12-23 12:24:42	1342177288	submission.event.fileRevised	0
-254	515	24	34	2026-12-23 12:24:42	1342177296	submission.event.fileEdited	0
-255	1048585	18	34	2026-12-23 12:24:42	1342177296	submission.event.fileEdited	0
-256	1048585	18	34	2026-12-23 12:24:43	268435458	submission.event.general.metadataUpdated	0
-257	1048585	18	34	2026-12-23 12:24:44	268435457	submission.event.submissionSubmitted	0
-258	1048585	18	3	2026-12-23 12:24:48	805306371	log.editor.decision	0
-259	1048585	19	35	2026-12-23 12:24:52	268435458	submission.event.general.metadataUpdated	0
-260	515	25	35	2026-12-23 12:24:53	1342177281	submission.event.fileUploaded	0
-261	1048585	19	35	2026-12-23 12:24:53	1342177288	submission.event.fileRevised	0
-262	515	25	35	2026-12-23 12:24:53	1342177296	submission.event.fileEdited	0
-263	1048585	19	35	2026-12-23 12:24:53	1342177296	submission.event.fileEdited	0
-264	1048585	19	35	2026-12-23 12:24:54	268435458	submission.event.general.metadataUpdated	0
-265	1048585	19	35	2026-12-23 12:24:55	268435457	submission.event.submissionSubmitted	0
-266	1048585	19	3	2026-12-23 12:24:59	805306371	log.editor.decision	0
-267	1048585	19	3	2026-12-23 12:25:03	1073741825	log.review.reviewerAssigned	0
-268	1048585	19	3	2026-12-23 12:25:06	1073741825	log.review.reviewerAssigned	0
-269	1048585	19	3	2026-12-23 12:25:07	805306371	log.editor.decision	0
-270	1048585	19	3	2026-12-23 12:25:10	268435459	submission.event.participantAdded	0
+1	1048585	1	17	2026-12-25 12:09:54	268435458	submission.event.general.metadataUpdated	0
+2	515	1	17	2026-12-25 12:09:55	1342177281	submission.event.fileUploaded	0
+3	1048585	1	17	2026-12-25 12:09:55	1342177288	submission.event.fileRevised	0
+4	515	1	17	2026-12-25 12:09:55	1342177296	submission.event.fileEdited	0
+5	1048585	1	17	2026-12-25 12:09:55	1342177296	submission.event.fileEdited	0
+6	1048585	1	17	2026-12-25 12:09:56	268435458	submission.event.general.metadataUpdated	0
+7	1048585	1	17	2026-12-25 12:09:57	268435457	submission.event.submissionSubmitted	0
+8	1048585	1	3	2026-12-25 12:10:00	805306371	log.editor.decision	0
+9	1048585	1	3	2026-12-25 12:10:04	1073741825	log.review.reviewerAssigned	0
+10	1048585	1	3	2026-12-25 12:10:07	1073741825	log.review.reviewerAssigned	0
+11	1048585	1	3	2026-12-25 12:10:11	1073741825	log.review.reviewerAssigned	0
+12	1048585	1	3	2026-12-25 12:10:12	805306371	log.editor.decision	0
+13	1048585	1	3	2026-12-25 12:10:15	268435459	submission.event.participantAdded	0
+14	1048585	1	3	2026-12-25 12:10:16	805306371	log.editor.decision	0
+15	1048585	1	3	2026-12-25 12:10:19	268435459	submission.event.participantAdded	0
+16	1048585	1	3	2026-12-25 12:10:21	268435459	submission.event.participantAdded	0
+17	1048585	1	3	2026-12-25 12:10:26	268435458	submission.event.general.metadataUpdated	0
+18	1048585	1	3	2026-12-25 12:10:28	268435458	submission.event.general.metadataUpdated	0
+19	1048585	1	3	2026-12-25 12:10:28	268435458	submission.event.general.metadataUpdated	0
+20	1048585	1	3	2026-12-25 12:10:30	268435458	submission.event.general.metadataUpdated	0
+21	1048585	1	3	2026-12-25 12:10:34	268435458	submission.event.general.metadataUpdated	0
+22	515	2	3	2026-12-25 12:10:38	1342177281	submission.event.fileUploaded	0
+23	1048585	1	3	2026-12-25 12:10:38	1342177288	submission.event.fileRevised	0
+24	515	2	3	2026-12-25 12:10:38	1342177296	submission.event.fileEdited	0
+25	1048585	1	3	2026-12-25 12:10:38	1342177296	submission.event.fileEdited	0
+26	1048585	1	3	2026-12-25 12:10:45	268435459	submission.event.participantAdded	0
+27	1048585	1	17	2026-12-25 12:10:50	268435458	submission.event.general.metadataUpdated	0
+28	1048585	1	3	2026-12-25 12:10:54	268435458	submission.event.general.metadataUpdated	0
+29	1048585	1	3	2026-12-25 12:10:54	268435462	publication.event.published	0
+30	1048585	1	3	2026-12-25 12:11:00	268435463	publication.event.unpublished	0
+31	1048585	1	3	2026-12-25 12:11:03	268435462	publication.event.published	0
+32	1048585	1	3	2026-12-25 12:11:05	268435458	submission.event.general.metadataUpdated	0
+33	515	3	3	2026-12-25 12:11:05	1342177281	submission.event.fileUploaded	0
+34	1048585	1	3	2026-12-25 12:11:05	1342177288	submission.event.fileRevised	0
+35	1048585	1	3	2026-12-25 12:11:05	268435464	publication.event.versionCreated	0
+36	1048585	1	3	2026-12-25 12:11:15	268435458	submission.event.general.metadataUpdated	0
+37	1048585	1	3	2026-12-25 12:11:19	268435458	submission.event.general.metadataUpdated	0
+38	1048585	1	3	2026-12-25 12:11:28	268435458	submission.event.general.metadataUpdated	0
+39	1048585	1	3	2026-12-25 12:11:28	268435462	publication.event.versionPublished	0
+40	1048585	1	3	2026-12-25 12:11:35	268435463	publication.event.versionUnpublished	0
+41	1048585	1	3	2026-12-25 12:11:39	268435459	submission.event.participantAdded	0
+42	1048585	1	3	2026-12-25 12:11:45	268435459	submission.event.participantAdded	0
+43	1048585	2	18	2026-12-25 12:11:53	268435458	submission.event.general.metadataUpdated	0
+44	515	4	18	2026-12-25 12:11:53	1342177281	submission.event.fileUploaded	0
+45	1048585	2	18	2026-12-25 12:11:53	1342177288	submission.event.fileRevised	0
+46	515	4	18	2026-12-25 12:11:53	1342177296	submission.event.fileEdited	0
+47	1048585	2	18	2026-12-25 12:11:53	1342177296	submission.event.fileEdited	0
+48	1048585	2	18	2026-12-25 12:11:55	268435458	submission.event.general.metadataUpdated	0
+49	1048585	2	18	2026-12-25 12:11:56	268435457	submission.event.submissionSubmitted	0
+50	1048585	2	3	2026-12-25 12:11:59	805306371	log.editor.decision	0
+51	1048585	2	3	2026-12-25 12:12:02	268435459	submission.event.participantAdded	0
+52	1048585	2	3	2026-12-25 12:12:04	268435458	submission.event.general.metadataUpdated	0
+53	1048585	2	6	2026-12-25 12:12:08	805306372	log.editor.recommendation	0
+54	1048585	3	19	2026-12-25 12:12:18	268435458	submission.event.general.metadataUpdated	0
+55	515	5	19	2026-12-25 12:12:18	1342177281	submission.event.fileUploaded	0
+56	1048585	3	19	2026-12-25 12:12:18	1342177288	submission.event.fileRevised	0
+57	515	5	19	2026-12-25 12:12:19	1342177296	submission.event.fileEdited	0
+58	1048585	3	19	2026-12-25 12:12:19	1342177296	submission.event.fileEdited	0
+59	1048585	3	19	2026-12-25 12:12:20	268435458	submission.event.general.metadataUpdated	0
+60	1048585	3	19	2026-12-25 12:12:21	268435457	submission.event.submissionSubmitted	0
+61	1048585	3	3	2026-12-25 12:12:24	805306371	log.editor.decision	0
+62	1048585	3	3	2026-12-25 12:12:28	1073741825	log.review.reviewerAssigned	0
+63	1048585	3	3	2026-12-25 12:12:31	1073741825	log.review.reviewerAssigned	0
+64	1048585	3	3	2026-12-25 12:12:33	805306371	log.editor.decision	0
+65	1048585	3	3	2026-12-25 12:12:36	268435459	submission.event.participantAdded	0
+66	1048585	4	20	2026-12-25 12:12:41	268435458	submission.event.general.metadataUpdated	0
+67	515	6	20	2026-12-25 12:12:42	1342177281	submission.event.fileUploaded	0
+68	1048585	4	20	2026-12-25 12:12:42	1342177288	submission.event.fileRevised	0
+69	515	6	20	2026-12-25 12:12:42	1342177296	submission.event.fileEdited	0
+70	1048585	4	20	2026-12-25 12:12:42	1342177296	submission.event.fileEdited	0
+71	1048585	4	20	2026-12-25 12:12:45	268435458	submission.event.general.metadataUpdated	0
+72	1048585	4	20	2026-12-25 12:12:46	268435458	submission.event.general.metadataUpdated	0
+73	1048585	4	20	2026-12-25 12:12:48	268435457	submission.event.submissionSubmitted	0
+74	1048585	5	21	2026-12-25 12:12:53	268435458	submission.event.general.metadataUpdated	0
+75	515	7	21	2026-12-25 12:12:53	1342177281	submission.event.fileUploaded	0
+76	1048585	5	21	2026-12-25 12:12:53	1342177288	submission.event.fileRevised	0
+77	515	7	21	2026-12-25 12:12:54	1342177296	submission.event.fileEdited	0
+78	1048585	5	21	2026-12-25 12:12:54	1342177296	submission.event.fileEdited	0
+79	1048585	5	21	2026-12-25 12:12:55	268435458	submission.event.general.metadataUpdated	0
+80	1048585	5	21	2026-12-25 12:12:56	268435457	submission.event.submissionSubmitted	0
+81	1048585	5	3	2026-12-25 12:12:59	805306371	log.editor.decision	0
+82	1048585	5	3	2026-12-25 12:13:03	1073741825	log.review.reviewerAssigned	0
+83	1048585	5	3	2026-12-25 12:13:06	1073741825	log.review.reviewerAssigned	0
+84	1048585	5	3	2026-12-25 12:13:07	805306371	log.editor.decision	0
+85	1048585	5	3	2026-12-25 12:13:10	268435459	submission.event.participantAdded	0
+86	1048585	5	3	2026-12-25 12:13:11	805306371	log.editor.decision	0
+87	1048585	5	3	2026-12-25 12:13:14	268435459	submission.event.participantAdded	0
+88	1048585	5	3	2026-12-25 12:13:16	268435459	submission.event.participantAdded	0
+89	1048585	6	22	2026-12-25 12:13:22	268435458	submission.event.general.metadataUpdated	0
+90	515	8	22	2026-12-25 12:13:23	1342177281	submission.event.fileUploaded	0
+91	1048585	6	22	2026-12-25 12:13:23	1342177288	submission.event.fileRevised	0
+92	515	8	22	2026-12-25 12:13:23	1342177296	submission.event.fileEdited	0
+93	1048585	6	22	2026-12-25 12:13:23	1342177296	submission.event.fileEdited	0
+94	1048585	6	22	2026-12-25 12:13:25	268435458	submission.event.general.metadataUpdated	0
+95	1048585	6	22	2026-12-25 12:13:25	268435457	submission.event.submissionSubmitted	0
+96	1048585	6	3	2026-12-25 12:13:29	805306371	log.editor.decision	0
+97	1048585	6	3	2026-12-25 12:13:33	1073741825	log.review.reviewerAssigned	0
+98	1048585	6	3	2026-12-25 12:13:36	1073741825	log.review.reviewerAssigned	0
+99	1048585	6	3	2026-12-25 12:13:37	805306371	log.editor.decision	0
+100	1048585	6	3	2026-12-25 12:13:40	268435459	submission.event.participantAdded	0
+101	1048585	6	3	2026-12-25 12:13:41	805306371	log.editor.decision	0
+102	1048585	6	3	2026-12-25 12:13:44	268435459	submission.event.participantAdded	0
+103	1048585	7	23	2026-12-25 12:13:50	268435458	submission.event.general.metadataUpdated	0
+104	515	9	23	2026-12-25 12:13:51	1342177281	submission.event.fileUploaded	0
+105	1048585	7	23	2026-12-25 12:13:51	1342177288	submission.event.fileRevised	0
+106	515	9	23	2026-12-25 12:13:51	1342177296	submission.event.fileEdited	0
+107	1048585	7	23	2026-12-25 12:13:51	1342177296	submission.event.fileEdited	0
+108	1048585	7	23	2026-12-25 12:13:52	268435458	submission.event.general.metadataUpdated	0
+109	1048585	7	23	2026-12-25 12:13:53	268435457	submission.event.submissionSubmitted	0
+110	1048585	7	3	2026-12-25 12:13:56	805306371	log.editor.decision	0
+111	1048585	7	3	2026-12-25 12:14:00	1073741825	log.review.reviewerAssigned	0
+112	1048585	7	3	2026-12-25 12:14:04	1073741825	log.review.reviewerAssigned	0
+113	1048585	7	3	2026-12-25 12:14:07	1073741825	log.review.reviewerAssigned	0
+114	1048585	7	8	2026-12-25 12:14:10	1073741830	log.review.reviewAccepted	0
+115	1048585	7	8	2026-12-25 12:14:14	1073741848	log.review.reviewReady	0
+116	1048585	8	24	2026-12-25 12:14:19	268435458	submission.event.general.metadataUpdated	0
+117	515	10	24	2026-12-25 12:14:20	1342177281	submission.event.fileUploaded	0
+118	1048585	8	24	2026-12-25 12:14:20	1342177288	submission.event.fileRevised	0
+119	515	10	24	2026-12-25 12:14:20	1342177296	submission.event.fileEdited	0
+120	1048585	8	24	2026-12-25 12:14:20	1342177296	submission.event.fileEdited	0
+121	1048585	8	24	2026-12-25 12:14:23	268435458	submission.event.general.metadataUpdated	0
+122	1048585	8	24	2026-12-25 12:14:23	268435458	submission.event.general.metadataUpdated	0
+123	1048585	8	24	2026-12-25 12:14:24	268435457	submission.event.submissionSubmitted	0
+124	1048585	9	25	2026-12-25 12:14:30	268435458	submission.event.general.metadataUpdated	0
+125	515	11	25	2026-12-25 12:14:30	1342177281	submission.event.fileUploaded	0
+126	1048585	9	25	2026-12-25 12:14:30	1342177288	submission.event.fileRevised	0
+127	515	11	25	2026-12-25 12:14:30	1342177296	submission.event.fileEdited	0
+128	1048585	9	25	2026-12-25 12:14:30	1342177296	submission.event.fileEdited	0
+129	1048585	9	25	2026-12-25 12:14:32	268435458	submission.event.general.metadataUpdated	0
+130	1048585	9	25	2026-12-25 12:14:32	268435457	submission.event.submissionSubmitted	0
+131	1048585	9	3	2026-12-25 12:14:36	805306371	log.editor.decision	0
+132	1048585	9	3	2026-12-25 12:14:40	1073741825	log.review.reviewerAssigned	0
+133	1048585	9	3	2026-12-25 12:14:44	1073741825	log.review.reviewerAssigned	0
+134	1048585	9	3	2026-12-25 12:14:45	805306371	log.editor.decision	0
+135	1048585	9	3	2026-12-25 12:14:48	268435459	submission.event.participantAdded	0
+136	1048585	9	3	2026-12-25 12:14:49	805306371	log.editor.decision	0
+137	1048585	9	3	2026-12-25 12:14:52	268435459	submission.event.participantAdded	0
+138	1048585	9	3	2026-12-25 12:14:54	268435459	submission.event.participantAdded	0
+139	1048585	10	26	2026-12-25 12:15:00	268435458	submission.event.general.metadataUpdated	0
+140	515	12	26	2026-12-25 12:15:00	1342177281	submission.event.fileUploaded	0
+141	1048585	10	26	2026-12-25 12:15:00	1342177288	submission.event.fileRevised	0
+142	515	12	26	2026-12-25 12:15:00	1342177296	submission.event.fileEdited	0
+143	1048585	10	26	2026-12-25 12:15:00	1342177296	submission.event.fileEdited	0
+144	1048585	10	26	2026-12-25 12:15:02	268435458	submission.event.general.metadataUpdated	0
+145	1048585	10	26	2026-12-25 12:15:03	268435457	submission.event.submissionSubmitted	0
+146	1048585	10	3	2026-12-25 12:15:07	805306371	log.editor.decision	0
+147	1048585	10	3	2026-12-25 12:15:11	1073741825	log.review.reviewerAssigned	0
+148	1048585	10	3	2026-12-25 12:15:14	1073741825	log.review.reviewerAssigned	0
+149	1048585	10	9	2026-12-25 12:15:17	1073741830	log.review.reviewAccepted	0
+150	1048585	10	9	2026-12-25 12:15:20	1073741848	log.review.reviewReady	0
+151	1048585	10	10	2026-12-25 12:15:24	1073741830	log.review.reviewAccepted	0
+152	1048585	10	10	2026-12-25 12:15:27	1073741848	log.review.reviewReady	0
+153	1048585	11	27	2026-12-25 12:15:33	268435458	submission.event.general.metadataUpdated	0
+154	515	13	27	2026-12-25 12:15:33	1342177281	submission.event.fileUploaded	0
+155	1048585	11	27	2026-12-25 12:15:33	1342177288	submission.event.fileRevised	0
+156	515	13	27	2026-12-25 12:15:34	1342177296	submission.event.fileEdited	0
+157	1048585	11	27	2026-12-25 12:15:34	1342177296	submission.event.fileEdited	0
+158	1048585	11	27	2026-12-25 12:15:37	268435458	submission.event.general.metadataUpdated	0
+159	1048585	11	27	2026-12-25 12:15:37	268435458	submission.event.general.metadataUpdated	0
+160	1048585	11	27	2026-12-25 12:15:38	268435457	submission.event.submissionSubmitted	0
+161	1048585	12	28	2026-12-25 12:15:43	268435458	submission.event.general.metadataUpdated	0
+162	515	14	28	2026-12-25 12:15:44	1342177281	submission.event.fileUploaded	0
+163	1048585	12	28	2026-12-25 12:15:44	1342177288	submission.event.fileRevised	0
+164	515	14	28	2026-12-25 12:15:44	1342177296	submission.event.fileEdited	0
+165	1048585	12	28	2026-12-25 12:15:44	1342177296	submission.event.fileEdited	0
+166	1048585	12	28	2026-12-25 12:15:46	268435458	submission.event.general.metadataUpdated	0
+167	1048585	12	28	2026-12-25 12:15:47	268435457	submission.event.submissionSubmitted	0
+168	1048585	12	3	2026-12-25 12:15:51	805306371	log.editor.decision	0
+169	1048585	12	3	2026-12-25 12:15:56	1073741825	log.review.reviewerAssigned	0
+170	1048585	12	3	2026-12-25 12:15:59	1073741825	log.review.reviewerAssigned	0
+171	1048585	13	29	2026-12-25 12:16:05	268435458	submission.event.general.metadataUpdated	0
+172	515	15	29	2026-12-25 12:16:06	1342177281	submission.event.fileUploaded	0
+173	1048585	13	29	2026-12-25 12:16:06	1342177288	submission.event.fileRevised	0
+174	515	15	29	2026-12-25 12:16:06	1342177296	submission.event.fileEdited	0
+175	1048585	13	29	2026-12-25 12:16:06	1342177296	submission.event.fileEdited	0
+176	1048585	13	29	2026-12-25 12:16:08	268435458	submission.event.general.metadataUpdated	0
+177	1048585	13	29	2026-12-25 12:16:08	268435457	submission.event.submissionSubmitted	0
+178	1048585	13	3	2026-12-25 12:16:13	805306371	log.editor.decision	0
+179	1048585	13	3	2026-12-25 12:16:17	1073741825	log.review.reviewerAssigned	0
+180	1048585	13	3	2026-12-25 12:16:20	1073741825	log.review.reviewerAssigned	0
+181	1048585	13	3	2026-12-25 12:16:24	1073741825	log.review.reviewerAssigned	0
+182	1048585	13	7	2026-12-25 12:16:27	1073741830	log.review.reviewAccepted	0
+183	1048585	13	7	2026-12-25 12:16:31	1073741848	log.review.reviewReady	0
+184	1048585	13	9	2026-12-25 12:16:34	1073741830	log.review.reviewAccepted	0
+185	1048585	13	9	2026-12-25 12:16:38	1073741848	log.review.reviewReady	0
+186	1048585	13	10	2026-12-25 12:16:42	1073741830	log.review.reviewAccepted	0
+187	1048585	13	10	2026-12-25 12:16:45	1073741848	log.review.reviewReady	0
+188	1048585	13	3	2026-12-25 12:16:52	805306371	log.editor.decision	0
+189	1048585	14	30	2026-12-25 12:16:57	268435458	submission.event.general.metadataUpdated	0
+190	515	16	30	2026-12-25 12:16:58	1342177281	submission.event.fileUploaded	0
+191	1048585	14	30	2026-12-25 12:16:58	1342177288	submission.event.fileRevised	0
+192	515	16	30	2026-12-25 12:16:58	1342177296	submission.event.fileEdited	0
+193	1048585	14	30	2026-12-25 12:16:58	1342177296	submission.event.fileEdited	0
+194	1048585	14	30	2026-12-25 12:17:00	268435458	submission.event.general.metadataUpdated	0
+195	1048585	14	30	2026-12-25 12:17:01	268435457	submission.event.submissionSubmitted	0
+196	1048585	15	31	2026-12-25 12:17:06	268435458	submission.event.general.metadataUpdated	0
+197	515	17	31	2026-12-25 12:17:07	1342177281	submission.event.fileUploaded	0
+198	1048585	15	31	2026-12-25 12:17:07	1342177288	submission.event.fileRevised	0
+199	515	17	31	2026-12-25 12:17:07	1342177296	submission.event.fileEdited	0
+200	1048585	15	31	2026-12-25 12:17:07	1342177296	submission.event.fileEdited	0
+201	1048585	15	31	2026-12-25 12:17:08	268435458	submission.event.general.metadataUpdated	0
+202	1048585	15	31	2026-12-25 12:17:09	268435457	submission.event.submissionSubmitted	0
+203	1048585	15	3	2026-12-25 12:17:13	805306371	log.editor.decision	0
+204	1048585	15	3	2026-12-25 12:17:17	1073741825	log.review.reviewerAssigned	0
+205	1048585	15	3	2026-12-25 12:17:21	1073741825	log.review.reviewerAssigned	0
+206	1048585	15	3	2026-12-25 12:17:22	805306371	log.editor.decision	0
+207	1048585	15	3	2026-12-25 12:17:25	268435459	submission.event.participantAdded	0
+208	1048585	15	3	2026-12-25 12:17:26	805306371	log.editor.decision	0
+209	1048585	15	3	2026-12-25 12:17:29	268435459	submission.event.participantAdded	0
+210	1048585	16	32	2026-12-25 12:17:35	268435458	submission.event.general.metadataUpdated	0
+211	515	18	32	2026-12-25 12:17:35	1342177281	submission.event.fileUploaded	0
+212	1048585	16	32	2026-12-25 12:17:35	1342177288	submission.event.fileRevised	0
+213	515	18	32	2026-12-25 12:17:36	1342177296	submission.event.fileEdited	0
+214	1048585	16	32	2026-12-25 12:17:36	1342177296	submission.event.fileEdited	0
+215	1048585	16	32	2026-12-25 12:17:37	268435458	submission.event.general.metadataUpdated	0
+216	1048585	16	32	2026-12-25 12:17:38	268435457	submission.event.submissionSubmitted	0
+217	1048585	17	33	2026-12-25 12:17:43	268435458	submission.event.general.metadataUpdated	0
+218	515	19	33	2026-12-25 12:17:44	1342177281	submission.event.fileUploaded	0
+219	1048585	17	33	2026-12-25 12:17:44	1342177288	submission.event.fileRevised	0
+220	515	19	33	2026-12-25 12:17:44	1342177296	submission.event.fileEdited	0
+221	1048585	17	33	2026-12-25 12:17:44	1342177296	submission.event.fileEdited	0
+222	1048585	17	33	2026-12-25 12:17:46	268435458	submission.event.general.metadataUpdated	0
+223	1048585	17	33	2026-12-25 12:17:47	268435457	submission.event.submissionSubmitted	0
+224	1048585	17	3	2026-12-25 12:17:52	805306371	log.editor.decision	0
+225	1048585	17	3	2026-12-25 12:17:56	1073741825	log.review.reviewerAssigned	0
+226	1048585	17	3	2026-12-25 12:17:59	1073741825	log.review.reviewerAssigned	0
+227	1048585	17	3	2026-12-25 12:18:00	805306371	log.editor.decision	0
+228	1048585	17	3	2026-12-25 12:18:03	268435459	submission.event.participantAdded	0
+229	1048585	17	3	2026-12-25 12:18:05	805306371	log.editor.decision	0
+230	1048585	17	3	2026-12-25 12:18:08	268435459	submission.event.participantAdded	0
+231	1048585	17	3	2026-12-25 12:18:10	268435459	submission.event.participantAdded	0
+232	515	20	3	2026-12-25 12:18:14	1342177281	submission.event.fileUploaded	0
+233	1048585	17	3	2026-12-25 12:18:14	1342177288	submission.event.fileRevised	0
+234	515	20	3	2026-12-25 12:18:15	1342177296	submission.event.fileEdited	0
+235	1048585	17	3	2026-12-25 12:18:15	1342177296	submission.event.fileEdited	0
+236	1048585	17	3	2026-12-25 12:18:20	268435458	submission.event.general.metadataUpdated	0
+237	1048585	17	3	2026-12-25 12:18:21	268435462	publication.event.scheduled	0
+238	1048585	17	3	2026-12-25 12:18:25	268435462	publication.event.published	0
+239	1048585	17	3	2026-12-25 12:18:30	268435463	publication.event.unpublished	0
+240	1048585	17	3	2026-12-25 12:18:30	268435462	publication.event.scheduled	0
+241	1048585	17	3	2026-12-25 12:18:35	268435462	publication.event.published	0
+242	1048585	17	3	2026-12-25 12:18:41	268435463	publication.event.unpublished	0
+243	1048585	17	3	2026-12-25 12:18:41	268435458	submission.event.general.metadataUpdated	0
+244	1048585	17	3	2026-12-25 12:18:49	268435458	submission.event.general.metadataUpdated	0
+245	1048585	17	3	2026-12-25 12:18:49	268435462	publication.event.published	0
+246	1048585	18	34	2026-12-25 12:18:58	268435458	submission.event.general.metadataUpdated	0
+247	515	21	34	2026-12-25 12:18:58	1342177281	submission.event.fileUploaded	0
+248	1048585	18	34	2026-12-25 12:18:58	1342177288	submission.event.fileRevised	0
+249	515	21	34	2026-12-25 12:18:58	1342177296	submission.event.fileEdited	0
+250	1048585	18	34	2026-12-25 12:18:58	1342177296	submission.event.fileEdited	0
+251	1048585	18	34	2026-12-25 12:19:00	268435458	submission.event.general.metadataUpdated	0
+252	1048585	18	34	2026-12-25 12:19:01	268435457	submission.event.submissionSubmitted	0
+253	1048585	18	3	2026-12-25 12:19:06	805306371	log.editor.decision	0
+254	1048585	19	35	2026-12-25 12:19:10	268435458	submission.event.general.metadataUpdated	0
+255	515	22	35	2026-12-25 12:19:11	1342177281	submission.event.fileUploaded	0
+256	1048585	19	35	2026-12-25 12:19:11	1342177288	submission.event.fileRevised	0
+257	515	22	35	2026-12-25 12:19:11	1342177296	submission.event.fileEdited	0
+258	1048585	19	35	2026-12-25 12:19:11	1342177296	submission.event.fileEdited	0
+259	1048585	19	35	2026-12-25 12:19:12	268435458	submission.event.general.metadataUpdated	0
+260	1048585	19	35	2026-12-25 12:19:13	268435457	submission.event.submissionSubmitted	0
+261	1048585	19	3	2026-12-25 12:19:18	805306371	log.editor.decision	0
+262	1048585	19	3	2026-12-25 12:19:22	1073741825	log.review.reviewerAssigned	0
+263	1048585	19	3	2026-12-25 12:19:25	1073741825	log.review.reviewerAssigned	0
+264	1048585	19	3	2026-12-25 12:19:26	805306371	log.editor.decision	0
+265	1048585	19	3	2026-12-25 12:19:30	268435459	submission.event.participantAdded	0
 \.
 
 
@@ -5814,672 +5809,636 @@ COPY public.event_log_settings (log_id, setting_name, setting_value, setting_typ
 96	editorName	Daniel Barnes	string
 96	submissionId	6	int
 96	decision	Send to Review	string
-97	fileStage	4	int
-97	sourceSubmissionFileId	8	int
-97	submissionFileId	9	int
-97	fileId	7	int
+97	reviewAssignmentId	8	string
+97	reviewerName	Julie Janssen	string
 97	submissionId	6	int
-97	originalFileName	Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement.pdf	string
-97	username	dbarnes	string
-98	fileStage	4	int
-98	submissionFileId	9	int
-98	fileId	7	int
+97	stageId	3	int
+97	round	1	int
+98	reviewAssignmentId	9	string
+98	reviewerName	Adela Gallego	string
 98	submissionId	6	int
-98	username	dbarnes	string
-98	name	Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement.pdf	string
-99	reviewAssignmentId	8	string
-99	reviewerName	Julie Janssen	string
+98	stageId	3	int
+98	round	1	int
+99	editorName	Daniel Barnes	string
 99	submissionId	6	int
-99	stageId	3	int
-99	round	1	int
-100	reviewAssignmentId	9	string
-100	reviewerName	Adela Gallego	string
-100	submissionId	6	int
-100	stageId	3	int
-100	round	1	int
+99	decision	Accept Submission	string
+100	name	Maria Fritz	string
+100	username	mfritz	string
+100	userGroupName	Copyeditor	string
 101	editorName	Daniel Barnes	string
 101	submissionId	6	int
-101	decision	Accept Submission	string
-102	name	Maria Fritz	string
-102	username	mfritz	string
-102	userGroupName	Copyeditor	string
-103	editorName	Daniel Barnes	string
-103	submissionId	6	int
-103	decision	Send To Production	string
-104	name	Graham Cox	string
-104	username	gcox	string
-104	userGroupName	Layout Editor	string
+101	decision	Send To Production	string
+102	name	Graham Cox	string
+102	username	gcox	string
+102	userGroupName	Layout Editor	string
+104	fileStage	2	int
+104	sourceSubmissionFileId	\N	string
+104	submissionFileId	9	int
+104	fileId	8	int
+104	submissionId	7	int
+104	originalFileName	Developing efficacy beliefs in the classroom.pdf	string
+104	username	dsokoloff	string
+105	fileStage	2	int
+105	submissionFileId	9	int
+105	fileId	8	int
+105	submissionId	7	int
+105	username	dsokoloff	string
+105	name	Developing efficacy beliefs in the classroom.pdf	string
 106	fileStage	2	int
 106	sourceSubmissionFileId	\N	string
-106	submissionFileId	10	int
+106	submissionFileId	9	int
 106	fileId	8	int
 106	submissionId	7	int
 106	originalFileName	Developing efficacy beliefs in the classroom.pdf	string
 106	username	dsokoloff	string
 107	fileStage	2	int
-107	submissionFileId	10	int
+107	sourceSubmissionFileId	\N	string
+107	submissionFileId	9	int
 107	fileId	8	int
 107	submissionId	7	int
 107	username	dsokoloff	string
+107	originalFileName	Developing efficacy beliefs in the classroom.pdf	string
 107	name	Developing efficacy beliefs in the classroom.pdf	string
-108	fileStage	2	int
-108	sourceSubmissionFileId	\N	string
-108	submissionFileId	10	int
-108	fileId	8	int
-108	submissionId	7	int
-108	originalFileName	Developing efficacy beliefs in the classroom.pdf	string
-108	username	dsokoloff	string
-109	fileStage	2	int
-109	sourceSubmissionFileId	\N	string
-109	submissionFileId	10	int
-109	fileId	8	int
-109	submissionId	7	int
-109	username	dsokoloff	string
-109	originalFileName	Developing efficacy beliefs in the classroom.pdf	string
-109	name	Developing efficacy beliefs in the classroom.pdf	string
-112	editorName	Daniel Barnes	string
+110	editorName	Daniel Barnes	string
+110	submissionId	7	int
+110	decision	Send to Review	string
+111	reviewAssignmentId	10	string
+111	reviewerName	Paul Hudson	string
+111	submissionId	7	int
+111	stageId	3	int
+111	round	1	int
+112	reviewAssignmentId	11	string
+112	reviewerName	Aisla McCrae	string
 112	submissionId	7	int
-112	decision	Send to Review	string
-113	reviewAssignmentId	10	string
-113	reviewerName	Paul Hudson	string
+112	stageId	3	int
+112	round	1	int
+113	reviewAssignmentId	12	string
+113	reviewerName	Adela Gallego	string
 113	submissionId	7	int
 113	stageId	3	int
 113	round	1	int
-114	reviewAssignmentId	11	string
-114	reviewerName	Aisla McCrae	string
+114	reviewAssignmentId	10	int
+114	reviewerName	Paul Hudson	string
 114	submissionId	7	int
-114	stageId	3	int
 114	round	1	int
-115	reviewAssignmentId	12	string
-115	reviewerName	Adela Gallego	string
+115	reviewAssignmentId	10	int
+115	reviewerName	Paul Hudson	string
 115	submissionId	7	int
-115	stageId	3	int
 115	round	1	int
-116	reviewAssignmentId	10	int
-116	reviewerName	Paul Hudson	string
-116	submissionId	7	int
-116	round	1	int
-117	reviewAssignmentId	10	int
-117	reviewerName	Paul Hudson	string
-117	submissionId	7	int
-117	round	1	int
+117	fileStage	2	int
+117	sourceSubmissionFileId	\N	string
+117	submissionFileId	10	int
+117	fileId	9	int
+117	submissionId	8	int
+117	originalFileName	Traditions and Trends in the Study of the Commons.pdf	string
+117	username	eostrom	string
+118	fileStage	2	int
+118	submissionFileId	10	int
+118	fileId	9	int
+118	submissionId	8	int
+118	username	eostrom	string
+118	name	Traditions and Trends in the Study of the Commons.pdf	string
 119	fileStage	2	int
 119	sourceSubmissionFileId	\N	string
-119	submissionFileId	11	int
+119	submissionFileId	10	int
 119	fileId	9	int
 119	submissionId	8	int
 119	originalFileName	Traditions and Trends in the Study of the Commons.pdf	string
 119	username	eostrom	string
 120	fileStage	2	int
-120	submissionFileId	11	int
+120	sourceSubmissionFileId	\N	string
+120	submissionFileId	10	int
 120	fileId	9	int
 120	submissionId	8	int
 120	username	eostrom	string
+120	originalFileName	Traditions and Trends in the Study of the Commons.pdf	string
 120	name	Traditions and Trends in the Study of the Commons.pdf	string
-121	fileStage	2	int
-121	sourceSubmissionFileId	\N	string
-121	submissionFileId	11	int
-121	fileId	9	int
-121	submissionId	8	int
-121	originalFileName	Traditions and Trends in the Study of the Commons.pdf	string
-121	username	eostrom	string
-122	fileStage	2	int
-122	sourceSubmissionFileId	\N	string
-122	submissionFileId	11	int
-122	fileId	9	int
-122	submissionId	8	int
-122	username	eostrom	string
-122	originalFileName	Traditions and Trends in the Study of the Commons.pdf	string
-122	name	Traditions and Trends in the Study of the Commons.pdf	string
+125	fileStage	2	int
+125	sourceSubmissionFileId	\N	string
+125	submissionFileId	11	int
+125	fileId	10	int
+125	submissionId	9	int
+125	originalFileName	Hansen & Pinto: Reason Reclaimed.pdf	string
+125	username	fpaglieri	string
+126	fileStage	2	int
+126	submissionFileId	11	int
+126	fileId	10	int
+126	submissionId	9	int
+126	username	fpaglieri	string
+126	name	Hansen & Pinto: Reason Reclaimed.pdf	string
 127	fileStage	2	int
 127	sourceSubmissionFileId	\N	string
-127	submissionFileId	12	int
+127	submissionFileId	11	int
 127	fileId	10	int
 127	submissionId	9	int
 127	originalFileName	Hansen & Pinto: Reason Reclaimed.pdf	string
 127	username	fpaglieri	string
 128	fileStage	2	int
-128	submissionFileId	12	int
+128	sourceSubmissionFileId	\N	string
+128	submissionFileId	11	int
 128	fileId	10	int
 128	submissionId	9	int
 128	username	fpaglieri	string
+128	originalFileName	Hansen & Pinto: Reason Reclaimed.pdf	string
 128	name	Hansen & Pinto: Reason Reclaimed.pdf	string
-129	fileStage	2	int
-129	sourceSubmissionFileId	\N	string
-129	submissionFileId	12	int
-129	fileId	10	int
-129	submissionId	9	int
-129	originalFileName	Hansen & Pinto: Reason Reclaimed.pdf	string
-129	username	fpaglieri	string
-130	fileStage	2	int
-130	sourceSubmissionFileId	\N	string
-130	submissionFileId	12	int
-130	fileId	10	int
-130	submissionId	9	int
-130	username	fpaglieri	string
-130	originalFileName	Hansen & Pinto: Reason Reclaimed.pdf	string
-130	name	Hansen & Pinto: Reason Reclaimed.pdf	string
-133	editorName	Daniel Barnes	string
+131	editorName	Daniel Barnes	string
+131	submissionId	9	int
+131	decision	Send to Review	string
+132	reviewAssignmentId	13	string
+132	reviewerName	Julie Janssen	string
+132	submissionId	9	int
+132	stageId	3	int
+132	round	1	int
+133	reviewAssignmentId	14	string
+133	reviewerName	Adela Gallego	string
 133	submissionId	9	int
-133	decision	Send to Review	string
-134	reviewAssignmentId	13	string
-134	reviewerName	Julie Janssen	string
+133	stageId	3	int
+133	round	1	int
+134	editorName	Daniel Barnes	string
 134	submissionId	9	int
-134	stageId	3	int
-134	round	1	int
-135	reviewAssignmentId	14	string
-135	reviewerName	Adela Gallego	string
-135	submissionId	9	int
-135	stageId	3	int
-135	round	1	int
+134	decision	Accept Submission	string
+135	name	Sarah Vogt	string
+135	username	svogt	string
+135	userGroupName	Copyeditor	string
 136	editorName	Daniel Barnes	string
 136	submissionId	9	int
-136	decision	Accept Submission	string
-137	name	Sarah Vogt	string
-137	username	svogt	string
-137	userGroupName	Copyeditor	string
-138	editorName	Daniel Barnes	string
-138	submissionId	9	int
-138	decision	Send To Production	string
-139	name	Stephen Hellier	string
-139	username	shellier	string
-139	userGroupName	Layout Editor	string
+136	decision	Send To Production	string
+137	name	Stephen Hellier	string
+137	username	shellier	string
+137	userGroupName	Layout Editor	string
+138	name	Sabine Kumar	string
+138	username	skumar	string
+138	userGroupName	Proofreader	string
+140	fileStage	2	int
+140	sourceSubmissionFileId	\N	string
+140	submissionFileId	12	int
+140	fileId	11	int
+140	submissionId	10	int
+140	originalFileName	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
+140	username	jnovak	string
 141	fileStage	2	int
-141	sourceSubmissionFileId	\N	string
-141	submissionFileId	13	int
+141	submissionFileId	12	int
 141	fileId	11	int
 141	submissionId	10	int
-141	originalFileName	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
 141	username	jnovak	string
+141	name	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
 142	fileStage	2	int
-142	submissionFileId	13	int
+142	sourceSubmissionFileId	\N	string
+142	submissionFileId	12	int
 142	fileId	11	int
 142	submissionId	10	int
+142	originalFileName	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
 142	username	jnovak	string
-142	name	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
 143	fileStage	2	int
 143	sourceSubmissionFileId	\N	string
-143	submissionFileId	13	int
+143	submissionFileId	12	int
 143	fileId	11	int
 143	submissionId	10	int
-143	originalFileName	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
 143	username	jnovak	string
-144	fileStage	2	int
-144	sourceSubmissionFileId	\N	string
-144	submissionFileId	13	int
-144	fileId	11	int
-144	submissionId	10	int
-144	username	jnovak	string
-144	originalFileName	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
-144	name	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
-147	editorName	Daniel Barnes	string
+143	originalFileName	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
+143	name	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
+146	editorName	Daniel Barnes	string
+146	submissionId	10	int
+146	decision	Send to Review	string
+147	reviewAssignmentId	15	string
+147	reviewerName	Aisla McCrae	string
 147	submissionId	10	int
-147	decision	Send to Review	string
-148	reviewAssignmentId	15	string
-148	reviewerName	Aisla McCrae	string
+147	stageId	3	int
+147	round	1	int
+148	reviewAssignmentId	16	string
+148	reviewerName	Adela Gallego	string
 148	submissionId	10	int
 148	stageId	3	int
 148	round	1	int
-149	reviewAssignmentId	16	string
-149	reviewerName	Adela Gallego	string
+149	reviewAssignmentId	15	int
+149	reviewerName	Aisla McCrae	string
 149	submissionId	10	int
-149	stageId	3	int
 149	round	1	int
 150	reviewAssignmentId	15	int
 150	reviewerName	Aisla McCrae	string
 150	submissionId	10	int
 150	round	1	int
-151	reviewAssignmentId	15	int
-151	reviewerName	Aisla McCrae	string
+151	reviewAssignmentId	16	int
+151	reviewerName	Adela Gallego	string
 151	submissionId	10	int
 151	round	1	int
 152	reviewAssignmentId	16	int
 152	reviewerName	Adela Gallego	string
 152	submissionId	10	int
 152	round	1	int
-153	reviewAssignmentId	16	int
-153	reviewerName	Adela Gallego	string
-153	submissionId	10	int
-153	round	1	int
+154	fileStage	2	int
+154	sourceSubmissionFileId	\N	string
+154	submissionFileId	13	int
+154	fileId	12	int
+154	submissionId	11	int
+154	originalFileName	Learning Sustainable Design through Service.pdf	string
+154	username	kalkhafaji	string
 155	fileStage	2	int
-155	sourceSubmissionFileId	\N	string
-155	submissionFileId	14	int
+155	submissionFileId	13	int
 155	fileId	12	int
 155	submissionId	11	int
-155	originalFileName	Learning Sustainable Design through Service.pdf	string
 155	username	kalkhafaji	string
+155	name	Learning Sustainable Design through Service.pdf	string
 156	fileStage	2	int
-156	submissionFileId	14	int
+156	sourceSubmissionFileId	\N	string
+156	submissionFileId	13	int
 156	fileId	12	int
 156	submissionId	11	int
+156	originalFileName	Learning Sustainable Design through Service.pdf	string
 156	username	kalkhafaji	string
-156	name	Learning Sustainable Design through Service.pdf	string
 157	fileStage	2	int
 157	sourceSubmissionFileId	\N	string
-157	submissionFileId	14	int
+157	submissionFileId	13	int
 157	fileId	12	int
 157	submissionId	11	int
-157	originalFileName	Learning Sustainable Design through Service.pdf	string
 157	username	kalkhafaji	string
-158	fileStage	2	int
-158	sourceSubmissionFileId	\N	string
-158	submissionFileId	14	int
-158	fileId	12	int
-158	submissionId	11	int
-158	username	kalkhafaji	string
-158	originalFileName	Learning Sustainable Design through Service.pdf	string
-158	name	Learning Sustainable Design through Service.pdf	string
+157	originalFileName	Learning Sustainable Design through Service.pdf	string
+157	name	Learning Sustainable Design through Service.pdf	string
+162	fileStage	2	int
+162	sourceSubmissionFileId	\N	string
+162	submissionFileId	14	int
+162	fileId	13	int
+162	submissionId	12	int
+162	originalFileName	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
+162	username	lchristopher	string
 163	fileStage	2	int
-163	sourceSubmissionFileId	\N	string
-163	submissionFileId	15	int
+163	submissionFileId	14	int
 163	fileId	13	int
 163	submissionId	12	int
-163	originalFileName	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
 163	username	lchristopher	string
+163	name	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
 164	fileStage	2	int
-164	submissionFileId	15	int
+164	sourceSubmissionFileId	\N	string
+164	submissionFileId	14	int
 164	fileId	13	int
 164	submissionId	12	int
+164	originalFileName	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
 164	username	lchristopher	string
-164	name	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
 165	fileStage	2	int
 165	sourceSubmissionFileId	\N	string
-165	submissionFileId	15	int
+165	submissionFileId	14	int
 165	fileId	13	int
 165	submissionId	12	int
-165	originalFileName	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
 165	username	lchristopher	string
-166	fileStage	2	int
-166	sourceSubmissionFileId	\N	string
-166	submissionFileId	15	int
-166	fileId	13	int
-166	submissionId	12	int
-166	username	lchristopher	string
-166	originalFileName	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
-166	name	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
-169	editorName	Daniel Barnes	string
+165	originalFileName	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
+165	name	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
+168	editorName	Daniel Barnes	string
+168	submissionId	12	int
+168	decision	Send to Review	string
+169	reviewAssignmentId	17	string
+169	reviewerName	Julie Janssen	string
 169	submissionId	12	int
-169	decision	Send to Review	string
-170	reviewAssignmentId	17	string
-170	reviewerName	Julie Janssen	string
+169	stageId	3	int
+169	round	1	int
+170	reviewAssignmentId	18	string
+170	reviewerName	Paul Hudson	string
 170	submissionId	12	int
 170	stageId	3	int
 170	round	1	int
-171	reviewAssignmentId	18	string
-171	reviewerName	Paul Hudson	string
-171	submissionId	12	int
-171	stageId	3	int
-171	round	1	int
+172	fileStage	2	int
+172	sourceSubmissionFileId	\N	string
+172	submissionFileId	15	int
+172	fileId	14	int
+172	submissionId	13	int
+172	originalFileName	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
+172	username	lkumiega	string
 173	fileStage	2	int
-173	sourceSubmissionFileId	\N	string
-173	submissionFileId	16	int
+173	submissionFileId	15	int
 173	fileId	14	int
 173	submissionId	13	int
-173	originalFileName	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
 173	username	lkumiega	string
+173	name	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
 174	fileStage	2	int
-174	submissionFileId	16	int
+174	sourceSubmissionFileId	\N	string
+174	submissionFileId	15	int
 174	fileId	14	int
 174	submissionId	13	int
+174	originalFileName	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
 174	username	lkumiega	string
-174	name	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
 175	fileStage	2	int
 175	sourceSubmissionFileId	\N	string
-175	submissionFileId	16	int
+175	submissionFileId	15	int
 175	fileId	14	int
 175	submissionId	13	int
-175	originalFileName	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
 175	username	lkumiega	string
-176	fileStage	2	int
-176	sourceSubmissionFileId	\N	string
-176	submissionFileId	16	int
-176	fileId	14	int
-176	submissionId	13	int
-176	username	lkumiega	string
-176	originalFileName	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
-176	name	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
-179	editorName	Daniel Barnes	string
+175	originalFileName	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
+175	name	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
+178	editorName	Daniel Barnes	string
+178	submissionId	13	int
+178	decision	Send to Review	string
+179	reviewAssignmentId	19	string
+179	reviewerName	Julie Janssen	string
 179	submissionId	13	int
-179	decision	Send to Review	string
-180	reviewAssignmentId	19	string
-180	reviewerName	Julie Janssen	string
+179	stageId	3	int
+179	round	1	int
+180	reviewAssignmentId	20	string
+180	reviewerName	Aisla McCrae	string
 180	submissionId	13	int
 180	stageId	3	int
 180	round	1	int
-181	reviewAssignmentId	20	string
-181	reviewerName	Aisla McCrae	string
+181	reviewAssignmentId	21	string
+181	reviewerName	Adela Gallego	string
 181	submissionId	13	int
 181	stageId	3	int
 181	round	1	int
-182	reviewAssignmentId	21	string
-182	reviewerName	Adela Gallego	string
+182	reviewAssignmentId	19	int
+182	reviewerName	Julie Janssen	string
 182	submissionId	13	int
-182	stageId	3	int
 182	round	1	int
 183	reviewAssignmentId	19	int
 183	reviewerName	Julie Janssen	string
 183	submissionId	13	int
 183	round	1	int
-184	reviewAssignmentId	19	int
-184	reviewerName	Julie Janssen	string
+184	reviewAssignmentId	20	int
+184	reviewerName	Aisla McCrae	string
 184	submissionId	13	int
 184	round	1	int
 185	reviewAssignmentId	20	int
 185	reviewerName	Aisla McCrae	string
 185	submissionId	13	int
 185	round	1	int
-186	reviewAssignmentId	20	int
-186	reviewerName	Aisla McCrae	string
+186	reviewAssignmentId	21	int
+186	reviewerName	Adela Gallego	string
 186	submissionId	13	int
 186	round	1	int
 187	reviewAssignmentId	21	int
 187	reviewerName	Adela Gallego	string
 187	submissionId	13	int
 187	round	1	int
-188	reviewAssignmentId	21	int
-188	reviewerName	Adela Gallego	string
+188	editorName	Daniel Barnes	string
 188	submissionId	13	int
-188	round	1	int
-189	editorName	Daniel Barnes	string
-189	submissionId	13	int
-189	decision	Request Revisions	string
+188	decision	Request Revisions	string
+190	fileStage	2	int
+190	sourceSubmissionFileId	\N	string
+190	submissionFileId	16	int
+190	fileId	15	int
+190	submissionId	14	int
+190	originalFileName	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
+190	username	pdaniel	string
 191	fileStage	2	int
-191	sourceSubmissionFileId	\N	string
-191	submissionFileId	17	int
+191	submissionFileId	16	int
 191	fileId	15	int
 191	submissionId	14	int
-191	originalFileName	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
 191	username	pdaniel	string
+191	name	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
 192	fileStage	2	int
-192	submissionFileId	17	int
+192	sourceSubmissionFileId	\N	string
+192	submissionFileId	16	int
 192	fileId	15	int
 192	submissionId	14	int
+192	originalFileName	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
 192	username	pdaniel	string
-192	name	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
 193	fileStage	2	int
 193	sourceSubmissionFileId	\N	string
-193	submissionFileId	17	int
+193	submissionFileId	16	int
 193	fileId	15	int
 193	submissionId	14	int
-193	originalFileName	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
 193	username	pdaniel	string
-194	fileStage	2	int
-194	sourceSubmissionFileId	\N	string
-194	submissionFileId	17	int
-194	fileId	15	int
-194	submissionId	14	int
-194	username	pdaniel	string
-194	originalFileName	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
-194	name	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
+193	originalFileName	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
+193	name	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
+197	fileStage	2	int
+197	sourceSubmissionFileId	\N	string
+197	submissionFileId	17	int
+197	fileId	16	int
+197	submissionId	15	int
+197	originalFileName	Yam diseases and its management in Nigeria.pdf	string
+197	username	rbaiyewu	string
 198	fileStage	2	int
-198	sourceSubmissionFileId	\N	string
-198	submissionFileId	18	int
+198	submissionFileId	17	int
 198	fileId	16	int
 198	submissionId	15	int
-198	originalFileName	Yam diseases and its management in Nigeria.pdf	string
 198	username	rbaiyewu	string
+198	name	Yam diseases and its management in Nigeria.pdf	string
 199	fileStage	2	int
-199	submissionFileId	18	int
+199	sourceSubmissionFileId	\N	string
+199	submissionFileId	17	int
 199	fileId	16	int
 199	submissionId	15	int
+199	originalFileName	Yam diseases and its management in Nigeria.pdf	string
 199	username	rbaiyewu	string
-199	name	Yam diseases and its management in Nigeria.pdf	string
 200	fileStage	2	int
 200	sourceSubmissionFileId	\N	string
-200	submissionFileId	18	int
+200	submissionFileId	17	int
 200	fileId	16	int
 200	submissionId	15	int
-200	originalFileName	Yam diseases and its management in Nigeria.pdf	string
 200	username	rbaiyewu	string
-201	fileStage	2	int
-201	sourceSubmissionFileId	\N	string
-201	submissionFileId	18	int
-201	fileId	16	int
-201	submissionId	15	int
-201	username	rbaiyewu	string
-201	originalFileName	Yam diseases and its management in Nigeria.pdf	string
-201	name	Yam diseases and its management in Nigeria.pdf	string
-204	editorName	Daniel Barnes	string
+200	originalFileName	Yam diseases and its management in Nigeria.pdf	string
+200	name	Yam diseases and its management in Nigeria.pdf	string
+203	editorName	Daniel Barnes	string
+203	submissionId	15	int
+203	decision	Send to Review	string
+204	reviewAssignmentId	22	string
+204	reviewerName	Paul Hudson	string
 204	submissionId	15	int
-204	decision	Send to Review	string
-205	fileStage	4	int
-205	sourceSubmissionFileId	18	int
-205	submissionFileId	19	int
-205	fileId	16	int
+204	stageId	3	int
+204	round	1	int
+205	reviewAssignmentId	23	string
+205	reviewerName	Aisla McCrae	string
 205	submissionId	15	int
-205	originalFileName	Yam diseases and its management in Nigeria.pdf	string
-205	username	dbarnes	string
-206	fileStage	4	int
-206	submissionFileId	19	int
-206	fileId	16	int
+205	stageId	3	int
+205	round	1	int
+206	editorName	Daniel Barnes	string
 206	submissionId	15	int
-206	username	dbarnes	string
-206	name	Yam diseases and its management in Nigeria.pdf	string
-207	reviewAssignmentId	22	string
-207	reviewerName	Paul Hudson	string
-207	submissionId	15	int
-207	stageId	3	int
-207	round	1	int
-208	reviewAssignmentId	23	string
-208	reviewerName	Aisla McCrae	string
+206	decision	Accept Submission	string
+207	name	Sarah Vogt	string
+207	username	svogt	string
+207	userGroupName	Copyeditor	string
+208	editorName	Daniel Barnes	string
 208	submissionId	15	int
-208	stageId	3	int
-208	round	1	int
-209	editorName	Daniel Barnes	string
-209	submissionId	15	int
-209	decision	Accept Submission	string
-210	name	Sarah Vogt	string
-210	username	svogt	string
-210	userGroupName	Copyeditor	string
-211	editorName	Daniel Barnes	string
-211	submissionId	15	int
-211	decision	Send To Production	string
-212	name	Stephen Hellier	string
-212	username	shellier	string
-212	userGroupName	Layout Editor	string
+208	decision	Send To Production	string
+209	name	Stephen Hellier	string
+209	username	shellier	string
+209	userGroupName	Layout Editor	string
+211	fileStage	2	int
+211	sourceSubmissionFileId	\N	string
+211	submissionFileId	18	int
+211	fileId	17	int
+211	submissionId	16	int
+211	originalFileName	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
+211	username	rrossi	string
+212	fileStage	2	int
+212	submissionFileId	18	int
+212	fileId	17	int
+212	submissionId	16	int
+212	username	rrossi	string
+212	name	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
+213	fileStage	2	int
+213	sourceSubmissionFileId	\N	string
+213	submissionFileId	18	int
+213	fileId	17	int
+213	submissionId	16	int
+213	originalFileName	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
+213	username	rrossi	string
 214	fileStage	2	int
 214	sourceSubmissionFileId	\N	string
-214	submissionFileId	20	int
+214	submissionFileId	18	int
 214	fileId	17	int
 214	submissionId	16	int
-214	originalFileName	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
 214	username	rrossi	string
-215	fileStage	2	int
-215	submissionFileId	20	int
-215	fileId	17	int
-215	submissionId	16	int
-215	username	rrossi	string
-215	name	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
-216	fileStage	2	int
-216	sourceSubmissionFileId	\N	string
-216	submissionFileId	20	int
-216	fileId	17	int
-216	submissionId	16	int
-216	originalFileName	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
-216	username	rrossi	string
-217	fileStage	2	int
-217	sourceSubmissionFileId	\N	string
-217	submissionFileId	20	int
-217	fileId	17	int
-217	submissionId	16	int
-217	username	rrossi	string
-217	originalFileName	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
-217	name	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
+214	originalFileName	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
+214	name	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
+218	fileStage	2	int
+218	sourceSubmissionFileId	\N	string
+218	submissionFileId	19	int
+218	fileId	18	int
+218	submissionId	17	int
+218	originalFileName	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
+218	username	vkarbasizaed	string
+219	fileStage	2	int
+219	submissionFileId	19	int
+219	fileId	18	int
+219	submissionId	17	int
+219	username	vkarbasizaed	string
+219	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
+220	fileStage	2	int
+220	sourceSubmissionFileId	\N	string
+220	submissionFileId	19	int
+220	fileId	18	int
+220	submissionId	17	int
+220	originalFileName	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
+220	username	vkarbasizaed	string
 221	fileStage	2	int
 221	sourceSubmissionFileId	\N	string
-221	submissionFileId	21	int
+221	submissionFileId	19	int
 221	fileId	18	int
 221	submissionId	17	int
-221	originalFileName	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
 221	username	vkarbasizaed	string
-222	fileStage	2	int
-222	submissionFileId	21	int
-222	fileId	18	int
-222	submissionId	17	int
-222	username	vkarbasizaed	string
-222	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
-223	fileStage	2	int
-223	sourceSubmissionFileId	\N	string
-223	submissionFileId	21	int
-223	fileId	18	int
-223	submissionId	17	int
-223	originalFileName	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
-223	username	vkarbasizaed	string
-224	fileStage	2	int
-224	sourceSubmissionFileId	\N	string
-224	submissionFileId	21	int
-224	fileId	18	int
+221	originalFileName	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
+221	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
+224	editorName	Daniel Barnes	string
 224	submissionId	17	int
-224	username	vkarbasizaed	string
-224	originalFileName	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
-224	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
+224	decision	Send to Review	string
+225	reviewAssignmentId	24	string
+225	reviewerName	Julie Janssen	string
+225	submissionId	17	int
+225	stageId	3	int
+225	round	1	int
+226	reviewAssignmentId	25	string
+226	reviewerName	Paul Hudson	string
+226	submissionId	17	int
+226	stageId	3	int
+226	round	1	int
 227	editorName	Daniel Barnes	string
 227	submissionId	17	int
-227	decision	Send to Review	string
-228	fileStage	4	int
-228	sourceSubmissionFileId	21	int
-228	submissionFileId	22	int
-228	fileId	18	int
-228	submissionId	17	int
-228	originalFileName	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
-228	username	dbarnes	string
-229	fileStage	4	int
-229	submissionFileId	22	int
-229	fileId	18	int
+227	decision	Accept Submission	string
+228	name	Maria Fritz	string
+228	username	mfritz	string
+228	userGroupName	Copyeditor	string
+229	editorName	Daniel Barnes	string
 229	submissionId	17	int
-229	username	dbarnes	string
-229	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
-230	reviewAssignmentId	24	string
-230	reviewerName	Julie Janssen	string
-230	submissionId	17	int
-230	stageId	3	int
-230	round	1	int
-231	reviewAssignmentId	25	string
-231	reviewerName	Paul Hudson	string
-231	submissionId	17	int
-231	stageId	3	int
-231	round	1	int
-232	editorName	Daniel Barnes	string
+229	decision	Send To Production	string
+230	name	Graham Cox	string
+230	username	gcox	string
+230	userGroupName	Layout Editor	string
+231	name	Catherine Turner	string
+231	username	cturner	string
+231	userGroupName	Proofreader	string
+232	fileStage	10	int
+232	sourceSubmissionFileId	\N	string
+232	submissionFileId	20	int
+232	fileId	19	int
 232	submissionId	17	int
-232	decision	Accept Submission	string
-233	name	Maria Fritz	string
-233	username	mfritz	string
-233	userGroupName	Copyeditor	string
-234	editorName	Daniel Barnes	string
+232	originalFileName	article.pdf	string
+232	username	dbarnes	string
+233	fileStage	10	int
+233	submissionFileId	20	int
+233	fileId	19	int
+233	submissionId	17	int
+233	username	dbarnes	string
+233	name	article.pdf	string
+234	fileStage	10	int
+234	sourceSubmissionFileId	\N	string
+234	submissionFileId	20	int
+234	fileId	19	int
 234	submissionId	17	int
-234	decision	Send To Production	string
-235	name	Graham Cox	string
-235	username	gcox	string
-235	userGroupName	Layout Editor	string
-236	name	Catherine Turner	string
-236	username	cturner	string
-236	userGroupName	Proofreader	string
-237	fileStage	10	int
-237	sourceSubmissionFileId	\N	string
-237	submissionFileId	23	int
-237	fileId	19	int
-237	submissionId	17	int
-237	originalFileName	article.pdf	string
-237	username	dbarnes	string
-238	fileStage	10	int
-238	submissionFileId	23	int
-238	fileId	19	int
-238	submissionId	17	int
-238	username	dbarnes	string
-238	name	article.pdf	string
-239	fileStage	10	int
-239	sourceSubmissionFileId	\N	string
-239	submissionFileId	23	int
-239	fileId	19	int
-239	submissionId	17	int
-239	originalFileName	article.pdf	string
-239	username	dbarnes	string
-240	fileStage	10	int
-240	sourceSubmissionFileId	\N	string
-240	submissionFileId	23	int
-240	fileId	19	int
-240	submissionId	17	int
-240	username	dbarnes	string
-240	originalFileName	article.pdf	string
-240	name	article.pdf	string
-252	fileStage	2	int
-252	sourceSubmissionFileId	\N	string
-252	submissionFileId	24	int
-252	fileId	20	int
-252	submissionId	18	int
-252	originalFileName	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
-252	username	vwilliamson	string
-253	fileStage	2	int
-253	submissionFileId	24	int
-253	fileId	20	int
+234	originalFileName	article.pdf	string
+234	username	dbarnes	string
+235	fileStage	10	int
+235	sourceSubmissionFileId	\N	string
+235	submissionFileId	20	int
+235	fileId	19	int
+235	submissionId	17	int
+235	username	dbarnes	string
+235	originalFileName	article.pdf	string
+235	name	article.pdf	string
+247	fileStage	2	int
+247	sourceSubmissionFileId	\N	string
+247	submissionFileId	21	int
+247	fileId	20	int
+247	submissionId	18	int
+247	originalFileName	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
+247	username	vwilliamson	string
+248	fileStage	2	int
+248	submissionFileId	21	int
+248	fileId	20	int
+248	submissionId	18	int
+248	username	vwilliamson	string
+248	name	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
+249	fileStage	2	int
+249	sourceSubmissionFileId	\N	string
+249	submissionFileId	21	int
+249	fileId	20	int
+249	submissionId	18	int
+249	originalFileName	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
+249	username	vwilliamson	string
+250	fileStage	2	int
+250	sourceSubmissionFileId	\N	string
+250	submissionFileId	21	int
+250	fileId	20	int
+250	submissionId	18	int
+250	username	vwilliamson	string
+250	originalFileName	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
+250	name	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
+253	editorName	Daniel Barnes	string
 253	submissionId	18	int
-253	username	vwilliamson	string
-253	name	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
-254	fileStage	2	int
-254	sourceSubmissionFileId	\N	string
-254	submissionFileId	24	int
-254	fileId	20	int
-254	submissionId	18	int
-254	originalFileName	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
-254	username	vwilliamson	string
+253	decision	Decline Submission	string
 255	fileStage	2	int
 255	sourceSubmissionFileId	\N	string
-255	submissionFileId	24	int
-255	fileId	20	int
-255	submissionId	18	int
-255	username	vwilliamson	string
-255	originalFileName	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
-255	name	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
-258	editorName	Daniel Barnes	string
-258	submissionId	18	int
-258	decision	Decline Submission	string
-260	fileStage	2	int
-260	sourceSubmissionFileId	\N	string
-260	submissionFileId	25	int
-260	fileId	21	int
-260	submissionId	19	int
-260	originalFileName	Finocchiaro: Arguments About Arguments.pdf	string
-260	username	zwoods	string
-261	fileStage	2	int
-261	submissionFileId	25	int
-261	fileId	21	int
+255	submissionFileId	22	int
+255	fileId	21	int
+255	submissionId	19	int
+255	originalFileName	Finocchiaro: Arguments About Arguments.pdf	string
+255	username	zwoods	string
+256	fileStage	2	int
+256	submissionFileId	22	int
+256	fileId	21	int
+256	submissionId	19	int
+256	username	zwoods	string
+256	name	Finocchiaro: Arguments About Arguments.pdf	string
+257	fileStage	2	int
+257	sourceSubmissionFileId	\N	string
+257	submissionFileId	22	int
+257	fileId	21	int
+257	submissionId	19	int
+257	originalFileName	Finocchiaro: Arguments About Arguments.pdf	string
+257	username	zwoods	string
+258	fileStage	2	int
+258	sourceSubmissionFileId	\N	string
+258	submissionFileId	22	int
+258	fileId	21	int
+258	submissionId	19	int
+258	username	zwoods	string
+258	originalFileName	Finocchiaro: Arguments About Arguments.pdf	string
+258	name	Finocchiaro: Arguments About Arguments.pdf	string
+261	editorName	Daniel Barnes	string
 261	submissionId	19	int
-261	username	zwoods	string
-261	name	Finocchiaro: Arguments About Arguments.pdf	string
-262	fileStage	2	int
-262	sourceSubmissionFileId	\N	string
-262	submissionFileId	25	int
-262	fileId	21	int
+261	decision	Send to Review	string
+262	reviewAssignmentId	26	string
+262	reviewerName	Paul Hudson	string
 262	submissionId	19	int
-262	originalFileName	Finocchiaro: Arguments About Arguments.pdf	string
-262	username	zwoods	string
-263	fileStage	2	int
-263	sourceSubmissionFileId	\N	string
-263	submissionFileId	25	int
-263	fileId	21	int
+262	stageId	3	int
+262	round	1	int
+263	reviewAssignmentId	27	string
+263	reviewerName	Aisla McCrae	string
 263	submissionId	19	int
-263	username	zwoods	string
-263	originalFileName	Finocchiaro: Arguments About Arguments.pdf	string
-263	name	Finocchiaro: Arguments About Arguments.pdf	string
-266	editorName	Daniel Barnes	string
-266	submissionId	19	int
-266	decision	Send to Review	string
-267	reviewAssignmentId	26	string
-267	reviewerName	Paul Hudson	string
-267	submissionId	19	int
-267	stageId	3	int
-267	round	1	int
-268	reviewAssignmentId	27	string
-268	reviewerName	Aisla McCrae	string
-268	submissionId	19	int
-268	stageId	3	int
-268	round	1	int
-269	editorName	Daniel Barnes	string
-269	submissionId	19	int
-269	decision	Accept Submission	string
-270	name	Sarah Vogt	string
-270	username	svogt	string
-270	userGroupName	Copyeditor	string
+263	stageId	3	int
+263	round	1	int
+264	editorName	Daniel Barnes	string
+264	submissionId	19	int
+264	decision	Accept Submission	string
+265	name	Sarah Vogt	string
+265	username	svogt	string
+265	userGroupName	Copyeditor	string
 \.
 
 
@@ -6488,27 +6447,27 @@ COPY public.event_log_settings (log_id, setting_name, setting_value, setting_typ
 --
 
 COPY public.files (file_id, path, mimetype) FROM stdin;
-1	journals/1/articles/1/6b2bbb9c2595f.pdf	application/pdf
-2	journals/1/articles/1/6b2bbbc5bb0f0.pdf	application/pdf
-3	journals/1/articles/2/6b2bbc0d7482e.pdf	application/pdf
-4	journals/1/articles/3/6b2bbc241ec82.pdf	application/pdf
-5	journals/1/articles/4/6b2bbc3991fb3.pdf	application/pdf
-6	journals/1/articles/5/6b2bbc434fd26.pdf	application/pdf
-7	journals/1/articles/6/6b2bbc5e3c5f1.pdf	application/pdf
-8	journals/1/articles/7/6b2bbc77a0c2c.pdf	application/pdf
-9	journals/1/articles/8/6b2bbc924854d.pdf	application/pdf
-10	journals/1/articles/9/6b2bbc9bee99e.pdf	application/pdf
-11	journals/1/articles/10/6b2bbcb69058f.pdf	application/pdf
-12	journals/1/articles/11/6b2bbcd4f22c0.pdf	application/pdf
-13	journals/1/articles/12/6b2bbcde9c036.pdf	application/pdf
-14	journals/1/articles/13/6b2bbcf162f06.pdf	application/pdf
-15	journals/1/articles/14/6b2bbd2026a41.pdf	application/pdf
-16	journals/1/articles/15/6b2bbd27d025a.pdf	application/pdf
-17	journals/1/articles/16/6b2bbd41bcd80.pdf	application/pdf
-18	journals/1/articles/17/6b2bbd498b809.pdf	application/pdf
-19	journals/1/articles/17/6b2bbd645ce98.pdf	application/pdf
-20	journals/1/articles/18/6b2bbd8a5828e.pdf	application/pdf
-21	journals/1/articles/19/6b2bbd958e130.pdf	application/pdf
+1	journals/1/articles/1/6b2e5d135a18e.pdf	application/pdf
+2	journals/1/articles/1/6b2e5d3e194e0.pdf	application/pdf
+3	journals/1/articles/2/6b2e5d89a624c.pdf	application/pdf
+4	journals/1/articles/3/6b2e5da2db577.pdf	application/pdf
+5	journals/1/articles/4/6b2e5dba69ccb.pdf	application/pdf
+6	journals/1/articles/5/6b2e5dc5df8cb.pdf	application/pdf
+7	journals/1/articles/6/6b2e5de31fd9a.pdf	application/pdf
+8	journals/1/articles/7/6b2e5dff24f0f.pdf	application/pdf
+9	journals/1/articles/8/6b2e5e1c2aa14.pdf	application/pdf
+10	journals/1/articles/9/6b2e5e26c520a.pdf	application/pdf
+11	journals/1/articles/10/6b2e5e44b9d66.pdf	application/pdf
+12	journals/1/articles/11/6b2e5e65e87d4.pdf	application/pdf
+13	journals/1/articles/12/6b2e5e70a1878.pdf	application/pdf
+14	journals/1/articles/13/6b2e5e8600f44.pdf	application/pdf
+15	journals/1/articles/14/6b2e5eba6a449.pdf	application/pdf
+16	journals/1/articles/15/6b2e5ec31005a.pdf	application/pdf
+17	journals/1/articles/16/6b2e5edfe4685.pdf	application/pdf
+18	journals/1/articles/17/6b2e5ee87c86d.pdf	application/pdf
+19	journals/1/articles/17/6b2e5f06d7e54.pdf	application/pdf
+20	journals/1/articles/18/6b2e5f32c0012.pdf	application/pdf
+21	journals/1/articles/19/6b2e5f3f8b7ab.pdf	application/pdf
 \.
 
 
@@ -6518,32 +6477,32 @@ COPY public.files (file_id, path, mimetype) FROM stdin;
 
 COPY public.filter_groups (filter_group_id, symbolic, display_name, description, input_type, output_type) FROM stdin;
 1	article=>dc11	plugins.metadata.dc11.articleAdapter.displayName	plugins.metadata.dc11.articleAdapter.description	class::classes.submission.Submission	metadata::plugins.metadata.dc11.schema.Dc11Schema(ARTICLE)
-2	article=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/native/native.xsd)
-3	native-xml=>article	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.submission.Submission[]
-4	issue=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.issue.Issue[]	xml::schema(plugins/importexport/native/native.xsd)
-5	native-xml=>issue	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.issue.Issue[]
-6	issuegalley=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.issue.IssueGalley[]	xml::schema(plugins/importexport/native/native.xsd)
-7	native-xml=>issuegalley	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.issue.IssueGalley[]
-8	author=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.article.Author[]	xml::schema(plugins/importexport/native/native.xsd)
-9	native-xml=>author	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.article.Author[]
-10	SubmissionFile=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::lib.pkp.classes.submission.SubmissionFile	xml::schema(plugins/importexport/native/native.xsd)
-11	native-xml=>SubmissionFile	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::lib.pkp.classes.submission.SubmissionFile
-12	article-galley=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.article.ArticleGalley	xml::schema(plugins/importexport/native/native.xsd)
-13	native-xml=>ArticleGalley	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.article.ArticleGalley[]
-14	publication=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.publication.Publication	xml::schema(plugins/importexport/native/native.xsd)
-15	native-xml=>Publication	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.publication.Publication
-16	article=>doaj-xml	plugins.importexport.doaj.displayName	plugins.importexport.doaj.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/doaj/doajArticles.xsd)
-17	article=>doaj-json	plugins.importexport.doaj.displayName	plugins.importexport.doaj.description	class::classes.submission.Submission	primitive::string
-18	issue=>datacite-xml	plugins.importexport.datacite.displayName	plugins.importexport.datacite.description	class::classes.issue.Issue	xml::schema(http://schema.datacite.org/meta/kernel-4/metadata.xsd)
-19	article=>datacite-xml	plugins.importexport.datacite.displayName	plugins.importexport.datacite.description	class::classes.submission.Submission	xml::schema(http://schema.datacite.org/meta/kernel-4/metadata.xsd)
-20	galley=>datacite-xml	plugins.importexport.datacite.displayName	plugins.importexport.datacite.description	class::classes.article.ArticleGalley	xml::schema(http://schema.datacite.org/meta/kernel-4/metadata.xsd)
-21	user=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.user.User[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
-22	user-xml=>user	plugins.importexport.users.displayName	plugins.importexport.users.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::classes.users.User[]
-23	usergroup=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.security.UserGroup[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
-24	user-xml=>usergroup	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::lib.pkp.classes.security.UserGroup[]
-25	article=>pubmed-xml	plugins.importexport.pubmed.displayName	plugins.importexport.pubmed.description	class::classes.submission.Submission[]	xml::dtd
-26	issue=>crossref-xml	plugins.importexport.crossref.displayName	plugins.importexport.crossref.description	class::classes.issue.Issue[]	xml::schema(https://www.crossref.org/schemas/crossref4.3.6.xsd)
-27	article=>crossref-xml	plugins.importexport.crossref.displayName	plugins.importexport.crossref.description	class::classes.submission.Submission[]	xml::schema(https://www.crossref.org/schemas/crossref4.3.6.xsd)
+2	issue=>datacite-xml	plugins.importexport.datacite.displayName	plugins.importexport.datacite.description	class::classes.issue.Issue	xml::schema(http://schema.datacite.org/meta/kernel-4/metadata.xsd)
+3	article=>datacite-xml	plugins.importexport.datacite.displayName	plugins.importexport.datacite.description	class::classes.submission.Submission	xml::schema(http://schema.datacite.org/meta/kernel-4/metadata.xsd)
+4	galley=>datacite-xml	plugins.importexport.datacite.displayName	plugins.importexport.datacite.description	class::classes.article.ArticleGalley	xml::schema(http://schema.datacite.org/meta/kernel-4/metadata.xsd)
+5	article=>pubmed-xml	plugins.importexport.pubmed.displayName	plugins.importexport.pubmed.description	class::classes.submission.Submission[]	xml::dtd
+6	issue=>crossref-xml	plugins.importexport.crossref.displayName	plugins.importexport.crossref.description	class::classes.issue.Issue[]	xml::schema(https://www.crossref.org/schemas/crossref4.3.6.xsd)
+7	article=>crossref-xml	plugins.importexport.crossref.displayName	plugins.importexport.crossref.description	class::classes.submission.Submission[]	xml::schema(https://www.crossref.org/schemas/crossref4.3.6.xsd)
+8	user=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.user.User[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
+9	user-xml=>user	plugins.importexport.users.displayName	plugins.importexport.users.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::classes.users.User[]
+10	usergroup=>user-xml	plugins.importexport.users.displayName	plugins.importexport.users.description	class::lib.pkp.classes.security.UserGroup[]	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)
+11	user-xml=>usergroup	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(lib/pkp/plugins/importexport/users/pkp-users.xsd)	class::lib.pkp.classes.security.UserGroup[]
+12	article=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/native/native.xsd)
+13	native-xml=>article	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.submission.Submission[]
+14	issue=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.issue.Issue[]	xml::schema(plugins/importexport/native/native.xsd)
+15	native-xml=>issue	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.issue.Issue[]
+16	issuegalley=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.issue.IssueGalley[]	xml::schema(plugins/importexport/native/native.xsd)
+17	native-xml=>issuegalley	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.issue.IssueGalley[]
+18	author=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.article.Author[]	xml::schema(plugins/importexport/native/native.xsd)
+19	native-xml=>author	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.article.Author[]
+20	SubmissionFile=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::lib.pkp.classes.submission.SubmissionFile	xml::schema(plugins/importexport/native/native.xsd)
+21	native-xml=>SubmissionFile	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::lib.pkp.classes.submission.SubmissionFile
+22	article-galley=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.article.ArticleGalley	xml::schema(plugins/importexport/native/native.xsd)
+23	native-xml=>ArticleGalley	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.article.ArticleGalley[]
+24	publication=>native-xml	plugins.importexport.native.displayName	plugins.importexport.native.description	class::classes.publication.Publication	xml::schema(plugins/importexport/native/native.xsd)
+25	native-xml=>Publication	plugins.importexport.native.displayName	plugins.importexport.native.description	xml::schema(plugins/importexport/native/native.xsd)	class::classes.publication.Publication
+26	article=>doaj-xml	plugins.importexport.doaj.displayName	plugins.importexport.doaj.description	class::classes.submission.Submission[]	xml::schema(plugins/importexport/doaj/doajArticles.xsd)
+27	article=>doaj-json	plugins.importexport.doaj.displayName	plugins.importexport.doaj.description	class::classes.submission.Submission	primitive::string
 \.
 
 
@@ -6561,32 +6520,32 @@ COPY public.filter_settings (filter_id, locale, setting_name, setting_value, set
 
 COPY public.filters (filter_id, filter_group_id, context_id, display_name, class_name, is_template, parent_filter_id, seq) FROM stdin;
 1	1	0	Extract metadata from a(n) Submission	plugins.metadata.dc11.filter.Dc11SchemaArticleAdapter	0	0	0
-2	2	0	Native XML submission export	plugins.importexport.native.filter.ArticleNativeXmlFilter	0	0	0
-3	3	0	Native XML submission import	plugins.importexport.native.filter.NativeXmlArticleFilter	0	0	0
-4	4	0	Native XML issue export	plugins.importexport.native.filter.IssueNativeXmlFilter	0	0	0
-5	5	0	Native XML issue import	plugins.importexport.native.filter.NativeXmlIssueFilter	0	0	0
-6	6	0	Native XML issue galley export	plugins.importexport.native.filter.IssueGalleyNativeXmlFilter	0	0	0
-7	7	0	Native XML issue galley import	plugins.importexport.native.filter.NativeXmlIssueGalleyFilter	0	0	0
-8	8	0	Native XML author export	plugins.importexport.native.filter.AuthorNativeXmlFilter	0	0	0
-9	9	0	Native XML author import	plugins.importexport.native.filter.NativeXmlAuthorFilter	0	0	0
-10	11	0	Native XML submission file import	plugins.importexport.native.filter.NativeXmlArticleFileFilter	0	0	0
-11	10	0	Native XML submission file export	lib.pkp.plugins.importexport.native.filter.SubmissionFileNativeXmlFilter	0	0	0
-12	12	0	Native XML representation export	plugins.importexport.native.filter.ArticleGalleyNativeXmlFilter	0	0	0
-13	13	0	Native XML representation import	plugins.importexport.native.filter.NativeXmlArticleGalleyFilter	0	0	0
-14	14	0	Native XML Publication export	plugins.importexport.native.filter.PublicationNativeXmlFilter	0	0	0
-15	15	0	Native XML publication import	plugins.importexport.native.filter.NativeXmlPublicationFilter	0	0	0
-16	16	0	DOAJ XML export	plugins.importexport.doaj.filter.DOAJXmlFilter	0	0	0
-17	17	0	DOAJ JSON export	plugins.importexport.doaj.filter.DOAJJsonFilter	0	0	0
-18	18	0	DataCite XML export	plugins.importexport.datacite.filter.DataciteXmlFilter	0	0	0
-19	19	0	DataCite XML export	plugins.importexport.datacite.filter.DataciteXmlFilter	0	0	0
-20	20	0	DataCite XML export	plugins.importexport.datacite.filter.DataciteXmlFilter	0	0	0
-21	21	0	User XML user export	lib.pkp.plugins.importexport.users.filter.PKPUserUserXmlFilter	0	0	0
-22	22	0	User XML user import	lib.pkp.plugins.importexport.users.filter.UserXmlPKPUserFilter	0	0	0
-23	23	0	Native XML user group export	lib.pkp.plugins.importexport.users.filter.UserGroupNativeXmlFilter	0	0	0
-24	24	0	Native XML user group import	lib.pkp.plugins.importexport.users.filter.NativeXmlUserGroupFilter	0	0	0
-25	25	0	ArticlePubMedXmlFilter	plugins.importexport.pubmed.filter.ArticlePubMedXmlFilter	0	0	0
-26	26	0	Crossref XML issue export	plugins.importexport.crossref.filter.IssueCrossrefXmlFilter	0	0	0
-27	27	0	Crossref XML issue export	plugins.importexport.crossref.filter.ArticleCrossrefXmlFilter	0	0	0
+2	2	0	DataCite XML export	plugins.importexport.datacite.filter.DataciteXmlFilter	0	0	0
+3	3	0	DataCite XML export	plugins.importexport.datacite.filter.DataciteXmlFilter	0	0	0
+4	4	0	DataCite XML export	plugins.importexport.datacite.filter.DataciteXmlFilter	0	0	0
+5	5	0	ArticlePubMedXmlFilter	plugins.importexport.pubmed.filter.ArticlePubMedXmlFilter	0	0	0
+6	6	0	Crossref XML issue export	plugins.importexport.crossref.filter.IssueCrossrefXmlFilter	0	0	0
+7	7	0	Crossref XML issue export	plugins.importexport.crossref.filter.ArticleCrossrefXmlFilter	0	0	0
+8	8	0	User XML user export	lib.pkp.plugins.importexport.users.filter.PKPUserUserXmlFilter	0	0	0
+9	9	0	User XML user import	lib.pkp.plugins.importexport.users.filter.UserXmlPKPUserFilter	0	0	0
+10	10	0	Native XML user group export	lib.pkp.plugins.importexport.users.filter.UserGroupNativeXmlFilter	0	0	0
+11	11	0	Native XML user group import	lib.pkp.plugins.importexport.users.filter.NativeXmlUserGroupFilter	0	0	0
+12	12	0	Native XML submission export	plugins.importexport.native.filter.ArticleNativeXmlFilter	0	0	0
+13	13	0	Native XML submission import	plugins.importexport.native.filter.NativeXmlArticleFilter	0	0	0
+14	14	0	Native XML issue export	plugins.importexport.native.filter.IssueNativeXmlFilter	0	0	0
+15	15	0	Native XML issue import	plugins.importexport.native.filter.NativeXmlIssueFilter	0	0	0
+16	16	0	Native XML issue galley export	plugins.importexport.native.filter.IssueGalleyNativeXmlFilter	0	0	0
+17	17	0	Native XML issue galley import	plugins.importexport.native.filter.NativeXmlIssueGalleyFilter	0	0	0
+18	18	0	Native XML author export	plugins.importexport.native.filter.AuthorNativeXmlFilter	0	0	0
+19	19	0	Native XML author import	plugins.importexport.native.filter.NativeXmlAuthorFilter	0	0	0
+20	21	0	Native XML submission file import	plugins.importexport.native.filter.NativeXmlArticleFileFilter	0	0	0
+21	20	0	Native XML submission file export	lib.pkp.plugins.importexport.native.filter.SubmissionFileNativeXmlFilter	0	0	0
+22	22	0	Native XML representation export	plugins.importexport.native.filter.ArticleGalleyNativeXmlFilter	0	0	0
+23	23	0	Native XML representation import	plugins.importexport.native.filter.NativeXmlArticleGalleyFilter	0	0	0
+24	24	0	Native XML Publication export	plugins.importexport.native.filter.PublicationNativeXmlFilter	0	0	0
+25	25	0	Native XML publication import	plugins.importexport.native.filter.NativeXmlPublicationFilter	0	0	0
+26	26	0	DOAJ XML export	plugins.importexport.doaj.filter.DOAJXmlFilter	0	0	0
+27	27	0	DOAJ JSON export	plugins.importexport.doaj.filter.DOAJJsonFilter	0	0	0
 \.
 
 
@@ -6703,8 +6662,8 @@ COPY public.issue_settings (issue_id, locale, setting_name, setting_value, setti
 --
 
 COPY public.issues (issue_id, journal_id, volume, number, year, published, current, date_published, date_notified, last_modified, access_status, open_access_date, show_volume, show_number, show_year, show_title, style_file_name, original_style_file_name, url_path) FROM stdin;
-2	1	2	1	2015	0	0	\N	\N	2026-12-23 12:24:35	1	\N	1	1	1	0	\N	\N	
-1	1	1	2	2014	1	1	2026-12-23 12:16:11	\N	2026-12-23 12:24:36	1	\N	1	1	1	0	\N	\N	
+2	1	2	1	2015	0	0	\N	\N	2026-12-25 12:18:51	1	\N	1	1	1	0	\N	\N	
+1	1	1	2	2014	1	1	2026-12-25 12:09:37	\N	2026-12-25 12:18:52	1	\N	1	1	1	0	\N	\N	
 \.
 
 
@@ -6947,7 +6906,7 @@ COPY public.navigation_menus (navigation_menu_id, context_id, area_name, title) 
 --
 
 COPY public.notes (note_id, assoc_type, assoc_id, user_id, date_created, date_modified, title, contents) FROM stdin;
-1	1048586	1	6	2026-12-23 12:18:34	2026-12-23 12:18:34	Recommendation	<p>Daniel Barnes, David Buskins, Stephanie Berardo:<br><br>The recommendation regarding the submission to Journal of Public Knowledge, "The influence of lactation on the quantity and quality of cashmere production" is: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
+1	1048586	1	6	2026-12-25 12:12:08	2026-12-25 12:12:08	Recommendation	<p>Daniel Barnes, David Buskins, Stephanie Berardo:<br><br>The recommendation regarding the submission to Journal of Public Knowledge, "The influence of lactation on the quantity and quality of cashmere production" is: Accept Submission</p><br/><br/>\n________________________________________________________________________<br/>\n<a href="http://localhost/index.php/publicknowledge">Journal of Public Knowledge</a>
 \.
 
 
@@ -7018,191 +6977,191 @@ COPY public.notification_subscription_settings (setting_id, setting_name, settin
 --
 
 COPY public.notifications (notification_id, context_id, user_id, level, type, date_created, date_read, assoc_type, assoc_id) FROM stdin;
-56	1	0	2	16777243	2026-12-23 12:18:46	\N	1048585	3
-57	1	0	2	16777245	2026-12-23 12:18:46	\N	1048585	3
-169	1	3	2	16777219	2026-12-23 12:21:29	\N	517	15
-58	1	0	2	16777236	2026-12-23 12:18:49	2026-12-23 12:18:50	523	3
-6	1	3	2	16777217	2026-12-23 12:16:29	\N	1048585	1
-7	1	5	2	16777217	2026-12-23 12:16:30	\N	1048585	1
-8	1	4	2	16777217	2026-12-23 12:16:30	\N	1048585	1
-9	1	0	2	16777243	2026-12-23 12:16:30	\N	1048585	1
-10	1	0	2	16777245	2026-12-23 12:16:30	\N	1048585	1
-11	1	0	2	16777236	2026-12-23 12:16:33	2026-12-23 12:16:33	523	1
-13	1	7	3	16777227	2026-12-23 12:16:36	\N	517	1
-60	1	9	3	16777227	2026-12-23 12:18:53	\N	517	4
-15	1	9	3	16777227	2026-12-23 12:16:39	\N	517	2
-17	1	10	3	16777227	2026-12-23 12:16:43	\N	517	3
-101	1	0	2	16777245	2026-12-23 12:19:44	\N	1048585	6
-62	1	10	3	16777227	2026-12-23 12:18:56	\N	517	5
-24	1	17	2	16777235	2026-12-23 12:16:48	\N	1048585	1
-64	1	19	2	16777230	2026-12-23 12:18:57	\N	1048585	3
-66	1	4	2	16777251	2026-12-23 12:18:57	\N	1048585	3
-67	1	5	2	16777251	2026-12-23 12:18:57	\N	1048585	3
-32	1	17	3	16777259	2026-12-23 12:17:35	\N	1048585	1
-33	1	16	3	16777259	2026-12-23 12:17:35	\N	1048585	1
-34	1	14	3	16777259	2026-12-23 12:17:35	\N	1048585	1
-35	1	12	3	16777259	2026-12-23 12:17:35	\N	1048585	1
-36	1	5	3	16777259	2026-12-23 12:17:36	\N	1048585	1
-37	1	4	3	16777259	2026-12-23 12:17:36	\N	1048585	1
-38	1	3	3	16777259	2026-12-23 12:17:36	\N	1048585	1
-65	1	3	2	16777251	2026-12-23 12:18:57	2026-12-23 12:18:58	1048585	3
-42	1	3	2	16777217	2026-12-23 12:18:23	\N	1048585	2
-43	1	5	2	16777217	2026-12-23 12:18:23	\N	1048585	2
-44	1	4	2	16777217	2026-12-23 12:18:23	\N	1048585	2
-45	1	0	2	16777243	2026-12-23 12:18:23	\N	1048585	2
-46	1	0	2	16777245	2026-12-23 12:18:23	\N	1048585	2
-48	1	18	2	16777231	2026-12-23 12:18:26	\N	1048585	2
-47	1	0	2	16777236	2026-12-23 12:18:26	2026-12-23 12:18:27	523	2
-50	1	3	3	16777249	2026-12-23 12:18:34	\N	1048586	1
-51	1	4	3	16777249	2026-12-23 12:18:34	\N	1048586	1
-52	1	5	3	16777249	2026-12-23 12:18:35	\N	1048586	1
-53	1	3	2	16777217	2026-12-23 12:18:46	\N	1048585	3
-54	1	5	2	16777217	2026-12-23 12:18:46	\N	1048585	3
-55	1	4	2	16777217	2026-12-23 12:18:46	\N	1048585	3
-91	1	21	2	16777235	2026-12-23 12:19:31	\N	1048585	5
-70	1	3	2	16777217	2026-12-23 12:19:09	\N	1048585	4
-71	1	5	2	16777217	2026-12-23 12:19:09	\N	1048585	4
-72	1	4	2	16777217	2026-12-23 12:19:09	\N	1048585	4
-73	1	0	2	16777243	2026-12-23 12:19:10	\N	1048585	4
-74	1	0	2	16777245	2026-12-23 12:19:10	\N	1048585	4
-75	1	3	2	16777217	2026-12-23 12:19:16	\N	1048585	5
-76	1	5	2	16777217	2026-12-23 12:19:17	\N	1048585	5
-77	1	4	2	16777217	2026-12-23 12:19:17	\N	1048585	5
-78	1	0	2	16777243	2026-12-23 12:19:17	\N	1048585	5
-79	1	0	2	16777245	2026-12-23 12:19:17	\N	1048585	5
-80	1	0	2	16777236	2026-12-23 12:19:20	2026-12-23 12:19:21	523	4
-82	1	8	3	16777227	2026-12-23 12:19:24	\N	517	6
-84	1	10	3	16777227	2026-12-23 12:19:27	\N	517	7
-93	1	4	2	16777254	2026-12-23 12:19:31	\N	1048585	5
-94	1	5	2	16777254	2026-12-23 12:19:31	\N	1048585	5
-92	1	3	2	16777254	2026-12-23 12:19:31	2026-12-23 12:19:32	1048585	5
-102	1	0	2	16777236	2026-12-23 12:19:47	2026-12-23 12:19:48	523	5
-97	1	3	2	16777217	2026-12-23 12:19:44	\N	1048585	6
-98	1	5	2	16777217	2026-12-23 12:19:44	\N	1048585	6
-99	1	4	2	16777217	2026-12-23 12:19:44	\N	1048585	6
-100	1	0	2	16777243	2026-12-23 12:19:44	\N	1048585	6
-104	1	7	3	16777227	2026-12-23 12:19:51	\N	517	8
-106	1	10	3	16777227	2026-12-23 12:19:54	\N	517	9
-113	1	22	2	16777235	2026-12-23 12:19:59	\N	1048585	6
-115	1	4	2	16777254	2026-12-23 12:19:59	\N	1048585	6
-116	1	5	2	16777254	2026-12-23 12:19:59	\N	1048585	6
-114	1	3	2	16777254	2026-12-23 12:19:59	2026-12-23 12:20:00	1048585	6
-121	1	0	2	16777243	2026-12-23 12:20:09	\N	1048585	7
-118	1	3	2	16777217	2026-12-23 12:20:09	\N	1048585	7
-119	1	5	2	16777217	2026-12-23 12:20:09	\N	1048585	7
-120	1	4	2	16777217	2026-12-23 12:20:09	\N	1048585	7
-122	1	0	2	16777245	2026-12-23 12:20:09	\N	1048585	7
-124	1	23	2	16777231	2026-12-23 12:20:12	\N	1048585	7
-123	1	0	2	16777236	2026-12-23 12:20:12	2026-12-23 12:20:13	523	6
-127	1	9	3	16777227	2026-12-23 12:20:19	\N	517	11
-129	1	10	3	16777227	2026-12-23 12:20:22	\N	517	12
-131	1	3	2	16777219	2026-12-23 12:20:28	\N	517	10
-132	1	4	2	16777219	2026-12-23 12:20:28	\N	517	10
-133	1	5	2	16777219	2026-12-23 12:20:28	\N	517	10
-170	1	4	2	16777219	2026-12-23 12:21:29	\N	517	15
-171	1	5	2	16777219	2026-12-23 12:21:29	\N	517	15
-135	1	3	2	16777217	2026-12-23 12:20:38	\N	1048585	8
-136	1	5	2	16777217	2026-12-23 12:20:38	\N	1048585	8
-137	1	4	2	16777217	2026-12-23 12:20:38	\N	1048585	8
-138	1	0	2	16777243	2026-12-23 12:20:38	\N	1048585	8
-139	1	0	2	16777245	2026-12-23 12:20:38	\N	1048585	8
-140	1	3	2	16777217	2026-12-23 12:20:45	\N	1048585	9
-141	1	6	2	16777217	2026-12-23 12:20:45	\N	1048585	9
-142	1	0	2	16777243	2026-12-23 12:20:45	\N	1048585	9
-143	1	0	2	16777245	2026-12-23 12:20:45	\N	1048585	9
-172	1	3	2	16777219	2026-12-23 12:21:35	\N	517	16
-144	1	0	2	16777236	2026-12-23 12:20:49	2026-12-23 12:20:50	523	7
-146	1	7	3	16777227	2026-12-23 12:20:52	\N	517	13
-173	1	4	2	16777219	2026-12-23 12:21:35	\N	517	16
-174	1	5	2	16777219	2026-12-23 12:21:35	\N	517	16
-148	1	10	3	16777227	2026-12-23 12:20:56	\N	517	14
-211	1	3	2	16777219	2026-12-23 12:22:45	\N	517	21
-176	1	3	2	16777217	2026-12-23 12:21:44	\N	1048585	11
-177	1	5	2	16777217	2026-12-23 12:21:44	\N	1048585	11
-178	1	4	2	16777217	2026-12-23 12:21:45	\N	1048585	11
-179	1	0	2	16777243	2026-12-23 12:21:45	\N	1048585	11
-180	1	0	2	16777245	2026-12-23 12:21:45	\N	1048585	11
-181	1	3	2	16777217	2026-12-23 12:21:52	\N	1048585	12
-154	1	25	2	16777235	2026-12-23 12:21:00	\N	1048585	9
-156	1	6	2	16777254	2026-12-23 12:21:00	\N	1048585	9
-155	1	3	2	16777254	2026-12-23 12:21:00	2026-12-23 12:21:01	1048585	9
-182	1	5	2	16777217	2026-12-23 12:21:52	\N	1048585	12
-183	1	4	2	16777217	2026-12-23 12:21:52	\N	1048585	12
-158	1	3	2	16777217	2026-12-23 12:21:12	\N	1048585	10
-159	1	5	2	16777217	2026-12-23 12:21:12	\N	1048585	10
-160	1	4	2	16777217	2026-12-23 12:21:12	\N	1048585	10
-161	1	0	2	16777243	2026-12-23 12:21:12	\N	1048585	10
-162	1	0	2	16777245	2026-12-23 12:21:12	\N	1048585	10
-164	1	26	2	16777231	2026-12-23 12:21:16	\N	1048585	10
-163	1	0	2	16777236	2026-12-23 12:21:16	2026-12-23 12:21:17	523	8
-184	1	0	2	16777243	2026-12-23 12:21:52	\N	1048585	12
-185	1	0	2	16777245	2026-12-23 12:21:52	\N	1048585	12
-187	1	28	2	16777231	2026-12-23 12:21:56	\N	1048585	12
-186	1	0	2	16777236	2026-12-23 12:21:56	2026-12-23 12:21:57	523	9
-188	1	7	3	16777227	2026-12-23 12:22:00	\N	517	17
-212	1	5	2	16777219	2026-12-23 12:22:45	\N	517	21
-190	1	8	3	16777227	2026-12-23 12:22:03	\N	517	18
-213	1	4	2	16777219	2026-12-23 12:22:45	\N	517	21
-192	1	3	2	16777217	2026-12-23 12:22:11	\N	1048585	13
-193	1	5	2	16777217	2026-12-23 12:22:11	\N	1048585	13
-194	1	4	2	16777217	2026-12-23 12:22:11	\N	1048585	13
-195	1	0	2	16777243	2026-12-23 12:22:11	\N	1048585	13
-196	1	0	2	16777245	2026-12-23 12:22:11	\N	1048585	13
-197	1	0	2	16777236	2026-12-23 12:22:15	2026-12-23 12:22:16	523	10
-214	1	29	3	16777232	2026-12-23 12:22:50	\N	1048585	13
-215	1	3	2	16777217	2026-12-23 12:22:58	\N	1048585	14
-216	1	5	2	16777217	2026-12-23 12:22:58	\N	1048585	14
-205	1	3	2	16777219	2026-12-23 12:22:32	\N	517	19
-206	1	5	2	16777219	2026-12-23 12:22:32	\N	517	19
-207	1	4	2	16777219	2026-12-23 12:22:32	\N	517	19
-208	1	3	2	16777219	2026-12-23 12:22:38	\N	517	20
-209	1	5	2	16777219	2026-12-23 12:22:38	\N	517	20
-210	1	4	2	16777219	2026-12-23 12:22:38	\N	517	20
-217	1	4	2	16777217	2026-12-23 12:22:58	\N	1048585	14
-218	1	0	2	16777243	2026-12-23 12:22:58	\N	1048585	14
-219	1	0	2	16777245	2026-12-23 12:22:58	\N	1048585	14
-220	1	3	2	16777217	2026-12-23 12:23:05	\N	1048585	15
-221	1	5	2	16777217	2026-12-23 12:23:05	\N	1048585	15
-222	1	4	2	16777217	2026-12-23 12:23:05	\N	1048585	15
-223	1	0	2	16777243	2026-12-23 12:23:05	\N	1048585	15
-224	1	0	2	16777245	2026-12-23 12:23:05	\N	1048585	15
-225	1	0	2	16777236	2026-12-23 12:23:09	2026-12-23 12:23:10	523	11
-227	1	8	3	16777227	2026-12-23 12:23:13	\N	517	22
-229	1	9	3	16777227	2026-12-23 12:23:16	\N	517	23
-236	1	31	2	16777235	2026-12-23 12:23:21	\N	1048585	15
-238	1	5	2	16777254	2026-12-23 12:23:21	\N	1048585	15
-239	1	4	2	16777254	2026-12-23 12:23:21	\N	1048585	15
-237	1	3	2	16777254	2026-12-23 12:23:21	2026-12-23 12:23:22	1048585	15
-241	1	3	2	16777217	2026-12-23 12:23:31	\N	1048585	16
-242	1	5	2	16777217	2026-12-23 12:23:31	\N	1048585	16
-243	1	4	2	16777217	2026-12-23 12:23:32	\N	1048585	16
-244	1	0	2	16777243	2026-12-23 12:23:32	\N	1048585	16
-245	1	0	2	16777245	2026-12-23 12:23:32	\N	1048585	16
-246	1	3	2	16777217	2026-12-23 12:23:40	\N	1048585	17
-247	1	5	2	16777217	2026-12-23 12:23:40	\N	1048585	17
-248	1	4	2	16777217	2026-12-23 12:23:40	\N	1048585	17
-249	1	0	2	16777243	2026-12-23 12:23:40	\N	1048585	17
-250	1	0	2	16777245	2026-12-23 12:23:40	\N	1048585	17
-251	1	0	2	16777236	2026-12-23 12:23:44	2026-12-23 12:23:45	523	12
-253	1	7	3	16777227	2026-12-23 12:23:48	\N	517	24
-255	1	8	3	16777227	2026-12-23 12:23:51	\N	517	25
-262	1	33	2	16777235	2026-12-23 12:23:56	\N	1048585	17
-268	1	3	2	16777217	2026-12-23 12:24:44	\N	1048585	18
-269	1	5	2	16777217	2026-12-23 12:24:44	\N	1048585	18
-270	1	4	2	16777217	2026-12-23 12:24:44	\N	1048585	18
-271	1	0	2	16777243	2026-12-23 12:24:44	\N	1048585	18
-272	1	0	2	16777245	2026-12-23 12:24:44	\N	1048585	18
-273	1	34	2	16777234	2026-12-23 12:24:48	\N	1048585	18
-274	1	3	2	16777217	2026-12-23 12:24:55	\N	1048585	19
-275	1	6	2	16777217	2026-12-23 12:24:55	\N	1048585	19
-276	1	0	2	16777243	2026-12-23 12:24:55	\N	1048585	19
-277	1	0	2	16777245	2026-12-23 12:24:55	\N	1048585	19
-278	1	0	2	16777236	2026-12-23 12:24:59	2026-12-23 12:25:00	523	13
-280	1	8	3	16777227	2026-12-23 12:25:03	\N	517	26
-282	1	9	3	16777227	2026-12-23 12:25:06	\N	517	27
-284	1	35	2	16777230	2026-12-23 12:25:07	\N	1048585	19
-286	1	6	2	16777251	2026-12-23 12:25:07	\N	1048585	19
-285	1	3	2	16777251	2026-12-23 12:25:07	2026-12-23 12:25:08	1048585	19
+182	1	3	2	16777217	2026-12-25 12:15:47	\N	1048585	12
+56	1	0	2	16777243	2026-12-25 12:12:21	\N	1048585	3
+183	1	5	2	16777217	2026-12-25 12:15:47	\N	1048585	12
+57	1	0	2	16777245	2026-12-25 12:12:21	\N	1048585	3
+58	1	0	2	16777236	2026-12-25 12:12:24	2026-12-25 12:12:25	523	3
+6	1	3	2	16777217	2026-12-25 12:09:57	\N	1048585	1
+7	1	5	2	16777217	2026-12-25 12:09:57	\N	1048585	1
+8	1	4	2	16777217	2026-12-25 12:09:57	\N	1048585	1
+9	1	0	2	16777243	2026-12-25 12:09:57	\N	1048585	1
+10	1	0	2	16777245	2026-12-25 12:09:57	\N	1048585	1
+11	1	0	2	16777236	2026-12-25 12:10:00	2026-12-25 12:10:01	523	1
+13	1	7	3	16777227	2026-12-25 12:10:04	\N	517	1
+60	1	9	3	16777227	2026-12-25 12:12:28	\N	517	4
+15	1	9	3	16777227	2026-12-25 12:10:07	\N	517	2
+17	1	10	3	16777227	2026-12-25 12:10:11	\N	517	3
+101	1	0	2	16777245	2026-12-25 12:13:25	\N	1048585	6
+62	1	10	3	16777227	2026-12-25 12:12:31	\N	517	5
+24	1	17	2	16777235	2026-12-25 12:10:16	\N	1048585	1
+64	1	19	2	16777230	2026-12-25 12:12:33	\N	1048585	3
+66	1	4	2	16777251	2026-12-25 12:12:33	\N	1048585	3
+67	1	5	2	16777251	2026-12-25 12:12:33	\N	1048585	3
+32	1	17	3	16777259	2026-12-25 12:11:05	\N	1048585	1
+33	1	16	3	16777259	2026-12-25 12:11:05	\N	1048585	1
+34	1	14	3	16777259	2026-12-25 12:11:06	\N	1048585	1
+35	1	12	3	16777259	2026-12-25 12:11:06	\N	1048585	1
+36	1	5	3	16777259	2026-12-25 12:11:06	\N	1048585	1
+37	1	4	3	16777259	2026-12-25 12:11:06	\N	1048585	1
+38	1	3	3	16777259	2026-12-25 12:11:06	\N	1048585	1
+65	1	3	2	16777251	2026-12-25 12:12:33	2026-12-25 12:12:34	1048585	3
+42	1	3	2	16777217	2026-12-25 12:11:55	\N	1048585	2
+43	1	5	2	16777217	2026-12-25 12:11:55	\N	1048585	2
+44	1	4	2	16777217	2026-12-25 12:11:55	\N	1048585	2
+45	1	0	2	16777243	2026-12-25 12:11:56	\N	1048585	2
+46	1	0	2	16777245	2026-12-25 12:11:56	\N	1048585	2
+48	1	18	2	16777231	2026-12-25 12:11:59	\N	1048585	2
+47	1	0	2	16777236	2026-12-25 12:11:59	2026-12-25 12:12:00	523	2
+50	1	3	3	16777249	2026-12-25 12:12:08	\N	1048586	1
+51	1	4	3	16777249	2026-12-25 12:12:08	\N	1048586	1
+52	1	5	3	16777249	2026-12-25 12:12:09	\N	1048586	1
+53	1	3	2	16777217	2026-12-25 12:12:21	\N	1048585	3
+54	1	5	2	16777217	2026-12-25 12:12:21	\N	1048585	3
+55	1	4	2	16777217	2026-12-25 12:12:21	\N	1048585	3
+91	1	21	2	16777235	2026-12-25 12:13:11	\N	1048585	5
+70	1	3	2	16777217	2026-12-25 12:12:47	\N	1048585	4
+71	1	5	2	16777217	2026-12-25 12:12:48	\N	1048585	4
+72	1	4	2	16777217	2026-12-25 12:12:48	\N	1048585	4
+73	1	0	2	16777243	2026-12-25 12:12:48	\N	1048585	4
+74	1	0	2	16777245	2026-12-25 12:12:48	\N	1048585	4
+75	1	3	2	16777217	2026-12-25 12:12:55	\N	1048585	5
+76	1	5	2	16777217	2026-12-25 12:12:55	\N	1048585	5
+77	1	4	2	16777217	2026-12-25 12:12:55	\N	1048585	5
+78	1	0	2	16777243	2026-12-25 12:12:55	\N	1048585	5
+79	1	0	2	16777245	2026-12-25 12:12:55	\N	1048585	5
+80	1	0	2	16777236	2026-12-25 12:12:59	2026-12-25 12:13:00	523	4
+82	1	8	3	16777227	2026-12-25 12:13:03	\N	517	6
+84	1	10	3	16777227	2026-12-25 12:13:06	\N	517	7
+93	1	4	2	16777254	2026-12-25 12:13:11	\N	1048585	5
+94	1	5	2	16777254	2026-12-25 12:13:11	\N	1048585	5
+92	1	3	2	16777254	2026-12-25 12:13:11	2026-12-25 12:13:12	1048585	5
+102	1	0	2	16777236	2026-12-25 12:13:29	2026-12-25 12:13:30	523	5
+97	1	3	2	16777217	2026-12-25 12:13:25	\N	1048585	6
+98	1	5	2	16777217	2026-12-25 12:13:25	\N	1048585	6
+99	1	4	2	16777217	2026-12-25 12:13:25	\N	1048585	6
+100	1	0	2	16777243	2026-12-25 12:13:25	\N	1048585	6
+104	1	7	3	16777227	2026-12-25 12:13:33	\N	517	8
+106	1	10	3	16777227	2026-12-25 12:13:36	\N	517	9
+113	1	22	2	16777235	2026-12-25 12:13:41	\N	1048585	6
+115	1	4	2	16777254	2026-12-25 12:13:42	\N	1048585	6
+116	1	5	2	16777254	2026-12-25 12:13:42	\N	1048585	6
+114	1	3	2	16777254	2026-12-25 12:13:42	2026-12-25 12:13:42	1048585	6
+121	1	0	2	16777243	2026-12-25 12:13:53	\N	1048585	7
+118	1	3	2	16777217	2026-12-25 12:13:53	\N	1048585	7
+119	1	5	2	16777217	2026-12-25 12:13:53	\N	1048585	7
+120	1	4	2	16777217	2026-12-25 12:13:53	\N	1048585	7
+122	1	0	2	16777245	2026-12-25 12:13:53	\N	1048585	7
+124	1	23	2	16777231	2026-12-25 12:13:56	\N	1048585	7
+123	1	0	2	16777236	2026-12-25 12:13:56	2026-12-25 12:13:57	523	6
+127	1	9	3	16777227	2026-12-25 12:14:04	\N	517	11
+129	1	10	3	16777227	2026-12-25 12:14:07	\N	517	12
+184	1	4	2	16777217	2026-12-25 12:15:47	\N	1048585	12
+131	1	3	2	16777219	2026-12-25 12:14:13	\N	517	10
+132	1	4	2	16777219	2026-12-25 12:14:13	\N	517	10
+133	1	5	2	16777219	2026-12-25 12:14:13	\N	517	10
+185	1	0	2	16777243	2026-12-25 12:15:47	\N	1048585	12
+186	1	0	2	16777245	2026-12-25 12:15:47	\N	1048585	12
+135	1	3	2	16777217	2026-12-25 12:14:24	\N	1048585	8
+136	1	5	2	16777217	2026-12-25 12:14:24	\N	1048585	8
+137	1	4	2	16777217	2026-12-25 12:14:24	\N	1048585	8
+138	1	0	2	16777243	2026-12-25 12:14:24	\N	1048585	8
+139	1	0	2	16777245	2026-12-25 12:14:24	\N	1048585	8
+140	1	3	2	16777217	2026-12-25 12:14:32	\N	1048585	9
+141	1	6	2	16777217	2026-12-25 12:14:32	\N	1048585	9
+142	1	0	2	16777243	2026-12-25 12:14:32	\N	1048585	9
+143	1	0	2	16777245	2026-12-25 12:14:32	\N	1048585	9
+144	1	0	2	16777236	2026-12-25 12:14:36	2026-12-25 12:14:37	523	7
+146	1	7	3	16777227	2026-12-25 12:14:40	\N	517	13
+188	1	28	2	16777231	2026-12-25 12:15:51	\N	1048585	12
+187	1	0	2	16777236	2026-12-25 12:15:51	2026-12-25 12:15:53	523	9
+148	1	10	3	16777227	2026-12-25 12:14:44	\N	517	14
+189	1	7	3	16777227	2026-12-25 12:15:56	\N	517	17
+215	1	29	3	16777232	2026-12-25 12:16:52	\N	1048585	13
+191	1	8	3	16777227	2026-12-25 12:15:59	\N	517	18
+216	1	3	2	16777217	2026-12-25 12:17:00	\N	1048585	14
+193	1	3	2	16777217	2026-12-25 12:16:08	\N	1048585	13
+194	1	5	2	16777217	2026-12-25 12:16:08	\N	1048585	13
+154	1	25	2	16777235	2026-12-25 12:14:49	\N	1048585	9
+156	1	6	2	16777254	2026-12-25 12:14:49	\N	1048585	9
+155	1	3	2	16777254	2026-12-25 12:14:49	2026-12-25 12:14:50	1048585	9
+195	1	4	2	16777217	2026-12-25 12:16:08	\N	1048585	13
+196	1	0	2	16777243	2026-12-25 12:16:08	\N	1048585	13
+197	1	0	2	16777245	2026-12-25 12:16:08	\N	1048585	13
+159	1	3	2	16777217	2026-12-25 12:15:03	\N	1048585	10
+160	1	5	2	16777217	2026-12-25 12:15:03	\N	1048585	10
+161	1	4	2	16777217	2026-12-25 12:15:03	\N	1048585	10
+162	1	0	2	16777243	2026-12-25 12:15:03	\N	1048585	10
+163	1	0	2	16777245	2026-12-25 12:15:03	\N	1048585	10
+165	1	26	2	16777231	2026-12-25 12:15:07	\N	1048585	10
+164	1	0	2	16777236	2026-12-25 12:15:07	2026-12-25 12:15:08	523	8
+198	1	0	2	16777236	2026-12-25 12:16:13	2026-12-25 12:16:14	523	10
+217	1	5	2	16777217	2026-12-25 12:17:00	\N	1048585	14
+170	1	3	2	16777219	2026-12-25 12:15:20	\N	517	15
+171	1	4	2	16777219	2026-12-25 12:15:20	\N	517	15
+172	1	5	2	16777219	2026-12-25 12:15:20	\N	517	15
+173	1	3	2	16777219	2026-12-25 12:15:27	\N	517	16
+174	1	4	2	16777219	2026-12-25 12:15:27	\N	517	16
+175	1	5	2	16777219	2026-12-25 12:15:27	\N	517	16
+218	1	4	2	16777217	2026-12-25 12:17:01	\N	1048585	14
+177	1	3	2	16777217	2026-12-25 12:15:38	\N	1048585	11
+178	1	5	2	16777217	2026-12-25 12:15:38	\N	1048585	11
+179	1	4	2	16777217	2026-12-25 12:15:38	\N	1048585	11
+180	1	0	2	16777243	2026-12-25 12:15:38	\N	1048585	11
+181	1	0	2	16777245	2026-12-25 12:15:38	\N	1048585	11
+219	1	0	2	16777243	2026-12-25 12:17:01	\N	1048585	14
+206	1	3	2	16777219	2026-12-25 12:16:30	\N	517	19
+207	1	5	2	16777219	2026-12-25 12:16:31	\N	517	19
+208	1	4	2	16777219	2026-12-25 12:16:31	\N	517	19
+209	1	3	2	16777219	2026-12-25 12:16:38	\N	517	20
+210	1	5	2	16777219	2026-12-25 12:16:38	\N	517	20
+211	1	4	2	16777219	2026-12-25 12:16:38	\N	517	20
+212	1	3	2	16777219	2026-12-25 12:16:45	\N	517	21
+213	1	5	2	16777219	2026-12-25 12:16:45	\N	517	21
+214	1	4	2	16777219	2026-12-25 12:16:45	\N	517	21
+220	1	0	2	16777245	2026-12-25 12:17:01	\N	1048585	14
+221	1	3	2	16777217	2026-12-25 12:17:08	\N	1048585	15
+222	1	5	2	16777217	2026-12-25 12:17:09	\N	1048585	15
+223	1	4	2	16777217	2026-12-25 12:17:09	\N	1048585	15
+224	1	0	2	16777243	2026-12-25 12:17:09	\N	1048585	15
+225	1	0	2	16777245	2026-12-25 12:17:09	\N	1048585	15
+226	1	0	2	16777236	2026-12-25 12:17:13	2026-12-25 12:17:14	523	11
+228	1	8	3	16777227	2026-12-25 12:17:17	\N	517	22
+230	1	9	3	16777227	2026-12-25 12:17:21	\N	517	23
+237	1	31	2	16777235	2026-12-25 12:17:26	\N	1048585	15
+239	1	5	2	16777254	2026-12-25 12:17:26	\N	1048585	15
+240	1	4	2	16777254	2026-12-25 12:17:26	\N	1048585	15
+238	1	3	2	16777254	2026-12-25 12:17:26	2026-12-25 12:17:27	1048585	15
+242	1	3	2	16777217	2026-12-25 12:17:38	\N	1048585	16
+243	1	5	2	16777217	2026-12-25 12:17:38	\N	1048585	16
+244	1	4	2	16777217	2026-12-25 12:17:38	\N	1048585	16
+245	1	0	2	16777243	2026-12-25 12:17:38	\N	1048585	16
+246	1	0	2	16777245	2026-12-25 12:17:38	\N	1048585	16
+247	1	3	2	16777217	2026-12-25 12:17:47	\N	1048585	17
+248	1	5	2	16777217	2026-12-25 12:17:47	\N	1048585	17
+249	1	4	2	16777217	2026-12-25 12:17:47	\N	1048585	17
+250	1	0	2	16777243	2026-12-25 12:17:47	\N	1048585	17
+251	1	0	2	16777245	2026-12-25 12:17:47	\N	1048585	17
+252	1	0	2	16777236	2026-12-25 12:17:52	2026-12-25 12:17:53	523	12
+254	1	7	3	16777227	2026-12-25 12:17:56	\N	517	24
+256	1	8	3	16777227	2026-12-25 12:17:59	\N	517	25
+263	1	33	2	16777235	2026-12-25 12:18:05	\N	1048585	17
+269	1	3	2	16777217	2026-12-25 12:19:00	\N	1048585	18
+270	1	5	2	16777217	2026-12-25 12:19:01	\N	1048585	18
+271	1	4	2	16777217	2026-12-25 12:19:01	\N	1048585	18
+272	1	0	2	16777243	2026-12-25 12:19:01	\N	1048585	18
+273	1	0	2	16777245	2026-12-25 12:19:01	\N	1048585	18
+274	1	34	2	16777234	2026-12-25 12:19:06	\N	1048585	18
+275	1	3	2	16777217	2026-12-25 12:19:13	\N	1048585	19
+276	1	6	2	16777217	2026-12-25 12:19:13	\N	1048585	19
+277	1	0	2	16777243	2026-12-25 12:19:13	\N	1048585	19
+278	1	0	2	16777245	2026-12-25 12:19:13	\N	1048585	19
+279	1	0	2	16777236	2026-12-25 12:19:18	2026-12-25 12:19:19	523	13
+281	1	8	3	16777227	2026-12-25 12:19:22	\N	517	26
+283	1	9	3	16777227	2026-12-25 12:19:25	\N	517	27
+285	1	35	2	16777230	2026-12-25 12:19:26	\N	1048585	19
+287	1	6	2	16777251	2026-12-25 12:19:26	\N	1048585	19
+286	1	3	2	16777251	2026-12-25 12:19:26	2026-12-25 12:19:28	1048585	19
 \.
 
 
@@ -7219,41 +7178,41 @@ COPY public.oai_resumption_tokens (token, expire, record_offset, params) FROM st
 --
 
 COPY public.plugin_settings (plugin_name, context_id, setting_name, setting_value, setting_type) FROM stdin;
+defaultthemeplugin	0	enabled	1	bool
+usageeventplugin	0	enabled	1	bool
+tinymceplugin	0	enabled	1	bool
+acronplugin	0	enabled	1	bool
 usagestatsplugin	0	enabled	1	bool
 usagestatsplugin	0	createLogFiles	1	bool
 usagestatsplugin	0	accessLogFileParseRegex	/^(?P<ip>\\S+) \\S+ \\S+ \\[(?P<date>.*?)\\] "\\S+ (?P<url>\\S+).*?" (?P<returnCode>\\S+) \\S+ ".*?" "(?P<userAgent>.*?)"/	string
 usagestatsplugin	0	optionalColumns	["city","region"]	object
 usagestatsplugin	0	chartType	bar	string
 usagestatsplugin	0	datasetMaxCount	4	string
-defaultthemeplugin	0	enabled	1	bool
-usageeventplugin	0	enabled	1	bool
-acronplugin	0	enabled	1	bool
-tinymceplugin	0	enabled	1	bool
-developedbyblockplugin	0	enabled	0	bool
-developedbyblockplugin	0	seq	0	int
 languagetoggleblockplugin	0	enabled	1	bool
 languagetoggleblockplugin	0	seq	4	int
-acronplugin	0	crontab	[{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"lib.pkp.classes.task.ReviewReminder","frequency":{"hour":24},"args":[]},{"className":"lib.pkp.classes.task.StatisticsReport","frequency":{"day":"1"},"args":[]},{"className":"classes.tasks.SubscriptionExpiryReminder","frequency":{"day":"1"},"args":[]}]	object
+developedbyblockplugin	0	enabled	0	bool
+developedbyblockplugin	0	seq	0	int
+acronplugin	0	crontab	[{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.generic.usageStats.UsageStatsLoader","frequency":{"hour":24},"args":["autoStage"]},{"className":"plugins.importexport.datacite.DataciteInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.crossref.CrossrefInfoSender","frequency":{"hour":24},"args":[]},{"className":"plugins.importexport.doaj.DOAJInfoSender","frequency":{"hour":24},"args":[]},{"className":"lib.pkp.classes.task.ReviewReminder","frequency":{"hour":24},"args":[]},{"className":"lib.pkp.classes.task.StatisticsReport","frequency":{"day":"1"},"args":[]},{"className":"classes.tasks.SubscriptionExpiryReminder","frequency":{"day":"1"},"args":[]}]	object
 defaultthemeplugin	1	enabled	1	bool
 tinymceplugin	1	enabled	1	bool
-informationblockplugin	1	enabled	1	bool
-informationblockplugin	1	seq	7	int
-developedbyblockplugin	1	enabled	0	bool
-developedbyblockplugin	1	seq	0	int
 languagetoggleblockplugin	1	enabled	1	bool
 languagetoggleblockplugin	1	seq	4	int
 subscriptionblockplugin	1	enabled	1	bool
 subscriptionblockplugin	1	seq	2	int
+developedbyblockplugin	1	enabled	0	bool
+developedbyblockplugin	1	seq	0	int
+informationblockplugin	1	enabled	1	bool
+informationblockplugin	1	seq	7	int
 resolverplugin	1	enabled	1	bool
 webfeedplugin	1	enabled	1	bool
 webfeedplugin	1	displayPage	homepage	string
 webfeedplugin	1	displayItems	1	bool
-htmlarticlegalleyplugin	1	enabled	1	bool
-googlescholarplugin	1	enabled	1	bool
 pdfjsviewerplugin	1	enabled	1	bool
-lensgalleyplugin	1	enabled	1	bool
+htmlarticlegalleyplugin	1	enabled	1	bool
 dublincoremetaplugin	1	enabled	1	bool
-usageeventplugin	0	uniqueSiteId	6b2bbaff0cab4	string
+googlescholarplugin	1	enabled	1	bool
+lensgalleyplugin	1	enabled	1	bool
+usageeventplugin	0	uniqueSiteId	6b2e5c684bc83	string
 defaultthemeplugin	1	typography	notoSans	string
 defaultthemeplugin	1	baseColour	#1E6292	string
 defaultthemeplugin	1	showDescriptionInJournalIndex	false	string
@@ -7284,7 +7243,7 @@ COPY public.publication_galley_settings (galley_id, locale, setting_name, settin
 COPY public.publication_galleys (galley_id, locale, publication_id, label, submission_file_id, seq, remote_url, is_approved, url_path) FROM stdin;
 1	en_US	1	PDF	2	0		0	
 2	en_US	2	PDF Version 2	3	0		0	pdf
-3	en_US	18	PDF	23	0		0	
+3	en_US	18	PDF	20	0		0	
 \.
 
 
@@ -7487,26 +7446,26 @@ COPY public.publication_settings (publication_id, locale, setting_name, setting_
 --
 
 COPY public.publications (publication_id, access_status, date_published, last_modified, locale, primary_contact_id, section_id, seq, submission_id, status, url_path, version) FROM stdin;
-17	0	\N	2026-12-23 12:23:31	\N	22	1	0	16	1	\N	1
-1	0	2026-12-23	2026-12-23 12:17:33	\N	1	1	0	1	3	mwandenga-signalling-theory	1
-2	0	2026-12-23	2026-12-23 12:18:05	\N	3	1	0	1	1	mwandenga	2
-18	0	2026-12-23	2026-12-23 12:24:34	\N	23	1	0	17	3	\N	1
-3	0	\N	2026-12-23 12:18:30	\N	5	1	0	2	1	\N	1
-4	0	\N	2026-12-23 12:18:45	\N	6	1	0	3	1	\N	1
-19	0	\N	2026-12-23 12:24:43	\N	24	1	0	18	1	\N	1
-5	0	\N	2026-12-23 12:19:09	\N	7	1	0	4	1	\N	1
-6	0	\N	2026-12-23 12:19:16	\N	9	1	0	5	1	\N	1
-20	0	\N	2026-12-23 12:24:54	\N	25	2	0	19	1	\N	1
-7	0	\N	2026-12-23 12:19:44	\N	10	1	0	6	1	\N	1
-8	0	\N	2026-12-23 12:20:08	\N	11	1	0	7	1	\N	1
-9	0	\N	2026-12-23 12:20:37	\N	12	1	0	8	1	\N	1
-10	0	\N	2026-12-23 12:20:45	\N	14	2	0	9	1	\N	1
-11	0	\N	2026-12-23 12:21:12	\N	15	1	0	10	1	\N	1
-12	0	\N	2026-12-23 12:21:44	\N	16	1	0	11	1	\N	1
-13	0	\N	2026-12-23 12:21:52	\N	18	1	0	12	1	\N	1
-14	0	\N	2026-12-23 12:22:11	\N	19	1	0	13	1	\N	1
-15	0	\N	2026-12-23 12:22:57	\N	20	1	0	14	1	\N	1
-16	0	\N	2026-12-23 12:23:05	\N	21	1	0	15	1	\N	1
+17	0	\N	2026-12-25 12:17:37	\N	22	1	0	16	1	\N	1
+1	0	2026-12-25	2026-12-25 12:11:02	\N	1	1	0	1	3	mwandenga-signalling-theory	1
+2	0	2026-12-25	2026-12-25 12:11:35	\N	3	1	0	1	1	mwandenga	2
+18	0	2026-12-25	2026-12-25 12:18:49	\N	23	1	0	17	3	\N	1
+3	0	\N	2026-12-25 12:12:04	\N	5	1	0	2	1	\N	1
+4	0	\N	2026-12-25 12:12:20	\N	6	1	0	3	1	\N	1
+19	0	\N	2026-12-25 12:19:00	\N	24	1	0	18	1	\N	1
+5	0	\N	2026-12-25 12:12:46	\N	7	1	0	4	1	\N	1
+6	0	\N	2026-12-25 12:12:55	\N	9	1	0	5	1	\N	1
+20	0	\N	2026-12-25 12:19:12	\N	25	2	0	19	1	\N	1
+7	0	\N	2026-12-25 12:13:25	\N	10	1	0	6	1	\N	1
+8	0	\N	2026-12-25 12:13:52	\N	11	1	0	7	1	\N	1
+9	0	\N	2026-12-25 12:14:23	\N	12	1	0	8	1	\N	1
+10	0	\N	2026-12-25 12:14:32	\N	14	2	0	9	1	\N	1
+11	0	\N	2026-12-25 12:15:02	\N	15	1	0	10	1	\N	1
+12	0	\N	2026-12-25 12:15:37	\N	16	1	0	11	1	\N	1
+13	0	\N	2026-12-25 12:15:46	\N	18	1	0	12	1	\N	1
+14	0	\N	2026-12-25 12:16:08	\N	19	1	0	13	1	\N	1
+15	0	\N	2026-12-25 12:17:00	\N	20	1	0	14	1	\N	1
+16	0	\N	2026-12-25 12:17:08	\N	21	1	0	15	1	\N	1
 \.
 
 
@@ -7543,33 +7502,33 @@ COPY public.queued_payments (queued_payment_id, date_created, date_modified, exp
 --
 
 COPY public.review_assignments (review_id, submission_id, reviewer_id, competing_interests, recommendation, date_assigned, date_notified, date_confirmed, date_completed, date_acknowledged, date_due, date_response_due, last_modified, reminder_was_automatic, declined, cancelled, reviewer_file_id, date_rated, date_reminded, quality, review_round_id, stage_id, review_method, round, step, review_form_id, unconsidered) FROM stdin;
-1	1	7	\N	\N	2026-12-23 12:16:36	2026-12-23 12:16:36	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:16:36	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
-2	1	9	\N	\N	2026-12-23 12:16:39	2026-12-23 12:16:39	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:16:39	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
-16	10	10	\N	3	2026-12-23 12:21:23	2026-12-23 12:21:23	2026-12-23 12:21:32	2026-12-23 12:21:35	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:21:35	0	0	0	\N	\N	\N	\N	8	3	2	1	4	\N	0
-3	1	10	\N	\N	2026-12-23 12:16:43	2026-12-23 12:16:43	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:16:43	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
-4	3	9	\N	\N	2026-12-23 12:18:53	2026-12-23 12:18:53	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:18:53	0	0	0	\N	\N	\N	\N	3	3	2	1	1	\N	0
-24	17	7	\N	\N	2026-12-23 12:23:48	2026-12-23 12:23:48	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:23:48	0	0	0	\N	\N	\N	\N	12	3	2	1	1	\N	0
-5	3	10	\N	\N	2026-12-23 12:18:56	2026-12-23 12:18:56	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:18:56	0	0	0	\N	\N	\N	\N	3	3	2	1	1	\N	0
-17	12	7	\N	\N	2026-12-23 12:22:00	2026-12-23 12:22:00	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:22:00	0	0	0	\N	\N	\N	\N	9	3	2	1	1	\N	0
-6	5	8	\N	\N	2026-12-23 12:19:24	2026-12-23 12:19:24	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:19:24	0	0	0	\N	\N	\N	\N	4	3	2	1	1	\N	0
-7	5	10	\N	\N	2026-12-23 12:19:27	2026-12-23 12:19:27	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:19:27	0	0	0	\N	\N	\N	\N	4	3	2	1	1	\N	0
-8	6	7	\N	\N	2026-12-23 12:19:51	2026-12-23 12:19:51	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:19:51	0	0	0	\N	\N	\N	\N	5	3	2	1	1	\N	0
-18	12	8	\N	\N	2026-12-23 12:22:03	2026-12-23 12:22:03	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:22:03	0	0	0	\N	\N	\N	\N	9	3	2	1	1	\N	0
-9	6	10	\N	\N	2026-12-23 12:19:54	2026-12-23 12:19:54	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:19:54	0	0	0	\N	\N	\N	\N	5	3	2	1	1	\N	0
-25	17	8	\N	\N	2026-12-23 12:23:51	2026-12-23 12:23:51	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:23:51	0	0	0	\N	\N	\N	\N	12	3	2	1	1	\N	0
-11	7	9	\N	\N	2026-12-23 12:20:19	2026-12-23 12:20:19	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:20:19	0	0	0	\N	\N	\N	\N	6	3	2	1	1	\N	0
-12	7	10	\N	\N	2026-12-23 12:20:22	2026-12-23 12:20:22	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:20:22	0	0	0	\N	\N	\N	\N	6	3	2	1	1	\N	0
-26	19	8	\N	\N	2026-12-23 12:25:03	2026-12-23 12:25:03	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:25:03	0	0	0	\N	\N	\N	\N	13	3	2	1	1	\N	0
-10	7	8	\N	5	2026-12-23 12:20:16	2026-12-23 12:20:16	2026-12-23 12:20:25	2026-12-23 12:20:28	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:20:28	0	0	0	\N	\N	\N	\N	6	3	2	1	4	\N	0
-13	9	7	\N	\N	2026-12-23 12:20:52	2026-12-23 12:20:52	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:20:52	0	0	0	\N	\N	\N	\N	7	3	2	1	1	\N	0
-14	9	10	\N	\N	2026-12-23 12:20:56	2026-12-23 12:20:56	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:20:56	0	0	0	\N	\N	\N	\N	7	3	2	1	1	\N	0
-27	19	9	\N	\N	2026-12-23 12:25:06	2026-12-23 12:25:06	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:25:06	0	0	0	\N	\N	\N	\N	13	3	2	1	1	\N	0
-19	13	7	\N	2	2026-12-23 12:22:19	2026-12-23 12:22:19	2026-12-23 12:22:29	2026-12-23 12:22:32	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:22:32	0	0	0	\N	\N	\N	\N	10	3	2	1	4	\N	0
-15	10	9	\N	2	2026-12-23 12:21:20	2026-12-23 12:21:20	2026-12-23 12:21:26	2026-12-23 12:21:29	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:21:29	0	0	0	\N	\N	\N	\N	8	3	2	1	4	\N	0
-20	13	9	\N	2	2026-12-23 12:22:22	2026-12-23 12:22:22	2026-12-23 12:22:35	2026-12-23 12:22:38	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:22:38	0	0	0	\N	\N	\N	\N	10	3	2	1	4	\N	0
-21	13	10	\N	3	2026-12-23 12:22:26	2026-12-23 12:22:26	2026-12-23 12:22:41	2026-12-23 12:22:45	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:22:45	0	0	0	\N	\N	\N	\N	10	3	2	1	4	\N	0
-22	15	8	\N	\N	2026-12-23 12:23:13	2026-12-23 12:23:13	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:23:13	0	0	0	\N	\N	\N	\N	11	3	2	1	1	\N	0
-23	15	9	\N	\N	2026-12-23 12:23:16	2026-12-23 12:23:16	\N	\N	\N	2027-01-20 00:00:00	2027-01-20 00:00:00	2026-12-23 12:23:16	0	0	0	\N	\N	\N	\N	11	3	2	1	1	\N	0
+1	1	7	\N	\N	2026-12-25 12:10:04	2026-12-25 12:10:04	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:10:04	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
+2	1	9	\N	\N	2026-12-25 12:10:07	2026-12-25 12:10:07	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:10:07	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
+16	10	10	\N	3	2026-12-25 12:15:14	2026-12-25 12:15:14	2026-12-25 12:15:24	2026-12-25 12:15:27	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:15:27	0	0	0	\N	\N	\N	\N	8	3	2	1	4	\N	0
+3	1	10	\N	\N	2026-12-25 12:10:11	2026-12-25 12:10:11	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:10:11	0	0	0	\N	\N	\N	\N	1	3	2	1	1	\N	0
+4	3	9	\N	\N	2026-12-25 12:12:28	2026-12-25 12:12:28	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:12:28	0	0	0	\N	\N	\N	\N	3	3	2	1	1	\N	0
+24	17	7	\N	\N	2026-12-25 12:17:56	2026-12-25 12:17:56	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:17:56	0	0	0	\N	\N	\N	\N	12	3	2	1	1	\N	0
+5	3	10	\N	\N	2026-12-25 12:12:31	2026-12-25 12:12:31	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:12:31	0	0	0	\N	\N	\N	\N	3	3	2	1	1	\N	0
+17	12	7	\N	\N	2026-12-25 12:15:56	2026-12-25 12:15:56	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:15:56	0	0	0	\N	\N	\N	\N	9	3	2	1	1	\N	0
+6	5	8	\N	\N	2026-12-25 12:13:03	2026-12-25 12:13:03	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:13:03	0	0	0	\N	\N	\N	\N	4	3	2	1	1	\N	0
+7	5	10	\N	\N	2026-12-25 12:13:06	2026-12-25 12:13:06	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:13:06	0	0	0	\N	\N	\N	\N	4	3	2	1	1	\N	0
+8	6	7	\N	\N	2026-12-25 12:13:33	2026-12-25 12:13:33	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:13:33	0	0	0	\N	\N	\N	\N	5	3	2	1	1	\N	0
+18	12	8	\N	\N	2026-12-25 12:15:59	2026-12-25 12:15:59	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:15:59	0	0	0	\N	\N	\N	\N	9	3	2	1	1	\N	0
+9	6	10	\N	\N	2026-12-25 12:13:36	2026-12-25 12:13:36	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:13:36	0	0	0	\N	\N	\N	\N	5	3	2	1	1	\N	0
+25	17	8	\N	\N	2026-12-25 12:17:59	2026-12-25 12:17:59	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:17:59	0	0	0	\N	\N	\N	\N	12	3	2	1	1	\N	0
+11	7	9	\N	\N	2026-12-25 12:14:04	2026-12-25 12:14:04	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:14:04	0	0	0	\N	\N	\N	\N	6	3	2	1	1	\N	0
+12	7	10	\N	\N	2026-12-25 12:14:07	2026-12-25 12:14:07	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:14:07	0	0	0	\N	\N	\N	\N	6	3	2	1	1	\N	0
+26	19	8	\N	\N	2026-12-25 12:19:22	2026-12-25 12:19:22	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:19:22	0	0	0	\N	\N	\N	\N	13	3	2	1	1	\N	0
+10	7	8	\N	5	2026-12-25 12:14:00	2026-12-25 12:14:00	2026-12-25 12:14:10	2026-12-25 12:14:14	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:14:14	0	0	0	\N	\N	\N	\N	6	3	2	1	4	\N	0
+13	9	7	\N	\N	2026-12-25 12:14:40	2026-12-25 12:14:40	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:14:40	0	0	0	\N	\N	\N	\N	7	3	2	1	1	\N	0
+14	9	10	\N	\N	2026-12-25 12:14:44	2026-12-25 12:14:44	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:14:44	0	0	0	\N	\N	\N	\N	7	3	2	1	1	\N	0
+27	19	9	\N	\N	2026-12-25 12:19:25	2026-12-25 12:19:25	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:19:25	0	0	0	\N	\N	\N	\N	13	3	2	1	1	\N	0
+19	13	7	\N	2	2026-12-25 12:16:17	2026-12-25 12:16:17	2026-12-25 12:16:27	2026-12-25 12:16:31	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:16:31	0	0	0	\N	\N	\N	\N	10	3	2	1	4	\N	0
+15	10	9	\N	2	2026-12-25 12:15:11	2026-12-25 12:15:11	2026-12-25 12:15:17	2026-12-25 12:15:20	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:15:20	0	0	0	\N	\N	\N	\N	8	3	2	1	4	\N	0
+20	13	9	\N	2	2026-12-25 12:16:20	2026-12-25 12:16:20	2026-12-25 12:16:34	2026-12-25 12:16:38	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:16:38	0	0	0	\N	\N	\N	\N	10	3	2	1	4	\N	0
+21	13	10	\N	3	2026-12-25 12:16:24	2026-12-25 12:16:24	2026-12-25 12:16:42	2026-12-25 12:16:45	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:16:45	0	0	0	\N	\N	\N	\N	10	3	2	1	4	\N	0
+22	15	8	\N	\N	2026-12-25 12:17:17	2026-12-25 12:17:17	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:17:17	0	0	0	\N	\N	\N	\N	11	3	2	1	1	\N	0
+23	15	9	\N	\N	2026-12-25 12:17:21	2026-12-25 12:17:21	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:17:21	0	0	0	\N	\N	\N	\N	11	3	2	1	1	\N	0
 \.
 
 
@@ -7578,12 +7537,6 @@ COPY public.review_assignments (review_id, submission_id, reviewer_id, competing
 --
 
 COPY public.review_files (review_id, submission_file_id) FROM stdin;
-8	9
-9	9
-22	19
-23	19
-24	22
-25	22
 \.
 
 
@@ -7632,9 +7585,6 @@ COPY public.review_forms (review_form_id, assoc_type, assoc_id, seq, is_active) 
 --
 
 COPY public.review_round_files (submission_id, review_round_id, stage_id, submission_file_id) FROM stdin;
-6	5	3	9
-15	11	3	19
-17	12	3	22
 \.
 
 
@@ -7664,13 +7614,13 @@ COPY public.review_rounds (review_round_id, submission_id, stage_id, round, revi
 --
 
 COPY public.scheduled_tasks (class_name, last_run) FROM stdin;
-plugins.generic.usageStats.UsageStatsLoader	2026-12-23 12:13:41
-plugins.importexport.doaj.DOAJInfoSender	2026-12-23 12:13:41
-plugins.importexport.datacite.DataciteInfoSender	2026-12-23 12:13:41
-plugins.importexport.crossref.CrossrefInfoSender	2026-12-23 12:13:41
-lib.pkp.classes.task.ReviewReminder	2026-12-23 12:13:41
-lib.pkp.classes.task.StatisticsReport	2026-12-23 12:13:41
-classes.tasks.SubscriptionExpiryReminder	2026-12-23 12:13:41
+plugins.generic.usageStats.UsageStatsLoader	2026-12-25 12:06:53
+plugins.importexport.datacite.DataciteInfoSender	2026-12-25 12:06:53
+plugins.importexport.crossref.CrossrefInfoSender	2026-12-25 12:06:53
+plugins.importexport.doaj.DOAJInfoSender	2026-12-25 12:06:53
+lib.pkp.classes.task.ReviewReminder	2026-12-25 12:06:53
+lib.pkp.classes.task.StatisticsReport	2026-12-25 12:06:53
+classes.tasks.SubscriptionExpiryReminder	2026-12-25 12:06:53
 \.
 
 
@@ -7713,49 +7663,49 @@ COPY public.sections (section_id, journal_id, review_form_id, seq, editor_restri
 --
 
 COPY public.sessions (session_id, user_id, ip_address, user_agent, created, last_used, remember, data, domain) FROM stdin;
-8o3c62g4o8uva63o3st8iqr5j7	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028020	1798028020	0		localhost
-oh9jl9kgclv5uksv8q1gtc6jsr	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028045	1798028050	1	csrf|a:2:{s:9:"timestamp";i:1798028050;s:5:"token";s:32:"a92890630d408ca0b4a727c0677c250e";}userId|i:1;username|s:5:"admin";	localhost
-4q078te7m4q3855npptl2p12s8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028183	1798028214	0	csrf|a:2:{s:9:"timestamp";i:1798028213;s:5:"token";s:32:"6fa049619aced740b1f0b666c2918c1d";}username|s:7:"dbarnes";	localhost
-b2o8hga6k6gvj3csql4cckvv20	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028175	1798028182	0	csrf|a:2:{s:9:"timestamp";i:1798028182;s:5:"token";s:32:"0b81fc07cec7d390953d913058e3d7a4";}username|s:5:"admin";	localhost
-tmb1dommkdfhmuomfmc8n5m08a	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028030	1798028039	1	csrf|a:2:{s:9:"timestamp";i:1798028039;s:5:"token";s:32:"b2c0a0f279e59e73aabbd8e55a624972";}userId|i:1;username|s:5:"admin";	localhost
-4au9orek0hpt1i8aturr4kpjsr	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028021	1798028030	1	csrf|a:2:{s:9:"timestamp";i:1798028030;s:5:"token";s:32:"cc3cf05893b64da1d3ceedd7879d0d36";}userId|i:1;username|s:5:"admin";	localhost
-5771m17qpbk6gdus1hneudna1i	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028297	1798028318	0	csrf|a:2:{s:9:"timestamp";i:1798028318;s:5:"token";s:32:"6ac15caa01c27e6aafe95889ca5b0b73";}username|s:7:"dbarnes";	localhost
-vt6nngo04pm3d25atfi4di9690	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028039	1798028045	1	csrf|a:2:{s:9:"timestamp";i:1798028045;s:5:"token";s:32:"bc73b9a9adacf4d553709a466b495da3";}userId|i:1;username|s:5:"admin";	localhost
-qk1e126pon91adoppic8aae0mv	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028167	1798028174	1	csrf|a:2:{s:9:"timestamp";i:1798028174;s:5:"token";s:32:"0b07beea1b4f1109a60b7742d455a94c";}userId|i:1;username|s:5:"admin";	localhost
-cbecum7bqd6ldue9loosphgt5g	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028050	1798028165	0	csrf|a:2:{s:9:"timestamp";i:1798028165;s:5:"token";s:32:"cdded2a380223d845127c9bdd5c4ad8d";}username|s:5:"rvaca";	localhost
-qkl5oclt8u6njknnmjtesstc8c	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028234	1798028241	0	csrf|a:2:{s:9:"timestamp";i:1798028241;s:5:"token";s:32:"8755fc973d5438e172500d54e3c016a2";}username|s:10:"amwandenga";	localhost
-0muoq67c10e74k6196f9s1qocb	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028214	1798028230	0	csrf|a:2:{s:9:"timestamp";i:1798028230;s:5:"token";s:32:"699b21ceadc50cb4ffd2961c1072dc27";}username|s:7:"dbarnes";	localhost
-ovfjfm5mcufto0cdl4gm3ecm82	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028230	1798028234	0	csrf|a:2:{s:9:"timestamp";i:1798028234;s:5:"token";s:32:"b5eaef78791fc48a685c0bc41965a2cc";}username|s:10:"amwandenga";	localhost
-i8tr6q9svb9nkfrmctens4f9n0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028248	1798028253	0	csrf|a:2:{s:9:"timestamp";i:1798028253;s:5:"token";s:32:"ce6e5fbdc84d602a622f9ca0cfe1ba94";}username|s:7:"dbarnes";	localhost
-ue6h6j3es449s38oqku2nq9sp5	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028241	1798028248	0	csrf|a:2:{s:9:"timestamp";i:1798028248;s:5:"token";s:32:"2d9acf95906225954de0e1ad8bd7abc1";}username|s:7:"dbarnes";	localhost
-irinp7v0vctrk345flc5lq463c	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028253	1798028278	0	csrf|a:2:{s:9:"timestamp";i:1798028278;s:5:"token";s:32:"83876243ec560a9106b8d2ed32a03b05";}username|s:7:"dbarnes";	localhost
-9o6g4muad5eu6inoet8um0n0ot	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028283	1798028286	0	csrf|a:2:{s:9:"timestamp";i:1798028286;s:5:"token";s:32:"03d8d07dcdda02204ed7624cc821c9c1";}username|s:7:"dbarnes";	localhost
-mnlg5vr7gntttop21h1un7cg7j	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028278	1798028283	0		localhost
-6kbkivn2kr6o0qd7qm8fq6mhli	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028287	1798028291	0	csrf|a:2:{s:9:"timestamp";i:1798028291;s:5:"token";s:32:"b74ec0639cb6a85778cdfbd599936099";}username|s:8:"sberardo";	localhost
-ed9rl3q6ldenech3igt6ophjgs	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028291	1798028296	0	csrf|a:2:{s:9:"timestamp";i:1798028296;s:5:"token";s:32:"664757e11181e678e6059db0f849e98b";}username|s:8:"sberardo";	localhost
-cfur50eeort8b46c2rc5hns1cl	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028403	1798028429	0	csrf|a:2:{s:9:"timestamp";i:1798028429;s:5:"token";s:32:"18d77ddcb59a758e3f238deec5bd6f9b";}username|s:7:"phudson";	localhost
-udhn76gao2fpc85f3bcrd2fa6b	20	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028341	1798028350	0	csrf|a:2:{s:9:"timestamp";i:1798028349;s:5:"token";s:32:"aee3079dbcd51ac1f7dd7ec605341490";}username|s:12:"cmontgomerie";userId|i:20;	localhost
-mu9h433ltraomhhbhp3qjc0cln	30	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028571	1798028578	0	csrf|a:2:{s:9:"timestamp";i:1798028578;s:5:"token";s:32:"88072b114cbc351fe46aa614d78b92e2";}username|s:7:"pdaniel";userId|i:30;	localhost
-jj3ujdip6q8nlpt2mfjojv74uc	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028319	1798028340	1	csrf|a:2:{s:9:"timestamp";i:1798028340;s:5:"token";s:32:"1784916e11178477a085d881c2193738";}username|s:7:"dbarnes";userId|i:3;	localhost
-hrm8oc8716cfvlpb4mhsgvs27r	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028524	1798028570	1	csrf|a:2:{s:9:"timestamp";i:1798028570;s:5:"token";s:32:"e8c9e37bb5006df15abf34e12231bdc7";}username|s:7:"dbarnes";userId|i:3;	localhost
-7jkas6mrk94shcmcu7169g35fg	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028351	1798028376	1	csrf|a:2:{s:9:"timestamp";i:1798028376;s:5:"token";s:32:"d28d04cb0e5ed3145808b0ff93222b8e";}username|s:7:"dbarnes";userId|i:3;	localhost
-vh19gdtrmjfev06iaa7nbn18h6	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028579	1798028604	1	csrf|a:2:{s:9:"timestamp";i:1798028604;s:5:"token";s:32:"373fae90917074fa3c074852f3fe9aa0";}username|s:7:"dbarnes";userId|i:3;	localhost
-ike0tdbl8ut05kms15cavo1jgq	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028377	1798028402	1	csrf|a:2:{s:9:"timestamp";i:1798028402;s:5:"token";s:32:"28323c96168f06ee9b89a7d024ca57c8";}username|s:7:"dbarnes";userId|i:3;	localhost
-metio2drurplo710oc22pclv9g	32	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028605	1798028612	0	csrf|a:2:{s:9:"timestamp";i:1798028611;s:5:"token";s:32:"b32a606abfe8a847368ac9ef019243a6";}username|s:6:"rrossi";userId|i:32;	localhost
-n8blejinmv526611pn95hnh17k	24	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028430	1798028438	0	csrf|a:2:{s:9:"timestamp";i:1798028438;s:5:"token";s:32:"b4bdd7366ac1171daa219bdd81168a59";}username|s:7:"eostrom";userId|i:24;	localhost
-olnu0phtu5h7d5ao0qsd58fqf3	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028466	1798028495	0	csrf|a:2:{s:9:"timestamp";i:1798028495;s:5:"token";s:32:"bf3b72fef2b2c4fa02425fd13e5b922c";}username|s:8:"agallego";	localhost
-9j8f4jim9r4h6hqdkgrgvmsu18	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028613	1798028645	0	csrf|a:2:{s:9:"timestamp";i:1798028645;s:5:"token";s:32:"0d357aa54eb618dc65a28237d4bf45a4";}username|s:7:"dbarnes";	localhost
-j2uoo4tg99vhabs43lm07o2e2u	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028439	1798028465	1	csrf|a:2:{s:9:"timestamp";i:1798028465;s:5:"token";s:32:"9a71d5c5c3a5166e4c5c764a8f4c5ba2";}username|s:7:"dbarnes";userId|i:3;	localhost
-fkp2r7k8tutvaqo8hks1usll2d	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028645	1798028651	0	csrf|a:2:{s:9:"timestamp";i:1798028651;s:5:"token";s:32:"f8df29b854986f3e29ae01f0b80d4949";}username|s:7:"dbarnes";	localhost
-qntjrmcnptcm6qdhqsrk8o6kal	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028651	1798028656	0	csrf|a:2:{s:9:"timestamp";i:1798028656;s:5:"token";s:32:"3879257a2de1c49a514915dfa3bea00d";}username|s:7:"dbarnes";	localhost
-lab0t7jm42p767kkuinqh453ag	27	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028496	1798028505	0	csrf|a:2:{s:9:"timestamp";i:1798028504;s:5:"token";s:32:"b1bbaa20d0c83baac4f22faf656fa3a6";}username|s:10:"kalkhafaji";userId|i:27;	localhost
-ercdahf02a4rcm0r5e0v7tufdj	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028656	1798028660	0	csrf|a:2:{s:9:"timestamp";i:1798028660;s:5:"token";s:32:"6750fae06634b353c87944497c707583";}username|s:7:"dbarnes";	localhost
-l1du8sui4qcbtg3a7n35mierph	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028506	1798028524	1	csrf|a:2:{s:9:"timestamp";i:1798028523;s:5:"token";s:32:"9110c66d24303ee5791f12f35e29f9f6";}username|s:7:"dbarnes";userId|i:3;	localhost
-kbo5qghbo9m91qn1c82fm9lvbg	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028660	1798028665	0	csrf|a:2:{s:9:"timestamp";i:1798028665;s:5:"token";s:32:"51b3c339d78a6f8f853a9406e0325007";}username|s:7:"dbarnes";	localhost
-l8h97282qq73bkbqrbj9b3ieja	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028665	1798028669	0	csrf|a:2:{s:9:"timestamp";i:1798028669;s:5:"token";s:32:"d888940f322cf6cc41f844462ea0985d";}username|s:7:"dbarnes";	localhost
-5kdcuk8mldhjukeldsqsjihjlr	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028689	1798028710	1	csrf|a:2:{s:9:"timestamp";i:1798028710;s:5:"token";s:32:"5088bdbeb102d62c54433ce1de090934";}username|s:7:"dbarnes";userId|i:3;	localhost
-5icb99vm4gm0uuu81nsm98odpf	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028677	1798028688	1	csrf|a:2:{s:9:"timestamp";i:1798028688;s:5:"token";s:32:"e938538ddebd29604a42df75c54e79cd";}username|s:7:"dbarnes";userId|i:3;	localhost
-5s2nbj45dlau4lojgci5ki625q	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798028670	1798028676	0	csrf|a:2:{s:9:"timestamp";i:1798028676;s:5:"token";s:32:"01f507edfdab9f20fe34b783533b9d1c";}username|s:7:"dbarnes";	localhost
+k172quuhku3v8nem3nnmtf8ssg	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200412	1798200412	0		localhost
+8e9hr7avagnklihrr21t86ujd8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200703	1798200707	0	csrf|a:2:{s:9:"timestamp";i:1798200707;s:5:"token";s:32:"b732506dea3ceb1b6896683760866f39";}username|s:8:"sberardo";	localhost
+16euq6p8768ri0n056o0fg769t	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200440	1798200445	1	csrf|a:2:{s:9:"timestamp";i:1798200445;s:5:"token";s:32:"21748ee0a3e7240d11f5387c4f27b156";}userId|i:1;username|s:5:"admin";	localhost
+ahf5s8le7ijru08p377lro7iev	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200423	1798200433	1	csrf|a:2:{s:9:"timestamp";i:1798200433;s:5:"token";s:32:"50f0e651d83d7e631dde55dfc486d4ae";}userId|i:1;username|s:5:"admin";	localhost
+tsed8vruamc885j9tg9el21sor	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200413	1798200423	1	csrf|a:2:{s:9:"timestamp";i:1798200423;s:5:"token";s:32:"ad34d04fbcbf899601644682b35fbc79";}userId|i:1;username|s:5:"admin";	localhost
+7t0hsgdmrmai8feluilgmo9l21	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200590	1798200622	0	csrf|a:2:{s:9:"timestamp";i:1798200622;s:5:"token";s:32:"03d029d201a95730a2892dca8edf71d8";}username|s:7:"dbarnes";	localhost
+2sh04h40flc0sk7c4pciqd53cl	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200433	1798200439	1	csrf|a:2:{s:9:"timestamp";i:1798200439;s:5:"token";s:32:"36cf1bf08d79205715d936ea8dd74d68";}userId|i:1;username|s:5:"admin";	localhost
+jenuif24d9v5sj6imdnb3vjg3l	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200581	1798200589	0	csrf|a:2:{s:9:"timestamp";i:1798200589;s:5:"token";s:32:"bb55bbd86b08ca30031313fd1b18ea6a";}username|s:5:"admin";	localhost
+pmg0ulp74qt6tjkqnmtj47cr7q	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200446	1798200571	0	csrf|a:2:{s:9:"timestamp";i:1798200571;s:5:"token";s:32:"d6758514d2f5e6818ca8bec280487152";}username|s:5:"rvaca";	localhost
+pbadm98ciuvut3g98ovrl04vg2	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200708	1798200733	0	csrf|a:2:{s:9:"timestamp";i:1798200733;s:5:"token";s:32:"d896e521939bc87aec6cfbe7726ffee9";}username|s:7:"dbarnes";	localhost
+fr804olmf6ptdpc799m9hi4rp3	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200572	1798200580	1	csrf|a:2:{s:9:"timestamp";i:1798200580;s:5:"token";s:32:"932cca12d72fca5b751f3cf2f70e145d";}userId|i:1;username|s:5:"admin";	localhost
+e3q7ekh0vfa8f4g9bur9sgp9nn	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200622	1798200639	0	csrf|a:2:{s:9:"timestamp";i:1798200639;s:5:"token";s:32:"ea2b0c6007f022487dc2de16bef8d0ed";}username|s:7:"dbarnes";	localhost
+loba9co292bagc33aiat5h53an	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200639	1798200643	0	csrf|a:2:{s:9:"timestamp";i:1798200643;s:5:"token";s:32:"b1aaf63bdef320cc7234b730408ed43c";}username|s:10:"amwandenga";	localhost
+6kg5a7em0tj6cgm4pjk3skg22e	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200643	1798200650	0	csrf|a:2:{s:9:"timestamp";i:1798200650;s:5:"token";s:32:"5d636321bf5725837774681727535f4c";}username|s:10:"amwandenga";	localhost
+4lc0c3fgbu3844lfc0glf5rtav	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200650	1798200657	0	csrf|a:2:{s:9:"timestamp";i:1798200658;s:5:"token";s:32:"173d73b9efe9693efac0f1bf2252fbce";}username|s:7:"dbarnes";	localhost
+bqo0ughjlclv1stu84uuhalkqk	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200689	1798200693	0		localhost
+f4gso10no571dmlcg3436qealn	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200658	1798200663	0	csrf|a:2:{s:9:"timestamp";i:1798200663;s:5:"token";s:32:"c1d80cb121547b915ea234b45a6958e6";}username|s:7:"dbarnes";	localhost
+bm7ep3f6scglno0k24l6bdipjn	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200663	1798200689	0	csrf|a:2:{s:9:"timestamp";i:1798200689;s:5:"token";s:32:"612e6112eb2a20e6d272cbcae392a33d";}username|s:7:"dbarnes";	localhost
+0ol1c4lge3ds9a8a9u4t4p1t38	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200693	1798200697	0	csrf|a:2:{s:9:"timestamp";i:1798200697;s:5:"token";s:32:"7f90b3189a34c51a6cf4bf2dfa56cea6";}username|s:7:"dbarnes";	localhost
+m62riqgem7vbqcsv1ehpq01kvh	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200697	1798200702	0	csrf|a:2:{s:9:"timestamp";i:1798200702;s:5:"token";s:32:"87f06427d4a23ec719db2a71651a8405";}username|s:8:"sberardo";	localhost
+n1i626epr0no213ds7t46rqnfv	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200734	1798200756	1	csrf|a:2:{s:9:"timestamp";i:1798200756;s:5:"token";s:32:"35f6fca871eb260f0f04f7477be6ef4f";}username|s:7:"dbarnes";userId|i:3;	localhost
+1ic04bscanv375rvl4hs3c2upl	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200939	1798200960	1	csrf|a:2:{s:9:"timestamp";i:1798200959;s:5:"token";s:32:"1a1d35503fc5c604d0ce18e067ac8e3b";}username|s:7:"dbarnes";userId|i:3;	localhost
+s6bspk2dq758bbael2aj3abo25	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201124	1798201132	0	csrf|a:2:{s:9:"timestamp";i:1798201132;s:5:"token";s:32:"ac35a94f528ca89aedfcf054c1ab1f0c";}username|s:7:"dbarnes";	localhost
+nnl2lmadnltg582vtg9gov7pdf	24	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200855	1798200864	0	csrf|a:2:{s:9:"timestamp";i:1798200864;s:5:"token";s:32:"45840fafd3d64e2b009ab80ae00469f1";}username|s:7:"eostrom";userId|i:24;	localhost
+73j3onion82vbkamc8ngso0trb	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200961	1798201012	1	csrf|a:2:{s:9:"timestamp";i:1798201012;s:5:"token";s:32:"e9d3e94230c1e360ed911a598273c963";}username|s:7:"dbarnes";userId|i:3;	localhost
+g6is9s1c5spvi8ptvnqjn6q5ms	27	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200929	1798200938	0	csrf|a:2:{s:9:"timestamp";i:1798200938;s:5:"token";s:32:"cee6065de12fd07e4b705535eeaf4db3";}username|s:10:"kalkhafaji";userId|i:27;	localhost
+3e3h8t9afp2te4ekbs6fg19nki	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201103	1798201108	0	csrf|a:2:{s:9:"timestamp";i:1798201108;s:5:"token";s:32:"5a9d612947121a7fe45108ff69739e2d";}username|s:7:"dbarnes";	localhost
+fm6ukqudmbvf4mfh3t099kermg	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201146	1798201170	1	csrf|a:2:{s:9:"timestamp";i:1798201170;s:5:"token";s:32:"0df13700062e8774a3fa7f5959bb6644";}username|s:7:"dbarnes";userId|i:3;	localhost
+4eo124dlssp03ghgv91tnh4a2b	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201114	1798201119	0	csrf|a:2:{s:9:"timestamp";i:1798201118;s:5:"token";s:32:"4a2e455afd5a7e2674e56f23b8477a25";}username|s:7:"dbarnes";	localhost
+usf4n6vqpalqrpaje5dhb156bj	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201022	1798201050	1	csrf|a:2:{s:9:"timestamp";i:1798201050;s:5:"token";s:32:"8affa86459f3f89c21839c2ec1eb2d56";}username|s:7:"dbarnes";userId|i:3;	localhost
+rev7t8rjq7je5tt0i9256iesnp	20	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200757	1798200768	0	csrf|a:2:{s:9:"timestamp";i:1798200767;s:5:"token";s:32:"e8c84be83355e2b5b4942849df069ed3";}username|s:12:"cmontgomerie";userId|i:20;	localhost
+ppjmgci4clr78kng6mcf145rtn	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201059	1798201096	0	csrf|a:2:{s:9:"timestamp";i:1798201096;s:5:"token";s:32:"7db81822c5dde2da6e0136549e51d041";}username|s:7:"dbarnes";	localhost
+kehnlm5loji667aj9ka8bg22ku	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201133	1798201145	1	csrf|a:2:{s:9:"timestamp";i:1798201145;s:5:"token";s:32:"0c25985e493834e0a2cd78eae92ff555";}username|s:7:"dbarnes";userId|i:3;	localhost
+t9iabeddq84q4i4iunr1ud9i63	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200769	1798200797	1	csrf|a:2:{s:9:"timestamp";i:1798200797;s:5:"token";s:32:"48db76e707335656cb63c9a98e3d9d6e";}username|s:7:"dbarnes";userId|i:3;	localhost
+tqa0fv3i6tp5gbhhlq7rhds2uf	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200826	1798200854	0	csrf|a:2:{s:9:"timestamp";i:1798200854;s:5:"token";s:32:"e274b4b02fe80af697843a928a0dcfda";}username|s:7:"phudson";	localhost
+4gfb3tp6ra0tk4551rtuefte1e	30	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201013	1798201021	0	csrf|a:2:{s:9:"timestamp";i:1798201020;s:5:"token";s:32:"840ca1527a909428730eb2fedd373dd9";}username|s:7:"pdaniel";userId|i:30;	localhost
+5a1cbiqjmqfoo90geo5ccs8j21	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201119	1798201124	0	csrf|a:2:{s:9:"timestamp";i:1798201124;s:5:"token";s:32:"173968510e4fd5b8bd8e5b7d84a0e536";}username|s:7:"dbarnes";	localhost
+he7v22neddiun7o50b9hrg7bqg	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201108	1798201113	0	csrf|a:2:{s:9:"timestamp";i:1798201113;s:5:"token";s:32:"0903e2c32c0f3d5280a376fc3a71cb4e";}username|s:7:"dbarnes";	localhost
+4k7es2n4nv3vech39p0j2384k1	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200798	1798200825	1	csrf|a:2:{s:9:"timestamp";i:1798200825;s:5:"token";s:32:"c990222d4d649e746aa490b470314a89";}username|s:7:"dbarnes";userId|i:3;	localhost
+5e78spv5oi4mldcim9m6ol5mg0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200896	1798200927	0	csrf|a:2:{s:9:"timestamp";i:1798200927;s:5:"token";s:32:"07e2764b9894617370613539b34f6871";}username|s:8:"agallego";	localhost
+8pbasmtfp6gr9an9t649emjd9n	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201096	1798201103	0	csrf|a:2:{s:9:"timestamp";i:1798201103;s:5:"token";s:32:"8bcbac20897a0bec4fb0c72c4ba2b866";}username|s:7:"dbarnes";	localhost
+ns4j3ubrv4t3h1dsbib431p6gj	32	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798201051	1798201058	0	csrf|a:2:{s:9:"timestamp";i:1798201058;s:5:"token";s:32:"9eb37fe447bc4317ced1538197ee9efe";}username|s:6:"rrossi";userId|i:32;	localhost
+coc2lal1vlrr6p37d3igqvps65	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) Cypress/5.6.0 Chrome/85.0.4183.121 Electron/10.1.5 Safari/537.36	1798200865	1798200895	1	csrf|a:2:{s:9:"timestamp";i:1798200895;s:5:"token";s:32:"d8644d6ae4836f76c6fc2f93237849e0";}username|s:7:"dbarnes";userId|i:3;	localhost
 \.
 
 
@@ -7785,98 +7735,99 @@ themePluginPath		default
 --
 
 COPY public.stage_assignments (stage_assignment_id, submission_id, user_group_id, user_id, date_assigned, recommend_only, can_change_metadata) FROM stdin;
-2	1	3	3	2026-12-23 12:16:29	0	1
-4	1	5	4	2026-12-23 12:16:29	0	1
-5	1	7	12	2026-12-23 12:16:46	0	0
-6	1	11	14	2026-12-23 12:16:51	0	0
-7	1	13	16	2026-12-23 12:16:53	0	0
-1	1	14	17	2026-12-23 12:17:16	0	1
-3	1	5	5	2026-12-23 12:18:14	1	0
-8	2	14	18	2026-12-23 12:18:20	0	0
-9	2	3	3	2026-12-23 12:18:23	0	1
-10	2	5	5	2026-12-23 12:18:23	0	1
-11	2	5	4	2026-12-23 12:18:23	0	1
-12	2	5	6	2026-12-23 12:18:28	1	1
-13	3	14	19	2026-12-23 12:18:43	0	0
-14	3	3	3	2026-12-23 12:18:46	0	1
-15	3	5	5	2026-12-23 12:18:46	0	1
-16	3	5	4	2026-12-23 12:18:46	0	1
-17	3	7	11	2026-12-23 12:18:59	0	0
-18	4	14	20	2026-12-23 12:19:05	0	0
-19	4	3	3	2026-12-23 12:19:09	0	1
-20	4	5	5	2026-12-23 12:19:09	0	1
-21	4	5	4	2026-12-23 12:19:09	0	1
-22	5	14	21	2026-12-23 12:19:14	0	0
-23	5	3	3	2026-12-23 12:19:16	0	1
-24	5	5	5	2026-12-23 12:19:16	0	1
-25	5	5	4	2026-12-23 12:19:16	0	1
-26	5	7	11	2026-12-23 12:19:30	0	0
-27	5	11	13	2026-12-23 12:19:34	0	0
-28	5	13	15	2026-12-23 12:19:36	0	0
-29	6	14	22	2026-12-23 12:19:41	0	0
-30	6	3	3	2026-12-23 12:19:44	0	1
-31	6	5	5	2026-12-23 12:19:44	0	1
-32	6	5	4	2026-12-23 12:19:44	0	1
-33	6	7	11	2026-12-23 12:19:58	0	0
-34	6	11	13	2026-12-23 12:20:01	0	0
-35	7	14	23	2026-12-23 12:20:07	0	0
-36	7	3	3	2026-12-23 12:20:09	0	1
-37	7	5	5	2026-12-23 12:20:09	0	1
-38	7	5	4	2026-12-23 12:20:09	0	1
-39	8	14	24	2026-12-23 12:20:33	0	0
-40	8	3	3	2026-12-23 12:20:38	0	1
-41	8	5	5	2026-12-23 12:20:38	0	1
-42	8	5	4	2026-12-23 12:20:38	0	1
-43	9	14	25	2026-12-23 12:20:43	0	0
-44	9	3	3	2026-12-23 12:20:45	0	1
-45	9	5	6	2026-12-23 12:20:45	0	1
-46	9	7	12	2026-12-23 12:20:59	0	0
-47	9	11	14	2026-12-23 12:21:03	0	0
-48	10	14	26	2026-12-23 12:21:10	0	0
-49	10	3	3	2026-12-23 12:21:12	0	1
-50	10	5	5	2026-12-23 12:21:12	0	1
-51	10	5	4	2026-12-23 12:21:12	0	1
-52	11	14	27	2026-12-23 12:21:40	0	0
-53	11	3	3	2026-12-23 12:21:44	0	1
-54	11	5	5	2026-12-23 12:21:44	0	1
-55	11	5	4	2026-12-23 12:21:44	0	1
-56	12	14	28	2026-12-23 12:21:50	0	0
-57	12	3	3	2026-12-23 12:21:52	0	1
-58	12	5	5	2026-12-23 12:21:52	0	1
-59	12	5	4	2026-12-23 12:21:52	0	1
-60	13	14	29	2026-12-23 12:22:08	0	0
-61	13	3	3	2026-12-23 12:22:11	0	1
-62	13	5	5	2026-12-23 12:22:11	0	1
-63	13	5	4	2026-12-23 12:22:11	0	1
-64	14	14	30	2026-12-23 12:22:55	0	0
-65	14	3	3	2026-12-23 12:22:58	0	1
-66	14	5	5	2026-12-23 12:22:58	0	1
-67	14	5	4	2026-12-23 12:22:58	0	1
-68	15	14	31	2026-12-23 12:23:03	0	0
-69	15	3	3	2026-12-23 12:23:05	0	1
-70	15	5	5	2026-12-23 12:23:05	0	1
-71	15	5	4	2026-12-23 12:23:05	0	1
-72	15	7	12	2026-12-23 12:23:20	0	0
-73	15	11	14	2026-12-23 12:23:24	0	0
-74	16	14	32	2026-12-23 12:23:29	0	0
-75	16	3	3	2026-12-23 12:23:31	0	1
-76	16	5	5	2026-12-23 12:23:31	0	1
-77	16	5	4	2026-12-23 12:23:31	0	1
-78	17	14	33	2026-12-23 12:23:37	0	0
-79	17	3	3	2026-12-23 12:23:40	0	1
-80	17	5	5	2026-12-23 12:23:40	0	1
-81	17	5	4	2026-12-23 12:23:40	0	1
-82	17	7	11	2026-12-23 12:23:54	0	0
-83	17	11	13	2026-12-23 12:23:58	0	0
-84	17	13	15	2026-12-23 12:24:00	0	0
-85	18	14	34	2026-12-23 12:24:41	0	0
-86	18	3	3	2026-12-23 12:24:44	0	1
-87	18	5	5	2026-12-23 12:24:44	0	1
-88	18	5	4	2026-12-23 12:24:44	0	1
-89	19	14	35	2026-12-23 12:24:52	0	0
-90	19	3	3	2026-12-23 12:24:55	0	1
-91	19	5	6	2026-12-23 12:24:55	0	1
-92	19	7	12	2026-12-23 12:25:10	0	0
+2	1	3	3	2026-12-25 12:09:57	0	1
+4	1	5	4	2026-12-25 12:09:57	0	1
+5	1	7	12	2026-12-25 12:10:15	0	0
+6	1	11	14	2026-12-25 12:10:19	0	0
+7	1	13	16	2026-12-25 12:10:21	0	0
+1	1	14	17	2026-12-25 12:10:45	0	1
+3	1	5	5	2026-12-25 12:11:45	1	0
+8	2	14	18	2026-12-25 12:11:53	0	0
+9	2	3	3	2026-12-25 12:11:55	0	1
+10	2	5	5	2026-12-25 12:11:55	0	1
+11	2	5	4	2026-12-25 12:11:55	0	1
+12	2	5	6	2026-12-25 12:12:02	1	1
+13	3	14	19	2026-12-25 12:12:18	0	0
+14	3	3	3	2026-12-25 12:12:21	0	1
+15	3	5	5	2026-12-25 12:12:21	0	1
+16	3	5	4	2026-12-25 12:12:21	0	1
+17	3	7	11	2026-12-25 12:12:36	0	0
+18	4	14	20	2026-12-25 12:12:41	0	0
+19	4	3	3	2026-12-25 12:12:47	0	1
+20	4	5	5	2026-12-25 12:12:47	0	1
+21	4	5	4	2026-12-25 12:12:47	0	1
+22	5	14	21	2026-12-25 12:12:53	0	0
+23	5	3	3	2026-12-25 12:12:55	0	1
+24	5	5	5	2026-12-25 12:12:55	0	1
+25	5	5	4	2026-12-25 12:12:55	0	1
+26	5	7	11	2026-12-25 12:13:10	0	0
+27	5	11	13	2026-12-25 12:13:14	0	0
+28	5	13	15	2026-12-25 12:13:16	0	0
+29	6	14	22	2026-12-25 12:13:22	0	0
+30	6	3	3	2026-12-25 12:13:25	0	1
+31	6	5	5	2026-12-25 12:13:25	0	1
+32	6	5	4	2026-12-25 12:13:25	0	1
+33	6	7	11	2026-12-25 12:13:40	0	0
+34	6	11	13	2026-12-25 12:13:44	0	0
+35	7	14	23	2026-12-25 12:13:50	0	0
+36	7	3	3	2026-12-25 12:13:53	0	1
+37	7	5	5	2026-12-25 12:13:53	0	1
+38	7	5	4	2026-12-25 12:13:53	0	1
+39	8	14	24	2026-12-25 12:14:19	0	0
+40	8	3	3	2026-12-25 12:14:24	0	1
+41	8	5	5	2026-12-25 12:14:24	0	1
+42	8	5	4	2026-12-25 12:14:24	0	1
+43	9	14	25	2026-12-25 12:14:30	0	0
+44	9	3	3	2026-12-25 12:14:32	0	1
+45	9	5	6	2026-12-25 12:14:32	0	1
+46	9	7	12	2026-12-25 12:14:48	0	0
+47	9	11	14	2026-12-25 12:14:52	0	0
+48	9	13	16	2026-12-25 12:14:54	0	0
+49	10	14	26	2026-12-25 12:15:00	0	0
+50	10	3	3	2026-12-25 12:15:02	0	1
+51	10	5	5	2026-12-25 12:15:02	0	1
+52	10	5	4	2026-12-25 12:15:03	0	1
+53	11	14	27	2026-12-25 12:15:33	0	0
+54	11	3	3	2026-12-25 12:15:38	0	1
+55	11	5	5	2026-12-25 12:15:38	0	1
+56	11	5	4	2026-12-25 12:15:38	0	1
+57	12	14	28	2026-12-25 12:15:43	0	0
+58	12	3	3	2026-12-25 12:15:47	0	1
+59	12	5	5	2026-12-25 12:15:47	0	1
+60	12	5	4	2026-12-25 12:15:47	0	1
+61	13	14	29	2026-12-25 12:16:05	0	0
+62	13	3	3	2026-12-25 12:16:08	0	1
+63	13	5	5	2026-12-25 12:16:08	0	1
+64	13	5	4	2026-12-25 12:16:08	0	1
+65	14	14	30	2026-12-25 12:16:57	0	0
+66	14	3	3	2026-12-25 12:17:00	0	1
+67	14	5	5	2026-12-25 12:17:00	0	1
+68	14	5	4	2026-12-25 12:17:00	0	1
+69	15	14	31	2026-12-25 12:17:06	0	0
+70	15	3	3	2026-12-25 12:17:08	0	1
+71	15	5	5	2026-12-25 12:17:08	0	1
+72	15	5	4	2026-12-25 12:17:08	0	1
+73	15	7	12	2026-12-25 12:17:25	0	0
+74	15	11	14	2026-12-25 12:17:29	0	0
+75	16	14	32	2026-12-25 12:17:35	0	0
+76	16	3	3	2026-12-25 12:17:38	0	1
+77	16	5	5	2026-12-25 12:17:38	0	1
+78	16	5	4	2026-12-25 12:17:38	0	1
+79	17	14	33	2026-12-25 12:17:43	0	0
+80	17	3	3	2026-12-25 12:17:47	0	1
+81	17	5	5	2026-12-25 12:17:47	0	1
+82	17	5	4	2026-12-25 12:17:47	0	1
+83	17	7	11	2026-12-25 12:18:03	0	0
+84	17	11	13	2026-12-25 12:18:08	0	0
+85	17	13	15	2026-12-25 12:18:10	0	0
+86	18	14	34	2026-12-25 12:18:58	0	0
+87	18	3	3	2026-12-25 12:19:00	0	1
+88	18	5	5	2026-12-25 12:19:00	0	1
+89	18	5	4	2026-12-25 12:19:00	0	1
+90	19	14	35	2026-12-25 12:19:10	0	0
+91	19	3	3	2026-12-25 12:19:13	0	1
+92	19	5	6	2026-12-25 12:19:13	0	1
+93	19	7	12	2026-12-25 12:19:30	0	0
 \.
 
 
@@ -7912,12 +7863,12 @@ COPY public.subeditor_submission_group (context_id, assoc_id, assoc_type, user_i
 --
 
 COPY public.submission_comments (comment_id, comment_type, role_id, submission_id, assoc_id, author_id, comment_title, comments, date_posted, date_modified, viewable) FROM stdin;
-1	1	4096	7	10	8		<p>Here are my review comments</p>	2026-12-23 12:20:28	\N	1
-2	1	4096	10	15	9		<p>Here are my review comments</p>	2026-12-23 12:21:29	\N	1
-3	1	4096	10	16	10		<p>Here are my review comments</p>	2026-12-23 12:21:35	\N	1
-4	1	4096	13	19	7		<p>Here are my review comments</p>	2026-12-23 12:22:32	\N	1
-5	1	4096	13	20	9		<p>Here are my review comments</p>	2026-12-23 12:22:38	\N	1
-6	1	4096	13	21	10		<p>Here are my review comments</p>	2026-12-23 12:22:45	\N	1
+1	1	4096	7	10	8		<p>Here are my review comments</p>	2026-12-25 12:14:13	\N	1
+2	1	4096	10	15	9		<p>Here are my review comments</p>	2026-12-25 12:15:20	\N	1
+3	1	4096	10	16	10		<p>Here are my review comments</p>	2026-12-25 12:15:27	\N	1
+4	1	4096	13	19	7		<p>Here are my review comments</p>	2026-12-25 12:16:30	\N	1
+5	1	4096	13	20	9		<p>Here are my review comments</p>	2026-12-25 12:16:38	\N	1
+6	1	4096	13	21	10		<p>Here are my review comments</p>	2026-12-25 12:16:45	\N	1
 \.
 
 
@@ -7934,23 +7885,20 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 6	6	5
 7	7	6
 8	8	7
-9	9	7
-10	10	8
-11	11	9
-12	12	10
-13	13	11
-14	14	12
-15	15	13
-16	16	14
-17	17	15
-18	18	16
-19	19	16
-20	20	17
-21	21	18
-22	22	18
-23	23	19
-24	24	20
-25	25	21
+9	9	8
+10	10	9
+11	11	10
+12	12	11
+13	13	12
+14	14	13
+15	15	14
+16	16	15
+17	17	16
+18	18	17
+19	19	18
+20	20	19
+21	21	20
+22	22	21
 \.
 
 
@@ -7969,24 +7917,21 @@ COPY public.submission_file_settings (submission_file_id, locale, setting_name, 
 6	en_US	name	Computer Skill Requirements for New and Existing Teachers: Implications for Policy and Practice.pdf	string
 7	en_US	name	Genetic transformation of forest trees.pdf	string
 8	en_US	name	Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement.pdf	string
-9	en_US	name	Investigating the Shared Background Required for Argument: A Critique of Fogelin's Thesis on Deep Disagreement.pdf	string
-10	en_US	name	Developing efficacy beliefs in the classroom.pdf	string
-11	en_US	name	Traditions and Trends in the Study of the Commons.pdf	string
-12	en_US	name	Hansen & Pinto: Reason Reclaimed.pdf	string
-13	en_US	name	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
-14	en_US	name	Learning Sustainable Design through Service.pdf	string
-15	en_US	name	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
-16	en_US	name	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
-17	en_US	name	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
-18	en_US	name	Yam diseases and its management in Nigeria.pdf	string
-19	en_US	name	Yam diseases and its management in Nigeria.pdf	string
-20	en_US	name	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
-21	en_US	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
-22	en_US	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
-23	en_US	name	article.pdf	string
-23	fr_CA	name		string
-24	en_US	name	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
-25	en_US	name	Finocchiaro: Arguments About Arguments.pdf	string
+9	en_US	name	Developing efficacy beliefs in the classroom.pdf	string
+10	en_US	name	Traditions and Trends in the Study of the Commons.pdf	string
+11	en_US	name	Hansen & Pinto: Reason Reclaimed.pdf	string
+12	en_US	name	Condensing Water Availability Models to Focus on Specific Water Management Systems.pdf	string
+13	en_US	name	Learning Sustainable Design through Service.pdf	string
+14	en_US	name	Sodium butyrate improves growth performance of weaned piglets during the first period after weaning.pdf	string
+15	en_US	name	Hydrologic Connectivity in the Edwards Aquifer between San Marcos Springs and Barton Springs during 2009 Drought Conditions.pdf	string
+16	en_US	name	Towards Designing an Intercultural Curriculum: A Case Study from the Atlantic Coast of Nicaragua.pdf	string
+17	en_US	name	Yam diseases and its management in Nigeria.pdf	string
+18	en_US	name	Influence of long-term nutrition with different dietary fats on fatty acid composition of heavy pigs backfat.pdf	string
+19	en_US	name	Antimicrobial, heavy metal resistance and plasmid profile of coliforms isolated from nosocomial infections in a hospital in Isfahan, Iran.pdf	string
+20	en_US	name	article.pdf	string
+20	fr_CA	name		string
+21	en_US	name	Self-Organization in Multi-Level Institutions in Networked Environments.pdf	string
+22	en_US	name	Finocchiaro: Arguments About Arguments.pdf	string
 \.
 
 
@@ -7995,31 +7940,28 @@ COPY public.submission_file_settings (submission_file_id, locale, setting_name, 
 --
 
 COPY public.submission_files (submission_file_id, submission_id, file_id, source_submission_file_id, genre_id, file_stage, direct_sales_price, sales_type, viewable, created_at, updated_at, uploader_user_id, assoc_type, assoc_id) FROM stdin;
-1	1	1	\N	1	2	\N	\N	\N	2026-12-23 12:16:28	2026-12-23 12:16:28	17	\N	\N
-2	1	2	\N	1	10	\N	\N	\N	2026-12-23 12:17:09	2026-12-23 12:17:10	3	521	1
-3	1	2	\N	1	10	\N	\N	\N	2026-12-23 12:17:35	2026-12-23 12:17:35	3	521	2
-4	2	3	\N	1	2	\N	\N	\N	2026-12-23 12:18:21	2026-12-23 12:18:21	18	\N	\N
-5	3	4	\N	1	2	\N	\N	\N	2026-12-23 12:18:44	2026-12-23 12:18:44	19	\N	\N
-6	4	5	\N	1	2	\N	\N	\N	2026-12-23 12:19:05	2026-12-23 12:19:05	20	\N	\N
-7	5	6	\N	1	2	\N	\N	\N	2026-12-23 12:19:15	2026-12-23 12:19:15	21	\N	\N
-8	6	7	\N	1	2	\N	\N	\N	2026-12-23 12:19:42	2026-12-23 12:19:42	22	\N	\N
-9	6	7	8	1	4	\N	\N	\N	2026-12-23 12:19:47	2026-12-23 12:19:47	22	\N	\N
-10	7	8	\N	1	2	\N	\N	\N	2026-12-23 12:20:07	2026-12-23 12:20:07	23	\N	\N
-11	8	9	\N	1	2	\N	\N	\N	2026-12-23 12:20:34	2026-12-23 12:20:34	24	\N	\N
-12	9	10	\N	1	2	\N	\N	\N	2026-12-23 12:20:43	2026-12-23 12:20:44	25	\N	\N
-13	10	11	\N	1	2	\N	\N	\N	2026-12-23 12:21:10	2026-12-23 12:21:10	26	\N	\N
-14	11	12	\N	1	2	\N	\N	\N	2026-12-23 12:21:40	2026-12-23 12:21:41	27	\N	\N
-15	12	13	\N	1	2	\N	\N	\N	2026-12-23 12:21:50	2026-12-23 12:21:50	28	\N	\N
-16	13	14	\N	1	2	\N	\N	\N	2026-12-23 12:22:09	2026-12-23 12:22:09	29	\N	\N
-17	14	15	\N	1	2	\N	\N	\N	2026-12-23 12:22:56	2026-12-23 12:22:56	30	\N	\N
-18	15	16	\N	1	2	\N	\N	\N	2026-12-23 12:23:03	2026-12-23 12:23:03	31	\N	\N
-19	15	16	18	1	4	\N	\N	\N	2026-12-23 12:23:09	2026-12-23 12:23:09	31	\N	\N
-20	16	17	\N	1	2	\N	\N	\N	2026-12-23 12:23:29	2026-12-23 12:23:29	32	\N	\N
-21	17	18	\N	1	2	\N	\N	\N	2026-12-23 12:23:37	2026-12-23 12:23:37	33	\N	\N
-22	17	18	21	1	4	\N	\N	\N	2026-12-23 12:23:44	2026-12-23 12:23:44	33	\N	\N
-23	17	19	\N	1	10	\N	\N	\N	2026-12-23 12:24:04	2026-12-23 12:24:04	3	521	3
-24	18	20	\N	1	2	\N	\N	\N	2026-12-23 12:24:42	2026-12-23 12:24:42	34	\N	\N
-25	19	21	\N	1	2	\N	\N	\N	2026-12-23 12:24:53	2026-12-23 12:24:53	35	\N	\N
+1	1	1	\N	1	2	\N	\N	\N	2026-12-25 12:09:55	2026-12-25 12:09:55	17	\N	\N
+2	1	2	\N	1	10	\N	\N	\N	2026-12-25 12:10:38	2026-12-25 12:10:38	3	521	1
+3	1	2	\N	1	10	\N	\N	\N	2026-12-25 12:11:05	2026-12-25 12:11:05	3	521	2
+4	2	3	\N	1	2	\N	\N	\N	2026-12-25 12:11:53	2026-12-25 12:11:53	18	\N	\N
+5	3	4	\N	1	2	\N	\N	\N	2026-12-25 12:12:18	2026-12-25 12:12:19	19	\N	\N
+6	4	5	\N	1	2	\N	\N	\N	2026-12-25 12:12:42	2026-12-25 12:12:42	20	\N	\N
+7	5	6	\N	1	2	\N	\N	\N	2026-12-25 12:12:53	2026-12-25 12:12:54	21	\N	\N
+8	6	7	\N	1	2	\N	\N	\N	2026-12-25 12:13:23	2026-12-25 12:13:23	22	\N	\N
+9	7	8	\N	1	2	\N	\N	\N	2026-12-25 12:13:51	2026-12-25 12:13:51	23	\N	\N
+10	8	9	\N	1	2	\N	\N	\N	2026-12-25 12:14:20	2026-12-25 12:14:20	24	\N	\N
+11	9	10	\N	1	2	\N	\N	\N	2026-12-25 12:14:30	2026-12-25 12:14:30	25	\N	\N
+12	10	11	\N	1	2	\N	\N	\N	2026-12-25 12:15:00	2026-12-25 12:15:00	26	\N	\N
+13	11	12	\N	1	2	\N	\N	\N	2026-12-25 12:15:33	2026-12-25 12:15:34	27	\N	\N
+14	12	13	\N	1	2	\N	\N	\N	2026-12-25 12:15:44	2026-12-25 12:15:44	28	\N	\N
+15	13	14	\N	1	2	\N	\N	\N	2026-12-25 12:16:06	2026-12-25 12:16:06	29	\N	\N
+16	14	15	\N	1	2	\N	\N	\N	2026-12-25 12:16:58	2026-12-25 12:16:58	30	\N	\N
+17	15	16	\N	1	2	\N	\N	\N	2026-12-25 12:17:07	2026-12-25 12:17:07	31	\N	\N
+18	16	17	\N	1	2	\N	\N	\N	2026-12-25 12:17:35	2026-12-25 12:17:36	32	\N	\N
+19	17	18	\N	1	2	\N	\N	\N	2026-12-25 12:17:44	2026-12-25 12:17:44	33	\N	\N
+20	17	19	\N	1	10	\N	\N	\N	2026-12-25 12:18:14	2026-12-25 12:18:15	3	521	3
+21	18	20	\N	1	2	\N	\N	\N	2026-12-25 12:18:58	2026-12-25 12:18:58	34	\N	\N
+22	19	21	\N	1	2	\N	\N	\N	2026-12-25 12:19:11	2026-12-25 12:19:11	35	\N	\N
 \.
 
 
@@ -8148,66 +8090,6 @@ COPY public.submission_search_keyword_list (keyword_id, keyword_text) FROM stdin
 --
 
 COPY public.submission_search_object_keywords (object_id, keyword_id, pos) FROM stdin;
-9	1	0
-9	2	1
-9	3	2
-9	4	3
-9	5	4
-9	6	5
-9	7	6
-10	8	0
-10	9	1
-10	10	2
-10	11	3
-10	12	4
-10	13	5
-10	14	6
-11	15	0
-11	9	1
-11	16	2
-11	10	3
-11	17	4
-11	18	5
-11	19	6
-11	20	7
-11	21	8
-11	13	9
-11	14	10
-11	22	11
-11	23	12
-11	14	13
-11	24	14
-11	25	15
-11	26	16
-11	27	17
-11	28	18
-11	29	19
-11	30	20
-11	31	21
-11	26	22
-11	32	23
-11	33	24
-11	34	25
-11	35	26
-11	36	27
-11	37	28
-11	38	29
-11	39	30
-11	40	31
-11	41	32
-11	42	33
-11	43	34
-11	44	35
-11	33	36
-11	31	37
-11	42	38
-11	45	39
-11	46	40
-11	47	41
-13	48	0
-13	49	1
-13	50	2
-13	51	3
 33	53	0
 33	54	1
 33	3	2
@@ -8297,6 +8179,66 @@ COPY public.submission_search_object_keywords (object_id, keyword_id, pos) FROM 
 35	105	69
 35	106	70
 35	60	71
+9	1	0
+9	2	1
+9	3	2
+9	4	3
+9	5	4
+9	6	5
+9	7	6
+10	8	0
+10	9	1
+10	10	2
+10	11	3
+10	12	4
+10	13	5
+10	14	6
+11	15	0
+11	9	1
+11	16	2
+11	10	3
+11	17	4
+11	18	5
+11	19	6
+11	20	7
+11	21	8
+11	13	9
+11	14	10
+11	22	11
+11	23	12
+11	14	13
+11	24	14
+11	25	15
+11	26	16
+11	27	17
+11	28	18
+11	29	19
+11	30	20
+11	31	21
+11	26	22
+11	32	23
+11	33	24
+11	34	25
+11	35	26
+11	36	27
+11	37	28
+11	38	29
+11	39	30
+11	40	31
+11	41	32
+11	42	33
+11	43	34
+11	44	35
+11	33	36
+11	31	37
+11	42	38
+11	45	39
+11	46	40
+11	47	41
+13	48	0
+13	49	1
+13	50	2
+13	51	3
 35	107	72
 35	59	73
 35	57	74
@@ -8363,25 +8305,25 @@ COPY public.submission_tombstones (tombstone_id, submission_id, date_deleted, jo
 --
 
 COPY public.submissions (submission_id, context_id, current_publication_id, date_last_activity, date_submitted, last_modified, stage_id, locale, status, submission_progress, work_type) FROM stdin;
-14	1	15	2026-12-23 12:22:58	2026-12-23 12:22:58	2026-12-23 12:22:58	1	en_US	1	0	0
-10	1	11	2026-12-23 12:21:35	2026-12-23 12:21:12	2026-12-23 12:21:12	3	en_US	1	0	0
-3	1	4	2026-12-23 12:18:59	2026-12-23 12:18:46	2026-12-23 12:18:46	4	en_US	1	0	0
-7	1	8	2026-12-23 12:20:28	2026-12-23 12:20:09	2026-12-23 12:20:09	3	en_US	1	0	0
-11	1	12	2026-12-23 12:21:45	2026-12-23 12:21:44	2026-12-23 12:21:44	1	en_US	1	0	0
-4	1	5	2026-12-23 12:19:10	2026-12-23 12:19:09	2026-12-23 12:19:09	1	en_US	1	0	0
-17	1	18	2026-12-23 12:24:34	2026-12-23 12:23:40	2026-12-23 12:23:40	5	en_US	3	0	0
-8	1	9	2026-12-23 12:20:38	2026-12-23 12:20:38	2026-12-23 12:20:38	1	en_US	1	0	0
-15	1	16	2026-12-23 12:23:24	2026-12-23 12:23:05	2026-12-23 12:23:05	5	en_US	1	0	0
-12	1	13	2026-12-23 12:22:03	2026-12-23 12:21:52	2026-12-23 12:21:52	3	en_US	1	0	0
-5	1	6	2026-12-23 12:19:36	2026-12-23 12:19:16	2026-12-23 12:19:16	5	en_US	1	0	0
-1	1	1	2026-12-23 12:18:14	2026-12-23 12:16:29	2026-12-23 12:16:29	5	en_US	3	0	0
-16	1	17	2026-12-23 12:23:32	2026-12-23 12:23:31	2026-12-23 12:23:31	1	en_US	1	0	0
-18	1	19	2026-12-23 12:24:48	2026-12-23 12:24:44	2026-12-23 12:24:44	1	en_US	4	0	0
-9	1	10	2026-12-23 12:21:03	2026-12-23 12:20:45	2026-12-23 12:20:45	5	en_US	1	0	0
-2	1	3	2026-12-23 12:18:34	2026-12-23 12:18:23	2026-12-23 12:18:23	3	en_US	1	0	0
-13	1	14	2026-12-23 12:22:50	2026-12-23 12:22:11	2026-12-23 12:22:11	3	en_US	1	0	0
-6	1	7	2026-12-23 12:20:01	2026-12-23 12:19:44	2026-12-23 12:19:44	5	en_US	1	0	0
-19	1	20	2026-12-23 12:25:10	2026-12-23 12:24:55	2026-12-23 12:24:55	4	en_US	1	0	0
+13	1	14	2026-12-25 12:16:52	2026-12-25 12:16:08	2026-12-25 12:16:08	3	en_US	1	0	0
+10	1	11	2026-12-25 12:15:27	2026-12-25 12:15:02	2026-12-25 12:15:02	3	en_US	1	0	0
+3	1	4	2026-12-25 12:12:36	2026-12-25 12:12:21	2026-12-25 12:12:21	4	en_US	1	0	0
+14	1	15	2026-12-25 12:17:01	2026-12-25 12:17:00	2026-12-25 12:17:00	1	en_US	1	0	0
+11	1	12	2026-12-25 12:15:38	2026-12-25 12:15:38	2026-12-25 12:15:38	1	en_US	1	0	0
+7	1	8	2026-12-25 12:14:14	2026-12-25 12:13:52	2026-12-25 12:13:52	3	en_US	1	0	0
+4	1	5	2026-12-25 12:12:48	2026-12-25 12:12:47	2026-12-25 12:12:47	1	en_US	1	0	0
+8	1	9	2026-12-25 12:14:24	2026-12-25 12:14:24	2026-12-25 12:14:24	1	en_US	1	0	0
+12	1	13	2026-12-25 12:15:59	2026-12-25 12:15:47	2026-12-25 12:15:47	3	en_US	1	0	0
+17	1	18	2026-12-25 12:18:49	2026-12-25 12:17:47	2026-12-25 12:17:47	5	en_US	3	0	0
+5	1	6	2026-12-25 12:13:16	2026-12-25 12:12:55	2026-12-25 12:12:55	5	en_US	1	0	0
+15	1	16	2026-12-25 12:17:29	2026-12-25 12:17:08	2026-12-25 12:17:08	5	en_US	1	0	0
+1	1	1	2026-12-25 12:11:45	2026-12-25 12:09:57	2026-12-25 12:09:57	5	en_US	3	0	0
+9	1	10	2026-12-25 12:14:54	2026-12-25 12:14:32	2026-12-25 12:14:32	5	en_US	1	0	0
+16	1	17	2026-12-25 12:17:38	2026-12-25 12:17:38	2026-12-25 12:17:38	1	en_US	1	0	0
+2	1	3	2026-12-25 12:12:08	2026-12-25 12:11:55	2026-12-25 12:11:55	3	en_US	1	0	0
+18	1	19	2026-12-25 12:19:06	2026-12-25 12:19:00	2026-12-25 12:19:00	1	en_US	4	0	0
+6	1	7	2026-12-25 12:13:44	2026-12-25 12:13:25	2026-12-25 12:13:25	5	en_US	1	0	0
+19	1	20	2026-12-25 12:19:30	2026-12-25 12:19:13	2026-12-25 12:19:13	4	en_US	1	0	0
 \.
 
 
@@ -8940,41 +8882,41 @@ COPY public.user_user_groups (user_group_id, user_id) FROM stdin;
 --
 
 COPY public.users (user_id, username, password, email, url, phone, mailing_address, billing_address, country, locales, gossip, date_last_email, date_registered, date_validated, date_last_login, must_change_password, auth_id, auth_str, disabled, disabled_reason, inline_help) FROM stdin;
-19	ckwantes	$2y$10$imWBT4sOabeH22smsjOQf.MnZkite52FAZNoEl8j4j0phr48xBwPm	ckwantes@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-23 12:18:41	\N	2026-12-23 12:18:41	0	\N	\N	0	\N	1
-20	cmontgomerie	$2y$10$OUW7o9mEekG.u1pmCHabG.res4xkgRsVxnTbi2h2UmgP1lmR5qGRa	cmontgomerie@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-23 12:19:03	\N	2026-12-23 12:19:03	0	\N	\N	0	\N	1
-4	dbuskins	$2y$10$soeLFRJJjRI9MGFCa5g93OrYpQWhekgErcBxj6y8BFic0JGHEGRKO	dbuskins@mailinator.com				\N	US		\N	\N	2026-12-23 12:14:28	\N	2026-12-23 12:14:28	0	\N	\N	0	\N	1
-5	sberardo	$2y$10$y3cjvMX2TjStiJoXv6wEWu/kutZmuQjCD5JDcMmpRi.U1V.Y7bENi	sberardo@mailinator.com				\N	CA		\N	\N	2026-12-23 12:14:34	\N	2026-12-23 12:14:34	0	\N	\N	0	\N	1
-11	mfritz	$2y$10$wYadkIgSXP9cB4CuanSG6e/8PQCN4SIMV4ry9F4wAPqkScTTX/qQi	mfritz@mailinator.com				\N	BE		\N	\N	2026-12-23 12:15:16	\N	2026-12-23 12:15:16	0	\N	\N	0	\N	1
-12	svogt	$2y$10$DRkAjDd7EquH1O1bm.lu0e3Z/3oTikbwpej88qxdYI2wYQICmdNj.	svogt@mailinator.com				\N	CL		\N	\N	2026-12-23 12:15:24	\N	2026-12-23 12:15:24	0	\N	\N	0	\N	1
-13	gcox	$2y$10$NoHZI3.CMS1U8GFEalQ4O.8rcQ4/oxM.PLrqumY5IOb1pWXO0IFCm	gcox@mailinator.com				\N	US		\N	\N	2026-12-23 12:15:31	\N	2026-12-23 12:15:31	0	\N	\N	0	\N	1
-14	shellier	$2y$10$oM48SRACebcefqUfY5YYC.ZMLO9lDkWSMkhVT6kn/L4LDaaNqdyw.	shellier@mailinator.com				\N	ZA		\N	\N	2026-12-23 12:15:40	\N	2026-12-23 12:15:40	0	\N	\N	0	\N	1
-15	cturner	$2y$10$tg5WYOj0NvV7x8uTWYQTw.tT5Ik5gfGDqU5WkATD5E1DMknKToLIG	cturner@mailinator.com				\N	GB		\N	\N	2026-12-23 12:15:49	\N	2026-12-23 12:15:49	0	\N	\N	0	\N	1
-16	skumar	$2y$10$DC.C9w6X33BFbh2RCxsB9.aB6/dOxu9bSh4FRrR9t8JjmGLO5nVmu	skumar@mailinator.com				\N	SG		\N	\N	2026-12-23 12:15:59	\N	2026-12-23 12:15:59	0	\N	\N	0	\N	1
-21	ddiouf	$2y$10$2MW4xby2u1kQ78rF3YGCGeY97T8fTUXIyUaR180yy8uRdmgLJSfbi	ddiouf@mailinator.com	\N	\N	\N	\N	EG		\N	\N	2026-12-23 12:19:13	\N	2026-12-23 12:19:13	0	\N	\N	0	\N	1
-2	rvaca	$2y$10$/ljadpWkpBlWxwOVmrpO3eRH144s61zx4rcO/p/Xsj6HQYUwJFv/C	rvaca@mailinator.com				\N	MX		\N	\N	2026-12-23 12:14:17	\N	2026-12-23 12:16:05	0	\N	\N	0	\N	1
-27	kalkhafaji	$2y$10$dO38gGpCl4SufybJIR2llO.oQxc62r.0XYOcziABe34YOT8nP/BDK	kalkhafaji@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-23 12:21:38	\N	2026-12-23 12:21:38	0	\N	\N	0	\N	1
-1	admin	$2y$10$1n0nYOJsLk/x2atFXbOPQu6UJrZO/LQF/CR4KY5DWJQOZI6iwPiDa	pkpadmin@mailinator.com	\N	\N	\N	\N	\N		\N	\N	2026-12-23 12:13:40	\N	2026-12-23 12:16:16	0	\N	\N	0	\N	1
-22	dphillips	$2y$10$qpJHelpD0luQb7OtNvtjU.Mmvz3L14d8amMZ6xmARcjy7yHFDaK1y	dphillips@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-23 12:19:39	\N	2026-12-23 12:19:40	0	\N	\N	0	\N	1
-23	dsokoloff	$2y$10$Oyk.fnQ6mB9UtJReQmk3r.jMCyOp90TdziHnj73iG49fLPxl7txS2	dsokoloff@mailinator.com	\N	\N	\N	\N	IE		\N	\N	2026-12-23 12:20:05	\N	2026-12-23 12:20:05	0	\N	\N	0	\N	1
-17	amwandenga	$2y$10$3PwZXrfbEvsXar1rIJD.fuZzV8SiRVCnJ/ruJSlpmngrPfay3Nh7a	amwandenga@mailinator.com	\N	\N	\N	\N	ZA		\N	\N	2026-12-23 12:16:25	\N	2026-12-23 12:17:20	0	\N	\N	0	\N	1
-28	lchristopher	$2y$10$493693JBnUuBmLDQnmFcp.wr81VEtW4tZWxMe70zuOBKrO8htJQrC	lchristopher@mailinator.com	\N	\N	\N	\N	AU		\N	\N	2026-12-23 12:21:48	\N	2026-12-23 12:21:48	0	\N	\N	0	\N	1
-8	phudson	$2y$10$ZTPiWA72fzreqsmDat5OIehI5ctIO1KfQd2SqXvsNkABWPvkgW3Wm	phudson@mailinator.com				\N	CA		\N	\N	2026-12-23 12:14:54	\N	2026-12-23 12:20:24	0	\N	\N	0	\N	1
-24	eostrom	$2y$10$vZzPF47aHYYBLVH/zeKxn.Qeb3.rQYIFAPt2fxseoy2clNdyxZ0pe	eostrom@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-23 12:20:32	\N	2026-12-23 12:20:32	0	\N	\N	0	\N	1
-25	fpaglieri	$2y$10$yQlgUXqTucQN41EjHgl2geeTRYu4ClLnvTveiWdr7gQtZwCrFuj66	fpaglieri@mailinator.com	\N	\N	\N	\N	IT		\N	\N	2026-12-23 12:20:41	\N	2026-12-23 12:20:41	0	\N	\N	0	\N	1
-18	ccorino	$2y$10$V/uHNpEyUHTJ3FfaFzVxUe7CJdSDs9SdfaUCNipiJX80DbBmmgKIa	ccorino@mailinator.com	\N	\N	\N	\N	IT		\N	\N	2026-12-23 12:18:19	\N	2026-12-23 12:18:19	0	\N	\N	0	\N	1
-6	minoue	$2y$10$znSHb04Ln9yzdA6J1YGNG.jp6AUS/8XnQEcHSm5BGEz9TsPurTR56	minoue@mailinator.com				\N	JP		\N	\N	2026-12-23 12:14:40	\N	2026-12-23 12:18:32	0	\N	\N	0	\N	1
-26	jnovak	$2y$10$CgvC0G9f6aKyEA1dk.veD.06SrfUTm4gKm7vn.rKmEkLFxA4D9q/u	jnovak@mailinator.com	\N	\N	\N	\N	DK		\N	\N	2026-12-23 12:21:08	\N	2026-12-23 12:21:08	0	\N	\N	0	\N	1
-32	rrossi	$2y$10$fbNS4NXYjA1IoGHqsKAJ8unAdCIx8ef7gRlueP.OoKM58V94s72My	rrossi@mailinator.com	\N	\N	\N	\N	ES		\N	\N	2026-12-23 12:23:27	\N	2026-12-23 12:23:27	0	\N	\N	0	\N	1
-33	vkarbasizaed	$2y$10$IRE57PlxhWIg1FOEZ2EzCO4XxP4Z6KlMNmzhQ9XgksMPjFLNTPOFK	vkarbasizaed@mailinator.com	\N	\N	\N	\N	IR		\N	\N	2026-12-23 12:23:35	\N	2026-12-23 12:23:35	0	\N	\N	0	\N	1
-29	lkumiega	$2y$10$jRI7KWc.MbkGTMVe0QZqoe4FBkAz6Y5RygRKJwyhxSpUyYGXRFi4.	lkumiega@mailinator.com	\N	\N	\N	\N	ZA		\N	\N	2026-12-23 12:22:07	\N	2026-12-23 12:22:07	0	\N	\N	0	\N	1
-34	vwilliamson	$2y$10$4Z4c7aWM7ndOSH1dD1ErpebMZhWDtSB0.K9bESkkVFcrc2G/7oXIq	vwilliamson@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-23 12:24:40	\N	2026-12-23 12:24:40	0	\N	\N	0	\N	1
-7	jjanssen	$2y$10$RRQ5pxw9UJaeNvq3Zlz8i.WZpA45CMxxQUX6mrBcWqFQD/909hyTG	jjanssen@mailinator.com				\N	NL		\N	\N	2026-12-23 12:14:47	\N	2026-12-23 12:22:27	0	\N	\N	0	\N	1
-9	amccrae	$2y$10$CcnEehHU.1S0ivvtruwIeeXYXRhXvNSVGwL/NsbTmHUCwKw4gzame	amccrae@mailinator.com				\N	CA		\N	\N	2026-12-23 12:15:01	\N	2026-12-23 12:22:33	0	\N	\N	0	\N	1
-10	agallego	$2y$10$vTKrYEp4nzmimAJEfGBLKOhC4M.IFUq.6/0R0CYx/2Ic18zG2UBAi	agallego@mailinator.com				\N	US		\N	\N	2026-12-23 12:15:09	\N	2026-12-23 12:22:40	0	\N	\N	0	\N	1
-30	pdaniel	$2y$10$HRDL9nCF9FZvDQwwOnx9X.p5fTdlKtZYeWlqCq5JtfJ3TVE/EH4Lu	pdaniel@mailinator.com	\N	\N	\N	\N	GB		\N	\N	2026-12-23 12:22:53	\N	2026-12-23 12:22:53	0	\N	\N	0	\N	1
-31	rbaiyewu	$2y$10$oAE9FJ5SpcUk8PzbZreezu1hafEic3owLWZhUBVGK6EPZ0GBsf2ru	rbaiyewu@mailinator.com	\N	\N	\N	\N	KE		\N	\N	2026-12-23 12:23:01	\N	2026-12-23 12:23:01	0	\N	\N	0	\N	1
-35	zwoods	$2y$10$aC2tC7bDiga4RHlpLDxKL.N1Q3rQz5ol1NxPGi9fauClIBuEbu8PO	zwoods@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-23 12:24:51	\N	2026-12-23 12:24:51	0	\N	\N	0	\N	1
-3	dbarnes	$2y$10$PrP5Is.E8pD3Hw5SfMKLIuLt75L5HNGqzspNuzHPQ0Fti/EHJ6y9e	dbarnes@mailinator.com				\N	AU		\N	\N	2026-12-23 12:14:22	\N	2026-12-23 12:24:56	0	\N	\N	0	\N	1
+19	ckwantes	$2y$10$8c0j4dZVR.vH9um3OILMAu8K2RTeOwIJsuwmReXBF6EfCR8419/2q	ckwantes@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-25 12:12:16	\N	2026-12-25 12:12:16	0	\N	\N	0	\N	1
+20	cmontgomerie	$2y$10$hWhCZKOHrGfeERmVb3YbBuPsDk3BS89QBqbA65zE0DUhgyXYqsQQ2	cmontgomerie@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-25 12:12:39	\N	2026-12-25 12:12:40	0	\N	\N	0	\N	1
+4	dbuskins	$2y$10$cq9T4iQLT.4KEQo.UX5Ef.1lvbiRXDCEq2YuOe53COntQBRA4pEh6	dbuskins@mailinator.com				\N	US		\N	\N	2026-12-25 12:07:44	\N	2026-12-25 12:07:44	0	\N	\N	0	\N	1
+5	sberardo	$2y$10$S1H1byYeru0HIfsdjHwqNuL2R63yKoCt1rC2xUg0lNfgXkF0xbY4i	sberardo@mailinator.com				\N	CA		\N	\N	2026-12-25 12:07:51	\N	2026-12-25 12:07:51	0	\N	\N	0	\N	1
+11	mfritz	$2y$10$JjMvmyMLfVlTTwAHi1orLeU3vu3/L5yVoWUTA3oi7jLkDb/Ab2teG	mfritz@mailinator.com				\N	BE		\N	\N	2026-12-25 12:08:35	\N	2026-12-25 12:08:35	0	\N	\N	0	\N	1
+12	svogt	$2y$10$lU7/MpY5796x5oNCkHp06O7XY1vtLiNZSG2j5XCpjsEAPNFSD6uxS	svogt@mailinator.com				\N	CL		\N	\N	2026-12-25 12:08:44	\N	2026-12-25 12:08:44	0	\N	\N	0	\N	1
+13	gcox	$2y$10$XkvdsU8LFNVtdU3c3w2cJO5Q3tLPXMiAvSSf3e4yMXKgs31tKNvYO	gcox@mailinator.com				\N	US		\N	\N	2026-12-25 12:08:53	\N	2026-12-25 12:08:53	0	\N	\N	0	\N	1
+14	shellier	$2y$10$GJ6GI0YYmoi2Hy1PGrpoVezbPHWeFbPF6ltdNrB0TEiNScVX/KEyW	shellier@mailinator.com				\N	ZA		\N	\N	2026-12-25 12:09:03	\N	2026-12-25 12:09:03	0	\N	\N	0	\N	1
+15	cturner	$2y$10$Qb442xYiBKf3hdXuHS1BI.qcvGzuxOWSVg66SOauqtGX0.7QJpYsy	cturner@mailinator.com				\N	GB		\N	\N	2026-12-25 12:09:13	\N	2026-12-25 12:09:13	0	\N	\N	0	\N	1
+16	skumar	$2y$10$mAWX3of/aSno2tdWPU3wTuEDShjbU4qvkmUrl8vTqQ1aVrDteDQOa	skumar@mailinator.com				\N	SG		\N	\N	2026-12-25 12:09:24	\N	2026-12-25 12:09:24	0	\N	\N	0	\N	1
+21	ddiouf	$2y$10$2dOOKmQZyu736BdWKZdTzet8jsjJn9tAeDAw8H2S0PrvJhXWqtOLa	ddiouf@mailinator.com	\N	\N	\N	\N	EG		\N	\N	2026-12-25 12:12:51	\N	2026-12-25 12:12:51	0	\N	\N	0	\N	1
+2	rvaca	$2y$10$/xDwVZo4x1e2iLQ2Z/3IsOhLkAq95LgTZF4ykPWIXDw/Ol1tROhaK	rvaca@mailinator.com				\N	MX		\N	\N	2026-12-25 12:07:33	\N	2026-12-25 12:09:30	0	\N	\N	0	\N	1
+27	kalkhafaji	$2y$10$tdpZQ5PHA2zreoB8D/G.7ujFEWwru3cRMsyy0AGwx.d16AG5yF.BS	kalkhafaji@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-25 12:15:31	\N	2026-12-25 12:15:31	0	\N	\N	0	\N	1
+1	admin	$2y$10$k6x0fENuMOrordusXzJAuekwUwxAZhm2i/ktT5vys95.AivRzz1Fq	pkpadmin@mailinator.com	\N	\N	\N	\N	\N		\N	\N	2026-12-25 12:06:52	\N	2026-12-25 12:09:42	0	\N	\N	0	\N	1
+22	dphillips	$2y$10$J9WtY5JuFMk946JvFkfhguHMknqJggfgMR8gnJfWEQWBag1d07LXK	dphillips@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-25 12:13:20	\N	2026-12-25 12:13:20	0	\N	\N	0	\N	1
+23	dsokoloff	$2y$10$zIswd7GW6T/7plBsNsIw8.TSibfRFvSHDAfkun.OYQDGuhZpymktW	dsokoloff@mailinator.com	\N	\N	\N	\N	IE		\N	\N	2026-12-25 12:13:48	\N	2026-12-25 12:13:48	0	\N	\N	0	\N	1
+17	amwandenga	$2y$10$vPjxcnfTk7f2nKuVSXlqOu9xCqN2yoQNaeVsXKjx8iI8E9.a8BVTa	amwandenga@mailinator.com	\N	\N	\N	\N	ZA		\N	\N	2026-12-25 12:09:52	\N	2026-12-25 12:10:49	0	\N	\N	0	\N	1
+28	lchristopher	$2y$10$xc0Ic/sPdFBR3.SISYXsMeLi4EPx7IdK0uXA0PXAOaWWQZ4lKFXk2	lchristopher@mailinator.com	\N	\N	\N	\N	AU		\N	\N	2026-12-25 12:15:42	\N	2026-12-25 12:15:42	0	\N	\N	0	\N	1
+8	phudson	$2y$10$.Khd6VlEPGxMHVqNkaWnWOq782mvJHk012AaxqEJiVwMqmZTXALQq	phudson@mailinator.com				\N	CA		\N	\N	2026-12-25 12:08:11	\N	2026-12-25 12:14:09	0	\N	\N	0	\N	1
+24	eostrom	$2y$10$pw.YBdVY5cqs7zWZ1toTpeJTvcGQHsynmXIPM0ZwbGrKroSqdkbuy	eostrom@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-25 12:14:17	\N	2026-12-25 12:14:17	0	\N	\N	0	\N	1
+25	fpaglieri	$2y$10$9yYCMxgs9eeYYwsHR66jQOLMAlXUS1QTpVVHEQ9lNORhuDwU7n2FW	fpaglieri@mailinator.com	\N	\N	\N	\N	IT		\N	\N	2026-12-25 12:14:28	\N	2026-12-25 12:14:28	0	\N	\N	0	\N	1
+18	ccorino	$2y$10$eV2xv11R9vHqWNMVFqDYNe/3BNUi90D0xVJXe6NJcUzEib5nHUQvq	ccorino@mailinator.com	\N	\N	\N	\N	IT		\N	\N	2026-12-25 12:11:51	\N	2026-12-25 12:11:51	0	\N	\N	0	\N	1
+6	minoue	$2y$10$0nClnBgyct11aM6hSBUCJeerDiNptCJjEPYmMV4FVhKOE0.YetuBm	minoue@mailinator.com				\N	JP		\N	\N	2026-12-25 12:07:57	\N	2026-12-25 12:12:06	0	\N	\N	0	\N	1
+26	jnovak	$2y$10$MjnP9mUv45TiyCs4tSlOHOyLIx.XVaHucew97z0bzEWoNdZsfBF32	jnovak@mailinator.com	\N	\N	\N	\N	DK		\N	\N	2026-12-25 12:14:58	\N	2026-12-25 12:14:58	0	\N	\N	0	\N	1
+32	rrossi	$2y$10$bsdcn0eD9CISTm5UnntNYu7pijVHElFTabZutdnKrkzq93YBXnZiS	rrossi@mailinator.com	\N	\N	\N	\N	ES		\N	\N	2026-12-25 12:17:33	\N	2026-12-25 12:17:33	0	\N	\N	0	\N	1
+33	vkarbasizaed	$2y$10$qXsi4xfq99SlXHAGNNW3iO/XjDCP/BO/kt7Pq96zw2bq6OVkQBZqK	vkarbasizaed@mailinator.com	\N	\N	\N	\N	IR		\N	\N	2026-12-25 12:17:42	\N	2026-12-25 12:17:42	0	\N	\N	0	\N	1
+29	lkumiega	$2y$10$u/QS.bg.lXFXeRA6aqhfBOgg.iaUnb8tKcNI1cFUX6yuG2xnpjpJy	lkumiega@mailinator.com	\N	\N	\N	\N	ZA		\N	\N	2026-12-25 12:16:03	\N	2026-12-25 12:16:03	0	\N	\N	0	\N	1
+34	vwilliamson	$2y$10$UTiEusLOmvNKJD1zFvPuKeumq7uKA0PDV.T8SrofDaDWp88uS2niG	vwilliamson@mailinator.com	\N	\N	\N	\N	CA		\N	\N	2026-12-25 12:18:56	\N	2026-12-25 12:18:56	0	\N	\N	0	\N	1
+7	jjanssen	$2y$10$U7ENFSML.6XjyAJOQLhuheThBY4NQaEzYfQKk7Vck0Nt6khLu2nxm	jjanssen@mailinator.com				\N	NL		\N	\N	2026-12-25 12:08:04	\N	2026-12-25 12:16:26	0	\N	\N	0	\N	1
+9	amccrae	$2y$10$52rIPwxYp3Zxs7Lv1RAJk.GFwG0cKk7XZkxn6n7ugjVSF5jXdwmsi	amccrae@mailinator.com				\N	CA		\N	\N	2026-12-25 12:08:19	\N	2026-12-25 12:16:32	0	\N	\N	0	\N	1
+10	agallego	$2y$10$WHR2Ky2USBzzqFZegkeIuOlxhuFDc4c7jleeZDS6Vs095UmLYAsyG	agallego@mailinator.com				\N	US		\N	\N	2026-12-25 12:08:27	\N	2026-12-25 12:16:40	0	\N	\N	0	\N	1
+30	pdaniel	$2y$10$XF.dNdvR9ieiF.u6lm.wte3/oXYdhlam1GcnJiBF/uqDTE56aLNwm	pdaniel@mailinator.com	\N	\N	\N	\N	GB		\N	\N	2026-12-25 12:16:55	\N	2026-12-25 12:16:55	0	\N	\N	0	\N	1
+31	rbaiyewu	$2y$10$qXhIUQ1jbtuNtqGwVKHe9eZ.t7Nn.0UfgqYUklBpD7ijNWAvY/j/C	rbaiyewu@mailinator.com	\N	\N	\N	\N	KE		\N	\N	2026-12-25 12:17:04	\N	2026-12-25 12:17:04	0	\N	\N	0	\N	1
+35	zwoods	$2y$10$vR.ulRgZyuFVu.wtRGcVQeHVWpgmGG8nQbQhAEck3cw4RXOFGHVhK	zwoods@mailinator.com	\N	\N	\N	\N	US		\N	\N	2026-12-25 12:19:09	\N	2026-12-25 12:19:09	0	\N	\N	0	\N	1
+3	dbarnes	$2y$10$J2QfYRq59kqd47dJKJcH6.NNNZ6Ya0nvvdYUT31BSMi2fIsAugEsS	dbarnes@mailinator.com				\N	AU		\N	\N	2026-12-25 12:07:38	\N	2026-12-25 12:19:14	0	\N	\N	0	\N	1
 \.
 
 
@@ -8983,55 +8925,55 @@ COPY public.users (user_id, username, password, email, url, phone, mailing_addre
 --
 
 COPY public.versions (major, minor, revision, build, date_installed, current, product_type, product, product_class_name, lazy_load, sitewide) FROM stdin;
-1	0	0	0	2026-12-23 12:13:40	1	plugins.metadata	dc11		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.auth	ldap		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.blocks	information	InformationBlockPlugin	1	0
-1	0	1	0	2026-12-23 12:13:40	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
-1	1	0	0	2026-12-23 12:13:40	1	plugins.blocks	subscription	SubscriptionBlockPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.blocks	makeSubmission	MakeSubmissionBlockPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.gateways	resolver		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	usageStats	UsageStatsPlugin	0	1
-1	2	0	0	2026-12-23 12:13:40	1	plugins.generic	staticPages	StaticPagesPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
-1	2	0	0	2026-12-23 12:13:40	1	plugins.generic	acron	AcronPlugin	1	1
-0	1	0	0	2026-12-23 12:13:40	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
-1	0	1	0	2026-12-23 12:13:40	1	plugins.generic	lensGalley	LensGalleyPlugin	1	0
-1	0	1	0	2026-12-23 12:13:40	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
-1	1	0	0	2026-12-23 12:13:40	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	announcementFeed	AnnouncementFeedPlugin	1	0
-1	1	3	15	2026-12-23 12:13:40	1	plugins.generic	orcidProfile	OrcidProfilePlugin	1	0
-1	2	0	0	2026-12-23 12:13:40	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	htmlArticleGalley	HtmlArticleGalleyPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	usageEvent		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	driver	DRIVERPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	recommendByAuthor	RecommendByAuthorPlugin	1	1
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	recommendBySimilarity	RecommendBySimilarityPlugin	1	1
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	webFeed	WebFeedPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.generic	dublinCoreMeta	DublinCoreMetaPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.importexport	native		0	0
-1	1	0	0	2026-12-23 12:13:40	1	plugins.importexport	doaj		0	0
-2	0	0	0	2026-12-23 12:13:40	1	plugins.importexport	datacite		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.importexport	users		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.importexport	pubmed		0	0
-2	1	0	0	2026-12-23 12:13:40	1	plugins.importexport	crossref		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.oaiMetadataFormats	marc		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.oaiMetadataFormats	rfc1807		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.oaiMetadataFormats	dc		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.oaiMetadataFormats	marcxml		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.paymethod	paypal		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.paymethod	manual		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.pubIds	doi	DOIPubIdPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.pubIds	urn	URNPubIdPlugin	1	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.reports	subscriptions		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.reports	articles		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.reports	views		0	0
-2	0	0	0	2026-12-23 12:13:40	1	plugins.reports	reviewReport		0	0
-1	0	0	0	2026-12-23 12:13:40	1	plugins.themes	default	DefaultThemePlugin	1	0
-3	3	0	25	2026-12-23 12:13:39	1	core	ojs2		0	1
-1	1	0	0	2026-12-23 12:13:40	1	plugins.reports	counterReport		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.metadata	dc11		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.auth	ldap		0	0
+1	0	1	0	2026-12-25 12:06:52	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
+1	1	0	0	2026-12-25 12:06:52	1	plugins.blocks	subscription	SubscriptionBlockPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.blocks	information	InformationBlockPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.blocks	makeSubmission	MakeSubmissionBlockPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.gateways	resolver		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	webFeed	WebFeedPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
+1	1	0	0	2026-12-25 12:06:52	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
+1	2	0	0	2026-12-25 12:06:52	1	plugins.generic	staticPages	StaticPagesPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	usageStats	UsageStatsPlugin	0	1
+0	1	0	0	2026-12-25 12:06:52	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
+1	2	0	0	2026-12-25 12:06:52	1	plugins.generic	acron	AcronPlugin	1	1
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	announcementFeed	AnnouncementFeedPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	recommendBySimilarity	RecommendBySimilarityPlugin	1	1
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	dublinCoreMeta	DublinCoreMetaPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	recommendByAuthor	RecommendByAuthorPlugin	1	1
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	htmlArticleGalley	HtmlArticleGalleyPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	usageEvent		0	0
+1	1	3	15	2026-12-25 12:06:52	1	plugins.generic	orcidProfile	OrcidProfilePlugin	1	0
+1	2	0	0	2026-12-25 12:06:52	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
+1	0	1	0	2026-12-25 12:06:52	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.generic	driver	DRIVERPlugin	1	0
+1	0	1	0	2026-12-25 12:06:52	1	plugins.generic	lensGalley	LensGalleyPlugin	1	0
+2	0	0	0	2026-12-25 12:06:52	1	plugins.importexport	datacite		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.importexport	pubmed		0	0
+2	1	0	0	2026-12-25 12:06:52	1	plugins.importexport	crossref		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.importexport	users		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.importexport	native		0	0
+1	1	0	0	2026-12-25 12:06:52	1	plugins.importexport	doaj		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.oaiMetadataFormats	rfc1807		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.oaiMetadataFormats	marc		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.oaiMetadataFormats	marcxml		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.oaiMetadataFormats	dc		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.paymethod	paypal		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.paymethod	manual		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.pubIds	urn	URNPubIdPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.pubIds	doi	DOIPubIdPlugin	1	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.reports	views		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.reports	subscriptions		0	0
+2	0	0	0	2026-12-25 12:06:52	1	plugins.reports	reviewReport		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.reports	articles		0	0
+1	0	0	0	2026-12-25 12:06:52	1	plugins.themes	default	DefaultThemePlugin	1	0
+3	3	0	25	2026-12-25 12:06:51	1	core	ojs2		0	1
+1	1	0	0	2026-12-25 12:06:52	1	plugins.reports	counterReport		0	0
 \.
 
 
@@ -9151,7 +9093,7 @@ SELECT pg_catalog.setval('public.email_templates_email_id_seq', 1, false);
 -- Name: event_log_log_id_seq; Type: SEQUENCE SET; Schema: public; Owner: ojs-ci
 --
 
-SELECT pg_catalog.setval('public.event_log_log_id_seq', 270, true);
+SELECT pg_catalog.setval('public.event_log_log_id_seq', 265, true);
 
 
 --
@@ -9291,7 +9233,7 @@ SELECT pg_catalog.setval('public.notification_subscription_settings_setting_id_s
 -- Name: notifications_notification_id_seq; Type: SEQUENCE SET; Schema: public; Owner: ojs-ci
 --
 
-SELECT pg_catalog.setval('public.notifications_notification_id_seq', 287, true);
+SELECT pg_catalog.setval('public.notifications_notification_id_seq', 288, true);
 
 
 --
@@ -9361,7 +9303,7 @@ SELECT pg_catalog.setval('public.sections_section_id_seq', 2, true);
 -- Name: stage_assignments_stage_assignment_id_seq; Type: SEQUENCE SET; Schema: public; Owner: ojs-ci
 --
 
-SELECT pg_catalog.setval('public.stage_assignments_stage_assignment_id_seq', 92, true);
+SELECT pg_catalog.setval('public.stage_assignments_stage_assignment_id_seq', 93, true);
 
 
 --
@@ -9382,14 +9324,14 @@ SELECT pg_catalog.setval('public.submission_comments_comment_id_seq', 6, true);
 -- Name: submission_file_revisions_revision_id_seq; Type: SEQUENCE SET; Schema: public; Owner: ojs-ci
 --
 
-SELECT pg_catalog.setval('public.submission_file_revisions_revision_id_seq', 25, true);
+SELECT pg_catalog.setval('public.submission_file_revisions_revision_id_seq', 22, true);
 
 
 --
 -- Name: submission_files_submission_file_id_seq; Type: SEQUENCE SET; Schema: public; Owner: ojs-ci
 --
 
-SELECT pg_catalog.setval('public.submission_files_submission_file_id_seq', 25, true);
+SELECT pg_catalog.setval('public.submission_files_submission_file_id_seq', 22, true);
 
 
 --
@@ -11260,5 +11202,5 @@ ALTER TABLE ONLY public.submission_files
 -- PostgreSQL database dump complete
 --
 
-\unrestrict V0YkBbpaA9dZbKtR5tAsozWKdhVl0oKQKxQA5jY2hdcPuUMgIOcq7ZiLnug5K0E
+\unrestrict agtMqlQxmasLj2TO4wa41h7nyZklsGUPnRwdAu14bp5LL3OZmED5qf0ARB7wUod
 
