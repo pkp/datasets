@@ -2,7 +2,7 @@
 -- PostgreSQL database dump
 --
 
-\restrict Pp8OFKeZJKvP30SiSwgSLedmTAdrYzIUCUp0D3gj6Jcan61I1eJLnnWtC5aiACX
+\restrict GrKRfAvPT6fhqx0uarOhCd4AaJH4ObPqdJTixWQ5PO4AN3aHA40GDLtbVwlxDKo
 
 -- Dumped from database version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
 -- Dumped by pg_dump version 16.16 (Ubuntu 16.16-1.pgdg24.04+1)
@@ -8423,36 +8423,36 @@ COPY public.dois (doi_id, context_id, doi, status) FROM stdin;
 --
 
 COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, stage_id, round, editor_id, decision, date_decided) FROM stdin;
-1	1	\N	1	\N	3	18	2026-12-25 12:05:50
-2	1	1	3	1	3	2	2026-12-25 12:05:59
-3	2	\N	1	\N	3	18	2026-12-25 12:07:18
-4	4	\N	1	\N	3	1	2026-12-25 12:08:35
-5	4	3	2	1	3	3	2026-12-25 12:08:45
-6	4	4	3	1	3	2	2026-12-25 12:08:53
-7	4	\N	4	\N	3	7	2026-12-25 12:09:00
-8	5	\N	1	\N	3	1	2026-12-25 12:09:51
-9	5	5	2	1	3	3	2026-12-25 12:10:00
-10	5	6	3	1	3	2	2026-12-25 12:10:09
-11	5	\N	4	\N	3	7	2026-12-25 12:10:16
-12	6	\N	1	\N	3	1	2026-12-25 12:11:16
-13	6	7	2	1	6	23	2026-12-25 12:11:29
-14	7	\N	1	\N	3	18	2026-12-25 12:12:13
-15	7	8	3	1	3	2	2026-12-25 12:12:23
-16	9	\N	1	\N	3	1	2026-12-25 12:13:13
-17	11	\N	1	\N	3	1	2026-12-25 12:14:33
-18	11	10	2	1	3	3	2026-12-25 12:14:42
-19	11	11	3	1	3	2	2026-12-25 12:15:13
-20	12	\N	1	\N	3	1	2026-12-25 12:15:44
-21	13	\N	1	\N	3	1	2026-12-25 12:16:35
-22	13	13	2	1	3	3	2026-12-25 12:16:44
-23	13	14	3	1	3	2	2026-12-25 12:17:24
-24	14	\N	1	\N	3	1	2026-12-25 12:18:02
-25	14	15	2	1	3	3	2026-12-25 12:18:12
-26	14	16	3	1	3	2	2026-12-25 12:18:21
-27	14	\N	4	\N	3	7	2026-12-25 12:18:28
-28	15	\N	1	\N	3	18	2026-12-25 12:19:29
-29	16	\N	1	\N	3	18	2026-12-25 12:20:09
-30	17	\N	1	\N	3	1	2026-12-25 12:21:23
+1	1	\N	1	\N	3	18	2026-12-26 11:36:56
+2	1	1	3	1	3	2	2026-12-26 11:37:05
+3	2	\N	1	\N	3	18	2026-12-26 11:38:25
+4	4	\N	1	\N	3	1	2026-12-26 11:39:45
+5	4	3	2	1	3	3	2026-12-26 11:39:54
+6	4	4	3	1	3	2	2026-12-26 11:40:04
+7	4	\N	4	\N	3	7	2026-12-26 11:40:10
+8	5	\N	1	\N	3	1	2026-12-26 11:41:02
+9	5	5	2	1	3	3	2026-12-26 11:41:12
+10	5	6	3	1	3	2	2026-12-26 11:41:21
+11	5	\N	4	\N	3	7	2026-12-26 11:41:28
+12	6	\N	1	\N	3	1	2026-12-26 11:42:26
+13	6	7	2	1	6	23	2026-12-26 11:42:39
+14	7	\N	1	\N	3	18	2026-12-26 11:43:25
+15	7	8	3	1	3	2	2026-12-26 11:43:35
+16	9	\N	1	\N	3	1	2026-12-26 11:44:25
+17	11	\N	1	\N	3	1	2026-12-26 11:45:46
+18	11	10	2	1	3	3	2026-12-26 11:45:54
+19	11	11	3	1	3	2	2026-12-26 11:46:29
+20	12	\N	1	\N	3	1	2026-12-26 11:47:00
+21	13	\N	1	\N	3	1	2026-12-26 11:47:55
+22	13	13	2	1	3	3	2026-12-26 11:48:04
+23	13	14	3	1	3	2	2026-12-26 11:48:45
+24	14	\N	1	\N	3	1	2026-12-26 11:49:24
+25	14	15	2	1	3	3	2026-12-26 11:49:34
+26	14	16	3	1	3	2	2026-12-26 11:49:43
+27	14	\N	4	\N	3	7	2026-12-26 11:49:50
+28	15	\N	1	\N	3	18	2026-12-26 11:50:51
+29	16	\N	1	\N	3	18	2026-12-26 11:51:31
+30	17	\N	1	\N	3	1	2026-12-26 11:52:44
 \.
 
 
@@ -8461,135 +8461,135 @@ COPY public.edit_decisions (edit_decision_id, submission_id, review_round_id, st
 --
 
 COPY public.email_log (log_id, assoc_type, assoc_id, sender_id, date_sent, event_type, from_address, recipients, cc_recipients, bcc_recipients, subject, body) FROM stdin;
-1	1048585	1	0	2026-12-25 12:05:44	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear David Buskins,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/1">The ABCs of Human Survival: A Paradigm for Global Citizenship</a><br />Arthur Clark</p><p><b>Abstract</b></p>The ABCs of Human Survival examines the effect of militant nationalism and the lawlessness of powerful states on the well-being of individuals and local communities―and the essential role of global citizenship within that dynamic. Based on the analysis of world events, Dr. Arthur Clark presents militant nationalism as a pathological pattern of thinking that threatens our security, while emphasizing effective democracy and international law as indispensable frameworks for human protection.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-2	1048585	1	0	2026-12-25 12:05:44	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Arthur Clark,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The ABCs of Human Survival: A Paradigm for Global Citizenship, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/1</p><p>If you have been logged out, you can login again with the username aclark.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-3	1048585	1	3	2026-12-25 12:05:50	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>			Your submission has been sent for review	<p>Dear Arthur Clark,</p><p>I am pleased to inform you that an editor has reviewed your submission, The ABCs of Human Survival: A Paradigm for Global Citizenship, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-4	1048585	1	3	2026-12-25 12:05:56	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1">The ABCs of Human Survival: A Paradigm for Global Citizenship</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The ABCs of Human Survival examines the effect of militant nationalism and the lawlessness of powerful states on the well-being of individuals and local communities―and the essential role of global citizenship within that dynamic. Based on the analysis of world events, Dr. Arthur Clark presents militant nationalism as a pathological pattern of thinking that threatens our security, while emphasizing effective democracy and international law as indispensable frameworks for human protection.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-5	1048585	1	3	2026-12-25 12:05:59	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Arthur Clark,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, The ABCs of Human Survival: A Paradigm for Global Citizenship, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-40	1048585	6	3	2026-12-25 12:11:16	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Deborah Bernnard" <dbernnard@mailinator.com>			Your submission has been sent for internal review	<p>Dear Deborah Bernnard,</p><p>I am pleased to inform you that an editor has reviewed your submission, The Information Literacy User’s Guide, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-6	1048585	2	0	2026-12-25 12:07:09	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: The West and Beyond: New Perspectives on an Imagined Region	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The West and Beyond: New Perspectives on an Imagined Region</a><br />Alvin Finkel, Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp</p><p><b>Abstract</b></p><p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p><p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-7	1048585	2	0	2026-12-25 12:07:09	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: The West and Beyond: New Perspectives on an Imagined Region	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The West and Beyond: New Perspectives on an Imagined Region</a><br />Alvin Finkel, Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp</p><p><b>Abstract</b></p><p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p><p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-8	1048585	2	0	2026-12-25 12:07:09	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: The West and Beyond: New Perspectives on an Imagined Region	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The West and Beyond: New Perspectives on an Imagined Region</a><br />Alvin Finkel, Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp</p><p><b>Abstract</b></p><p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p><p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-9	1048585	2	0	2026-12-25 12:07:09	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Alvin Finkel" <afinkel@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Alvin Finkel,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The West and Beyond: New Perspectives on an Imagined Region, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/2</p><p>If you have been logged out, you can login again with the username afinkel.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/2">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-10	1048585	2	0	2026-12-25 12:07:09	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Sarah Carter" <scarter@mailinator.com>, "Peter Fortna" <pfortna@mailinator.com>, "Gerald Friesen" <gfriesen@mailinator.com>, "Lyle Dick" <ldick@mailinator.com>, "Winona Wheeler" <wwheeler@mailinator.com>, "Matt Dyce" <mdyce@mailinator.com>, "James Opp" <jopp@mailinator.com>			Submission confirmation	<p>Dear Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Alvin Finkel, provided the following details:</p><p>The West and Beyond: New Perspectives on an Imagined Region<br>Alvin Finkel, Athabasca University<br>Sarah Carter, <br>Peter Fortna, <br>Gerald Friesen, <br>Lyle Dick, <br>Winona Wheeler, <br>Matt Dyce, <br>James Opp, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-11	1048585	2	3	2026-12-25 12:07:18	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Alvin Finkel" <afinkel@mailinator.com>			Your submission has been sent for review	<p>Dear Alvin Finkel,</p><p>I am pleased to inform you that an editor has reviewed your submission, The West and Beyond: New Perspectives on an Imagined Region, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-12	1048585	2	3	2026-12-25 12:07:25	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">The West and Beyond: New Perspectives on an Imagined Region</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-13	1048585	2	3	2026-12-25 12:07:31	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">The West and Beyond: New Perspectives on an Imagined Region</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-14	1048585	3	0	2026-12-25 12:08:03	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: The Political Economy of Workplace Injury in Canada	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">The Political Economy of Workplace Injury in Canada</a><br />Bob Barnetson</p><p><b>Abstract</b></p>Workplace injuries are common, avoidable, and unacceptable. The Political Economy of Workplace Injury in Canada reveals how employers and governments engage in ineffective injury prevention efforts, intervening only when necessary to maintain the standard legitimacy. Dr. Bob Barnetson sheds light on this faulty system, highlighting the way in which employers create dangerous work environments yet pour billions of dollars into compensation and treatment. Examining this dynamic clarifies the way in which production costs are passed on to workers in the form of workplace injuries.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-15	1048585	3	0	2026-12-25 12:08:03	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: The Political Economy of Workplace Injury in Canada	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">The Political Economy of Workplace Injury in Canada</a><br />Bob Barnetson</p><p><b>Abstract</b></p>Workplace injuries are common, avoidable, and unacceptable. The Political Economy of Workplace Injury in Canada reveals how employers and governments engage in ineffective injury prevention efforts, intervening only when necessary to maintain the standard legitimacy. Dr. Bob Barnetson sheds light on this faulty system, highlighting the way in which employers create dangerous work environments yet pour billions of dollars into compensation and treatment. Examining this dynamic clarifies the way in which production costs are passed on to workers in the form of workplace injuries.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-16	1048585	3	0	2026-12-25 12:08:03	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: The Political Economy of Workplace Injury in Canada	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">The Political Economy of Workplace Injury in Canada</a><br />Bob Barnetson</p><p><b>Abstract</b></p>Workplace injuries are common, avoidable, and unacceptable. The Political Economy of Workplace Injury in Canada reveals how employers and governments engage in ineffective injury prevention efforts, intervening only when necessary to maintain the standard legitimacy. Dr. Bob Barnetson sheds light on this faulty system, highlighting the way in which employers create dangerous work environments yet pour billions of dollars into compensation and treatment. Examining this dynamic clarifies the way in which production costs are passed on to workers in the form of workplace injuries.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-17	1048585	3	0	2026-12-25 12:08:03	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Bob Barnetson" <bbarnetson@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Bob Barnetson,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The Political Economy of Workplace Injury in Canada, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/3</p><p>If you have been logged out, you can login again with the username bbarnetson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/3">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-18	1048585	4	0	2026-12-25 12:08:29	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/4">How Canadians Communicate: Contexts of Canadian Popular Culture</a><br />Bart Beaty, Toby Miller, Ira Wagman, Will Straw</p><p><b>Abstract</b></p>What does Canadian popular culture say about the construction and negotiation of Canadian national identity? This third volume of How Canadians Communicate describes the negotiation of popular culture across terrains where national identity is built by producers and audiences, government and industry, history and geography, ethnicities and citizenships.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-19	1048585	4	0	2026-12-25 12:08:29	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Bart Beaty,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/4</p><p>If you have been logged out, you can login again with the username bbeaty.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-20	1048585	4	0	2026-12-25 12:08:30	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>			Submission confirmation	<p>Dear Toby Miller, Ira Wagman, Will Straw,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Bart Beaty, provided the following details:</p><p>How Canadians Communicate: Contexts of Canadian Popular Culture<br>Bart Beaty, University of British Columbia<br>Toby Miller, University of Alberta<br>Ira Wagman, Athabasca University<br>Will Straw, University of Calgary</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-21	1048585	4	3	2026-12-25 12:08:35	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Your submission has been sent for internal review	<p>Dear Bart Beaty,</p><p>I am pleased to inform you that an editor has reviewed your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-22	1048585	4	3	2026-12-25 12:08:42	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>			Manuscript Review Request	<p>Dear Aisla McCrae,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">How Canadians Communicate: Contexts of Canadian Popular Culture</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>What does Canadian popular culture say about the construction and negotiation of Canadian national identity? This third volume of How Canadians Communicate describes the negotiation of popular culture across terrains where national identity is built by producers and audiences, government and industry, history and geography, ethnicities and citizenships.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-23	1048585	4	3	2026-12-25 12:08:45	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Your submission has been sent for review	<p>Dear Bart Beaty,</p><p>I am pleased to inform you that an editor has reviewed your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-24	1048585	4	3	2026-12-25 12:08:51	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">How Canadians Communicate: Contexts of Canadian Popular Culture</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>What does Canadian popular culture say about the construction and negotiation of Canadian national identity? This third volume of How Canadians Communicate describes the negotiation of popular culture across terrains where national identity is built by producers and audiences, government and industry, history and geography, ethnicities and citizenships.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-25	1048585	4	3	2026-12-25 12:08:53	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Bart Beaty,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-26	1048585	4	3	2026-12-25 12:09:00	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Next steps for publishing your submission	<p>Dear Bart Beaty,</p><p>I am writing from Public Knowledge Press to let you know that the editing of your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, is complete. Your submission will now advance to the production stage, where the final galleys will be prepared for publication. We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-27	1048585	5	0	2026-12-25 12:09:44	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Bomb Canada and Other Unkind Remarks in the American Media	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Bomb Canada and Other Unkind Remarks in the American Media</a><br />Chantal Allan</p><p><b>Abstract</b></p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-28	1048585	5	0	2026-12-25 12:09:44	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Bomb Canada and Other Unkind Remarks in the American Media	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Bomb Canada and Other Unkind Remarks in the American Media</a><br />Chantal Allan</p><p><b>Abstract</b></p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-29	1048585	5	0	2026-12-25 12:09:44	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Bomb Canada and Other Unkind Remarks in the American Media	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Bomb Canada and Other Unkind Remarks in the American Media</a><br />Chantal Allan</p><p><b>Abstract</b></p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-30	1048585	5	0	2026-12-25 12:09:44	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Chantal Allan,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Bomb Canada and Other Unkind Remarks in the American Media, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/5</p><p>If you have been logged out, you can login again with the username callan.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-31	1048585	5	3	2026-12-25 12:09:51	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Your submission has been sent for internal review	<p>Dear Chantal Allan,</p><p>I am pleased to inform you that an editor has reviewed your submission, Bomb Canada and Other Unkind Remarks in the American Media, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-32	1048585	5	3	2026-12-25 12:09:58	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">Bomb Canada and Other Unkind Remarks in the American Media</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-33	1048585	5	3	2026-12-25 12:10:00	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Your submission has been sent for review	<p>Dear Chantal Allan,</p><p>I am pleased to inform you that an editor has reviewed your submission, Bomb Canada and Other Unkind Remarks in the American Media, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-41	1048585	7	0	2026-12-25 12:12:07	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/7">Accessible Elements: Teaching Science Online and at a Distance</a><br />Dietmar Kennepohl, Terry Anderson, Paul Gorsky, Gale Parchoma, Stuart Palmer</p><p><b>Abstract</b></p>Accessible Elements informs science educators about current practices in online and distance education: distance-delivered methods for laboratory coursework, the requisite administrative and institutional aspects of online and distance teaching, and the relevant educational theory.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-34	1048585	5	3	2026-12-25 12:10:07	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">Bomb Canada and Other Unkind Remarks in the American Media</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-35	1048585	5	3	2026-12-25 12:10:09	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Chantal Allan,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Bomb Canada and Other Unkind Remarks in the American Media, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-36	1048585	5	3	2026-12-25 12:10:16	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Next steps for publishing your submission	<p>Dear Chantal Allan,</p><p>I am writing from Public Knowledge Press to let you know that the editing of your submission, Bomb Canada and Other Unkind Remarks in the American Media, is complete. Your submission will now advance to the production stage, where the final galleys will be prepared for publication. We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-37	1048585	6	0	2026-12-25 12:11:10	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear David Buskins,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/6">The Information Literacy User’s Guide</a><br />Deborah Bernnard, Greg Bobish, Daryl Bullis, Jenna Hecker</p><p><b>Abstract</b></p>Good researchers have a host of tools at their disposal that make navigating today’s complex information ecosystem much more manageable. Gaining the knowledge, abilities, and self-reflection necessary to be a good researcher helps not only in academic settings, but is invaluable in any career, and throughout one’s life. The Information Literacy User’s Guide will start you on this route to success.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-38	1048585	6	0	2026-12-25 12:11:10	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Deborah Bernnard" <dbernnard@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Deborah Bernnard,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The Information Literacy User’s Guide, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/6</p><p>If you have been logged out, you can login again with the username dbernnard.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/6">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-39	1048585	6	0	2026-12-25 12:11:10	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Greg Bobish" <gbobish@mailinator.com>, "Daryl Bullis" <dbullis@mailinator.com>, "Jenna Hecker" <jhecker@mailinator.com>			Submission confirmation	<p>Dear Greg Bobish, Daryl Bullis, Jenna Hecker,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Deborah Bernnard, provided the following details:</p><p>The Information Literacy User’s Guide<br>Deborah Bernnard, SUNY<br>Greg Bobish, SUNY<br>Daryl Bullis, SUNY<br>Jenna Hecker, SUNY</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-42	1048585	7	0	2026-12-25 12:12:07	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Dietmar Kennepohl,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Accessible Elements: Teaching Science Online and at a Distance, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/7</p><p>If you have been logged out, you can login again with the username dkennepohl.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-43	1048585	7	0	2026-12-25 12:12:07	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Terry Anderson" <tanderson@mailinator.com>, "Paul Gorsky" <pgorsky@mailinator.com>, "Gale Parchoma" <gparchoma@mailinator.com>, "Stuart Palmer" <spalmer@mailinator.com>			Submission confirmation	<p>Dear Terry Anderson, Paul Gorsky, Gale Parchoma, Stuart Palmer,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Dietmar Kennepohl, provided the following details:</p><p>Accessible Elements: Teaching Science Online and at a Distance<br>Dietmar Kennepohl, Athabasca University<br>Terry Anderson, University of Calgary<br>Paul Gorsky, University of Alberta<br>Gale Parchoma, Athabasca University<br>Stuart Palmer, University of Alberta</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-44	1048585	7	3	2026-12-25 12:12:13	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>			Your submission has been sent for review	<p>Dear Dietmar Kennepohl,</p><p>I am pleased to inform you that an editor has reviewed your submission, Accessible Elements: Teaching Science Online and at a Distance, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-45	1048585	7	3	2026-12-25 12:12:20	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7">Accessible Elements: Teaching Science Online and at a Distance</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Accessible Elements informs science educators about current practices in online and distance education: distance-delivered methods for laboratory coursework, the requisite administrative and institutional aspects of online and distance teaching, and the relevant educational theory.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-46	1048585	7	3	2026-12-25 12:12:23	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Dietmar Kennepohl,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Accessible Elements: Teaching Science Online and at a Distance, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-47	1048585	8	0	2026-12-25 12:12:34	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-48	1048585	8	0	2026-12-25 12:12:34	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Editorial	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-49	1048585	8	0	2026-12-25 12:12:34	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Editorial	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-50	1048585	8	0	2026-12-25 12:12:34	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Editorial	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-51	1048585	9	0	2026-12-25 12:13:06	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear David Buskins,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/9">Enabling Openness: The future of the information society in Latin America and the Caribbean</a><br />Fernando Perini, Robin Mansell, Hernan Galperin, Pablo Bello, Eleonora Rabinovich</p><p><b>Abstract</b></p>In recent years, the Internet and other network technologies have emerged as a central issue for development in Latin America and the Caribbean. They have shown their potential to increase productivity and economic competitiveness, to create new ways to deliver education and health services, and to be driving forces for the modernization of the provision of public services.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-52	1048585	9	0	2026-12-25 12:13:06	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Fernando Perini" <fperini@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Fernando Perini,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Enabling Openness: The future of the information society in Latin America and the Caribbean, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/9</p><p>If you have been logged out, you can login again with the username fperini.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/9">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-53	1048585	9	0	2026-12-25 12:13:06	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Robin Mansell" <rmansell@mailinator.com>, "Hernan Galperin" <hgalperin@mailinator.com>, "Pablo Bello" <pbello@mailinator.com>, "Eleonora Rabinovich" <erabinovich@mailinator.com>			Submission confirmation	<p>Dear Robin Mansell, Hernan Galperin, Pablo Bello, Eleonora Rabinovich,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Fernando Perini, provided the following details:</p><p>Enabling Openness: The future of the information society in Latin America and the Caribbean<br>Fernando Perini, University of Sussex<br>Robin Mansell, <br>Hernan Galperin, <br>Pablo Bello, <br>Eleonora Rabinovich, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-54	1048585	9	3	2026-12-25 12:13:13	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Fernando Perini" <fperini@mailinator.com>			Your submission has been sent for internal review	<p>Dear Fernando Perini,</p><p>I am pleased to inform you that an editor has reviewed your submission, Enabling Openness: The future of the information society in Latin America and the Caribbean, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-95	1048585	13	12	2026-12-25 12:17:11	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Gonzalo Favio accepted review assignment for #13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Ramiro Vaca,</p><p>Gonzalo Favio has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">#13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-22</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
-55	1048585	10	0	2026-12-25 12:14:11	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Lost Tracks: Buffalo National Park, 1909-1939	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Lost Tracks: Buffalo National Park, 1909-1939</a><br />Jennifer Brower</p><p><b>Abstract</b></p>While contemporaries and historians alike hailed the establishment of Buffalo National Park in Wainwright, Alberta as a wildlife saving effort, the political climate of the early 20th century worked against it. The Canadian Parks Branch was never sufficiently funded to operate BNP effectively or to remedy the crises the animals faced as a result. Cross-breeding experiments with bison and domestic cattle proved unfruitful. Attempts at commercializing the herd had no success. Ultimately, the Department of National Defence repurposed the park for military training and the bison disappeared once more.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-56	1048585	10	0	2026-12-25 12:14:11	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Lost Tracks: Buffalo National Park, 1909-1939	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Lost Tracks: Buffalo National Park, 1909-1939</a><br />Jennifer Brower</p><p><b>Abstract</b></p>While contemporaries and historians alike hailed the establishment of Buffalo National Park in Wainwright, Alberta as a wildlife saving effort, the political climate of the early 20th century worked against it. The Canadian Parks Branch was never sufficiently funded to operate BNP effectively or to remedy the crises the animals faced as a result. Cross-breeding experiments with bison and domestic cattle proved unfruitful. Attempts at commercializing the herd had no success. Ultimately, the Department of National Defence repurposed the park for military training and the bison disappeared once more.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-57	1048585	10	0	2026-12-25 12:14:11	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Lost Tracks: Buffalo National Park, 1909-1939	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Lost Tracks: Buffalo National Park, 1909-1939</a><br />Jennifer Brower</p><p><b>Abstract</b></p>While contemporaries and historians alike hailed the establishment of Buffalo National Park in Wainwright, Alberta as a wildlife saving effort, the political climate of the early 20th century worked against it. The Canadian Parks Branch was never sufficiently funded to operate BNP effectively or to remedy the crises the animals faced as a result. Cross-breeding experiments with bison and domestic cattle proved unfruitful. Attempts at commercializing the herd had no success. Ultimately, the Department of National Defence repurposed the park for military training and the bison disappeared once more.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-58	1048585	10	0	2026-12-25 12:14:11	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Jennifer Brower" <jbrower@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Jennifer Brower,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Lost Tracks: Buffalo National Park, 1909-1939, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/10</p><p>If you have been logged out, you can login again with the username jbrower.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/10">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-59	1048585	11	0	2026-12-25 12:14:27	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Dreamwork	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Dreamwork</a><br />Jonathan Locke Hart</p><p><b>Abstract</b></p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-60	1048585	11	0	2026-12-25 12:14:27	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Dreamwork	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Dreamwork</a><br />Jonathan Locke Hart</p><p><b>Abstract</b></p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-61	1048585	11	0	2026-12-25 12:14:27	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Dreamwork	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Dreamwork</a><br />Jonathan Locke Hart</p><p><b>Abstract</b></p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-62	1048585	11	0	2026-12-25 12:14:27	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Jonathan Locke Hart,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Dreamwork, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/11</p><p>If you have been logged out, you can login again with the username jlockehart.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-63	1048585	11	3	2026-12-25 12:14:33	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Your submission has been sent for internal review	<p>Dear Jonathan Locke Hart,</p><p>I am pleased to inform you that an editor has reviewed your submission, Dreamwork, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-64	1048585	11	3	2026-12-25 12:14:39	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>			Manuscript Review Request	<p>Dear Aisla McCrae,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">Dreamwork</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-65	1048585	11	3	2026-12-25 12:14:42	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Your submission has been sent for review	<p>Dear Jonathan Locke Hart,</p><p>I am pleased to inform you that an editor has reviewed your submission, Dreamwork, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-66	1048585	11	3	2026-12-25 12:14:48	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">Dreamwork</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-67	1048585	11	3	2026-12-25 12:14:53	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">Dreamwork</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-68	1048585	11	10	2026-12-25 12:14:56	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Adela Gallego accepted review assignment for #11 Locke Hart — Dreamwork	<p>Dear Ramiro Vaca,</p><p>Adela Gallego has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">#11 Locke Hart — Dreamwork</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-22</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
-69	1048585	11	12	2026-12-25 12:15:03	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Gonzalo Favio accepted review assignment for #11 Locke Hart — Dreamwork	<p>Dear Ramiro Vaca,</p><p>Gonzalo Favio has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">#11 Locke Hart — Dreamwork</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-22</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
-70	1048585	11	3	2026-12-25 12:15:13	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Jonathan Locke Hart,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Dreamwork, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-71	1048585	11	3	2026-12-25 12:15:14	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Thank you for your review	<p>Dear Adela Gallego,</p>\n<p>Thank you for completing your review of the submission, Dreamwork, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
-72	1048585	11	3	2026-12-25 12:15:14	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Thank you for your review	<p>Dear Gonzalo Favio,</p>\n<p>Thank you for completing your review of the submission, Dreamwork, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
-102	1048585	14	3	2026-12-25 12:18:02	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Your submission has been sent for internal review	<p>Dear Michael Dawson,</p><p>I am pleased to inform you that an editor has reviewed your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-73	1048585	12	0	2026-12-25 12:15:37	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Connecting ICTs to Development	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Connecting ICTs to Development</a><br />Laurent Elder, Heloise Emdon, Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman</p><p><b>Abstract</b></p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-74	1048585	12	0	2026-12-25 12:15:37	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Connecting ICTs to Development	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Connecting ICTs to Development</a><br />Laurent Elder, Heloise Emdon, Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman</p><p><b>Abstract</b></p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-75	1048585	12	0	2026-12-25 12:15:37	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Connecting ICTs to Development	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Connecting ICTs to Development</a><br />Laurent Elder, Heloise Emdon, Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman</p><p><b>Abstract</b></p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-76	1048585	12	0	2026-12-25 12:15:37	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Laurent Elder" <lelder@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Laurent Elder,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Connecting ICTs to Development, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/12</p><p>If you have been logged out, you can login again with the username lelder.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/12">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-77	1048585	12	0	2026-12-25 12:15:37	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank Tulus" <ftulus@mailinator.com>, "Raymond Hyma" <rhyma@mailinator.com>, "John Valk" <jvalk@mailinator.com>, "Khaled Fourati" <fkourati@mailinator.com>, "Jeremy de Beer" <jdebeer@mailinator.com>, "Sara Bannerman" <sbannerman@mailinator.com>			Submission confirmation	<p>Dear Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Laurent Elder, provided the following details:</p><p>Connecting ICTs to Development<br>Laurent Elder, International Development Research Centre<br>Heloise Emdon, <br>Frank Tulus, <br>Raymond Hyma, <br>John Valk, <br>Khaled Fourati, <br>Jeremy de Beer, <br>Sara Bannerman, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-78	1048585	12	3	2026-12-25 12:15:44	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Laurent Elder" <lelder@mailinator.com>			Your submission has been sent for internal review	<p>Dear Laurent Elder,</p><p>I am pleased to inform you that an editor has reviewed your submission, Connecting ICTs to Development, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-79	1048585	12	3	2026-12-25 12:15:50	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>			Manuscript Review Request	<p>Dear Julie Janssen,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">Connecting ICTs to Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-80	1048585	12	3	2026-12-25 12:15:56	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">Connecting ICTs to Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-81	1048585	12	3	2026-12-25 12:16:01	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>			Manuscript Review Request	<p>Dear Aisla McCrae,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">Connecting ICTs to Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-82	1048585	12	8	2026-12-25 12:16:04	1073741829	"Paul Hudson" <phudson@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Paul Hudson accepted review assignment for #12 Elder et al. — Connecting ICTs to Development	<p>Dear Ramiro Vaca,</p><p>Paul Hudson has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">#12 Elder et al. — Connecting ICTs to Development</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-22</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/12">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
-83	1048585	13	0	2026-12-25 12:16:29	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Mobile Learning: Transforming the Delivery of Education and Training</a><br />Mohamed Ally, John Traxler, Marguerite Koole, Torstein Rekkedal</p><p><b>Abstract</b></p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-84	1048585	13	0	2026-12-25 12:16:29	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Mobile Learning: Transforming the Delivery of Education and Training</a><br />Mohamed Ally, John Traxler, Marguerite Koole, Torstein Rekkedal</p><p><b>Abstract</b></p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-85	1048585	13	0	2026-12-25 12:16:29	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Mobile Learning: Transforming the Delivery of Education and Training</a><br />Mohamed Ally, John Traxler, Marguerite Koole, Torstein Rekkedal</p><p><b>Abstract</b></p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-86	1048585	13	0	2026-12-25 12:16:29	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Mohamed Ally,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Mobile Learning: Transforming the Delivery of Education and Training, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/13</p><p>If you have been logged out, you can login again with the username mally.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-87	1048585	13	0	2026-12-25 12:16:29	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>			Submission confirmation	<p>Dear John Traxler, Marguerite Koole, Torstein Rekkedal,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Mohamed Ally, provided the following details:</p><p>Mobile Learning: Transforming the Delivery of Education and Training<br>Mohamed Ally, Athabasca University<br>John Traxler, <br>Marguerite Koole, <br>Torstein Rekkedal, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-88	1048585	13	3	2026-12-25 12:16:35	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Your submission has been sent for internal review	<p>Dear Mohamed Ally,</p><p>I am pleased to inform you that an editor has reviewed your submission, Mobile Learning: Transforming the Delivery of Education and Training, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-89	1048585	13	3	2026-12-25 12:16:42	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-90	1048585	13	3	2026-12-25 12:16:44	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Your submission has been sent for review	<p>Dear Mohamed Ally,</p><p>I am pleased to inform you that an editor has reviewed your submission, Mobile Learning: Transforming the Delivery of Education and Training, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-91	1048585	13	3	2026-12-25 12:16:50	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-92	1048585	13	3	2026-12-25 12:16:56	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-93	1048585	13	3	2026-12-25 12:17:01	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-94	1048585	13	10	2026-12-25 12:17:04	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Adela Gallego accepted review assignment for #13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Ramiro Vaca,</p><p>Adela Gallego has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">#13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-22</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
-96	1048585	13	3	2026-12-25 12:17:24	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Mohamed Ally,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Mobile Learning: Transforming the Delivery of Education and Training, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-97	1048585	13	3	2026-12-25 12:17:24	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Thank you for your review	<p>Dear Adela Gallego,</p>\n<p>Thank you for completing your review of the submission, Mobile Learning: Transforming the Delivery of Education and Training, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
-98	1048585	13	3	2026-12-25 12:17:24	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Thank you for your review	<p>Dear Gonzalo Favio,</p>\n<p>Thank you for completing your review of the submission, Mobile Learning: Transforming the Delivery of Education and Training, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
-99	1048585	14	0	2026-12-25 12:17:55	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/14">From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots</a><br />Michael Dawson, Brian Dupuis, Michael Wilson</p><p><b>Abstract</b></p>From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-100	1048585	14	0	2026-12-25 12:17:55	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Michael Dawson,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/14</p><p>If you have been logged out, you can login again with the username mdawson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-101	1048585	14	0	2026-12-25 12:17:55	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>			Submission confirmation	<p>Dear Brian Dupuis, Michael Wilson,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Michael Dawson, provided the following details:</p><p>From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots<br>Michael Dawson, University of Alberta<br>Brian Dupuis, Athabasca University<br>Michael Wilson, University of Calgary</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-103	1048585	14	3	2026-12-25 12:18:09	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>			Manuscript Review Request	<p>Dear Julie Janssen,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-104	1048585	14	3	2026-12-25 12:18:12	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Your submission has been sent for review	<p>Dear Michael Dawson,</p><p>I am pleased to inform you that an editor has reviewed your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-105	1048585	14	3	2026-12-25 12:18:18	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-106	1048585	14	3	2026-12-25 12:18:21	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Michael Dawson,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-107	1048585	14	3	2026-12-25 12:18:28	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Next steps for publishing your submission	<p>Dear Michael Dawson,</p><p>I am writing from Public Knowledge Press to let you know that the editing of your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, is complete. Your submission will now advance to the production stage, where the final galleys will be prepared for publication. We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
-108	1048585	15	0	2026-12-25 12:19:23	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Expansive Discourses: Urban Sprawl in Calgary, 1945-1978	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Expansive Discourses: Urban Sprawl in Calgary, 1945-1978</a><br />Max Foran</p><p><b>Abstract</b></p>A groundbreaking study of urban sprawl in Calgary after the Second World War. The interactions of land developers and the local government influenced how the pattern grew: developers met market demands and optimized profits by building houses as efficiently as possible, while the City had to consider wider planning constraints and infrastructure costs. Foran examines the complexity of their interactions from a historical perspective, why each party acted as it did, and where each can be criticized.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-109	1048585	15	0	2026-12-25 12:19:23	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Expansive Discourses: Urban Sprawl in Calgary, 1945-1978	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Expansive Discourses: Urban Sprawl in Calgary, 1945-1978</a><br />Max Foran</p><p><b>Abstract</b></p>A groundbreaking study of urban sprawl in Calgary after the Second World War. The interactions of land developers and the local government influenced how the pattern grew: developers met market demands and optimized profits by building houses as efficiently as possible, while the City had to consider wider planning constraints and infrastructure costs. Foran examines the complexity of their interactions from a historical perspective, why each party acted as it did, and where each can be criticized.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-110	1048585	15	0	2026-12-25 12:19:23	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Expansive Discourses: Urban Sprawl in Calgary, 1945-1978	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Expansive Discourses: Urban Sprawl in Calgary, 1945-1978</a><br />Max Foran</p><p><b>Abstract</b></p>A groundbreaking study of urban sprawl in Calgary after the Second World War. The interactions of land developers and the local government influenced how the pattern grew: developers met market demands and optimized profits by building houses as efficiently as possible, while the City had to consider wider planning constraints and infrastructure costs. Foran examines the complexity of their interactions from a historical perspective, why each party acted as it did, and where each can be criticized.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-111	1048585	15	0	2026-12-25 12:19:23	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Max Foran" <mforan@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Max Foran,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Expansive Discourses: Urban Sprawl in Calgary, 1945-1978, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/15</p><p>If you have been logged out, you can login again with the username mforan.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/15">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-112	1048585	15	3	2026-12-25 12:19:29	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Max Foran" <mforan@mailinator.com>			Your submission has been sent for review	<p>Dear Max Foran,</p><p>I am pleased to inform you that an editor has reviewed your submission, Expansive Discourses: Urban Sprawl in Calgary, 1945-1978, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-113	1048585	16	0	2026-12-25 12:20:02	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: A Designer's Log: Case Studies in Instructional Design	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">A Designer's Log: Case Studies in Instructional Design</a><br />Michael Power</p><p><b>Abstract</b></p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-114	1048585	16	0	2026-12-25 12:20:02	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: A Designer's Log: Case Studies in Instructional Design	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">A Designer's Log: Case Studies in Instructional Design</a><br />Michael Power</p><p><b>Abstract</b></p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-115	1048585	16	0	2026-12-25 12:20:02	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: A Designer's Log: Case Studies in Instructional Design	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">A Designer's Log: Case Studies in Instructional Design</a><br />Michael Power</p><p><b>Abstract</b></p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-116	1048585	16	0	2026-12-25 12:20:02	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Power" <mpower@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Michael Power,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, A Designer's Log: Case Studies in Instructional Design, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/16</p><p>If you have been logged out, you can login again with the username mpower.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/16">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-117	1048585	16	3	2026-12-25 12:20:09	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Power" <mpower@mailinator.com>			Your submission has been sent for review	<p>Dear Michael Power,</p><p>I am pleased to inform you that an editor has reviewed your submission, A Designer's Log: Case Studies in Instructional Design, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-118	1048585	16	3	2026-12-25 12:20:16	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">A Designer's Log: Case Studies in Instructional Design</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-119	1048585	16	3	2026-12-25 12:20:22	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">A Designer's Log: Case Studies in Instructional Design</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-120	1048585	16	3	2026-12-25 12:20:27	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">A Designer's Log: Case Studies in Instructional Design</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-121	1048585	16	10	2026-12-25 12:20:31	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Adela Gallego accepted review assignment for #16 Power — A Designer's Log: Case Studies in Instructional Design	<p>Dear Ramiro Vaca,</p><p>Adela Gallego has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">#16 Power — A Designer's Log: Case Studies in Instructional Design</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-22</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/16">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
-122	1048585	17	0	2026-12-25 12:21:15	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Open Development: Networked Innovations in International Development	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Open Development: Networked Innovations in International Development</a><br />Matthew Smith, Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith</p><p><b>Abstract</b></p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-123	1048585	17	0	2026-12-25 12:21:15	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Open Development: Networked Innovations in International Development	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Open Development: Networked Innovations in International Development</a><br />Matthew Smith, Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith</p><p><b>Abstract</b></p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-124	1048585	17	0	2026-12-25 12:21:15	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Open Development: Networked Innovations in International Development	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Open Development: Networked Innovations in International Development</a><br />Matthew Smith, Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith</p><p><b>Abstract</b></p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-125	1048585	17	0	2026-12-25 12:21:15	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Matthew Smith" <msmith@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Matthew Smith,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Open Development: Networked Innovations in International Development, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/17</p><p>If you have been logged out, you can login again with the username msmith.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/17">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-126	1048585	17	0	2026-12-25 12:21:15	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Yochai Benkler" <ybenkler@mailinator.com>, "Katherine Reilly" <kreilly@mailinator.com>, "Melissa Loudon" <mloudon@mailinator.com>, "Ulrike Rivett" <urivett@mailinator.com>, "Mark Graham" <mgraham@mailinator.com>, "Håvard Haarstad" <hhaarstad@mailinator.com>, "Marshall Smith" <masmith@mailinator.com>			Submission confirmation	<p>Dear Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Matthew Smith, provided the following details:</p><p>Open Development: Networked Innovations in International Development<br>Matthew Smith, International Development Research Centre<br>Yochai Benkler, <br>Katherine Reilly, <br>Melissa Loudon, <br>Ulrike Rivett, <br>Mark Graham, <br>Håvard Haarstad, <br>Marshall Smith, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
-127	1048585	17	3	2026-12-25 12:21:23	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Matthew Smith" <msmith@mailinator.com>			Your submission has been sent for internal review	<p>Dear Matthew Smith,</p><p>I am pleased to inform you that an editor has reviewed your submission, Open Development: Networked Innovations in International Development, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
-128	1048585	17	3	2026-12-25 12:21:30	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>			Manuscript Review Request	<p>Dear Julie Janssen,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">Open Development: Networked Innovations in International Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
-129	1048585	17	3	2026-12-25 12:21:36	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-22. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">Open Development: Networked Innovations in International Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">accept or decline</a> the review by <strong>2027-01-22</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+1	1048585	1	0	2026-12-26 11:36:51	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear David Buskins,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/1">The ABCs of Human Survival: A Paradigm for Global Citizenship</a><br />Arthur Clark</p><p><b>Abstract</b></p>The ABCs of Human Survival examines the effect of militant nationalism and the lawlessness of powerful states on the well-being of individuals and local communities―and the essential role of global citizenship within that dynamic. Based on the analysis of world events, Dr. Arthur Clark presents militant nationalism as a pathological pattern of thinking that threatens our security, while emphasizing effective democracy and international law as indispensable frameworks for human protection.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+2	1048585	1	0	2026-12-26 11:36:51	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Arthur Clark,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The ABCs of Human Survival: A Paradigm for Global Citizenship, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/1</p><p>If you have been logged out, you can login again with the username aclark.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+3	1048585	1	3	2026-12-26 11:36:56	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>			Your submission has been sent for review	<p>Dear Arthur Clark,</p><p>I am pleased to inform you that an editor has reviewed your submission, The ABCs of Human Survival: A Paradigm for Global Citizenship, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+4	1048585	1	3	2026-12-26 11:37:02	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1">The ABCs of Human Survival: A Paradigm for Global Citizenship</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The ABCs of Human Survival examines the effect of militant nationalism and the lawlessness of powerful states on the well-being of individuals and local communities―and the essential role of global citizenship within that dynamic. Based on the analysis of world events, Dr. Arthur Clark presents militant nationalism as a pathological pattern of thinking that threatens our security, while emphasizing effective democracy and international law as indispensable frameworks for human protection.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=1">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+5	1048585	1	3	2026-12-26 11:37:05	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Arthur Clark" <aclark@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Arthur Clark,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, The ABCs of Human Survival: A Paradigm for Global Citizenship, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/1">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+40	1048585	6	3	2026-12-26 11:42:26	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Deborah Bernnard" <dbernnard@mailinator.com>			Your submission has been sent for internal review	<p>Dear Deborah Bernnard,</p><p>I am pleased to inform you that an editor has reviewed your submission, The Information Literacy User’s Guide, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+6	1048585	2	0	2026-12-26 11:38:16	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: The West and Beyond: New Perspectives on an Imagined Region	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The West and Beyond: New Perspectives on an Imagined Region</a><br />Alvin Finkel, Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp</p><p><b>Abstract</b></p><p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p><p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+7	1048585	2	0	2026-12-26 11:38:16	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: The West and Beyond: New Perspectives on an Imagined Region	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The West and Beyond: New Perspectives on an Imagined Region</a><br />Alvin Finkel, Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp</p><p><b>Abstract</b></p><p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p><p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+8	1048585	2	0	2026-12-26 11:38:16	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: The West and Beyond: New Perspectives on an Imagined Region	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/2">The West and Beyond: New Perspectives on an Imagined Region</a><br />Alvin Finkel, Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp</p><p><b>Abstract</b></p><p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p><p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+9	1048585	2	0	2026-12-26 11:38:16	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Alvin Finkel" <afinkel@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Alvin Finkel,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The West and Beyond: New Perspectives on an Imagined Region, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/2</p><p>If you have been logged out, you can login again with the username afinkel.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/2">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+10	1048585	2	0	2026-12-26 11:38:16	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Sarah Carter" <scarter@mailinator.com>, "Peter Fortna" <pfortna@mailinator.com>, "Gerald Friesen" <gfriesen@mailinator.com>, "Lyle Dick" <ldick@mailinator.com>, "Winona Wheeler" <wwheeler@mailinator.com>, "Matt Dyce" <mdyce@mailinator.com>, "James Opp" <jopp@mailinator.com>			Submission confirmation	<p>Dear Sarah Carter, Peter Fortna, Gerald Friesen, Lyle Dick, Winona Wheeler, Matt Dyce, James Opp,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Alvin Finkel, provided the following details:</p><p>The West and Beyond: New Perspectives on an Imagined Region<br>Alvin Finkel, Athabasca University<br>Sarah Carter, <br>Peter Fortna, <br>Gerald Friesen, <br>Lyle Dick, <br>Winona Wheeler, <br>Matt Dyce, <br>James Opp, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+11	1048585	2	3	2026-12-26 11:38:25	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Alvin Finkel" <afinkel@mailinator.com>			Your submission has been sent for review	<p>Dear Alvin Finkel,</p><p>I am pleased to inform you that an editor has reviewed your submission, The West and Beyond: New Perspectives on an Imagined Region, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+12	1048585	2	3	2026-12-26 11:38:33	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">The West and Beyond: New Perspectives on an Imagined Region</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+13	1048585	2	3	2026-12-26 11:38:39	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">The West and Beyond: New Perspectives on an Imagined Region</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The West and Beyond explores the state of Western Canadian history, showcasing the research interests of a new generation of scholars while charting new directions for the future and stimulating further interrogation of our past. This dynamic collection encourages dialogue among generations of historians of the West, and among practitioners of diverse approaches to the past. It also reflects a broad range of disciplinary and professional boundaries, offering new ways to understand the West.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=2">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+14	1048585	3	0	2026-12-26 11:39:12	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: The Political Economy of Workplace Injury in Canada	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">The Political Economy of Workplace Injury in Canada</a><br />Bob Barnetson</p><p><b>Abstract</b></p>Workplace injuries are common, avoidable, and unacceptable. The Political Economy of Workplace Injury in Canada reveals how employers and governments engage in ineffective injury prevention efforts, intervening only when necessary to maintain the standard legitimacy. Dr. Bob Barnetson sheds light on this faulty system, highlighting the way in which employers create dangerous work environments yet pour billions of dollars into compensation and treatment. Examining this dynamic clarifies the way in which production costs are passed on to workers in the form of workplace injuries.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+15	1048585	3	0	2026-12-26 11:39:12	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: The Political Economy of Workplace Injury in Canada	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">The Political Economy of Workplace Injury in Canada</a><br />Bob Barnetson</p><p><b>Abstract</b></p>Workplace injuries are common, avoidable, and unacceptable. The Political Economy of Workplace Injury in Canada reveals how employers and governments engage in ineffective injury prevention efforts, intervening only when necessary to maintain the standard legitimacy. Dr. Bob Barnetson sheds light on this faulty system, highlighting the way in which employers create dangerous work environments yet pour billions of dollars into compensation and treatment. Examining this dynamic clarifies the way in which production costs are passed on to workers in the form of workplace injuries.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+16	1048585	3	0	2026-12-26 11:39:12	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: The Political Economy of Workplace Injury in Canada	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/3">The Political Economy of Workplace Injury in Canada</a><br />Bob Barnetson</p><p><b>Abstract</b></p>Workplace injuries are common, avoidable, and unacceptable. The Political Economy of Workplace Injury in Canada reveals how employers and governments engage in ineffective injury prevention efforts, intervening only when necessary to maintain the standard legitimacy. Dr. Bob Barnetson sheds light on this faulty system, highlighting the way in which employers create dangerous work environments yet pour billions of dollars into compensation and treatment. Examining this dynamic clarifies the way in which production costs are passed on to workers in the form of workplace injuries.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+17	1048585	3	0	2026-12-26 11:39:12	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Bob Barnetson" <bbarnetson@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Bob Barnetson,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The Political Economy of Workplace Injury in Canada, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/3</p><p>If you have been logged out, you can login again with the username bbarnetson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/3">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+18	1048585	4	0	2026-12-26 11:39:39	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/4">How Canadians Communicate: Contexts of Canadian Popular Culture</a><br />Bart Beaty, Toby Miller, Ira Wagman, Will Straw</p><p><b>Abstract</b></p>What does Canadian popular culture say about the construction and negotiation of Canadian national identity? This third volume of How Canadians Communicate describes the negotiation of popular culture across terrains where national identity is built by producers and audiences, government and industry, history and geography, ethnicities and citizenships.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+19	1048585	4	0	2026-12-26 11:39:39	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Bart Beaty,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/4</p><p>If you have been logged out, you can login again with the username bbeaty.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+20	1048585	4	0	2026-12-26 11:39:39	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Toby Miller" <tmiller@mailinator.com>, "Ira Wagman" <awagman@mailinator.com>, "Will Straw" <wstraw@mailinator.com>			Submission confirmation	<p>Dear Toby Miller, Ira Wagman, Will Straw,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Bart Beaty, provided the following details:</p><p>How Canadians Communicate: Contexts of Canadian Popular Culture<br>Bart Beaty, University of British Columbia<br>Toby Miller, University of Alberta<br>Ira Wagman, Athabasca University<br>Will Straw, University of Calgary</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+21	1048585	4	3	2026-12-26 11:39:45	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Your submission has been sent for internal review	<p>Dear Bart Beaty,</p><p>I am pleased to inform you that an editor has reviewed your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+22	1048585	4	3	2026-12-26 11:39:52	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>			Manuscript Review Request	<p>Dear Aisla McCrae,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">How Canadians Communicate: Contexts of Canadian Popular Culture</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>What does Canadian popular culture say about the construction and negotiation of Canadian national identity? This third volume of How Canadians Communicate describes the negotiation of popular culture across terrains where national identity is built by producers and audiences, government and industry, history and geography, ethnicities and citizenships.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+23	1048585	4	3	2026-12-26 11:39:54	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Your submission has been sent for review	<p>Dear Bart Beaty,</p><p>I am pleased to inform you that an editor has reviewed your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+24	1048585	4	3	2026-12-26 11:40:01	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">How Canadians Communicate: Contexts of Canadian Popular Culture</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>What does Canadian popular culture say about the construction and negotiation of Canadian national identity? This third volume of How Canadians Communicate describes the negotiation of popular culture across terrains where national identity is built by producers and audiences, government and industry, history and geography, ethnicities and citizenships.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=4">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+25	1048585	4	3	2026-12-26 11:40:04	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Bart Beaty,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+26	1048585	4	3	2026-12-26 11:40:10	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Bart Beaty" <bbeaty@mailinator.com>			Next steps for publishing your submission	<p>Dear Bart Beaty,</p><p>I am writing from Public Knowledge Press to let you know that the editing of your submission, How Canadians Communicate: Contexts of Canadian Popular Culture, is complete. Your submission will now advance to the production stage, where the final galleys will be prepared for publication. We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/4">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+27	1048585	5	0	2026-12-26 11:40:56	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Bomb Canada and Other Unkind Remarks in the American Media	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Bomb Canada and Other Unkind Remarks in the American Media</a><br />Chantal Allan</p><p><b>Abstract</b></p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+28	1048585	5	0	2026-12-26 11:40:56	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Bomb Canada and Other Unkind Remarks in the American Media	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Bomb Canada and Other Unkind Remarks in the American Media</a><br />Chantal Allan</p><p><b>Abstract</b></p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+29	1048585	5	0	2026-12-26 11:40:56	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Bomb Canada and Other Unkind Remarks in the American Media	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/5">Bomb Canada and Other Unkind Remarks in the American Media</a><br />Chantal Allan</p><p><b>Abstract</b></p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+30	1048585	5	0	2026-12-26 11:40:56	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Chantal Allan,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Bomb Canada and Other Unkind Remarks in the American Media, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/5</p><p>If you have been logged out, you can login again with the username callan.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+31	1048585	5	3	2026-12-26 11:41:02	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Your submission has been sent for internal review	<p>Dear Chantal Allan,</p><p>I am pleased to inform you that an editor has reviewed your submission, Bomb Canada and Other Unkind Remarks in the American Media, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+32	1048585	5	3	2026-12-26 11:41:09	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">Bomb Canada and Other Unkind Remarks in the American Media</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+33	1048585	5	3	2026-12-26 11:41:12	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Your submission has been sent for review	<p>Dear Chantal Allan,</p><p>I am pleased to inform you that an editor has reviewed your submission, Bomb Canada and Other Unkind Remarks in the American Media, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+41	1048585	7	0	2026-12-26 11:43:18	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/7">Accessible Elements: Teaching Science Online and at a Distance</a><br />Dietmar Kennepohl, Terry Anderson, Paul Gorsky, Gale Parchoma, Stuart Palmer</p><p><b>Abstract</b></p>Accessible Elements informs science educators about current practices in online and distance education: distance-delivered methods for laboratory coursework, the requisite administrative and institutional aspects of online and distance teaching, and the relevant educational theory.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+34	1048585	5	3	2026-12-26 11:41:18	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">Bomb Canada and Other Unkind Remarks in the American Media</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Canada and the United States. Two nations, one border, same continent. Anti-American sentiment in Canada is well documented, but what have Americans had to say about their northern neighbour? Allan examines how the American media has portrayed Canada, from Confederation to Obama’s election. By examining major events that have tested bilateral relations, Bomb Canada tracks the history of anti-Canadianism in the U.S. Informative, thought provoking and at times hilarious, this book reveals another layer of the complex relationship between Canada and the United States.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=5">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+35	1048585	5	3	2026-12-26 11:41:21	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Chantal Allan,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Bomb Canada and Other Unkind Remarks in the American Media, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+36	1048585	5	3	2026-12-26 11:41:28	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Chantal Allan" <callan@mailinator.com>			Next steps for publishing your submission	<p>Dear Chantal Allan,</p><p>I am writing from Public Knowledge Press to let you know that the editing of your submission, Bomb Canada and Other Unkind Remarks in the American Media, is complete. Your submission will now advance to the production stage, where the final galleys will be prepared for publication. We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/5">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+37	1048585	6	0	2026-12-26 11:42:20	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear David Buskins,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/6">The Information Literacy User’s Guide</a><br />Deborah Bernnard, Greg Bobish, Daryl Bullis, Jenna Hecker</p><p><b>Abstract</b></p>Good researchers have a host of tools at their disposal that make navigating today’s complex information ecosystem much more manageable. Gaining the knowledge, abilities, and self-reflection necessary to be a good researcher helps not only in academic settings, but is invaluable in any career, and throughout one’s life. The Information Literacy User’s Guide will start you on this route to success.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+38	1048585	6	0	2026-12-26 11:42:20	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Deborah Bernnard" <dbernnard@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Deborah Bernnard,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, The Information Literacy User’s Guide, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/6</p><p>If you have been logged out, you can login again with the username dbernnard.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/6">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+39	1048585	6	0	2026-12-26 11:42:20	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Greg Bobish" <gbobish@mailinator.com>, "Daryl Bullis" <dbullis@mailinator.com>, "Jenna Hecker" <jhecker@mailinator.com>			Submission confirmation	<p>Dear Greg Bobish, Daryl Bullis, Jenna Hecker,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Deborah Bernnard, provided the following details:</p><p>The Information Literacy User’s Guide<br>Deborah Bernnard, SUNY<br>Greg Bobish, SUNY<br>Daryl Bullis, SUNY<br>Jenna Hecker, SUNY</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+42	1048585	7	0	2026-12-26 11:43:18	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Dietmar Kennepohl,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Accessible Elements: Teaching Science Online and at a Distance, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/7</p><p>If you have been logged out, you can login again with the username dkennepohl.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+43	1048585	7	0	2026-12-26 11:43:18	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Terry Anderson" <tanderson@mailinator.com>, "Paul Gorsky" <pgorsky@mailinator.com>, "Gale Parchoma" <gparchoma@mailinator.com>, "Stuart Palmer" <spalmer@mailinator.com>			Submission confirmation	<p>Dear Terry Anderson, Paul Gorsky, Gale Parchoma, Stuart Palmer,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Dietmar Kennepohl, provided the following details:</p><p>Accessible Elements: Teaching Science Online and at a Distance<br>Dietmar Kennepohl, Athabasca University<br>Terry Anderson, University of Calgary<br>Paul Gorsky, University of Alberta<br>Gale Parchoma, Athabasca University<br>Stuart Palmer, University of Alberta</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+44	1048585	7	3	2026-12-26 11:43:25	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>			Your submission has been sent for review	<p>Dear Dietmar Kennepohl,</p><p>I am pleased to inform you that an editor has reviewed your submission, Accessible Elements: Teaching Science Online and at a Distance, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+45	1048585	7	3	2026-12-26 11:43:32	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7">Accessible Elements: Teaching Science Online and at a Distance</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Accessible Elements informs science educators about current practices in online and distance education: distance-delivered methods for laboratory coursework, the requisite administrative and institutional aspects of online and distance teaching, and the relevant educational theory.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=7">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+46	1048585	7	3	2026-12-26 11:43:35	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Dietmar Kennepohl" <dkennepohl@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Dietmar Kennepohl,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Accessible Elements: Teaching Science Online and at a Distance, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/7">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+47	1048585	8	0	2026-12-26 11:43:46	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+48	1048585	8	0	2026-12-26 11:43:46	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Editorial	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+49	1048585	8	0	2026-12-26 11:43:46	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Editorial	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+50	1048585	8	0	2026-12-26 11:43:46	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Editorial	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/8">Editorial</a><br /></p><p><b>Abstract</b></p>A Note From The Publisher<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+51	1048585	9	0	2026-12-26 11:44:18	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"David Buskins" <dbuskins@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear David Buskins,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/9">Enabling Openness: The future of the information society in Latin America and the Caribbean</a><br />Fernando Perini, Robin Mansell, Hernan Galperin, Pablo Bello, Eleonora Rabinovich</p><p><b>Abstract</b></p>In recent years, the Internet and other network technologies have emerged as a central issue for development in Latin America and the Caribbean. They have shown their potential to increase productivity and economic competitiveness, to create new ways to deliver education and health services, and to be driving forces for the modernization of the provision of public services.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+52	1048585	9	0	2026-12-26 11:44:19	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Fernando Perini" <fperini@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Fernando Perini,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Enabling Openness: The future of the information society in Latin America and the Caribbean, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/9</p><p>If you have been logged out, you can login again with the username fperini.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/9">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+53	1048585	9	0	2026-12-26 11:44:19	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Robin Mansell" <rmansell@mailinator.com>, "Hernan Galperin" <hgalperin@mailinator.com>, "Pablo Bello" <pbello@mailinator.com>, "Eleonora Rabinovich" <erabinovich@mailinator.com>			Submission confirmation	<p>Dear Robin Mansell, Hernan Galperin, Pablo Bello, Eleonora Rabinovich,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Fernando Perini, provided the following details:</p><p>Enabling Openness: The future of the information society in Latin America and the Caribbean<br>Fernando Perini, University of Sussex<br>Robin Mansell, <br>Hernan Galperin, <br>Pablo Bello, <br>Eleonora Rabinovich, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+54	1048585	9	3	2026-12-26 11:44:25	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Fernando Perini" <fperini@mailinator.com>			Your submission has been sent for internal review	<p>Dear Fernando Perini,</p><p>I am pleased to inform you that an editor has reviewed your submission, Enabling Openness: The future of the information society in Latin America and the Caribbean, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+95	1048585	13	12	2026-12-26 11:48:32	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Gonzalo Favio accepted review assignment for #13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Ramiro Vaca,</p><p>Gonzalo Favio has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">#13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-23</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
+55	1048585	10	0	2026-12-26 11:45:23	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Lost Tracks: Buffalo National Park, 1909-1939	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Lost Tracks: Buffalo National Park, 1909-1939</a><br />Jennifer Brower</p><p><b>Abstract</b></p>While contemporaries and historians alike hailed the establishment of Buffalo National Park in Wainwright, Alberta as a wildlife saving effort, the political climate of the early 20th century worked against it. The Canadian Parks Branch was never sufficiently funded to operate BNP effectively or to remedy the crises the animals faced as a result. Cross-breeding experiments with bison and domestic cattle proved unfruitful. Attempts at commercializing the herd had no success. Ultimately, the Department of National Defence repurposed the park for military training and the bison disappeared once more.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+56	1048585	10	0	2026-12-26 11:45:23	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Lost Tracks: Buffalo National Park, 1909-1939	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Lost Tracks: Buffalo National Park, 1909-1939</a><br />Jennifer Brower</p><p><b>Abstract</b></p>While contemporaries and historians alike hailed the establishment of Buffalo National Park in Wainwright, Alberta as a wildlife saving effort, the political climate of the early 20th century worked against it. The Canadian Parks Branch was never sufficiently funded to operate BNP effectively or to remedy the crises the animals faced as a result. Cross-breeding experiments with bison and domestic cattle proved unfruitful. Attempts at commercializing the herd had no success. Ultimately, the Department of National Defence repurposed the park for military training and the bison disappeared once more.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+57	1048585	10	0	2026-12-26 11:45:23	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Lost Tracks: Buffalo National Park, 1909-1939	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/10">Lost Tracks: Buffalo National Park, 1909-1939</a><br />Jennifer Brower</p><p><b>Abstract</b></p>While contemporaries and historians alike hailed the establishment of Buffalo National Park in Wainwright, Alberta as a wildlife saving effort, the political climate of the early 20th century worked against it. The Canadian Parks Branch was never sufficiently funded to operate BNP effectively or to remedy the crises the animals faced as a result. Cross-breeding experiments with bison and domestic cattle proved unfruitful. Attempts at commercializing the herd had no success. Ultimately, the Department of National Defence repurposed the park for military training and the bison disappeared once more.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+58	1048585	10	0	2026-12-26 11:45:23	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Jennifer Brower" <jbrower@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Jennifer Brower,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Lost Tracks: Buffalo National Park, 1909-1939, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/10</p><p>If you have been logged out, you can login again with the username jbrower.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/10">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+59	1048585	11	0	2026-12-26 11:45:39	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Dreamwork	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Dreamwork</a><br />Jonathan Locke Hart</p><p><b>Abstract</b></p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+60	1048585	11	0	2026-12-26 11:45:39	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Dreamwork	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Dreamwork</a><br />Jonathan Locke Hart</p><p><b>Abstract</b></p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+61	1048585	11	0	2026-12-26 11:45:39	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Dreamwork	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">Dreamwork</a><br />Jonathan Locke Hart</p><p><b>Abstract</b></p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+62	1048585	11	0	2026-12-26 11:45:39	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Jonathan Locke Hart,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Dreamwork, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/11</p><p>If you have been logged out, you can login again with the username jlockehart.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+63	1048585	11	3	2026-12-26 11:45:46	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Your submission has been sent for internal review	<p>Dear Jonathan Locke Hart,</p><p>I am pleased to inform you that an editor has reviewed your submission, Dreamwork, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+64	1048585	11	3	2026-12-26 11:45:52	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>			Manuscript Review Request	<p>Dear Aisla McCrae,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">Dreamwork</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+65	1048585	11	3	2026-12-26 11:45:54	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Your submission has been sent for review	<p>Dear Jonathan Locke Hart,</p><p>I am pleased to inform you that an editor has reviewed your submission, Dreamwork, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+66	1048585	11	3	2026-12-26 11:46:00	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">Dreamwork</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+67	1048585	11	3	2026-12-26 11:46:06	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">Dreamwork</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Dreamwork is a poetic exploration of the then and there, here and now, of landscapes and inscapes over time. It is part of a poetry series on dream and its relation to actuality. The poems explore past, present, and future in different places from Canada through New Jersey, New York and New England to England and Europe, part of the speaker’s journey. A typology of home and displacement, of natural beauty and industrial scars unfolds in the movement of the book.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=11">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+68	1048585	11	10	2026-12-26 11:46:10	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Adela Gallego accepted review assignment for #11 Locke Hart — Dreamwork	<p>Dear Ramiro Vaca,</p><p>Adela Gallego has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">#11 Locke Hart — Dreamwork</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-23</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
+69	1048585	11	12	2026-12-26 11:46:17	1073741829	"Gonzalo Favio" <gfavio@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Gonzalo Favio accepted review assignment for #11 Locke Hart — Dreamwork	<p>Dear Ramiro Vaca,</p><p>Gonzalo Favio has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/11">#11 Locke Hart — Dreamwork</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-23</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/11">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
+70	1048585	11	3	2026-12-26 11:46:29	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Jonathan Locke Hart" <jlockehart@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Jonathan Locke Hart,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Dreamwork, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/11">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+71	1048585	11	3	2026-12-26 11:46:29	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Thank you for your review	<p>Dear Adela Gallego,</p>\n<p>Thank you for completing your review of the submission, Dreamwork, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
+72	1048585	11	3	2026-12-26 11:46:29	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Thank you for your review	<p>Dear Gonzalo Favio,</p>\n<p>Thank you for completing your review of the submission, Dreamwork, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
+102	1048585	14	3	2026-12-26 11:49:24	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Your submission has been sent for internal review	<p>Dear Michael Dawson,</p><p>I am pleased to inform you that an editor has reviewed your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+73	1048585	12	0	2026-12-26 11:46:53	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Connecting ICTs to Development	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Connecting ICTs to Development</a><br />Laurent Elder, Heloise Emdon, Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman</p><p><b>Abstract</b></p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+74	1048585	12	0	2026-12-26 11:46:53	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Connecting ICTs to Development	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Connecting ICTs to Development</a><br />Laurent Elder, Heloise Emdon, Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman</p><p><b>Abstract</b></p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+75	1048585	12	0	2026-12-26 11:46:53	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Connecting ICTs to Development	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">Connecting ICTs to Development</a><br />Laurent Elder, Heloise Emdon, Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman</p><p><b>Abstract</b></p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+76	1048585	12	0	2026-12-26 11:46:53	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Laurent Elder" <lelder@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Laurent Elder,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Connecting ICTs to Development, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/12</p><p>If you have been logged out, you can login again with the username lelder.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/12">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+77	1048585	12	0	2026-12-26 11:46:54	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Frank Tulus" <ftulus@mailinator.com>, "Raymond Hyma" <rhyma@mailinator.com>, "John Valk" <jvalk@mailinator.com>, "Khaled Fourati" <fkourati@mailinator.com>, "Jeremy de Beer" <jdebeer@mailinator.com>, "Sara Bannerman" <sbannerman@mailinator.com>			Submission confirmation	<p>Dear Frank Tulus, Raymond Hyma, John Valk, Khaled Fourati, Jeremy de Beer, Sara Bannerman,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Laurent Elder, provided the following details:</p><p>Connecting ICTs to Development<br>Laurent Elder, International Development Research Centre<br>Heloise Emdon, <br>Frank Tulus, <br>Raymond Hyma, <br>John Valk, <br>Khaled Fourati, <br>Jeremy de Beer, <br>Sara Bannerman, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+78	1048585	12	3	2026-12-26 11:47:00	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Laurent Elder" <lelder@mailinator.com>			Your submission has been sent for internal review	<p>Dear Laurent Elder,</p><p>I am pleased to inform you that an editor has reviewed your submission, Connecting ICTs to Development, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+79	1048585	12	3	2026-12-26 11:47:07	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>			Manuscript Review Request	<p>Dear Julie Janssen,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">Connecting ICTs to Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+80	1048585	12	3	2026-12-26 11:47:13	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">Connecting ICTs to Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+81	1048585	12	3	2026-12-26 11:47:19	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Aisla McCrae" <amccrae@mailinator.com>			Manuscript Review Request	<p>Dear Aisla McCrae,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">Connecting ICTs to Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Over the past two decades, projects supported by the International Development Research Centre (IDRC) have critically examined how information and communications technologies (ICTs) can be used to improve learning, empower the disenfranchised, generate income opportunities for the poor, and facilitate access to healthcare in Africa, Asia, Latin America and the Caribbean. Considering that most development institutions and governments are currently attempting to integrate ICTs into their practices, it is an opportune time to reflect on the research findings that have emerged from IDRC’s work and research in this area.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=12">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+82	1048585	12	8	2026-12-26 11:47:22	1073741829	"Paul Hudson" <phudson@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Paul Hudson accepted review assignment for #12 Elder et al. — Connecting ICTs to Development	<p>Dear Ramiro Vaca,</p><p>Paul Hudson has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/12">#12 Elder et al. — Connecting ICTs to Development</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-23</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/12">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
+83	1048585	13	0	2026-12-26 11:47:48	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Mobile Learning: Transforming the Delivery of Education and Training</a><br />Mohamed Ally, John Traxler, Marguerite Koole, Torstein Rekkedal</p><p><b>Abstract</b></p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+84	1048585	13	0	2026-12-26 11:47:48	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Mobile Learning: Transforming the Delivery of Education and Training</a><br />Mohamed Ally, John Traxler, Marguerite Koole, Torstein Rekkedal</p><p><b>Abstract</b></p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+85	1048585	13	0	2026-12-26 11:47:48	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">Mobile Learning: Transforming the Delivery of Education and Training</a><br />Mohamed Ally, John Traxler, Marguerite Koole, Torstein Rekkedal</p><p><b>Abstract</b></p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+86	1048585	13	0	2026-12-26 11:47:48	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Mohamed Ally,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Mobile Learning: Transforming the Delivery of Education and Training, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/13</p><p>If you have been logged out, you can login again with the username mally.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+87	1048585	13	0	2026-12-26 11:47:48	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"John Traxler" <jtraxler@mailinator.com>, "Marguerite Koole" <mkoole@mailinator.com>, "Torstein Rekkedal" <trekkedal@mailinator.com>			Submission confirmation	<p>Dear John Traxler, Marguerite Koole, Torstein Rekkedal,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Mohamed Ally, provided the following details:</p><p>Mobile Learning: Transforming the Delivery of Education and Training<br>Mohamed Ally, Athabasca University<br>John Traxler, <br>Marguerite Koole, <br>Torstein Rekkedal, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+88	1048585	13	3	2026-12-26 11:47:55	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Your submission has been sent for internal review	<p>Dear Mohamed Ally,</p><p>I am pleased to inform you that an editor has reviewed your submission, Mobile Learning: Transforming the Delivery of Education and Training, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+89	1048585	13	3	2026-12-26 11:48:01	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+90	1048585	13	3	2026-12-26 11:48:04	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Your submission has been sent for review	<p>Dear Mohamed Ally,</p><p>I am pleased to inform you that an editor has reviewed your submission, Mobile Learning: Transforming the Delivery of Education and Training, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+91	1048585	13	3	2026-12-26 11:48:10	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+92	1048585	13	3	2026-12-26 11:48:16	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+93	1048585	13	3	2026-12-26 11:48:22	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">Mobile Learning: Transforming the Delivery of Education and Training</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>This collection is for anyone interested in the use of mobile technology for various distance learning applications. Readers will discover how to design learning materials for delivery on mobile technology and become familiar with the best practices of other educators, trainers, and researchers in the field, as well as the most recent initiatives in mobile learning research. Businesses and governments can learn how to deliver timely information to staff using mobile devices. Professors can use this book as a textbook for courses on distance education, mobile learning, and educational technology.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=13">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+94	1048585	13	10	2026-12-26 11:48:25	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Adela Gallego accepted review assignment for #13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training	<p>Dear Ramiro Vaca,</p><p>Adela Gallego has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/13">#13 Ally et al. — Mobile Learning: Transforming the Delivery of Education and Training</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-23</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/13">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
+96	1048585	13	3	2026-12-26 11:48:45	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Mohamed Ally" <mally@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Mohamed Ally,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, Mobile Learning: Transforming the Delivery of Education and Training, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/13">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+97	1048585	13	3	2026-12-26 11:48:45	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Thank you for your review	<p>Dear Adela Gallego,</p>\n<p>Thank you for completing your review of the submission, Mobile Learning: Transforming the Delivery of Education and Training, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
+98	1048585	13	3	2026-12-26 11:48:45	1073741825	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Thank you for your review	<p>Dear Gonzalo Favio,</p>\n<p>Thank you for completing your review of the submission, Mobile Learning: Transforming the Delivery of Education and Training, for Public Knowledge Press. We appreciate your time and expertise in contributing to the quality of the work that we publish. We have shared your comments with the authors, along with our other reviewers' comments and the editor's decision.</p>\n<p>Based on the feedback we received, we have notified the authors of the following:</p>\n<p>We have chosen to accept this submission without revisions.</p>\n<p>Your recommendation was considered alongside the recommendations of other reviewers before coming to a decision. Occasionally the editor's decision may differ from the recommendation made by one or more reviewers. The editor considers many factors, and does not take these decisions lightly. We are grateful for our reviewers' expertise and suggestions.</p>\n<p>It has been a pleasure to work with you as a reviewer for Public Knowledge Press, and we hope to have the opportunity to work with you again in the future.</p>\n<p>Kind regards,</p>\n<p><p>Daniel Barnes</p></p>
+99	1048585	14	0	2026-12-26 11:49:17	805306370	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			You have been assigned as an editor on a submission to Public Knowledge Press	<p>Dear Daniel Barnes,</p><p>The following submission has been assigned to you to see through the editorial process.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/14">From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots</a><br />Michael Dawson, Brian Dupuis, Michael Wilson</p><p><b>Abstract</b></p>From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.<p>If you find the submission to be relevant for Public Knowledge Press, please forward the submission to the review stage by selecting "Send to Internal Review" and then assign reviewers by clicking "Add Reviewer".</p><p>If the submission is not appropriate for this press, please decline the submission.</p><p>Thank you in advance.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+100	1048585	14	0	2026-12-26 11:49:17	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Michael Dawson,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/14</p><p>If you have been logged out, you can login again with the username mdawson.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+101	1048585	14	0	2026-12-26 11:49:17	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Brian Dupuis" <bdupuis@mailinator.com>, "Michael Wilson" <mwilson@mailinator.com>			Submission confirmation	<p>Dear Brian Dupuis, Michael Wilson,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Michael Dawson, provided the following details:</p><p>From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots<br>Michael Dawson, University of Alberta<br>Brian Dupuis, Athabasca University<br>Michael Wilson, University of Calgary</p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+103	1048585	14	3	2026-12-26 11:49:31	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>			Manuscript Review Request	<p>Dear Julie Janssen,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+104	1048585	14	3	2026-12-26 11:49:34	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Your submission has been sent for review	<p>Dear Michael Dawson,</p><p>I am pleased to inform you that an editor has reviewed your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+105	1048585	14	3	2026-12-26 11:49:40	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>From Bricks to Brains introduces embodied cognitive science, and illustrates its foundational ideas through the construction and observation of LEGO Mindstorms robots. Discussing the characteristics that distinguish embodied cognitive science from classical cognitive science, From Bricks to Brains places a renewed emphasis on sensing and acting, the importance of embodiment, the exploration of distributed notions of control, and the development of theories by synthesizing simple systems and exploring their behaviour. Numerous examples are used to illustrate a key theme: the importance of an agent’s environment. Even simple agents, such as LEGO robots, are capable of exhibiting complex behaviour when they can sense and affect the world around them.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=14">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+106	1048585	14	3	2026-12-26 11:49:43	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Your submission has been accepted to Public Knowledge Press	<p>Dear Michael Dawson,</p><p>I am pleased to inform you that we have decided to accept your submission without further revision. After careful review, we found your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, to meet or exceed our expectations. We are excited to publish your piece in Public Knowledge Press and we thank you for choosing our press as a venue for your work.</p><p>Your submission will soon be published on the press site for Public Knowledge Press and you are welcome to include it in your list of publications. We recognize the hard work that goes into every successful submission and we want to congratulate you on reaching this stage.</p><p>Your submission will now undergo copy editing and formatting to prepare it for publication.</p><p>You will shortly receive further instructions.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+107	1048585	14	3	2026-12-26 11:49:50	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Dawson" <mdawson@mailinator.com>			Next steps for publishing your submission	<p>Dear Michael Dawson,</p><p>I am writing from Public Knowledge Press to let you know that the editing of your submission, From Bricks to Brains: The Embodied Cognitive Science of LEGO Robots, is complete. Your submission will now advance to the production stage, where the final galleys will be prepared for publication. We will contact you if we need any further assistance.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/14">submission dashboard</a>.</p><p>Kind regards,</p><p>Daniel Barnes</p>
+108	1048585	15	0	2026-12-26 11:50:45	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Expansive Discourses: Urban Sprawl in Calgary, 1945-1978	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Expansive Discourses: Urban Sprawl in Calgary, 1945-1978</a><br />Max Foran</p><p><b>Abstract</b></p>A groundbreaking study of urban sprawl in Calgary after the Second World War. The interactions of land developers and the local government influenced how the pattern grew: developers met market demands and optimized profits by building houses as efficiently as possible, while the City had to consider wider planning constraints and infrastructure costs. Foran examines the complexity of their interactions from a historical perspective, why each party acted as it did, and where each can be criticized.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+109	1048585	15	0	2026-12-26 11:50:45	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Expansive Discourses: Urban Sprawl in Calgary, 1945-1978	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Expansive Discourses: Urban Sprawl in Calgary, 1945-1978</a><br />Max Foran</p><p><b>Abstract</b></p>A groundbreaking study of urban sprawl in Calgary after the Second World War. The interactions of land developers and the local government influenced how the pattern grew: developers met market demands and optimized profits by building houses as efficiently as possible, while the City had to consider wider planning constraints and infrastructure costs. Foran examines the complexity of their interactions from a historical perspective, why each party acted as it did, and where each can be criticized.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+110	1048585	15	0	2026-12-26 11:50:45	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Expansive Discourses: Urban Sprawl in Calgary, 1945-1978	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/15">Expansive Discourses: Urban Sprawl in Calgary, 1945-1978</a><br />Max Foran</p><p><b>Abstract</b></p>A groundbreaking study of urban sprawl in Calgary after the Second World War. The interactions of land developers and the local government influenced how the pattern grew: developers met market demands and optimized profits by building houses as efficiently as possible, while the City had to consider wider planning constraints and infrastructure costs. Foran examines the complexity of their interactions from a historical perspective, why each party acted as it did, and where each can be criticized.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+111	1048585	15	0	2026-12-26 11:50:45	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Max Foran" <mforan@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Max Foran,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Expansive Discourses: Urban Sprawl in Calgary, 1945-1978, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/15</p><p>If you have been logged out, you can login again with the username mforan.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/15">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+112	1048585	15	3	2026-12-26 11:50:51	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Max Foran" <mforan@mailinator.com>			Your submission has been sent for review	<p>Dear Max Foran,</p><p>I am pleased to inform you that an editor has reviewed your submission, Expansive Discourses: Urban Sprawl in Calgary, 1945-1978, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+113	1048585	16	0	2026-12-26 11:51:24	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: A Designer's Log: Case Studies in Instructional Design	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">A Designer's Log: Case Studies in Instructional Design</a><br />Michael Power</p><p><b>Abstract</b></p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+114	1048585	16	0	2026-12-26 11:51:24	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: A Designer's Log: Case Studies in Instructional Design	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">A Designer's Log: Case Studies in Instructional Design</a><br />Michael Power</p><p><b>Abstract</b></p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+115	1048585	16	0	2026-12-26 11:51:24	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: A Designer's Log: Case Studies in Instructional Design	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">A Designer's Log: Case Studies in Instructional Design</a><br />Michael Power</p><p><b>Abstract</b></p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+116	1048585	16	0	2026-12-26 11:51:24	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Michael Power" <mpower@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Michael Power,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, A Designer's Log: Case Studies in Instructional Design, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/16</p><p>If you have been logged out, you can login again with the username mpower.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/16">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+117	1048585	16	3	2026-12-26 11:51:32	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Michael Power" <mpower@mailinator.com>			Your submission has been sent for review	<p>Dear Michael Power,</p><p>I am pleased to inform you that an editor has reviewed your submission, A Designer's Log: Case Studies in Instructional Design, and has decided to send it for peer review. An editor will identify qualified reviewers who will provide feedback on your submission.</p><p>This journal conducts double-anonymous peer review. The reviewers will not see any identifying information about you or your co-authors. Similarly, you will not know who reviewed your submission, and you will not hear from the reviewers directly. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission to peer review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+118	1048585	16	3	2026-12-26 11:51:38	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Adela Gallego" <agallego@mailinator.com>			Manuscript Review Request	<p>Dear Adela Gallego,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">A Designer's Log: Case Studies in Instructional Design</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+119	1048585	16	3	2026-12-26 11:51:43	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Al Zacharia" <alzacharia@mailinator.com>			Manuscript Review Request	<p>Dear Al Zacharia,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">A Designer's Log: Case Studies in Instructional Design</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+120	1048585	16	3	2026-12-26 11:51:49	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Gonzalo Favio" <gfavio@mailinator.com>			Manuscript Review Request	<p>Dear Gonzalo Favio,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">A Designer's Log: Case Studies in Instructional Design</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>Books and articles on instructional design in online learning abound but rarely do we get such a comprehensive picture of what instructional designers do, how they do it, and the problems they solve as their university changes. Power documents the emergence of an adapted instructional design model for transforming courses from single-mode to dual-mode instruction, making this designer’s log a unique contribution to the fi eld of online learning.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=16">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+121	1048585	16	10	2026-12-26 11:51:52	1073741829	"Adela Gallego" <agallego@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			Review accepted: Adela Gallego accepted review assignment for #16 Power — A Designer's Log: Case Studies in Instructional Design	<p>Dear Ramiro Vaca,</p><p>Adela Gallego has accepted the following review:</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/16">#16 Power — A Designer's Log: Case Studies in Instructional Design</a><br /><b>Type:</b> Anonymous Reviewer/Anonymous Author</p><p><b>Review Due:</b> 2027-01-23</p><p>Login to <a href="http://localhost/index.php/publicknowledge/workflow/access/16">view all reviewer assignments</a> for this submission.</p><br><br>—<br>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.
+122	1048585	17	0	2026-12-26 11:52:36	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"admin admin" <pkpadmin@mailinator.com>			A new submission needs an editor to be assigned: Open Development: Networked Innovations in International Development	<p>Dear admin admin,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Open Development: Networked Innovations in International Development</a><br />Matthew Smith, Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith</p><p><b>Abstract</b></p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+123	1048585	17	0	2026-12-26 11:52:36	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Ramiro Vaca" <rvaca@mailinator.com>			A new submission needs an editor to be assigned: Open Development: Networked Innovations in International Development	<p>Dear Ramiro Vaca,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Open Development: Networked Innovations in International Development</a><br />Matthew Smith, Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith</p><p><b>Abstract</b></p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+124	1048585	17	0	2026-12-26 11:52:36	805306373	"Ramiro Vaca" <rvaca@mailinator.com>	"Daniel Barnes" <dbarnes@mailinator.com>			A new submission needs an editor to be assigned: Open Development: Networked Innovations in International Development	<p>Dear Daniel Barnes,</p><p>The following submission has been submitted and there is no editor assigned.</p><p><a href="http://localhost/index.php/publicknowledge/workflow/access/17">Open Development: Networked Innovations in International Development</a><br />Matthew Smith, Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith</p><p><b>Abstract</b></p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.<p>Please assign an editor who will be responsible for the submission by clicking the title above and assigning an editor under the Participants section.</p><hr><p>This is an automated email from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+125	1048585	17	0	2026-12-26 11:52:36	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Matthew Smith" <msmith@mailinator.com>			Thank you for your submission to Public Knowledge Press	<p>Dear Matthew Smith,</p><p>Thank you for your submission to Public Knowledge Press. We have received your submission, Open Development: Networked Innovations in International Development, and a member of our editorial team will see it soon. You will be sent an email when an initial decision is made, and we may contact you for further information.</p><p>You can view your submission and track its progress through the editorial process at the following location:</p><p>Submission URL: http://localhost/index.php/publicknowledge/authorDashboard/submission/17</p><p>If you have been logged out, you can login again with the username msmith.</p><p>If you have any questions, please contact me from your <a href="http://localhost/index.php/publicknowledge/authorDashboard/submission/17">submission dashboard</a>.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+126	1048585	17	0	2026-12-26 11:52:36	536870914	"Ramiro Vaca" <rvaca@mailinator.com>	"Yochai Benkler" <ybenkler@mailinator.com>, "Katherine Reilly" <kreilly@mailinator.com>, "Melissa Loudon" <mloudon@mailinator.com>, "Ulrike Rivett" <urivett@mailinator.com>, "Mark Graham" <mgraham@mailinator.com>, "Håvard Haarstad" <hhaarstad@mailinator.com>, "Marshall Smith" <masmith@mailinator.com>			Submission confirmation	<p>Dear Yochai Benkler, Katherine Reilly, Melissa Loudon, Ulrike Rivett, Mark Graham, Håvard Haarstad, Marshall Smith,</p><p>You have been named as a co-author on a submission to Public Knowledge Press. The submitter, Matthew Smith, provided the following details:</p><p>Open Development: Networked Innovations in International Development<br>Matthew Smith, International Development Research Centre<br>Yochai Benkler, <br>Katherine Reilly, <br>Melissa Loudon, <br>Ulrike Rivett, <br>Mark Graham, <br>Håvard Haarstad, <br>Marshall Smith, </p><p>If any of these details are incorrect, or you do not wish to be named on this submission, please contact me.</p><p>Thank you for considering Public Knowledge Press as a venue for your work.</p><p>Kind regards,</p><br><br>—<br><p>This is an automated message from <a href="http://localhost/index.php/publicknowledge">Public Knowledge Press</a>.</p>
+127	1048585	17	3	2026-12-26 11:52:44	805306369	"Daniel Barnes" <dbarnes@mailinator.com>	"Matthew Smith" <msmith@mailinator.com>			Your submission has been sent for internal review	<p>Dear Matthew Smith,</p><p>I am pleased to inform you that an editor has reviewed your submission, Open Development: Networked Innovations in International Development, and has decided to send it for internal review. You will hear from us with feedback from the reviewers and information about the next steps.</p><p>Please note that sending the submission for internal review does not guarantee that it will be published. We will consider the reviewers' recommendations before deciding to accept the submission for publication. You may be asked to make revisions and respond to the reviewers' comments before a final decision is made.</p><p>If you have any questions, please contact me from your submission dashboard.</p><p><p>Daniel Barnes</p></p>
+128	1048585	17	3	2026-12-26 11:52:51	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Julie Janssen" <jjanssen@mailinator.com>			Manuscript Review Request	<p>Dear Julie Janssen,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">Open Development: Networked Innovations in International Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
+129	1048585	17	3	2026-12-26 11:52:57	1073741833	"Daniel Barnes" <dbarnes@mailinator.com>	"Paul Hudson" <phudson@mailinator.com>			Manuscript Review Request	<p>Dear Paul Hudson,</p>\r\n<p>I believe that you would serve as an excellent reviewer for a submission to Public Knowledge Press. The submission's title and abstract are below, and I hope that you will consider undertaking this important task for us.</p>\r\n<p>If you are able to review this submission, your review is due by 2027-01-23. You can view the submission, upload review files, and submit your review by logging into the press and following the steps at the link below.</p>\r\n<p><a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">Open Development: Networked Innovations in International Development</a></p>\r\n<p><strong>Abstract</strong></p>\r\n<p>The emergence of open networked models made possible by digital technology has the potential to transform international development. Open network structures allow people to come together to share information, organize, and collaborate. Open development harnesses this power to create new organizational forms and improve people’s lives; it is not only an agenda for research and practice but also a statement about how to approach international development. In this volume, experts explore a variety of applications of openness, addressing challenges as well as opportunities.</p>\r\n<p>Please <a href="http://localhost/index.php/publicknowledge/reviewer/submission?submissionId=17">accept or decline</a> the review by <strong>2027-01-23</strong>.</p>\r\n<p>You may contact me with any questions about the submission or the review process.</p>\r\n<p>Thank you for considering this request. Your help is much appreciated.</p>\r\n<p>Kind regards,</p>\r\n<p>Daniel Barnes</p>
 \.
 
 
@@ -8876,529 +8876,529 @@ COPY public.email_templates_settings (email_template_setting_id, email_id, local
 --
 
 COPY public.event_log (log_id, assoc_type, assoc_id, user_id, date_logged, event_type, message, is_translated) FROM stdin;
-1	1048585	1	19	2026-12-25 12:05:29	268435458	submission.event.general.metadataUpdated	f
-2	1048585	1	19	2026-12-25 12:05:29	268435458	submission.event.general.metadataUpdated	f
-3	515	1	19	2026-12-25 12:05:30	1342177281	submission.event.fileUploaded	f
-4	1048585	1	19	2026-12-25 12:05:30	1342177288	submission.event.fileRevised	f
-5	515	1	19	2026-12-25 12:05:30	1342177296	submission.event.fileEdited	f
-6	515	2	19	2026-12-25 12:05:31	1342177281	submission.event.fileUploaded	f
-7	1048585	1	19	2026-12-25 12:05:31	1342177288	submission.event.fileRevised	f
-8	515	2	19	2026-12-25 12:05:31	1342177296	submission.event.fileEdited	f
-9	515	3	19	2026-12-25 12:05:31	1342177281	submission.event.fileUploaded	f
-10	1048585	1	19	2026-12-25 12:05:31	1342177288	submission.event.fileRevised	f
-11	515	3	19	2026-12-25 12:05:32	1342177296	submission.event.fileEdited	f
-12	1048585	1	19	2026-12-25 12:05:44	268435457	submission.event.submissionSubmitted	f
-13	1048585	1	3	2026-12-25 12:05:50	805306371	editor.submission.decision.sendExternalReview.log	f
-14	515	4	3	2026-12-25 12:05:50	1342177281	submission.event.fileUploaded	f
-15	1048585	1	3	2026-12-25 12:05:50	1342177288	submission.event.fileRevised	f
-16	515	5	3	2026-12-25 12:05:50	1342177281	submission.event.fileUploaded	f
-17	1048585	1	3	2026-12-25 12:05:50	1342177288	submission.event.fileRevised	f
-18	515	6	3	2026-12-25 12:05:50	1342177281	submission.event.fileUploaded	f
-19	1048585	1	3	2026-12-25 12:05:50	1342177288	submission.event.fileRevised	f
-20	1048585	1	3	2026-12-25 12:05:56	1073741825	log.review.reviewerAssigned	f
-21	1048585	1	3	2026-12-25 12:05:59	805306371	editor.submission.decision.accept.log	f
-22	1048585	1	3	2026-12-25 12:06:02	268435459	submission.event.participantAdded	f
-23	1048585	2	20	2026-12-25 12:06:08	268435458	submission.event.general.metadataUpdated	f
-24	1048585	2	20	2026-12-25 12:06:08	268435458	submission.event.general.metadataUpdated	f
-25	1048585	2	20	2026-12-25 12:06:16	268435458	submission.event.general.metadataUpdated	f
-26	515	7	20	2026-12-25 12:06:16	1342177281	submission.event.fileUploaded	f
-27	1048585	2	20	2026-12-25 12:06:16	1342177288	submission.event.fileRevised	f
-28	515	7	20	2026-12-25 12:06:16	1342177296	submission.event.fileEdited	f
-29	515	8	20	2026-12-25 12:06:17	1342177281	submission.event.fileUploaded	f
-30	1048585	2	20	2026-12-25 12:06:17	1342177288	submission.event.fileRevised	f
-31	515	8	20	2026-12-25 12:06:17	1342177296	submission.event.fileEdited	f
-32	515	9	20	2026-12-25 12:06:18	1342177281	submission.event.fileUploaded	f
-33	1048585	2	20	2026-12-25 12:06:18	1342177288	submission.event.fileRevised	f
-34	515	9	20	2026-12-25 12:06:18	1342177296	submission.event.fileEdited	f
-35	515	10	20	2026-12-25 12:06:19	1342177281	submission.event.fileUploaded	f
-36	1048585	2	20	2026-12-25 12:06:19	1342177288	submission.event.fileRevised	f
-37	515	10	20	2026-12-25 12:06:19	1342177296	submission.event.fileEdited	f
-38	515	11	20	2026-12-25 12:06:19	1342177281	submission.event.fileUploaded	f
-39	1048585	2	20	2026-12-25 12:06:19	1342177288	submission.event.fileRevised	f
-40	515	11	20	2026-12-25 12:06:19	1342177296	submission.event.fileEdited	f
-41	515	11	20	2026-12-25 12:06:20	1342177282	submission.event.fileDeleted	f
-42	1048585	2	20	2026-12-25 12:06:20	1342177282	submission.event.fileDeleted	f
-43	1048585	2	20	2026-12-25 12:07:09	268435457	submission.event.submissionSubmitted	f
-44	1048585	2	3	2026-12-25 12:07:18	805306371	editor.submission.decision.sendExternalReview.log	f
-45	515	12	3	2026-12-25 12:07:18	1342177281	submission.event.fileUploaded	f
-46	1048585	2	3	2026-12-25 12:07:18	1342177288	submission.event.fileRevised	f
-47	515	13	3	2026-12-25 12:07:18	1342177281	submission.event.fileUploaded	f
-48	1048585	2	3	2026-12-25 12:07:18	1342177288	submission.event.fileRevised	f
-49	515	14	3	2026-12-25 12:07:18	1342177281	submission.event.fileUploaded	f
-50	1048585	2	3	2026-12-25 12:07:18	1342177288	submission.event.fileRevised	f
-51	515	15	3	2026-12-25 12:07:18	1342177281	submission.event.fileUploaded	f
-52	1048585	2	3	2026-12-25 12:07:18	1342177288	submission.event.fileRevised	f
-53	1048585	2	3	2026-12-25 12:07:25	1073741825	log.review.reviewerAssigned	f
-54	1048585	2	3	2026-12-25 12:07:31	1073741825	log.review.reviewerAssigned	f
-55	1048585	3	21	2026-12-25 12:07:36	268435458	submission.event.general.metadataUpdated	f
-56	1048585	3	21	2026-12-25 12:07:36	268435458	submission.event.general.metadataUpdated	f
-57	515	16	21	2026-12-25 12:07:37	1342177281	submission.event.fileUploaded	f
-58	1048585	3	21	2026-12-25 12:07:37	1342177288	submission.event.fileRevised	f
-59	515	16	21	2026-12-25 12:07:37	1342177296	submission.event.fileEdited	f
-60	515	17	21	2026-12-25 12:07:38	1342177281	submission.event.fileUploaded	f
-61	1048585	3	21	2026-12-25 12:07:38	1342177288	submission.event.fileRevised	f
-62	515	17	21	2026-12-25 12:07:38	1342177296	submission.event.fileEdited	f
-63	515	18	21	2026-12-25 12:07:38	1342177281	submission.event.fileUploaded	f
-64	1048585	3	21	2026-12-25 12:07:38	1342177288	submission.event.fileRevised	f
-65	515	18	21	2026-12-25 12:07:39	1342177296	submission.event.fileEdited	f
-66	515	19	21	2026-12-25 12:07:39	1342177281	submission.event.fileUploaded	f
-67	1048585	3	21	2026-12-25 12:07:39	1342177288	submission.event.fileRevised	f
-68	515	19	21	2026-12-25 12:07:39	1342177296	submission.event.fileEdited	f
-69	515	20	21	2026-12-25 12:07:40	1342177281	submission.event.fileUploaded	f
-70	1048585	3	21	2026-12-25 12:07:40	1342177288	submission.event.fileRevised	f
-71	515	20	21	2026-12-25 12:07:40	1342177296	submission.event.fileEdited	f
-72	1048585	3	21	2026-12-25 12:08:03	268435457	submission.event.submissionSubmitted	f
-73	1048585	4	22	2026-12-25 12:08:08	268435458	submission.event.general.metadataUpdated	f
-74	1048585	4	22	2026-12-25 12:08:08	268435458	submission.event.general.metadataUpdated	f
-75	515	21	22	2026-12-25 12:08:09	1342177281	submission.event.fileUploaded	f
-76	1048585	4	22	2026-12-25 12:08:09	1342177288	submission.event.fileRevised	f
-77	515	21	22	2026-12-25 12:08:09	1342177296	submission.event.fileEdited	f
-78	515	22	22	2026-12-25 12:08:09	1342177281	submission.event.fileUploaded	f
-79	1048585	4	22	2026-12-25 12:08:09	1342177288	submission.event.fileRevised	f
-80	515	22	22	2026-12-25 12:08:10	1342177296	submission.event.fileEdited	f
-81	515	23	22	2026-12-25 12:08:10	1342177281	submission.event.fileUploaded	f
-82	1048585	4	22	2026-12-25 12:08:10	1342177288	submission.event.fileRevised	f
-83	515	23	22	2026-12-25 12:08:10	1342177296	submission.event.fileEdited	f
-84	515	24	22	2026-12-25 12:08:11	1342177281	submission.event.fileUploaded	f
-85	1048585	4	22	2026-12-25 12:08:11	1342177288	submission.event.fileRevised	f
-86	515	24	22	2026-12-25 12:08:11	1342177296	submission.event.fileEdited	f
-87	1048585	4	22	2026-12-25 12:08:29	268435457	submission.event.submissionSubmitted	f
-88	1048585	4	3	2026-12-25 12:08:35	805306371	editor.submission.decision.sendInternalReview.log	f
-89	515	25	3	2026-12-25 12:08:36	1342177281	submission.event.fileUploaded	f
-90	1048585	4	3	2026-12-25 12:08:36	1342177288	submission.event.fileRevised	f
-91	515	26	3	2026-12-25 12:08:36	1342177281	submission.event.fileUploaded	f
-92	1048585	4	3	2026-12-25 12:08:36	1342177288	submission.event.fileRevised	f
-93	515	27	3	2026-12-25 12:08:36	1342177281	submission.event.fileUploaded	f
-94	1048585	4	3	2026-12-25 12:08:36	1342177288	submission.event.fileRevised	f
-95	515	28	3	2026-12-25 12:08:36	1342177281	submission.event.fileUploaded	f
-96	1048585	4	3	2026-12-25 12:08:36	1342177288	submission.event.fileRevised	f
-97	1048585	4	3	2026-12-25 12:08:42	1073741825	log.review.reviewerAssigned	f
-98	1048585	4	3	2026-12-25 12:08:45	805306371	editor.submission.decision.sendExternalReview.log	f
-99	1048585	4	3	2026-12-25 12:08:51	1073741825	log.review.reviewerAssigned	f
-100	1048585	4	3	2026-12-25 12:08:53	805306371	editor.submission.decision.accept.log	f
-101	1048585	4	3	2026-12-25 12:08:57	268435459	submission.event.participantAdded	f
-102	1048585	4	3	2026-12-25 12:09:00	805306371	editor.submission.decision.sendToProduction.log	f
-103	1048585	4	3	2026-12-25 12:09:04	268435459	submission.event.participantAdded	f
-104	1048585	4	3	2026-12-25 12:09:07	268435474	submission.event.publicationFormatCreated	\N
-105	1048585	5	23	2026-12-25 12:09:12	268435458	submission.event.general.metadataUpdated	f
-106	1048585	5	23	2026-12-25 12:09:13	268435458	submission.event.general.metadataUpdated	f
-107	515	29	23	2026-12-25 12:09:13	1342177281	submission.event.fileUploaded	f
-108	1048585	5	23	2026-12-25 12:09:13	1342177288	submission.event.fileRevised	f
-109	515	29	23	2026-12-25 12:09:14	1342177296	submission.event.fileEdited	f
-110	515	30	23	2026-12-25 12:09:14	1342177281	submission.event.fileUploaded	f
-111	1048585	5	23	2026-12-25 12:09:14	1342177288	submission.event.fileRevised	f
-112	515	30	23	2026-12-25 12:09:14	1342177296	submission.event.fileEdited	f
-113	515	31	23	2026-12-25 12:09:15	1342177281	submission.event.fileUploaded	f
-114	1048585	5	23	2026-12-25 12:09:15	1342177288	submission.event.fileRevised	f
-115	515	31	23	2026-12-25 12:09:15	1342177296	submission.event.fileEdited	f
-116	515	32	23	2026-12-25 12:09:16	1342177281	submission.event.fileUploaded	f
-117	1048585	5	23	2026-12-25 12:09:16	1342177288	submission.event.fileRevised	f
-118	515	32	23	2026-12-25 12:09:16	1342177296	submission.event.fileEdited	f
-119	515	33	23	2026-12-25 12:09:16	1342177281	submission.event.fileUploaded	f
-120	1048585	5	23	2026-12-25 12:09:16	1342177288	submission.event.fileRevised	f
-121	515	33	23	2026-12-25 12:09:16	1342177296	submission.event.fileEdited	f
-122	515	34	23	2026-12-25 12:09:17	1342177281	submission.event.fileUploaded	f
-123	1048585	5	23	2026-12-25 12:09:17	1342177288	submission.event.fileRevised	f
-124	515	34	23	2026-12-25 12:09:17	1342177296	submission.event.fileEdited	f
-125	1048585	5	23	2026-12-25 12:09:44	268435457	submission.event.submissionSubmitted	f
-126	1048585	5	3	2026-12-25 12:09:51	805306371	editor.submission.decision.sendInternalReview.log	f
-127	515	35	3	2026-12-25 12:09:51	1342177281	submission.event.fileUploaded	f
-128	1048585	5	3	2026-12-25 12:09:51	1342177288	submission.event.fileRevised	f
-129	515	36	3	2026-12-25 12:09:51	1342177281	submission.event.fileUploaded	f
-130	1048585	5	3	2026-12-25 12:09:51	1342177288	submission.event.fileRevised	f
-131	515	37	3	2026-12-25 12:09:51	1342177281	submission.event.fileUploaded	f
-132	1048585	5	3	2026-12-25 12:09:51	1342177288	submission.event.fileRevised	f
-133	515	38	3	2026-12-25 12:09:51	1342177281	submission.event.fileUploaded	f
-134	1048585	5	3	2026-12-25 12:09:51	1342177288	submission.event.fileRevised	f
-135	515	39	3	2026-12-25 12:09:51	1342177281	submission.event.fileUploaded	f
-136	1048585	5	3	2026-12-25 12:09:51	1342177288	submission.event.fileRevised	f
-137	515	40	3	2026-12-25 12:09:51	1342177281	submission.event.fileUploaded	f
-138	1048585	5	3	2026-12-25 12:09:51	1342177288	submission.event.fileRevised	f
-139	1048585	5	3	2026-12-25 12:09:58	1073741825	log.review.reviewerAssigned	f
-140	1048585	5	3	2026-12-25 12:10:00	805306371	editor.submission.decision.sendExternalReview.log	f
-141	1048585	5	3	2026-12-25 12:10:07	1073741825	log.review.reviewerAssigned	f
-142	1048585	5	3	2026-12-25 12:10:09	805306371	editor.submission.decision.accept.log	f
-143	1048585	5	3	2026-12-25 12:10:13	268435459	submission.event.participantAdded	f
-144	1048585	5	3	2026-12-25 12:10:16	805306371	editor.submission.decision.sendToProduction.log	f
-145	1048585	5	3	2026-12-25 12:10:20	268435459	submission.event.participantAdded	f
-146	1048585	5	3	2026-12-25 12:10:23	268435459	submission.event.participantAdded	f
-147	1048585	5	3	2026-12-25 12:10:26	268435474	submission.event.publicationFormatCreated	\N
-148	515	41	3	2026-12-25 12:10:28	1342177281	submission.event.fileUploaded	f
-149	1048585	5	3	2026-12-25 12:10:28	1342177288	submission.event.fileRevised	f
-150	1048585	5	3	2026-12-25 12:10:29	268435464	submission.event.publicationFormatPublished	f
-151	1048585	5	3	2026-12-25 12:10:30	268435476	submission.event.publicationFormatMadeAvailable	f
-152	515	41	3	2026-12-25 12:10:31	1342177296	submission.event.fileEdited	f
-153	515	41	3	2026-12-25 12:10:31	1342177287	submission.event.signoffSignoff	f
-154	515	41	3	2026-12-25 12:10:33	1342177296	submission.event.fileEdited	f
-155	1048585	5	3	2026-12-25 12:10:34	268435462	publication.event.published	f
-156	1048585	5	3	2026-12-25 12:10:38	268435463	publication.event.unpublished	f
-157	1048585	5	3	2026-12-25 12:10:43	268435462	publication.event.published	f
-158	1048585	6	24	2026-12-25 12:10:48	268435458	submission.event.general.metadataUpdated	f
-159	1048585	6	24	2026-12-25 12:10:48	268435458	submission.event.general.metadataUpdated	f
-160	515	42	24	2026-12-25 12:10:49	1342177281	submission.event.fileUploaded	f
-161	1048585	6	24	2026-12-25 12:10:49	1342177288	submission.event.fileRevised	f
-162	515	42	24	2026-12-25 12:10:49	1342177296	submission.event.fileEdited	f
-163	515	43	24	2026-12-25 12:10:50	1342177281	submission.event.fileUploaded	f
-164	1048585	6	24	2026-12-25 12:10:50	1342177288	submission.event.fileRevised	f
-165	515	43	24	2026-12-25 12:10:50	1342177296	submission.event.fileEdited	f
-166	515	44	24	2026-12-25 12:10:51	1342177281	submission.event.fileUploaded	f
-167	1048585	6	24	2026-12-25 12:10:51	1342177288	submission.event.fileRevised	f
-168	515	44	24	2026-12-25 12:10:51	1342177296	submission.event.fileEdited	f
-169	515	45	24	2026-12-25 12:10:51	1342177281	submission.event.fileUploaded	f
-170	1048585	6	24	2026-12-25 12:10:51	1342177288	submission.event.fileRevised	f
-171	515	45	24	2026-12-25 12:10:52	1342177296	submission.event.fileEdited	f
-172	1048585	6	24	2026-12-25 12:11:10	268435457	submission.event.submissionSubmitted	f
-173	1048585	6	3	2026-12-25 12:11:16	805306371	editor.submission.decision.sendInternalReview.log	f
-174	515	46	3	2026-12-25 12:11:16	1342177281	submission.event.fileUploaded	f
-175	1048585	6	3	2026-12-25 12:11:16	1342177288	submission.event.fileRevised	f
-176	515	47	3	2026-12-25 12:11:16	1342177281	submission.event.fileUploaded	f
-177	1048585	6	3	2026-12-25 12:11:16	1342177288	submission.event.fileRevised	f
-178	515	48	3	2026-12-25 12:11:16	1342177281	submission.event.fileUploaded	f
-179	1048585	6	3	2026-12-25 12:11:16	1342177288	submission.event.fileRevised	f
-180	515	49	3	2026-12-25 12:11:16	1342177281	submission.event.fileUploaded	f
-181	1048585	6	3	2026-12-25 12:11:16	1342177288	submission.event.fileRevised	f
-182	1048585	6	3	2026-12-25 12:11:20	268435459	submission.event.participantAdded	f
-183	1048585	6	3	2026-12-25 12:11:22	268435459	submission.event.participantAdded	f
-184	1048585	6	6	2026-12-25 12:11:29	805306372	editor.submission.recommend.accept.log	f
-185	1048585	7	25	2026-12-25 12:11:38	268435458	submission.event.general.metadataUpdated	f
-186	1048585	7	25	2026-12-25 12:11:39	268435458	submission.event.general.metadataUpdated	f
-187	515	50	25	2026-12-25 12:11:40	1342177281	submission.event.fileUploaded	f
-188	1048585	7	25	2026-12-25 12:11:40	1342177288	submission.event.fileRevised	f
-189	515	50	25	2026-12-25 12:11:40	1342177296	submission.event.fileEdited	f
-190	515	51	25	2026-12-25 12:11:40	1342177281	submission.event.fileUploaded	f
-191	1048585	7	25	2026-12-25 12:11:40	1342177288	submission.event.fileRevised	f
-192	515	51	25	2026-12-25 12:11:41	1342177296	submission.event.fileEdited	f
-193	515	52	25	2026-12-25 12:11:41	1342177281	submission.event.fileUploaded	f
-194	1048585	7	25	2026-12-25 12:11:41	1342177288	submission.event.fileRevised	f
-195	515	52	25	2026-12-25 12:11:41	1342177296	submission.event.fileEdited	f
-196	515	53	25	2026-12-25 12:11:42	1342177281	submission.event.fileUploaded	f
-197	1048585	7	25	2026-12-25 12:11:42	1342177288	submission.event.fileRevised	f
-198	515	53	25	2026-12-25 12:11:42	1342177296	submission.event.fileEdited	f
-199	515	54	25	2026-12-25 12:11:43	1342177281	submission.event.fileUploaded	f
-200	1048585	7	25	2026-12-25 12:11:43	1342177288	submission.event.fileRevised	f
-201	515	54	25	2026-12-25 12:11:43	1342177296	submission.event.fileEdited	f
-202	1048585	7	25	2026-12-25 12:12:07	268435457	submission.event.submissionSubmitted	f
-203	1048585	7	3	2026-12-25 12:12:13	805306371	editor.submission.decision.sendExternalReview.log	f
-204	515	55	3	2026-12-25 12:12:14	1342177281	submission.event.fileUploaded	f
-205	1048585	7	3	2026-12-25 12:12:14	1342177288	submission.event.fileRevised	f
-206	515	56	3	2026-12-25 12:12:14	1342177281	submission.event.fileUploaded	f
-207	1048585	7	3	2026-12-25 12:12:14	1342177288	submission.event.fileRevised	f
-208	515	57	3	2026-12-25 12:12:14	1342177281	submission.event.fileUploaded	f
-209	1048585	7	3	2026-12-25 12:12:14	1342177288	submission.event.fileRevised	f
-210	515	58	3	2026-12-25 12:12:14	1342177281	submission.event.fileUploaded	f
-211	1048585	7	3	2026-12-25 12:12:14	1342177288	submission.event.fileRevised	f
-212	515	59	3	2026-12-25 12:12:14	1342177281	submission.event.fileUploaded	f
-213	1048585	7	3	2026-12-25 12:12:14	1342177288	submission.event.fileRevised	f
-214	1048585	7	3	2026-12-25 12:12:20	1073741825	log.review.reviewerAssigned	f
-215	1048585	7	3	2026-12-25 12:12:23	805306371	editor.submission.decision.accept.log	f
-216	1048585	7	3	2026-12-25 12:12:27	268435459	submission.event.participantAdded	f
-217	1048585	8	3	2026-12-25 12:12:32	268435458	submission.event.general.metadataUpdated	f
-218	515	60	3	2026-12-25 12:12:33	1342177281	submission.event.fileUploaded	f
-219	1048585	8	3	2026-12-25 12:12:33	1342177288	submission.event.fileRevised	f
-220	515	60	3	2026-12-25 12:12:33	1342177296	submission.event.fileEdited	f
-221	1048585	8	3	2026-12-25 12:12:34	268435457	submission.event.submissionSubmitted	f
-222	1048585	9	26	2026-12-25 12:12:38	268435458	submission.event.general.metadataUpdated	f
-223	1048585	9	26	2026-12-25 12:12:38	268435458	submission.event.general.metadataUpdated	f
-224	515	61	26	2026-12-25 12:12:39	1342177281	submission.event.fileUploaded	f
-225	1048585	9	26	2026-12-25 12:12:39	1342177288	submission.event.fileRevised	f
-226	515	61	26	2026-12-25 12:12:39	1342177296	submission.event.fileEdited	f
-227	515	62	26	2026-12-25 12:12:40	1342177281	submission.event.fileUploaded	f
-228	1048585	9	26	2026-12-25 12:12:40	1342177288	submission.event.fileRevised	f
-229	515	62	26	2026-12-25 12:12:40	1342177296	submission.event.fileEdited	f
-230	515	63	26	2026-12-25 12:12:41	1342177281	submission.event.fileUploaded	f
-231	1048585	9	26	2026-12-25 12:12:41	1342177288	submission.event.fileRevised	f
-232	515	63	26	2026-12-25 12:12:41	1342177296	submission.event.fileEdited	f
-233	515	64	26	2026-12-25 12:12:42	1342177281	submission.event.fileUploaded	f
-234	1048585	9	26	2026-12-25 12:12:42	1342177288	submission.event.fileRevised	f
-235	515	64	26	2026-12-25 12:12:42	1342177296	submission.event.fileEdited	f
-236	515	65	26	2026-12-25 12:12:42	1342177281	submission.event.fileUploaded	f
-237	1048585	9	26	2026-12-25 12:12:42	1342177288	submission.event.fileRevised	f
-238	515	65	26	2026-12-25 12:12:43	1342177296	submission.event.fileEdited	f
-239	1048585	9	26	2026-12-25 12:13:06	268435457	submission.event.submissionSubmitted	f
-240	1048585	9	3	2026-12-25 12:13:13	805306371	editor.submission.decision.sendInternalReview.log	f
-241	515	66	3	2026-12-25 12:13:14	1342177281	submission.event.fileUploaded	f
-242	1048585	9	3	2026-12-25 12:13:14	1342177288	submission.event.fileRevised	f
-243	515	67	3	2026-12-25 12:13:14	1342177281	submission.event.fileUploaded	f
-244	1048585	9	3	2026-12-25 12:13:14	1342177288	submission.event.fileRevised	f
-245	515	68	3	2026-12-25 12:13:14	1342177281	submission.event.fileUploaded	f
-246	1048585	9	3	2026-12-25 12:13:14	1342177288	submission.event.fileRevised	f
-247	515	69	3	2026-12-25 12:13:14	1342177281	submission.event.fileUploaded	f
-248	1048585	9	3	2026-12-25 12:13:14	1342177288	submission.event.fileRevised	f
-249	515	70	3	2026-12-25 12:13:14	1342177281	submission.event.fileUploaded	f
-250	1048585	9	3	2026-12-25 12:13:14	1342177288	submission.event.fileRevised	f
-251	1048585	10	27	2026-12-25 12:13:20	268435458	submission.event.general.metadataUpdated	f
-252	1048585	10	27	2026-12-25 12:13:20	268435458	submission.event.general.metadataUpdated	f
-253	515	71	27	2026-12-25 12:13:21	1342177281	submission.event.fileUploaded	f
-254	1048585	10	27	2026-12-25 12:13:21	1342177288	submission.event.fileRevised	f
-255	515	71	27	2026-12-25 12:13:21	1342177296	submission.event.fileEdited	f
-256	515	72	27	2026-12-25 12:13:22	1342177281	submission.event.fileUploaded	f
-257	1048585	10	27	2026-12-25 12:13:22	1342177288	submission.event.fileRevised	f
-258	515	72	27	2026-12-25 12:13:22	1342177296	submission.event.fileEdited	f
-259	515	73	27	2026-12-25 12:13:23	1342177281	submission.event.fileUploaded	f
-260	1048585	10	27	2026-12-25 12:13:23	1342177288	submission.event.fileRevised	f
-261	515	73	27	2026-12-25 12:13:23	1342177296	submission.event.fileEdited	f
-262	515	74	27	2026-12-25 12:13:23	1342177281	submission.event.fileUploaded	f
-263	1048585	10	27	2026-12-25 12:13:23	1342177288	submission.event.fileRevised	f
-264	515	74	27	2026-12-25 12:13:23	1342177296	submission.event.fileEdited	f
-265	515	75	27	2026-12-25 12:13:24	1342177281	submission.event.fileUploaded	f
-266	1048585	10	27	2026-12-25 12:13:24	1342177288	submission.event.fileRevised	f
-267	515	75	27	2026-12-25 12:13:24	1342177296	submission.event.fileEdited	f
-268	515	76	27	2026-12-25 12:13:25	1342177281	submission.event.fileUploaded	f
-269	1048585	10	27	2026-12-25 12:13:25	1342177288	submission.event.fileRevised	f
-270	515	76	27	2026-12-25 12:13:25	1342177296	submission.event.fileEdited	f
-271	515	77	27	2026-12-25 12:13:26	1342177281	submission.event.fileUploaded	f
-272	1048585	10	27	2026-12-25 12:13:26	1342177288	submission.event.fileRevised	f
-273	515	77	27	2026-12-25 12:13:26	1342177296	submission.event.fileEdited	f
-274	515	78	27	2026-12-25 12:13:27	1342177281	submission.event.fileUploaded	f
-275	1048585	10	27	2026-12-25 12:13:27	1342177288	submission.event.fileRevised	f
-276	515	78	27	2026-12-25 12:13:27	1342177296	submission.event.fileEdited	f
-277	515	79	27	2026-12-25 12:13:27	1342177281	submission.event.fileUploaded	f
-278	1048585	10	27	2026-12-25 12:13:27	1342177288	submission.event.fileRevised	f
-279	515	79	27	2026-12-25 12:13:28	1342177296	submission.event.fileEdited	f
-280	1048585	10	27	2026-12-25 12:14:11	268435457	submission.event.submissionSubmitted	f
-281	1048585	11	28	2026-12-25 12:14:16	268435458	submission.event.general.metadataUpdated	f
-282	1048585	11	28	2026-12-25 12:14:16	268435458	submission.event.general.metadataUpdated	f
-283	515	80	28	2026-12-25 12:14:17	1342177281	submission.event.fileUploaded	f
-284	1048585	11	28	2026-12-25 12:14:17	1342177288	submission.event.fileRevised	f
-285	515	80	28	2026-12-25 12:14:18	1342177296	submission.event.fileEdited	f
-286	515	81	28	2026-12-25 12:14:18	1342177281	submission.event.fileUploaded	f
-287	1048585	11	28	2026-12-25 12:14:18	1342177288	submission.event.fileRevised	f
-288	515	81	28	2026-12-25 12:14:18	1342177296	submission.event.fileEdited	f
-289	1048585	11	28	2026-12-25 12:14:27	268435457	submission.event.submissionSubmitted	f
-290	1048585	11	3	2026-12-25 12:14:33	805306371	editor.submission.decision.sendInternalReview.log	f
-291	515	82	3	2026-12-25 12:14:33	1342177281	submission.event.fileUploaded	f
-292	1048585	11	3	2026-12-25 12:14:33	1342177288	submission.event.fileRevised	f
-293	515	83	3	2026-12-25 12:14:33	1342177281	submission.event.fileUploaded	f
-294	1048585	11	3	2026-12-25 12:14:33	1342177288	submission.event.fileRevised	f
-295	1048585	11	3	2026-12-25 12:14:39	1073741825	log.review.reviewerAssigned	f
-296	1048585	11	3	2026-12-25 12:14:42	805306371	editor.submission.decision.sendExternalReview.log	f
-297	1048585	11	3	2026-12-25 12:14:48	1073741825	log.review.reviewerAssigned	f
-298	1048585	11	3	2026-12-25 12:14:53	1073741825	log.review.reviewerAssigned	f
-299	1048585	11	10	2026-12-25 12:14:56	1073741830	log.review.reviewAccepted	\N
-300	1048585	11	10	2026-12-25 12:15:00	1073741848	log.review.reviewReady	f
-301	1048585	11	12	2026-12-25 12:15:03	1073741830	log.review.reviewAccepted	\N
-302	1048585	11	12	2026-12-25 12:15:06	1073741848	log.review.reviewReady	f
-303	1048585	11	3	2026-12-25 12:15:13	805306371	editor.submission.decision.accept.log	f
-304	1048585	11	3	2026-12-25 12:15:14	805306375	submission.event.decisionReviewerEmailSent	f
-305	1048585	12	29	2026-12-25 12:15:19	268435458	submission.event.general.metadataUpdated	f
-306	1048585	12	29	2026-12-25 12:15:20	268435458	submission.event.general.metadataUpdated	f
-307	515	84	29	2026-12-25 12:15:21	1342177281	submission.event.fileUploaded	f
-308	1048585	12	29	2026-12-25 12:15:21	1342177288	submission.event.fileRevised	f
-309	515	84	29	2026-12-25 12:15:21	1342177296	submission.event.fileEdited	f
-310	515	85	29	2026-12-25 12:15:21	1342177281	submission.event.fileUploaded	f
-311	1048585	12	29	2026-12-25 12:15:21	1342177288	submission.event.fileRevised	f
-312	515	85	29	2026-12-25 12:15:21	1342177296	submission.event.fileEdited	f
-313	515	86	29	2026-12-25 12:15:22	1342177281	submission.event.fileUploaded	f
-314	1048585	12	29	2026-12-25 12:15:22	1342177288	submission.event.fileRevised	f
-315	515	86	29	2026-12-25 12:15:22	1342177296	submission.event.fileEdited	f
-316	1048585	12	29	2026-12-25 12:15:37	268435457	submission.event.submissionSubmitted	f
-317	1048585	12	3	2026-12-25 12:15:44	805306371	editor.submission.decision.sendInternalReview.log	f
-318	515	87	3	2026-12-25 12:15:44	1342177281	submission.event.fileUploaded	f
-319	1048585	12	3	2026-12-25 12:15:44	1342177288	submission.event.fileRevised	f
-320	515	88	3	2026-12-25 12:15:44	1342177281	submission.event.fileUploaded	f
-321	1048585	12	3	2026-12-25 12:15:44	1342177288	submission.event.fileRevised	f
-322	515	89	3	2026-12-25 12:15:44	1342177281	submission.event.fileUploaded	f
-323	1048585	12	3	2026-12-25 12:15:44	1342177288	submission.event.fileRevised	f
-324	1048585	12	3	2026-12-25 12:15:50	1073741825	log.review.reviewerAssigned	f
-325	1048585	12	3	2026-12-25 12:15:55	1073741825	log.review.reviewerAssigned	f
-326	1048585	12	3	2026-12-25 12:16:01	1073741825	log.review.reviewerAssigned	f
-327	1048585	12	8	2026-12-25 12:16:04	1073741830	log.review.reviewAccepted	\N
-328	1048585	12	8	2026-12-25 12:16:07	1073741848	log.review.reviewReady	f
-329	1048585	13	30	2026-12-25 12:16:12	268435458	submission.event.general.metadataUpdated	f
-330	1048585	13	30	2026-12-25 12:16:12	268435458	submission.event.general.metadataUpdated	f
-331	515	90	30	2026-12-25 12:16:13	1342177281	submission.event.fileUploaded	f
-332	1048585	13	30	2026-12-25 12:16:13	1342177288	submission.event.fileRevised	f
-333	515	90	30	2026-12-25 12:16:13	1342177296	submission.event.fileEdited	f
-334	515	91	30	2026-12-25 12:16:14	1342177281	submission.event.fileUploaded	f
-335	1048585	13	30	2026-12-25 12:16:14	1342177288	submission.event.fileRevised	f
-336	515	91	30	2026-12-25 12:16:14	1342177296	submission.event.fileEdited	f
-337	515	92	30	2026-12-25 12:16:15	1342177281	submission.event.fileUploaded	f
-338	1048585	13	30	2026-12-25 12:16:15	1342177288	submission.event.fileRevised	f
-339	515	92	30	2026-12-25 12:16:15	1342177296	submission.event.fileEdited	f
-340	1048585	13	30	2026-12-25 12:16:29	268435457	submission.event.submissionSubmitted	f
-341	1048585	13	3	2026-12-25 12:16:35	805306371	editor.submission.decision.sendInternalReview.log	f
-342	515	93	3	2026-12-25 12:16:35	1342177281	submission.event.fileUploaded	f
-343	1048585	13	3	2026-12-25 12:16:35	1342177288	submission.event.fileRevised	f
-344	515	94	3	2026-12-25 12:16:36	1342177281	submission.event.fileUploaded	f
-345	1048585	13	3	2026-12-25 12:16:36	1342177288	submission.event.fileRevised	f
-346	515	95	3	2026-12-25 12:16:36	1342177281	submission.event.fileUploaded	f
-347	1048585	13	3	2026-12-25 12:16:36	1342177288	submission.event.fileRevised	f
-348	1048585	13	3	2026-12-25 12:16:41	1073741825	log.review.reviewerAssigned	f
-349	1048585	13	3	2026-12-25 12:16:44	805306371	editor.submission.decision.sendExternalReview.log	f
-350	1048585	13	3	2026-12-25 12:16:50	1073741825	log.review.reviewerAssigned	f
-351	1048585	13	3	2026-12-25 12:16:55	1073741825	log.review.reviewerAssigned	f
-352	1048585	13	3	2026-12-25 12:17:01	1073741825	log.review.reviewerAssigned	f
-353	1048585	13	10	2026-12-25 12:17:04	1073741830	log.review.reviewAccepted	\N
-354	1048585	13	10	2026-12-25 12:17:08	1073741848	log.review.reviewReady	f
-355	1048585	13	12	2026-12-25 12:17:11	1073741830	log.review.reviewAccepted	\N
-356	1048585	13	12	2026-12-25 12:17:15	1073741848	log.review.reviewReady	f
-357	1048585	13	3	2026-12-25 12:17:24	805306371	editor.submission.decision.accept.log	f
-358	1048585	13	3	2026-12-25 12:17:24	805306375	submission.event.decisionReviewerEmailSent	f
-359	1048585	14	31	2026-12-25 12:17:30	268435458	submission.event.general.metadataUpdated	f
-360	1048585	14	31	2026-12-25 12:17:30	268435458	submission.event.general.metadataUpdated	f
-361	515	96	31	2026-12-25 12:17:31	1342177281	submission.event.fileUploaded	f
-362	1048585	14	31	2026-12-25 12:17:31	1342177288	submission.event.fileRevised	f
-363	515	96	31	2026-12-25 12:17:31	1342177296	submission.event.fileEdited	f
-364	515	97	31	2026-12-25 12:17:32	1342177281	submission.event.fileUploaded	f
-365	1048585	14	31	2026-12-25 12:17:32	1342177288	submission.event.fileRevised	f
-366	515	97	31	2026-12-25 12:17:32	1342177296	submission.event.fileEdited	f
-367	515	98	31	2026-12-25 12:17:33	1342177281	submission.event.fileUploaded	f
-368	1048585	14	31	2026-12-25 12:17:33	1342177288	submission.event.fileRevised	f
-369	515	98	31	2026-12-25 12:17:33	1342177296	submission.event.fileEdited	f
-370	515	99	31	2026-12-25 12:17:33	1342177281	submission.event.fileUploaded	f
-371	1048585	14	31	2026-12-25 12:17:33	1342177288	submission.event.fileRevised	f
-372	515	99	31	2026-12-25 12:17:34	1342177296	submission.event.fileEdited	f
-373	515	100	31	2026-12-25 12:17:34	1342177281	submission.event.fileUploaded	f
-374	1048585	14	31	2026-12-25 12:17:34	1342177288	submission.event.fileRevised	f
-375	515	100	31	2026-12-25 12:17:35	1342177296	submission.event.fileEdited	f
-376	515	101	31	2026-12-25 12:17:35	1342177281	submission.event.fileUploaded	f
-377	1048585	14	31	2026-12-25 12:17:35	1342177288	submission.event.fileRevised	f
-378	515	101	31	2026-12-25 12:17:35	1342177296	submission.event.fileEdited	f
-379	1048585	14	31	2026-12-25 12:17:55	268435457	submission.event.submissionSubmitted	f
-380	1048585	14	3	2026-12-25 12:18:02	805306371	editor.submission.decision.sendInternalReview.log	f
-381	515	102	3	2026-12-25 12:18:02	1342177281	submission.event.fileUploaded	f
-382	1048585	14	3	2026-12-25 12:18:02	1342177288	submission.event.fileRevised	f
-383	515	103	3	2026-12-25 12:18:02	1342177281	submission.event.fileUploaded	f
-384	1048585	14	3	2026-12-25 12:18:02	1342177288	submission.event.fileRevised	f
-385	515	104	3	2026-12-25 12:18:02	1342177281	submission.event.fileUploaded	f
-386	1048585	14	3	2026-12-25 12:18:02	1342177288	submission.event.fileRevised	f
-387	515	105	3	2026-12-25 12:18:03	1342177281	submission.event.fileUploaded	f
-388	1048585	14	3	2026-12-25 12:18:03	1342177288	submission.event.fileRevised	f
-389	515	106	3	2026-12-25 12:18:03	1342177281	submission.event.fileUploaded	f
-390	1048585	14	3	2026-12-25 12:18:03	1342177288	submission.event.fileRevised	f
-391	515	107	3	2026-12-25 12:18:03	1342177281	submission.event.fileUploaded	f
-392	1048585	14	3	2026-12-25 12:18:03	1342177288	submission.event.fileRevised	f
-393	1048585	14	3	2026-12-25 12:18:09	1073741825	log.review.reviewerAssigned	f
-394	1048585	14	3	2026-12-25 12:18:12	805306371	editor.submission.decision.sendExternalReview.log	f
-395	1048585	14	3	2026-12-25 12:18:18	1073741825	log.review.reviewerAssigned	f
-396	1048585	14	3	2026-12-25 12:18:21	805306371	editor.submission.decision.accept.log	f
-397	1048585	14	3	2026-12-25 12:18:25	268435459	submission.event.participantAdded	f
-398	1048585	14	3	2026-12-25 12:18:28	805306371	editor.submission.decision.sendToProduction.log	f
-399	1048585	14	3	2026-12-25 12:18:32	268435459	submission.event.participantAdded	f
-400	1048585	14	3	2026-12-25 12:18:35	268435459	submission.event.participantAdded	f
-401	1048585	14	3	2026-12-25 12:18:38	268435474	submission.event.publicationFormatCreated	\N
-402	515	108	3	2026-12-25 12:18:42	1342177281	submission.event.fileUploaded	f
-403	1048585	14	3	2026-12-25 12:18:42	1342177288	submission.event.fileRevised	f
-404	515	109	3	2026-12-25 12:18:42	1342177281	submission.event.fileUploaded	f
-405	1048585	14	3	2026-12-25 12:18:42	1342177288	submission.event.fileRevised	f
-406	515	110	3	2026-12-25 12:18:42	1342177281	submission.event.fileUploaded	f
-407	1048585	14	3	2026-12-25 12:18:42	1342177288	submission.event.fileRevised	f
-408	515	111	3	2026-12-25 12:18:42	1342177281	submission.event.fileUploaded	f
-409	1048585	14	3	2026-12-25 12:18:42	1342177288	submission.event.fileRevised	f
-410	515	112	3	2026-12-25 12:18:42	1342177281	submission.event.fileUploaded	f
-411	1048585	14	3	2026-12-25 12:18:42	1342177288	submission.event.fileRevised	f
-412	515	113	3	2026-12-25 12:18:42	1342177281	submission.event.fileUploaded	f
-413	1048585	14	3	2026-12-25 12:18:42	1342177288	submission.event.fileRevised	f
-414	1048585	14	3	2026-12-25 12:18:43	268435464	submission.event.publicationFormatPublished	f
-415	1048585	14	3	2026-12-25 12:18:44	268435476	submission.event.publicationFormatMadeAvailable	f
-416	515	113	3	2026-12-25 12:18:45	1342177296	submission.event.fileEdited	f
-417	515	113	3	2026-12-25 12:18:45	1342177287	submission.event.signoffSignoff	f
-418	515	113	3	2026-12-25 12:18:46	1342177296	submission.event.fileEdited	f
-419	515	112	3	2026-12-25 12:18:48	1342177296	submission.event.fileEdited	f
-420	515	112	3	2026-12-25 12:18:48	1342177287	submission.event.signoffSignoff	f
-421	515	112	3	2026-12-25 12:18:49	1342177296	submission.event.fileEdited	f
-422	515	111	3	2026-12-25 12:18:50	1342177296	submission.event.fileEdited	f
-423	515	111	3	2026-12-25 12:18:50	1342177287	submission.event.signoffSignoff	f
-424	515	111	3	2026-12-25 12:18:52	1342177296	submission.event.fileEdited	f
-425	515	110	3	2026-12-25 12:18:53	1342177296	submission.event.fileEdited	f
-426	515	110	3	2026-12-25 12:18:53	1342177287	submission.event.signoffSignoff	f
-427	515	110	3	2026-12-25 12:18:54	1342177296	submission.event.fileEdited	f
-428	515	109	3	2026-12-25 12:18:56	1342177296	submission.event.fileEdited	f
-429	515	109	3	2026-12-25 12:18:56	1342177287	submission.event.signoffSignoff	f
-430	515	109	3	2026-12-25 12:18:57	1342177296	submission.event.fileEdited	f
-431	515	108	3	2026-12-25 12:18:59	1342177296	submission.event.fileEdited	f
-432	515	108	3	2026-12-25 12:18:59	1342177287	submission.event.signoffSignoff	f
-433	515	108	3	2026-12-25 12:19:01	1342177296	submission.event.fileEdited	f
-434	1048585	14	3	2026-12-25 12:19:02	268435462	publication.event.published	f
-435	1048585	15	32	2026-12-25 12:19:07	268435458	submission.event.general.metadataUpdated	f
-436	1048585	15	32	2026-12-25 12:19:07	268435458	submission.event.general.metadataUpdated	f
-437	515	114	32	2026-12-25 12:19:08	1342177281	submission.event.fileUploaded	f
-438	1048585	15	32	2026-12-25 12:19:08	1342177288	submission.event.fileRevised	f
-439	515	114	32	2026-12-25 12:19:08	1342177296	submission.event.fileEdited	f
-440	515	115	32	2026-12-25 12:19:09	1342177281	submission.event.fileUploaded	f
-441	1048585	15	32	2026-12-25 12:19:09	1342177288	submission.event.fileRevised	f
-442	515	115	32	2026-12-25 12:19:09	1342177296	submission.event.fileEdited	f
-443	515	116	32	2026-12-25 12:19:09	1342177281	submission.event.fileUploaded	f
-444	1048585	15	32	2026-12-25 12:19:09	1342177288	submission.event.fileRevised	f
-445	515	116	32	2026-12-25 12:19:10	1342177296	submission.event.fileEdited	f
-446	1048585	15	32	2026-12-25 12:19:23	268435457	submission.event.submissionSubmitted	f
-447	1048585	15	3	2026-12-25 12:19:29	805306371	editor.submission.decision.sendExternalReview.log	f
-448	515	117	3	2026-12-25 12:19:30	1342177281	submission.event.fileUploaded	f
-449	1048585	15	3	2026-12-25 12:19:30	1342177288	submission.event.fileRevised	f
-450	515	118	3	2026-12-25 12:19:30	1342177281	submission.event.fileUploaded	f
-451	1048585	15	3	2026-12-25 12:19:30	1342177288	submission.event.fileRevised	f
-452	515	119	3	2026-12-25 12:19:30	1342177281	submission.event.fileUploaded	f
-453	1048585	15	3	2026-12-25 12:19:30	1342177288	submission.event.fileRevised	f
-454	1048585	16	33	2026-12-25 12:19:35	268435458	submission.event.general.metadataUpdated	f
-455	1048585	16	33	2026-12-25 12:19:36	268435458	submission.event.general.metadataUpdated	f
-456	515	120	33	2026-12-25 12:19:37	1342177281	submission.event.fileUploaded	f
-457	1048585	16	33	2026-12-25 12:19:37	1342177288	submission.event.fileRevised	f
-458	515	120	33	2026-12-25 12:19:37	1342177296	submission.event.fileEdited	f
-459	515	121	33	2026-12-25 12:19:37	1342177281	submission.event.fileUploaded	f
-460	1048585	16	33	2026-12-25 12:19:37	1342177288	submission.event.fileRevised	f
-461	515	121	33	2026-12-25 12:19:37	1342177296	submission.event.fileEdited	f
-462	515	122	33	2026-12-25 12:19:38	1342177281	submission.event.fileUploaded	f
-463	1048585	16	33	2026-12-25 12:19:38	1342177288	submission.event.fileRevised	f
-464	515	122	33	2026-12-25 12:19:38	1342177296	submission.event.fileEdited	f
-465	515	123	33	2026-12-25 12:19:39	1342177281	submission.event.fileUploaded	f
-466	1048585	16	33	2026-12-25 12:19:39	1342177288	submission.event.fileRevised	f
-467	515	123	33	2026-12-25 12:19:39	1342177296	submission.event.fileEdited	f
-468	515	124	33	2026-12-25 12:19:40	1342177281	submission.event.fileUploaded	f
-469	1048585	16	33	2026-12-25 12:19:40	1342177288	submission.event.fileRevised	f
-470	515	124	33	2026-12-25 12:19:40	1342177296	submission.event.fileEdited	f
-471	1048585	16	33	2026-12-25 12:20:02	268435457	submission.event.submissionSubmitted	f
-472	1048585	16	3	2026-12-25 12:20:09	805306371	editor.submission.decision.sendExternalReview.log	f
-473	515	125	3	2026-12-25 12:20:09	1342177281	submission.event.fileUploaded	f
-474	1048585	16	3	2026-12-25 12:20:09	1342177288	submission.event.fileRevised	f
-475	515	126	3	2026-12-25 12:20:09	1342177281	submission.event.fileUploaded	f
-476	1048585	16	3	2026-12-25 12:20:09	1342177288	submission.event.fileRevised	f
-477	515	127	3	2026-12-25 12:20:09	1342177281	submission.event.fileUploaded	f
-478	1048585	16	3	2026-12-25 12:20:09	1342177288	submission.event.fileRevised	f
-479	515	128	3	2026-12-25 12:20:09	1342177281	submission.event.fileUploaded	f
-480	1048585	16	3	2026-12-25 12:20:09	1342177288	submission.event.fileRevised	f
-481	515	129	3	2026-12-25 12:20:10	1342177281	submission.event.fileUploaded	f
-482	1048585	16	3	2026-12-25 12:20:10	1342177288	submission.event.fileRevised	f
-483	1048585	16	3	2026-12-25 12:20:16	1073741825	log.review.reviewerAssigned	f
-484	1048585	16	3	2026-12-25 12:20:22	1073741825	log.review.reviewerAssigned	f
-485	1048585	16	3	2026-12-25 12:20:27	1073741825	log.review.reviewerAssigned	f
-486	1048585	16	10	2026-12-25 12:20:31	1073741830	log.review.reviewAccepted	\N
-487	1048585	16	10	2026-12-25 12:20:35	1073741848	log.review.reviewReady	f
-488	1048585	17	34	2026-12-25 12:20:40	268435458	submission.event.general.metadataUpdated	f
-489	1048585	17	34	2026-12-25 12:20:40	268435458	submission.event.general.metadataUpdated	f
-490	515	130	34	2026-12-25 12:20:41	1342177281	submission.event.fileUploaded	f
-491	1048585	17	34	2026-12-25 12:20:41	1342177288	submission.event.fileRevised	f
-492	515	130	34	2026-12-25 12:20:41	1342177296	submission.event.fileEdited	f
-493	515	131	34	2026-12-25 12:20:42	1342177281	submission.event.fileUploaded	f
-494	1048585	17	34	2026-12-25 12:20:42	1342177288	submission.event.fileRevised	f
-495	515	131	34	2026-12-25 12:20:42	1342177296	submission.event.fileEdited	f
-496	515	132	34	2026-12-25 12:20:42	1342177281	submission.event.fileUploaded	f
-497	1048585	17	34	2026-12-25 12:20:42	1342177288	submission.event.fileRevised	f
-498	515	132	34	2026-12-25 12:20:42	1342177296	submission.event.fileEdited	f
-499	515	133	34	2026-12-25 12:20:43	1342177281	submission.event.fileUploaded	f
-500	1048585	17	34	2026-12-25 12:20:43	1342177288	submission.event.fileRevised	f
-501	515	133	34	2026-12-25 12:20:43	1342177296	submission.event.fileEdited	f
-502	515	134	34	2026-12-25 12:20:44	1342177281	submission.event.fileUploaded	f
-503	1048585	17	34	2026-12-25 12:20:44	1342177288	submission.event.fileRevised	f
-504	515	134	34	2026-12-25 12:20:44	1342177296	submission.event.fileEdited	f
-505	515	135	34	2026-12-25 12:20:45	1342177281	submission.event.fileUploaded	f
-506	1048585	17	34	2026-12-25 12:20:45	1342177288	submission.event.fileRevised	f
-507	515	135	34	2026-12-25 12:20:45	1342177296	submission.event.fileEdited	f
-508	1048585	17	34	2026-12-25 12:21:15	268435457	submission.event.submissionSubmitted	f
-509	1048585	17	3	2026-12-25 12:21:23	805306371	editor.submission.decision.sendInternalReview.log	f
-510	515	136	3	2026-12-25 12:21:23	1342177281	submission.event.fileUploaded	f
-511	1048585	17	3	2026-12-25 12:21:23	1342177288	submission.event.fileRevised	f
-512	515	137	3	2026-12-25 12:21:23	1342177281	submission.event.fileUploaded	f
-513	1048585	17	3	2026-12-25 12:21:23	1342177288	submission.event.fileRevised	f
-514	515	138	3	2026-12-25 12:21:23	1342177281	submission.event.fileUploaded	f
-515	1048585	17	3	2026-12-25 12:21:23	1342177288	submission.event.fileRevised	f
-516	515	139	3	2026-12-25 12:21:23	1342177281	submission.event.fileUploaded	f
-517	1048585	17	3	2026-12-25 12:21:23	1342177288	submission.event.fileRevised	f
-518	515	140	3	2026-12-25 12:21:23	1342177281	submission.event.fileUploaded	f
-519	1048585	17	3	2026-12-25 12:21:23	1342177288	submission.event.fileRevised	f
-520	515	141	3	2026-12-25 12:21:23	1342177281	submission.event.fileUploaded	f
-521	1048585	17	3	2026-12-25 12:21:23	1342177288	submission.event.fileRevised	f
-522	1048585	17	3	2026-12-25 12:21:30	1073741825	log.review.reviewerAssigned	f
-523	1048585	17	3	2026-12-25 12:21:36	1073741825	log.review.reviewerAssigned	f
+1	1048585	1	19	2026-12-26 11:36:35	268435458	submission.event.general.metadataUpdated	f
+2	1048585	1	19	2026-12-26 11:36:35	268435458	submission.event.general.metadataUpdated	f
+3	515	1	19	2026-12-26 11:36:36	1342177281	submission.event.fileUploaded	f
+4	1048585	1	19	2026-12-26 11:36:36	1342177288	submission.event.fileRevised	f
+5	515	1	19	2026-12-26 11:36:36	1342177296	submission.event.fileEdited	f
+6	515	2	19	2026-12-26 11:36:37	1342177281	submission.event.fileUploaded	f
+7	1048585	1	19	2026-12-26 11:36:37	1342177288	submission.event.fileRevised	f
+8	515	2	19	2026-12-26 11:36:37	1342177296	submission.event.fileEdited	f
+9	515	3	19	2026-12-26 11:36:38	1342177281	submission.event.fileUploaded	f
+10	1048585	1	19	2026-12-26 11:36:38	1342177288	submission.event.fileRevised	f
+11	515	3	19	2026-12-26 11:36:38	1342177296	submission.event.fileEdited	f
+12	1048585	1	19	2026-12-26 11:36:51	268435457	submission.event.submissionSubmitted	f
+13	1048585	1	3	2026-12-26 11:36:56	805306371	editor.submission.decision.sendExternalReview.log	f
+14	515	4	3	2026-12-26 11:36:56	1342177281	submission.event.fileUploaded	f
+15	1048585	1	3	2026-12-26 11:36:56	1342177288	submission.event.fileRevised	f
+16	515	5	3	2026-12-26 11:36:56	1342177281	submission.event.fileUploaded	f
+17	1048585	1	3	2026-12-26 11:36:56	1342177288	submission.event.fileRevised	f
+18	515	6	3	2026-12-26 11:36:57	1342177281	submission.event.fileUploaded	f
+19	1048585	1	3	2026-12-26 11:36:57	1342177288	submission.event.fileRevised	f
+20	1048585	1	3	2026-12-26 11:37:02	1073741825	log.review.reviewerAssigned	f
+21	1048585	1	3	2026-12-26 11:37:05	805306371	editor.submission.decision.accept.log	f
+22	1048585	1	3	2026-12-26 11:37:08	268435459	submission.event.participantAdded	f
+23	1048585	2	20	2026-12-26 11:37:15	268435458	submission.event.general.metadataUpdated	f
+24	1048585	2	20	2026-12-26 11:37:15	268435458	submission.event.general.metadataUpdated	f
+25	1048585	2	20	2026-12-26 11:37:23	268435458	submission.event.general.metadataUpdated	f
+26	515	7	20	2026-12-26 11:37:23	1342177281	submission.event.fileUploaded	f
+27	1048585	2	20	2026-12-26 11:37:23	1342177288	submission.event.fileRevised	f
+28	515	7	20	2026-12-26 11:37:23	1342177296	submission.event.fileEdited	f
+29	515	8	20	2026-12-26 11:37:23	1342177281	submission.event.fileUploaded	f
+30	1048585	2	20	2026-12-26 11:37:23	1342177288	submission.event.fileRevised	f
+31	515	8	20	2026-12-26 11:37:24	1342177296	submission.event.fileEdited	f
+32	515	9	20	2026-12-26 11:37:24	1342177281	submission.event.fileUploaded	f
+33	1048585	2	20	2026-12-26 11:37:24	1342177288	submission.event.fileRevised	f
+34	515	9	20	2026-12-26 11:37:24	1342177296	submission.event.fileEdited	f
+35	515	10	20	2026-12-26 11:37:25	1342177281	submission.event.fileUploaded	f
+36	1048585	2	20	2026-12-26 11:37:25	1342177288	submission.event.fileRevised	f
+37	515	10	20	2026-12-26 11:37:25	1342177296	submission.event.fileEdited	f
+38	515	11	20	2026-12-26 11:37:26	1342177281	submission.event.fileUploaded	f
+39	1048585	2	20	2026-12-26 11:37:26	1342177288	submission.event.fileRevised	f
+40	515	11	20	2026-12-26 11:37:26	1342177296	submission.event.fileEdited	f
+41	515	11	20	2026-12-26 11:37:27	1342177282	submission.event.fileDeleted	f
+42	1048585	2	20	2026-12-26 11:37:27	1342177282	submission.event.fileDeleted	f
+43	1048585	2	20	2026-12-26 11:38:16	268435457	submission.event.submissionSubmitted	f
+44	1048585	2	3	2026-12-26 11:38:25	805306371	editor.submission.decision.sendExternalReview.log	f
+45	515	12	3	2026-12-26 11:38:25	1342177281	submission.event.fileUploaded	f
+46	1048585	2	3	2026-12-26 11:38:25	1342177288	submission.event.fileRevised	f
+47	515	13	3	2026-12-26 11:38:25	1342177281	submission.event.fileUploaded	f
+48	1048585	2	3	2026-12-26 11:38:25	1342177288	submission.event.fileRevised	f
+49	515	14	3	2026-12-26 11:38:25	1342177281	submission.event.fileUploaded	f
+50	1048585	2	3	2026-12-26 11:38:25	1342177288	submission.event.fileRevised	f
+51	515	15	3	2026-12-26 11:38:25	1342177281	submission.event.fileUploaded	f
+52	1048585	2	3	2026-12-26 11:38:25	1342177288	submission.event.fileRevised	f
+53	1048585	2	3	2026-12-26 11:38:33	1073741825	log.review.reviewerAssigned	f
+54	1048585	2	3	2026-12-26 11:38:39	1073741825	log.review.reviewerAssigned	f
+55	1048585	3	21	2026-12-26 11:38:45	268435458	submission.event.general.metadataUpdated	f
+56	1048585	3	21	2026-12-26 11:38:45	268435458	submission.event.general.metadataUpdated	f
+57	515	16	21	2026-12-26 11:38:46	1342177281	submission.event.fileUploaded	f
+58	1048585	3	21	2026-12-26 11:38:46	1342177288	submission.event.fileRevised	f
+59	515	16	21	2026-12-26 11:38:46	1342177296	submission.event.fileEdited	f
+60	515	17	21	2026-12-26 11:38:47	1342177281	submission.event.fileUploaded	f
+61	1048585	3	21	2026-12-26 11:38:47	1342177288	submission.event.fileRevised	f
+62	515	17	21	2026-12-26 11:38:47	1342177296	submission.event.fileEdited	f
+63	515	18	21	2026-12-26 11:38:47	1342177281	submission.event.fileUploaded	f
+64	1048585	3	21	2026-12-26 11:38:47	1342177288	submission.event.fileRevised	f
+65	515	18	21	2026-12-26 11:38:47	1342177296	submission.event.fileEdited	f
+66	515	19	21	2026-12-26 11:38:48	1342177281	submission.event.fileUploaded	f
+67	1048585	3	21	2026-12-26 11:38:48	1342177288	submission.event.fileRevised	f
+68	515	19	21	2026-12-26 11:38:48	1342177296	submission.event.fileEdited	f
+69	515	20	21	2026-12-26 11:38:49	1342177281	submission.event.fileUploaded	f
+70	1048585	3	21	2026-12-26 11:38:49	1342177288	submission.event.fileRevised	f
+71	515	20	21	2026-12-26 11:38:49	1342177296	submission.event.fileEdited	f
+72	1048585	3	21	2026-12-26 11:39:12	268435457	submission.event.submissionSubmitted	f
+73	1048585	4	22	2026-12-26 11:39:17	268435458	submission.event.general.metadataUpdated	f
+74	1048585	4	22	2026-12-26 11:39:17	268435458	submission.event.general.metadataUpdated	f
+75	515	21	22	2026-12-26 11:39:18	1342177281	submission.event.fileUploaded	f
+76	1048585	4	22	2026-12-26 11:39:18	1342177288	submission.event.fileRevised	f
+77	515	21	22	2026-12-26 11:39:18	1342177296	submission.event.fileEdited	f
+78	515	22	22	2026-12-26 11:39:19	1342177281	submission.event.fileUploaded	f
+79	1048585	4	22	2026-12-26 11:39:19	1342177288	submission.event.fileRevised	f
+80	515	22	22	2026-12-26 11:39:19	1342177296	submission.event.fileEdited	f
+81	515	23	22	2026-12-26 11:39:20	1342177281	submission.event.fileUploaded	f
+82	1048585	4	22	2026-12-26 11:39:20	1342177288	submission.event.fileRevised	f
+83	515	23	22	2026-12-26 11:39:20	1342177296	submission.event.fileEdited	f
+84	515	24	22	2026-12-26 11:39:20	1342177281	submission.event.fileUploaded	f
+85	1048585	4	22	2026-12-26 11:39:20	1342177288	submission.event.fileRevised	f
+86	515	24	22	2026-12-26 11:39:21	1342177296	submission.event.fileEdited	f
+87	1048585	4	22	2026-12-26 11:39:39	268435457	submission.event.submissionSubmitted	f
+88	1048585	4	3	2026-12-26 11:39:45	805306371	editor.submission.decision.sendInternalReview.log	f
+89	515	25	3	2026-12-26 11:39:46	1342177281	submission.event.fileUploaded	f
+90	1048585	4	3	2026-12-26 11:39:46	1342177288	submission.event.fileRevised	f
+91	515	26	3	2026-12-26 11:39:46	1342177281	submission.event.fileUploaded	f
+92	1048585	4	3	2026-12-26 11:39:46	1342177288	submission.event.fileRevised	f
+93	515	27	3	2026-12-26 11:39:46	1342177281	submission.event.fileUploaded	f
+94	1048585	4	3	2026-12-26 11:39:46	1342177288	submission.event.fileRevised	f
+95	515	28	3	2026-12-26 11:39:46	1342177281	submission.event.fileUploaded	f
+96	1048585	4	3	2026-12-26 11:39:46	1342177288	submission.event.fileRevised	f
+97	1048585	4	3	2026-12-26 11:39:52	1073741825	log.review.reviewerAssigned	f
+98	1048585	4	3	2026-12-26 11:39:54	805306371	editor.submission.decision.sendExternalReview.log	f
+99	1048585	4	3	2026-12-26 11:40:01	1073741825	log.review.reviewerAssigned	f
+100	1048585	4	3	2026-12-26 11:40:04	805306371	editor.submission.decision.accept.log	f
+101	1048585	4	3	2026-12-26 11:40:07	268435459	submission.event.participantAdded	f
+102	1048585	4	3	2026-12-26 11:40:10	805306371	editor.submission.decision.sendToProduction.log	f
+103	1048585	4	3	2026-12-26 11:40:14	268435459	submission.event.participantAdded	f
+104	1048585	4	3	2026-12-26 11:40:18	268435474	submission.event.publicationFormatCreated	\N
+105	1048585	5	23	2026-12-26 11:40:23	268435458	submission.event.general.metadataUpdated	f
+106	1048585	5	23	2026-12-26 11:40:24	268435458	submission.event.general.metadataUpdated	f
+107	515	29	23	2026-12-26 11:40:25	1342177281	submission.event.fileUploaded	f
+108	1048585	5	23	2026-12-26 11:40:25	1342177288	submission.event.fileRevised	f
+109	515	29	23	2026-12-26 11:40:25	1342177296	submission.event.fileEdited	f
+110	515	30	23	2026-12-26 11:40:25	1342177281	submission.event.fileUploaded	f
+111	1048585	5	23	2026-12-26 11:40:25	1342177288	submission.event.fileRevised	f
+112	515	30	23	2026-12-26 11:40:25	1342177296	submission.event.fileEdited	f
+113	515	31	23	2026-12-26 11:40:26	1342177281	submission.event.fileUploaded	f
+114	1048585	5	23	2026-12-26 11:40:26	1342177288	submission.event.fileRevised	f
+115	515	31	23	2026-12-26 11:40:26	1342177296	submission.event.fileEdited	f
+116	515	32	23	2026-12-26 11:40:27	1342177281	submission.event.fileUploaded	f
+117	1048585	5	23	2026-12-26 11:40:27	1342177288	submission.event.fileRevised	f
+118	515	32	23	2026-12-26 11:40:27	1342177296	submission.event.fileEdited	f
+119	515	33	23	2026-12-26 11:40:27	1342177281	submission.event.fileUploaded	f
+120	1048585	5	23	2026-12-26 11:40:27	1342177288	submission.event.fileRevised	f
+121	515	33	23	2026-12-26 11:40:28	1342177296	submission.event.fileEdited	f
+122	515	34	23	2026-12-26 11:40:28	1342177281	submission.event.fileUploaded	f
+123	1048585	5	23	2026-12-26 11:40:28	1342177288	submission.event.fileRevised	f
+124	515	34	23	2026-12-26 11:40:28	1342177296	submission.event.fileEdited	f
+125	1048585	5	23	2026-12-26 11:40:56	268435457	submission.event.submissionSubmitted	f
+126	1048585	5	3	2026-12-26 11:41:02	805306371	editor.submission.decision.sendInternalReview.log	f
+127	515	35	3	2026-12-26 11:41:02	1342177281	submission.event.fileUploaded	f
+128	1048585	5	3	2026-12-26 11:41:02	1342177288	submission.event.fileRevised	f
+129	515	36	3	2026-12-26 11:41:02	1342177281	submission.event.fileUploaded	f
+130	1048585	5	3	2026-12-26 11:41:02	1342177288	submission.event.fileRevised	f
+131	515	37	3	2026-12-26 11:41:02	1342177281	submission.event.fileUploaded	f
+132	1048585	5	3	2026-12-26 11:41:02	1342177288	submission.event.fileRevised	f
+133	515	38	3	2026-12-26 11:41:02	1342177281	submission.event.fileUploaded	f
+134	1048585	5	3	2026-12-26 11:41:02	1342177288	submission.event.fileRevised	f
+135	515	39	3	2026-12-26 11:41:03	1342177281	submission.event.fileUploaded	f
+136	1048585	5	3	2026-12-26 11:41:03	1342177288	submission.event.fileRevised	f
+137	515	40	3	2026-12-26 11:41:03	1342177281	submission.event.fileUploaded	f
+138	1048585	5	3	2026-12-26 11:41:03	1342177288	submission.event.fileRevised	f
+139	1048585	5	3	2026-12-26 11:41:09	1073741825	log.review.reviewerAssigned	f
+140	1048585	5	3	2026-12-26 11:41:12	805306371	editor.submission.decision.sendExternalReview.log	f
+141	1048585	5	3	2026-12-26 11:41:18	1073741825	log.review.reviewerAssigned	f
+142	1048585	5	3	2026-12-26 11:41:21	805306371	editor.submission.decision.accept.log	f
+143	1048585	5	3	2026-12-26 11:41:25	268435459	submission.event.participantAdded	f
+144	1048585	5	3	2026-12-26 11:41:28	805306371	editor.submission.decision.sendToProduction.log	f
+145	1048585	5	3	2026-12-26 11:41:31	268435459	submission.event.participantAdded	f
+146	1048585	5	3	2026-12-26 11:41:34	268435459	submission.event.participantAdded	f
+147	1048585	5	3	2026-12-26 11:41:37	268435474	submission.event.publicationFormatCreated	\N
+148	515	41	3	2026-12-26 11:41:39	1342177281	submission.event.fileUploaded	f
+149	1048585	5	3	2026-12-26 11:41:39	1342177288	submission.event.fileRevised	f
+150	1048585	5	3	2026-12-26 11:41:40	268435464	submission.event.publicationFormatPublished	f
+151	1048585	5	3	2026-12-26 11:41:41	268435476	submission.event.publicationFormatMadeAvailable	f
+152	515	41	3	2026-12-26 11:41:42	1342177296	submission.event.fileEdited	f
+153	515	41	3	2026-12-26 11:41:42	1342177287	submission.event.signoffSignoff	f
+154	515	41	3	2026-12-26 11:41:44	1342177296	submission.event.fileEdited	f
+155	1048585	5	3	2026-12-26 11:41:45	268435462	publication.event.published	f
+156	1048585	5	3	2026-12-26 11:41:49	268435463	publication.event.unpublished	f
+157	1048585	5	3	2026-12-26 11:41:53	268435462	publication.event.published	f
+158	1048585	6	24	2026-12-26 11:41:58	268435458	submission.event.general.metadataUpdated	f
+159	1048585	6	24	2026-12-26 11:41:59	268435458	submission.event.general.metadataUpdated	f
+160	515	42	24	2026-12-26 11:41:59	1342177281	submission.event.fileUploaded	f
+161	1048585	6	24	2026-12-26 11:42:00	1342177288	submission.event.fileRevised	f
+162	515	42	24	2026-12-26 11:42:00	1342177296	submission.event.fileEdited	f
+163	515	43	24	2026-12-26 11:42:00	1342177281	submission.event.fileUploaded	f
+164	1048585	6	24	2026-12-26 11:42:00	1342177288	submission.event.fileRevised	f
+165	515	43	24	2026-12-26 11:42:00	1342177296	submission.event.fileEdited	f
+166	515	44	24	2026-12-26 11:42:01	1342177281	submission.event.fileUploaded	f
+167	1048585	6	24	2026-12-26 11:42:01	1342177288	submission.event.fileRevised	f
+168	515	44	24	2026-12-26 11:42:01	1342177296	submission.event.fileEdited	f
+169	515	45	24	2026-12-26 11:42:02	1342177281	submission.event.fileUploaded	f
+170	1048585	6	24	2026-12-26 11:42:02	1342177288	submission.event.fileRevised	f
+171	515	45	24	2026-12-26 11:42:02	1342177296	submission.event.fileEdited	f
+172	1048585	6	24	2026-12-26 11:42:20	268435457	submission.event.submissionSubmitted	f
+173	1048585	6	3	2026-12-26 11:42:26	805306371	editor.submission.decision.sendInternalReview.log	f
+174	515	46	3	2026-12-26 11:42:27	1342177281	submission.event.fileUploaded	f
+175	1048585	6	3	2026-12-26 11:42:27	1342177288	submission.event.fileRevised	f
+176	515	47	3	2026-12-26 11:42:27	1342177281	submission.event.fileUploaded	f
+177	1048585	6	3	2026-12-26 11:42:27	1342177288	submission.event.fileRevised	f
+178	515	48	3	2026-12-26 11:42:27	1342177281	submission.event.fileUploaded	f
+179	1048585	6	3	2026-12-26 11:42:27	1342177288	submission.event.fileRevised	f
+180	515	49	3	2026-12-26 11:42:27	1342177281	submission.event.fileUploaded	f
+181	1048585	6	3	2026-12-26 11:42:27	1342177288	submission.event.fileRevised	f
+182	1048585	6	3	2026-12-26 11:42:30	268435459	submission.event.participantAdded	f
+183	1048585	6	3	2026-12-26 11:42:33	268435459	submission.event.participantAdded	f
+184	1048585	6	6	2026-12-26 11:42:39	805306372	editor.submission.recommend.accept.log	f
+185	1048585	7	25	2026-12-26 11:42:49	268435458	submission.event.general.metadataUpdated	f
+186	1048585	7	25	2026-12-26 11:42:49	268435458	submission.event.general.metadataUpdated	f
+187	515	50	25	2026-12-26 11:42:50	1342177281	submission.event.fileUploaded	f
+188	1048585	7	25	2026-12-26 11:42:50	1342177288	submission.event.fileRevised	f
+189	515	50	25	2026-12-26 11:42:50	1342177296	submission.event.fileEdited	f
+190	515	51	25	2026-12-26 11:42:51	1342177281	submission.event.fileUploaded	f
+191	1048585	7	25	2026-12-26 11:42:51	1342177288	submission.event.fileRevised	f
+192	515	51	25	2026-12-26 11:42:51	1342177296	submission.event.fileEdited	f
+193	515	52	25	2026-12-26 11:42:52	1342177281	submission.event.fileUploaded	f
+194	1048585	7	25	2026-12-26 11:42:52	1342177288	submission.event.fileRevised	f
+195	515	52	25	2026-12-26 11:42:52	1342177296	submission.event.fileEdited	f
+196	515	53	25	2026-12-26 11:42:53	1342177281	submission.event.fileUploaded	f
+197	1048585	7	25	2026-12-26 11:42:53	1342177288	submission.event.fileRevised	f
+198	515	53	25	2026-12-26 11:42:53	1342177296	submission.event.fileEdited	f
+199	515	54	25	2026-12-26 11:42:53	1342177281	submission.event.fileUploaded	f
+200	1048585	7	25	2026-12-26 11:42:53	1342177288	submission.event.fileRevised	f
+201	515	54	25	2026-12-26 11:42:54	1342177296	submission.event.fileEdited	f
+202	1048585	7	25	2026-12-26 11:43:18	268435457	submission.event.submissionSubmitted	f
+203	1048585	7	3	2026-12-26 11:43:25	805306371	editor.submission.decision.sendExternalReview.log	f
+204	515	55	3	2026-12-26 11:43:25	1342177281	submission.event.fileUploaded	f
+205	1048585	7	3	2026-12-26 11:43:25	1342177288	submission.event.fileRevised	f
+206	515	56	3	2026-12-26 11:43:25	1342177281	submission.event.fileUploaded	f
+207	1048585	7	3	2026-12-26 11:43:25	1342177288	submission.event.fileRevised	f
+208	515	57	3	2026-12-26 11:43:25	1342177281	submission.event.fileUploaded	f
+209	1048585	7	3	2026-12-26 11:43:25	1342177288	submission.event.fileRevised	f
+210	515	58	3	2026-12-26 11:43:26	1342177281	submission.event.fileUploaded	f
+211	1048585	7	3	2026-12-26 11:43:26	1342177288	submission.event.fileRevised	f
+212	515	59	3	2026-12-26 11:43:26	1342177281	submission.event.fileUploaded	f
+213	1048585	7	3	2026-12-26 11:43:26	1342177288	submission.event.fileRevised	f
+214	1048585	7	3	2026-12-26 11:43:32	1073741825	log.review.reviewerAssigned	f
+215	1048585	7	3	2026-12-26 11:43:35	805306371	editor.submission.decision.accept.log	f
+216	1048585	7	3	2026-12-26 11:43:39	268435459	submission.event.participantAdded	f
+217	1048585	8	3	2026-12-26 11:43:44	268435458	submission.event.general.metadataUpdated	f
+218	515	60	3	2026-12-26 11:43:45	1342177281	submission.event.fileUploaded	f
+219	1048585	8	3	2026-12-26 11:43:45	1342177288	submission.event.fileRevised	f
+220	515	60	3	2026-12-26 11:43:45	1342177296	submission.event.fileEdited	f
+221	1048585	8	3	2026-12-26 11:43:46	268435457	submission.event.submissionSubmitted	f
+222	1048585	9	26	2026-12-26 11:43:50	268435458	submission.event.general.metadataUpdated	f
+223	1048585	9	26	2026-12-26 11:43:51	268435458	submission.event.general.metadataUpdated	f
+224	515	61	26	2026-12-26 11:43:52	1342177281	submission.event.fileUploaded	f
+225	1048585	9	26	2026-12-26 11:43:52	1342177288	submission.event.fileRevised	f
+226	515	61	26	2026-12-26 11:43:52	1342177296	submission.event.fileEdited	f
+227	515	62	26	2026-12-26 11:43:52	1342177281	submission.event.fileUploaded	f
+228	1048585	9	26	2026-12-26 11:43:52	1342177288	submission.event.fileRevised	f
+229	515	62	26	2026-12-26 11:43:52	1342177296	submission.event.fileEdited	f
+230	515	63	26	2026-12-26 11:43:53	1342177281	submission.event.fileUploaded	f
+231	1048585	9	26	2026-12-26 11:43:53	1342177288	submission.event.fileRevised	f
+232	515	63	26	2026-12-26 11:43:53	1342177296	submission.event.fileEdited	f
+233	515	64	26	2026-12-26 11:43:54	1342177281	submission.event.fileUploaded	f
+234	1048585	9	26	2026-12-26 11:43:54	1342177288	submission.event.fileRevised	f
+235	515	64	26	2026-12-26 11:43:54	1342177296	submission.event.fileEdited	f
+236	515	65	26	2026-12-26 11:43:55	1342177281	submission.event.fileUploaded	f
+237	1048585	9	26	2026-12-26 11:43:55	1342177288	submission.event.fileRevised	f
+238	515	65	26	2026-12-26 11:43:55	1342177296	submission.event.fileEdited	f
+239	1048585	9	26	2026-12-26 11:44:18	268435457	submission.event.submissionSubmitted	f
+240	1048585	9	3	2026-12-26 11:44:25	805306371	editor.submission.decision.sendInternalReview.log	f
+241	515	66	3	2026-12-26 11:44:26	1342177281	submission.event.fileUploaded	f
+242	1048585	9	3	2026-12-26 11:44:26	1342177288	submission.event.fileRevised	f
+243	515	67	3	2026-12-26 11:44:26	1342177281	submission.event.fileUploaded	f
+244	1048585	9	3	2026-12-26 11:44:26	1342177288	submission.event.fileRevised	f
+245	515	68	3	2026-12-26 11:44:26	1342177281	submission.event.fileUploaded	f
+246	1048585	9	3	2026-12-26 11:44:26	1342177288	submission.event.fileRevised	f
+247	515	69	3	2026-12-26 11:44:26	1342177281	submission.event.fileUploaded	f
+248	1048585	9	3	2026-12-26 11:44:26	1342177288	submission.event.fileRevised	f
+249	515	70	3	2026-12-26 11:44:26	1342177281	submission.event.fileUploaded	f
+250	1048585	9	3	2026-12-26 11:44:26	1342177288	submission.event.fileRevised	f
+251	1048585	10	27	2026-12-26 11:44:32	268435458	submission.event.general.metadataUpdated	f
+252	1048585	10	27	2026-12-26 11:44:32	268435458	submission.event.general.metadataUpdated	f
+253	515	71	27	2026-12-26 11:44:33	1342177281	submission.event.fileUploaded	f
+254	1048585	10	27	2026-12-26 11:44:33	1342177288	submission.event.fileRevised	f
+255	515	71	27	2026-12-26 11:44:33	1342177296	submission.event.fileEdited	f
+256	515	72	27	2026-12-26 11:44:34	1342177281	submission.event.fileUploaded	f
+257	1048585	10	27	2026-12-26 11:44:34	1342177288	submission.event.fileRevised	f
+258	515	72	27	2026-12-26 11:44:34	1342177296	submission.event.fileEdited	f
+259	515	73	27	2026-12-26 11:44:35	1342177281	submission.event.fileUploaded	f
+260	1048585	10	27	2026-12-26 11:44:35	1342177288	submission.event.fileRevised	f
+261	515	73	27	2026-12-26 11:44:35	1342177296	submission.event.fileEdited	f
+262	515	74	27	2026-12-26 11:44:35	1342177281	submission.event.fileUploaded	f
+263	1048585	10	27	2026-12-26 11:44:35	1342177288	submission.event.fileRevised	f
+264	515	74	27	2026-12-26 11:44:35	1342177296	submission.event.fileEdited	f
+265	515	75	27	2026-12-26 11:44:36	1342177281	submission.event.fileUploaded	f
+266	1048585	10	27	2026-12-26 11:44:36	1342177288	submission.event.fileRevised	f
+267	515	75	27	2026-12-26 11:44:36	1342177296	submission.event.fileEdited	f
+268	515	76	27	2026-12-26 11:44:37	1342177281	submission.event.fileUploaded	f
+269	1048585	10	27	2026-12-26 11:44:37	1342177288	submission.event.fileRevised	f
+270	515	76	27	2026-12-26 11:44:37	1342177296	submission.event.fileEdited	f
+271	515	77	27	2026-12-26 11:44:38	1342177281	submission.event.fileUploaded	f
+272	1048585	10	27	2026-12-26 11:44:38	1342177288	submission.event.fileRevised	f
+273	515	77	27	2026-12-26 11:44:38	1342177296	submission.event.fileEdited	f
+274	515	78	27	2026-12-26 11:44:39	1342177281	submission.event.fileUploaded	f
+275	1048585	10	27	2026-12-26 11:44:39	1342177288	submission.event.fileRevised	f
+276	515	78	27	2026-12-26 11:44:39	1342177296	submission.event.fileEdited	f
+277	515	79	27	2026-12-26 11:44:39	1342177281	submission.event.fileUploaded	f
+278	1048585	10	27	2026-12-26 11:44:39	1342177288	submission.event.fileRevised	f
+279	515	79	27	2026-12-26 11:44:39	1342177296	submission.event.fileEdited	f
+280	1048585	10	27	2026-12-26 11:45:23	268435457	submission.event.submissionSubmitted	f
+281	1048585	11	28	2026-12-26 11:45:29	268435458	submission.event.general.metadataUpdated	f
+282	1048585	11	28	2026-12-26 11:45:29	268435458	submission.event.general.metadataUpdated	f
+283	515	80	28	2026-12-26 11:45:30	1342177281	submission.event.fileUploaded	f
+284	1048585	11	28	2026-12-26 11:45:30	1342177288	submission.event.fileRevised	f
+285	515	80	28	2026-12-26 11:45:30	1342177296	submission.event.fileEdited	f
+286	515	81	28	2026-12-26 11:45:31	1342177281	submission.event.fileUploaded	f
+287	1048585	11	28	2026-12-26 11:45:31	1342177288	submission.event.fileRevised	f
+288	515	81	28	2026-12-26 11:45:31	1342177296	submission.event.fileEdited	f
+289	1048585	11	28	2026-12-26 11:45:39	268435457	submission.event.submissionSubmitted	f
+290	1048585	11	3	2026-12-26 11:45:46	805306371	editor.submission.decision.sendInternalReview.log	f
+291	515	82	3	2026-12-26 11:45:46	1342177281	submission.event.fileUploaded	f
+292	1048585	11	3	2026-12-26 11:45:46	1342177288	submission.event.fileRevised	f
+293	515	83	3	2026-12-26 11:45:46	1342177281	submission.event.fileUploaded	f
+294	1048585	11	3	2026-12-26 11:45:46	1342177288	submission.event.fileRevised	f
+295	1048585	11	3	2026-12-26 11:45:52	1073741825	log.review.reviewerAssigned	f
+296	1048585	11	3	2026-12-26 11:45:54	805306371	editor.submission.decision.sendExternalReview.log	f
+297	1048585	11	3	2026-12-26 11:46:00	1073741825	log.review.reviewerAssigned	f
+298	1048585	11	3	2026-12-26 11:46:06	1073741825	log.review.reviewerAssigned	f
+299	1048585	11	10	2026-12-26 11:46:10	1073741830	log.review.reviewAccepted	\N
+300	1048585	11	10	2026-12-26 11:46:13	1073741848	log.review.reviewReady	f
+301	1048585	11	12	2026-12-26 11:46:17	1073741830	log.review.reviewAccepted	\N
+302	1048585	11	12	2026-12-26 11:46:20	1073741848	log.review.reviewReady	f
+303	1048585	11	3	2026-12-26 11:46:29	805306371	editor.submission.decision.accept.log	f
+304	1048585	11	3	2026-12-26 11:46:29	805306375	submission.event.decisionReviewerEmailSent	f
+305	1048585	12	29	2026-12-26 11:46:35	268435458	submission.event.general.metadataUpdated	f
+306	1048585	12	29	2026-12-26 11:46:35	268435458	submission.event.general.metadataUpdated	f
+307	515	84	29	2026-12-26 11:46:36	1342177281	submission.event.fileUploaded	f
+308	1048585	12	29	2026-12-26 11:46:37	1342177288	submission.event.fileRevised	f
+309	515	84	29	2026-12-26 11:46:37	1342177296	submission.event.fileEdited	f
+310	515	85	29	2026-12-26 11:46:37	1342177281	submission.event.fileUploaded	f
+311	1048585	12	29	2026-12-26 11:46:37	1342177288	submission.event.fileRevised	f
+312	515	85	29	2026-12-26 11:46:37	1342177296	submission.event.fileEdited	f
+313	515	86	29	2026-12-26 11:46:38	1342177281	submission.event.fileUploaded	f
+314	1048585	12	29	2026-12-26 11:46:38	1342177288	submission.event.fileRevised	f
+315	515	86	29	2026-12-26 11:46:38	1342177296	submission.event.fileEdited	f
+316	1048585	12	29	2026-12-26 11:46:53	268435457	submission.event.submissionSubmitted	f
+317	1048585	12	3	2026-12-26 11:47:00	805306371	editor.submission.decision.sendInternalReview.log	f
+318	515	87	3	2026-12-26 11:47:01	1342177281	submission.event.fileUploaded	f
+319	1048585	12	3	2026-12-26 11:47:01	1342177288	submission.event.fileRevised	f
+320	515	88	3	2026-12-26 11:47:01	1342177281	submission.event.fileUploaded	f
+321	1048585	12	3	2026-12-26 11:47:01	1342177288	submission.event.fileRevised	f
+322	515	89	3	2026-12-26 11:47:01	1342177281	submission.event.fileUploaded	f
+323	1048585	12	3	2026-12-26 11:47:01	1342177288	submission.event.fileRevised	f
+324	1048585	12	3	2026-12-26 11:47:07	1073741825	log.review.reviewerAssigned	f
+325	1048585	12	3	2026-12-26 11:47:13	1073741825	log.review.reviewerAssigned	f
+326	1048585	12	3	2026-12-26 11:47:19	1073741825	log.review.reviewerAssigned	f
+327	1048585	12	8	2026-12-26 11:47:22	1073741830	log.review.reviewAccepted	\N
+328	1048585	12	8	2026-12-26 11:47:26	1073741848	log.review.reviewReady	f
+329	1048585	13	30	2026-12-26 11:47:31	268435458	submission.event.general.metadataUpdated	f
+330	1048585	13	30	2026-12-26 11:47:31	268435458	submission.event.general.metadataUpdated	f
+331	515	90	30	2026-12-26 11:47:32	1342177281	submission.event.fileUploaded	f
+332	1048585	13	30	2026-12-26 11:47:32	1342177288	submission.event.fileRevised	f
+333	515	90	30	2026-12-26 11:47:32	1342177296	submission.event.fileEdited	f
+334	515	91	30	2026-12-26 11:47:33	1342177281	submission.event.fileUploaded	f
+335	1048585	13	30	2026-12-26 11:47:33	1342177288	submission.event.fileRevised	f
+336	515	91	30	2026-12-26 11:47:33	1342177296	submission.event.fileEdited	f
+337	515	92	30	2026-12-26 11:47:33	1342177281	submission.event.fileUploaded	f
+338	1048585	13	30	2026-12-26 11:47:33	1342177288	submission.event.fileRevised	f
+339	515	92	30	2026-12-26 11:47:34	1342177296	submission.event.fileEdited	f
+340	1048585	13	30	2026-12-26 11:47:48	268435457	submission.event.submissionSubmitted	f
+341	1048585	13	3	2026-12-26 11:47:55	805306371	editor.submission.decision.sendInternalReview.log	f
+342	515	93	3	2026-12-26 11:47:55	1342177281	submission.event.fileUploaded	f
+343	1048585	13	3	2026-12-26 11:47:55	1342177288	submission.event.fileRevised	f
+344	515	94	3	2026-12-26 11:47:55	1342177281	submission.event.fileUploaded	f
+345	1048585	13	3	2026-12-26 11:47:55	1342177288	submission.event.fileRevised	f
+346	515	95	3	2026-12-26 11:47:55	1342177281	submission.event.fileUploaded	f
+347	1048585	13	3	2026-12-26 11:47:55	1342177288	submission.event.fileRevised	f
+348	1048585	13	3	2026-12-26 11:48:01	1073741825	log.review.reviewerAssigned	f
+349	1048585	13	3	2026-12-26 11:48:04	805306371	editor.submission.decision.sendExternalReview.log	f
+350	1048585	13	3	2026-12-26 11:48:10	1073741825	log.review.reviewerAssigned	f
+351	1048585	13	3	2026-12-26 11:48:16	1073741825	log.review.reviewerAssigned	f
+352	1048585	13	3	2026-12-26 11:48:21	1073741825	log.review.reviewerAssigned	f
+353	1048585	13	10	2026-12-26 11:48:25	1073741830	log.review.reviewAccepted	\N
+354	1048585	13	10	2026-12-26 11:48:29	1073741848	log.review.reviewReady	f
+355	1048585	13	12	2026-12-26 11:48:32	1073741830	log.review.reviewAccepted	\N
+356	1048585	13	12	2026-12-26 11:48:36	1073741848	log.review.reviewReady	f
+357	1048585	13	3	2026-12-26 11:48:45	805306371	editor.submission.decision.accept.log	f
+358	1048585	13	3	2026-12-26 11:48:45	805306375	submission.event.decisionReviewerEmailSent	f
+359	1048585	14	31	2026-12-26 11:48:52	268435458	submission.event.general.metadataUpdated	f
+360	1048585	14	31	2026-12-26 11:48:52	268435458	submission.event.general.metadataUpdated	f
+361	515	96	31	2026-12-26 11:48:53	1342177281	submission.event.fileUploaded	f
+362	1048585	14	31	2026-12-26 11:48:53	1342177288	submission.event.fileRevised	f
+363	515	96	31	2026-12-26 11:48:53	1342177296	submission.event.fileEdited	f
+364	515	97	31	2026-12-26 11:48:54	1342177281	submission.event.fileUploaded	f
+365	1048585	14	31	2026-12-26 11:48:54	1342177288	submission.event.fileRevised	f
+366	515	97	31	2026-12-26 11:48:54	1342177296	submission.event.fileEdited	f
+367	515	98	31	2026-12-26 11:48:54	1342177281	submission.event.fileUploaded	f
+368	1048585	14	31	2026-12-26 11:48:54	1342177288	submission.event.fileRevised	f
+369	515	98	31	2026-12-26 11:48:55	1342177296	submission.event.fileEdited	f
+370	515	99	31	2026-12-26 11:48:55	1342177281	submission.event.fileUploaded	f
+371	1048585	14	31	2026-12-26 11:48:55	1342177288	submission.event.fileRevised	f
+372	515	99	31	2026-12-26 11:48:55	1342177296	submission.event.fileEdited	f
+373	515	100	31	2026-12-26 11:48:56	1342177281	submission.event.fileUploaded	f
+374	1048585	14	31	2026-12-26 11:48:56	1342177288	submission.event.fileRevised	f
+375	515	100	31	2026-12-26 11:48:56	1342177296	submission.event.fileEdited	f
+376	515	101	31	2026-12-26 11:48:57	1342177281	submission.event.fileUploaded	f
+377	1048585	14	31	2026-12-26 11:48:57	1342177288	submission.event.fileRevised	f
+378	515	101	31	2026-12-26 11:48:57	1342177296	submission.event.fileEdited	f
+379	1048585	14	31	2026-12-26 11:49:17	268435457	submission.event.submissionSubmitted	f
+380	1048585	14	3	2026-12-26 11:49:24	805306371	editor.submission.decision.sendInternalReview.log	f
+381	515	102	3	2026-12-26 11:49:24	1342177281	submission.event.fileUploaded	f
+382	1048585	14	3	2026-12-26 11:49:24	1342177288	submission.event.fileRevised	f
+383	515	103	3	2026-12-26 11:49:24	1342177281	submission.event.fileUploaded	f
+384	1048585	14	3	2026-12-26 11:49:24	1342177288	submission.event.fileRevised	f
+385	515	104	3	2026-12-26 11:49:25	1342177281	submission.event.fileUploaded	f
+386	1048585	14	3	2026-12-26 11:49:25	1342177288	submission.event.fileRevised	f
+387	515	105	3	2026-12-26 11:49:25	1342177281	submission.event.fileUploaded	f
+388	1048585	14	3	2026-12-26 11:49:25	1342177288	submission.event.fileRevised	f
+389	515	106	3	2026-12-26 11:49:25	1342177281	submission.event.fileUploaded	f
+390	1048585	14	3	2026-12-26 11:49:25	1342177288	submission.event.fileRevised	f
+391	515	107	3	2026-12-26 11:49:25	1342177281	submission.event.fileUploaded	f
+392	1048585	14	3	2026-12-26 11:49:25	1342177288	submission.event.fileRevised	f
+393	1048585	14	3	2026-12-26 11:49:31	1073741825	log.review.reviewerAssigned	f
+394	1048585	14	3	2026-12-26 11:49:34	805306371	editor.submission.decision.sendExternalReview.log	f
+395	1048585	14	3	2026-12-26 11:49:40	1073741825	log.review.reviewerAssigned	f
+396	1048585	14	3	2026-12-26 11:49:43	805306371	editor.submission.decision.accept.log	f
+397	1048585	14	3	2026-12-26 11:49:47	268435459	submission.event.participantAdded	f
+398	1048585	14	3	2026-12-26 11:49:50	805306371	editor.submission.decision.sendToProduction.log	f
+399	1048585	14	3	2026-12-26 11:49:54	268435459	submission.event.participantAdded	f
+400	1048585	14	3	2026-12-26 11:49:58	268435459	submission.event.participantAdded	f
+401	1048585	14	3	2026-12-26 11:50:01	268435474	submission.event.publicationFormatCreated	\N
+402	515	108	3	2026-12-26 11:50:05	1342177281	submission.event.fileUploaded	f
+403	1048585	14	3	2026-12-26 11:50:05	1342177288	submission.event.fileRevised	f
+404	515	109	3	2026-12-26 11:50:05	1342177281	submission.event.fileUploaded	f
+405	1048585	14	3	2026-12-26 11:50:05	1342177288	submission.event.fileRevised	f
+406	515	110	3	2026-12-26 11:50:05	1342177281	submission.event.fileUploaded	f
+407	1048585	14	3	2026-12-26 11:50:05	1342177288	submission.event.fileRevised	f
+408	515	111	3	2026-12-26 11:50:05	1342177281	submission.event.fileUploaded	f
+409	1048585	14	3	2026-12-26 11:50:05	1342177288	submission.event.fileRevised	f
+410	515	112	3	2026-12-26 11:50:05	1342177281	submission.event.fileUploaded	f
+411	1048585	14	3	2026-12-26 11:50:05	1342177288	submission.event.fileRevised	f
+412	515	113	3	2026-12-26 11:50:05	1342177281	submission.event.fileUploaded	f
+413	1048585	14	3	2026-12-26 11:50:05	1342177288	submission.event.fileRevised	f
+414	1048585	14	3	2026-12-26 11:50:06	268435464	submission.event.publicationFormatPublished	f
+415	1048585	14	3	2026-12-26 11:50:07	268435476	submission.event.publicationFormatMadeAvailable	f
+416	515	113	3	2026-12-26 11:50:08	1342177296	submission.event.fileEdited	f
+417	515	113	3	2026-12-26 11:50:08	1342177287	submission.event.signoffSignoff	f
+418	515	113	3	2026-12-26 11:50:09	1342177296	submission.event.fileEdited	f
+419	515	111	3	2026-12-26 11:50:10	1342177296	submission.event.fileEdited	f
+420	515	111	3	2026-12-26 11:50:10	1342177287	submission.event.signoffSignoff	f
+421	515	111	3	2026-12-26 11:50:12	1342177296	submission.event.fileEdited	f
+422	515	112	3	2026-12-26 11:50:13	1342177296	submission.event.fileEdited	f
+423	515	112	3	2026-12-26 11:50:13	1342177287	submission.event.signoffSignoff	f
+424	515	112	3	2026-12-26 11:50:14	1342177296	submission.event.fileEdited	f
+425	515	110	3	2026-12-26 11:50:16	1342177296	submission.event.fileEdited	f
+426	515	110	3	2026-12-26 11:50:16	1342177287	submission.event.signoffSignoff	f
+427	515	110	3	2026-12-26 11:50:17	1342177296	submission.event.fileEdited	f
+428	515	109	3	2026-12-26 11:50:18	1342177296	submission.event.fileEdited	f
+429	515	109	3	2026-12-26 11:50:18	1342177287	submission.event.signoffSignoff	f
+430	515	109	3	2026-12-26 11:50:20	1342177296	submission.event.fileEdited	f
+431	515	108	3	2026-12-26 11:50:21	1342177296	submission.event.fileEdited	f
+432	515	108	3	2026-12-26 11:50:21	1342177287	submission.event.signoffSignoff	f
+433	515	108	3	2026-12-26 11:50:23	1342177296	submission.event.fileEdited	f
+434	1048585	14	3	2026-12-26 11:50:24	268435462	publication.event.published	f
+435	1048585	15	32	2026-12-26 11:50:29	268435458	submission.event.general.metadataUpdated	f
+436	1048585	15	32	2026-12-26 11:50:29	268435458	submission.event.general.metadataUpdated	f
+437	515	114	32	2026-12-26 11:50:30	1342177281	submission.event.fileUploaded	f
+438	1048585	15	32	2026-12-26 11:50:30	1342177288	submission.event.fileRevised	f
+439	515	114	32	2026-12-26 11:50:30	1342177296	submission.event.fileEdited	f
+440	515	115	32	2026-12-26 11:50:31	1342177281	submission.event.fileUploaded	f
+441	1048585	15	32	2026-12-26 11:50:31	1342177288	submission.event.fileRevised	f
+442	515	115	32	2026-12-26 11:50:31	1342177296	submission.event.fileEdited	f
+443	515	116	32	2026-12-26 11:50:31	1342177281	submission.event.fileUploaded	f
+444	1048585	15	32	2026-12-26 11:50:31	1342177288	submission.event.fileRevised	f
+445	515	116	32	2026-12-26 11:50:32	1342177296	submission.event.fileEdited	f
+446	1048585	15	32	2026-12-26 11:50:45	268435457	submission.event.submissionSubmitted	f
+447	1048585	15	3	2026-12-26 11:50:51	805306371	editor.submission.decision.sendExternalReview.log	f
+448	515	117	3	2026-12-26 11:50:52	1342177281	submission.event.fileUploaded	f
+449	1048585	15	3	2026-12-26 11:50:52	1342177288	submission.event.fileRevised	f
+450	515	118	3	2026-12-26 11:50:52	1342177281	submission.event.fileUploaded	f
+451	1048585	15	3	2026-12-26 11:50:52	1342177288	submission.event.fileRevised	f
+452	515	119	3	2026-12-26 11:50:52	1342177281	submission.event.fileUploaded	f
+453	1048585	15	3	2026-12-26 11:50:52	1342177288	submission.event.fileRevised	f
+454	1048585	16	33	2026-12-26 11:50:57	268435458	submission.event.general.metadataUpdated	f
+455	1048585	16	33	2026-12-26 11:50:58	268435458	submission.event.general.metadataUpdated	f
+456	515	120	33	2026-12-26 11:50:59	1342177281	submission.event.fileUploaded	f
+457	1048585	16	33	2026-12-26 11:50:59	1342177288	submission.event.fileRevised	f
+458	515	120	33	2026-12-26 11:50:59	1342177296	submission.event.fileEdited	f
+459	515	121	33	2026-12-26 11:50:59	1342177281	submission.event.fileUploaded	f
+460	1048585	16	33	2026-12-26 11:50:59	1342177288	submission.event.fileRevised	f
+461	515	121	33	2026-12-26 11:51:00	1342177296	submission.event.fileEdited	f
+462	515	122	33	2026-12-26 11:51:00	1342177281	submission.event.fileUploaded	f
+463	1048585	16	33	2026-12-26 11:51:00	1342177288	submission.event.fileRevised	f
+464	515	122	33	2026-12-26 11:51:00	1342177296	submission.event.fileEdited	f
+465	515	123	33	2026-12-26 11:51:01	1342177281	submission.event.fileUploaded	f
+466	1048585	16	33	2026-12-26 11:51:01	1342177288	submission.event.fileRevised	f
+467	515	123	33	2026-12-26 11:51:01	1342177296	submission.event.fileEdited	f
+468	515	124	33	2026-12-26 11:51:02	1342177281	submission.event.fileUploaded	f
+469	1048585	16	33	2026-12-26 11:51:02	1342177288	submission.event.fileRevised	f
+470	515	124	33	2026-12-26 11:51:02	1342177296	submission.event.fileEdited	f
+471	1048585	16	33	2026-12-26 11:51:24	268435457	submission.event.submissionSubmitted	f
+472	1048585	16	3	2026-12-26 11:51:31	805306371	editor.submission.decision.sendExternalReview.log	f
+473	515	125	3	2026-12-26 11:51:32	1342177281	submission.event.fileUploaded	f
+474	1048585	16	3	2026-12-26 11:51:32	1342177288	submission.event.fileRevised	f
+475	515	126	3	2026-12-26 11:51:32	1342177281	submission.event.fileUploaded	f
+476	1048585	16	3	2026-12-26 11:51:32	1342177288	submission.event.fileRevised	f
+477	515	127	3	2026-12-26 11:51:32	1342177281	submission.event.fileUploaded	f
+478	1048585	16	3	2026-12-26 11:51:32	1342177288	submission.event.fileRevised	f
+479	515	128	3	2026-12-26 11:51:32	1342177281	submission.event.fileUploaded	f
+480	1048585	16	3	2026-12-26 11:51:32	1342177288	submission.event.fileRevised	f
+481	515	129	3	2026-12-26 11:51:32	1342177281	submission.event.fileUploaded	f
+482	1048585	16	3	2026-12-26 11:51:32	1342177288	submission.event.fileRevised	f
+483	1048585	16	3	2026-12-26 11:51:38	1073741825	log.review.reviewerAssigned	f
+484	1048585	16	3	2026-12-26 11:51:43	1073741825	log.review.reviewerAssigned	f
+485	1048585	16	3	2026-12-26 11:51:49	1073741825	log.review.reviewerAssigned	f
+486	1048585	16	10	2026-12-26 11:51:52	1073741830	log.review.reviewAccepted	\N
+487	1048585	16	10	2026-12-26 11:51:56	1073741848	log.review.reviewReady	f
+488	1048585	17	34	2026-12-26 11:52:01	268435458	submission.event.general.metadataUpdated	f
+489	1048585	17	34	2026-12-26 11:52:01	268435458	submission.event.general.metadataUpdated	f
+490	515	130	34	2026-12-26 11:52:02	1342177281	submission.event.fileUploaded	f
+491	1048585	17	34	2026-12-26 11:52:02	1342177288	submission.event.fileRevised	f
+492	515	130	34	2026-12-26 11:52:02	1342177296	submission.event.fileEdited	f
+493	515	131	34	2026-12-26 11:52:03	1342177281	submission.event.fileUploaded	f
+494	1048585	17	34	2026-12-26 11:52:03	1342177288	submission.event.fileRevised	f
+495	515	131	34	2026-12-26 11:52:03	1342177296	submission.event.fileEdited	f
+496	515	132	34	2026-12-26 11:52:04	1342177281	submission.event.fileUploaded	f
+497	1048585	17	34	2026-12-26 11:52:04	1342177288	submission.event.fileRevised	f
+498	515	132	34	2026-12-26 11:52:04	1342177296	submission.event.fileEdited	f
+499	515	133	34	2026-12-26 11:52:04	1342177281	submission.event.fileUploaded	f
+500	1048585	17	34	2026-12-26 11:52:05	1342177288	submission.event.fileRevised	f
+501	515	133	34	2026-12-26 11:52:05	1342177296	submission.event.fileEdited	f
+502	515	134	34	2026-12-26 11:52:05	1342177281	submission.event.fileUploaded	f
+503	1048585	17	34	2026-12-26 11:52:05	1342177288	submission.event.fileRevised	f
+504	515	134	34	2026-12-26 11:52:06	1342177296	submission.event.fileEdited	f
+505	515	135	34	2026-12-26 11:52:06	1342177281	submission.event.fileUploaded	f
+506	1048585	17	34	2026-12-26 11:52:06	1342177288	submission.event.fileRevised	f
+507	515	135	34	2026-12-26 11:52:06	1342177296	submission.event.fileEdited	f
+508	1048585	17	34	2026-12-26 11:52:36	268435457	submission.event.submissionSubmitted	f
+509	1048585	17	3	2026-12-26 11:52:44	805306371	editor.submission.decision.sendInternalReview.log	f
+510	515	136	3	2026-12-26 11:52:44	1342177281	submission.event.fileUploaded	f
+511	1048585	17	3	2026-12-26 11:52:44	1342177288	submission.event.fileRevised	f
+512	515	137	3	2026-12-26 11:52:44	1342177281	submission.event.fileUploaded	f
+513	1048585	17	3	2026-12-26 11:52:44	1342177288	submission.event.fileRevised	f
+514	515	138	3	2026-12-26 11:52:44	1342177281	submission.event.fileUploaded	f
+515	1048585	17	3	2026-12-26 11:52:44	1342177288	submission.event.fileRevised	f
+516	515	139	3	2026-12-26 11:52:45	1342177281	submission.event.fileUploaded	f
+517	1048585	17	3	2026-12-26 11:52:45	1342177288	submission.event.fileRevised	f
+518	515	140	3	2026-12-26 11:52:45	1342177281	submission.event.fileUploaded	f
+519	1048585	17	3	2026-12-26 11:52:45	1342177288	submission.event.fileRevised	f
+520	515	141	3	2026-12-26 11:52:45	1342177281	submission.event.fileUploaded	f
+521	1048585	17	3	2026-12-26 11:52:45	1342177288	submission.event.fileRevised	f
+522	1048585	17	3	2026-12-26 11:52:51	1073741825	log.review.reviewerAssigned	f
+523	1048585	17	3	2026-12-26 11:52:57	1073741825	log.review.reviewerAssigned	f
 \.
 
 
@@ -9462,31 +9462,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 53	11		submissionId	1
 54	11		username	aclark
 55	13		editorName	Daniel Barnes
-56	14		fileId	2
-57	14	en	filename	chapter2.pdf
+56	14		fileId	3
+57	14	en	filename	chapter3.pdf
 58	14		fileStage	4
-59	14		sourceSubmissionFileId	2
+59	14		sourceSubmissionFileId	3
 60	14		submissionFileId	4
 61	14		submissionId	1
 62	14		username	dbarnes
-63	15		fileId	2
-64	15	en	filename	chapter2.pdf
+63	15		fileId	3
+64	15	en	filename	chapter3.pdf
 65	15		fileStage	4
-66	15		sourceSubmissionFileId	2
+66	15		sourceSubmissionFileId	3
 67	15		submissionFileId	4
 68	15		submissionId	1
 69	15		username	dbarnes
-70	16		fileId	3
-71	16	en	filename	chapter3.pdf
+70	16		fileId	2
+71	16	en	filename	chapter2.pdf
 72	16		fileStage	4
-73	16		sourceSubmissionFileId	3
+73	16		sourceSubmissionFileId	2
 74	16		submissionFileId	5
 75	16		submissionId	1
 76	16		username	dbarnes
-77	17		fileId	3
-78	17	en	filename	chapter3.pdf
+77	17		fileId	2
+78	17	en	filename	chapter2.pdf
 79	17		fileStage	4
-80	17		sourceSubmissionFileId	3
+80	17		sourceSubmissionFileId	2
 81	17		submissionFileId	5
 82	17		submissionId	1
 83	17		username	dbarnes
@@ -9644,31 +9644,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 235	48		submissionFileId	13
 236	48		submissionId	2
 237	48		username	dbarnes
-238	49		fileId	5
-239	49	en	filename	chapter2.pdf
+238	49		fileId	4
+239	49	en	filename	chapter1.pdf
 240	49		fileStage	4
-241	49		sourceSubmissionFileId	8
+241	49		sourceSubmissionFileId	7
 242	49		submissionFileId	14
 243	49		submissionId	2
 244	49		username	dbarnes
-245	50		fileId	5
-246	50	en	filename	chapter2.pdf
+245	50		fileId	4
+246	50	en	filename	chapter1.pdf
 247	50		fileStage	4
-248	50		sourceSubmissionFileId	8
+248	50		sourceSubmissionFileId	7
 249	50		submissionFileId	14
 250	50		submissionId	2
 251	50		username	dbarnes
-252	51		fileId	4
-253	51	en	filename	chapter1.pdf
+252	51		fileId	5
+253	51	en	filename	chapter2.pdf
 254	51		fileStage	4
-255	51		sourceSubmissionFileId	7
+255	51		sourceSubmissionFileId	8
 256	51		submissionFileId	15
 257	51		submissionId	2
 258	51		username	dbarnes
-259	52		fileId	4
-260	52	en	filename	chapter1.pdf
+259	52		fileId	5
+260	52	en	filename	chapter2.pdf
 261	52		fileStage	4
-262	52		sourceSubmissionFileId	7
+262	52		sourceSubmissionFileId	8
 263	52		submissionFileId	15
 264	52		submissionId	2
 265	52		username	dbarnes
@@ -9843,59 +9843,59 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 434	86		submissionId	4
 435	86		username	bbeaty
 436	88		editorName	Daniel Barnes
-437	89		fileId	17
-438	89	en	filename	intro.pdf
+437	89		fileId	16
+438	89	en	filename	chapter3.pdf
 439	89		fileStage	19
-440	89		sourceSubmissionFileId	24
+440	89		sourceSubmissionFileId	23
 441	89		submissionFileId	25
 442	89		submissionId	4
 443	89		username	dbarnes
-444	90		fileId	17
-445	90	en	filename	intro.pdf
+444	90		fileId	16
+445	90	en	filename	chapter3.pdf
 446	90		fileStage	19
-447	90		sourceSubmissionFileId	24
+447	90		sourceSubmissionFileId	23
 448	90		submissionFileId	25
 449	90		submissionId	4
 450	90		username	dbarnes
-451	91		fileId	16
-452	91	en	filename	chapter3.pdf
+451	91		fileId	17
+452	91	en	filename	intro.pdf
 453	91		fileStage	19
-454	91		sourceSubmissionFileId	23
+454	91		sourceSubmissionFileId	24
 455	91		submissionFileId	26
 456	91		submissionId	4
 457	91		username	dbarnes
-458	92		fileId	16
-459	92	en	filename	chapter3.pdf
+458	92		fileId	17
+459	92	en	filename	intro.pdf
 460	92		fileStage	19
-461	92		sourceSubmissionFileId	23
+461	92		sourceSubmissionFileId	24
 462	92		submissionFileId	26
 463	92		submissionId	4
 464	92		username	dbarnes
-465	93		fileId	14
-466	93	en	filename	chapter1.pdf
+465	93		fileId	15
+466	93	en	filename	chapter2.pdf
 467	93		fileStage	19
-468	93		sourceSubmissionFileId	21
+468	93		sourceSubmissionFileId	22
 469	93		submissionFileId	27
 470	93		submissionId	4
 471	93		username	dbarnes
-472	94		fileId	14
-473	94	en	filename	chapter1.pdf
+472	94		fileId	15
+473	94	en	filename	chapter2.pdf
 474	94		fileStage	19
-475	94		sourceSubmissionFileId	21
+475	94		sourceSubmissionFileId	22
 476	94		submissionFileId	27
 477	94		submissionId	4
 478	94		username	dbarnes
-479	95		fileId	15
-480	95	en	filename	chapter2.pdf
+479	95		fileId	14
+480	95	en	filename	chapter1.pdf
 481	95		fileStage	19
-482	95		sourceSubmissionFileId	22
+482	95		sourceSubmissionFileId	21
 483	95		submissionFileId	28
 484	95		submissionId	4
 485	95		username	dbarnes
-486	96		fileId	15
-487	96	en	filename	chapter2.pdf
+486	96		fileId	14
+487	96	en	filename	chapter1.pdf
 488	96		fileStage	19
-489	96		sourceSubmissionFileId	22
+489	96		sourceSubmissionFileId	21
 490	96		submissionFileId	28
 491	96		submissionId	4
 492	96		username	dbarnes
@@ -10085,31 +10085,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 676	134		submissionFileId	38
 677	134		submissionId	5
 678	134		username	dbarnes
-679	135		fileId	19
-680	135	en	filename	chapter1.pdf
+679	135		fileId	18
+680	135	en	filename	prologue.pdf
 681	135		fileStage	19
-682	135		sourceSubmissionFileId	30
+682	135		sourceSubmissionFileId	29
 683	135		submissionFileId	39
 684	135		submissionId	5
 685	135		username	dbarnes
-686	136		fileId	19
-687	136	en	filename	chapter1.pdf
+686	136		fileId	18
+687	136	en	filename	prologue.pdf
 688	136		fileStage	19
-689	136		sourceSubmissionFileId	30
+689	136		sourceSubmissionFileId	29
 690	136		submissionFileId	39
 691	136		submissionId	5
 692	136		username	dbarnes
-693	137		fileId	18
-694	137	en	filename	prologue.pdf
+693	137		fileId	19
+694	137	en	filename	chapter1.pdf
 695	137		fileStage	19
-696	137		sourceSubmissionFileId	29
+696	137		sourceSubmissionFileId	30
 697	137		submissionFileId	40
 698	137		submissionId	5
 699	137		username	dbarnes
-700	138		fileId	18
-701	138	en	filename	prologue.pdf
+700	138		fileId	19
+701	138	en	filename	chapter1.pdf
 702	138		fileStage	19
-703	138		sourceSubmissionFileId	29
+703	138		sourceSubmissionFileId	30
 704	138		submissionFileId	40
 705	138		submissionId	5
 706	138		username	dbarnes
@@ -10246,31 +10246,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 837	171		submissionId	6
 838	171		username	dbernnard
 839	173		editorName	Daniel Barnes
-840	174		fileId	26
-841	174	en	filename	chapter3.pdf
+840	174		fileId	27
+841	174	en	filename	chapter4.pdf
 842	174		fileStage	19
-843	174		sourceSubmissionFileId	44
+843	174		sourceSubmissionFileId	45
 844	174		submissionFileId	46
 845	174		submissionId	6
 846	174		username	dbarnes
-847	175		fileId	26
-848	175	en	filename	chapter3.pdf
+847	175		fileId	27
+848	175	en	filename	chapter4.pdf
 849	175		fileStage	19
-850	175		sourceSubmissionFileId	44
+850	175		sourceSubmissionFileId	45
 851	175		submissionFileId	46
 852	175		submissionId	6
 853	175		username	dbarnes
-854	176		fileId	27
-855	176	en	filename	chapter4.pdf
+854	176		fileId	26
+855	176	en	filename	chapter3.pdf
 856	176		fileStage	19
-857	176		sourceSubmissionFileId	45
+857	176		sourceSubmissionFileId	44
 858	176		submissionFileId	47
 859	176		submissionId	6
 860	176		username	dbarnes
-861	177		fileId	27
-862	177	en	filename	chapter4.pdf
+861	177		fileId	26
+862	177	en	filename	chapter3.pdf
 863	177		fileStage	19
-864	177		sourceSubmissionFileId	45
+864	177		sourceSubmissionFileId	44
 865	177		submissionFileId	47
 866	177		submissionId	6
 867	177		username	dbarnes
@@ -10402,31 +10402,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 993	201		submissionId	7
 994	201		username	dkennepohl
 995	203		editorName	Daniel Barnes
-996	204		fileId	32
-997	204	en	filename	chapter4.pdf
+996	204		fileId	31
+997	204	en	filename	chapter3.pdf
 998	204		fileStage	4
-999	204		sourceSubmissionFileId	54
+999	204		sourceSubmissionFileId	53
 1000	204		submissionFileId	55
 1001	204		submissionId	7
 1002	204		username	dbarnes
-1003	205		fileId	32
-1004	205	en	filename	chapter4.pdf
+1003	205		fileId	31
+1004	205	en	filename	chapter3.pdf
 1005	205		fileStage	4
-1006	205		sourceSubmissionFileId	54
+1006	205		sourceSubmissionFileId	53
 1007	205		submissionFileId	55
 1008	205		submissionId	7
 1009	205		username	dbarnes
-1010	206		fileId	31
-1011	206	en	filename	chapter3.pdf
+1010	206		fileId	32
+1011	206	en	filename	chapter4.pdf
 1012	206		fileStage	4
-1013	206		sourceSubmissionFileId	53
+1013	206		sourceSubmissionFileId	54
 1014	206		submissionFileId	56
 1015	206		submissionId	7
 1016	206		username	dbarnes
-1017	207		fileId	31
-1018	207	en	filename	chapter3.pdf
+1017	207		fileId	32
+1018	207	en	filename	chapter4.pdf
 1019	207		fileStage	4
-1020	207		sourceSubmissionFileId	53
+1020	207		sourceSubmissionFileId	54
 1021	207		submissionFileId	56
 1022	207		submissionId	7
 1023	207		username	dbarnes
@@ -10444,31 +10444,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 1035	209		submissionFileId	57
 1036	209		submissionId	7
 1037	209		username	dbarnes
-1038	210		fileId	28
-1039	210	en	filename	intro.pdf
+1038	210		fileId	29
+1039	210	en	filename	chapter1.pdf
 1040	210		fileStage	4
-1041	210		sourceSubmissionFileId	50
+1041	210		sourceSubmissionFileId	51
 1042	210		submissionFileId	58
 1043	210		submissionId	7
 1044	210		username	dbarnes
-1045	211		fileId	28
-1046	211	en	filename	intro.pdf
+1045	211		fileId	29
+1046	211	en	filename	chapter1.pdf
 1047	211		fileStage	4
-1048	211		sourceSubmissionFileId	50
+1048	211		sourceSubmissionFileId	51
 1049	211		submissionFileId	58
 1050	211		submissionId	7
 1051	211		username	dbarnes
-1052	212		fileId	29
-1053	212	en	filename	chapter1.pdf
+1052	212		fileId	28
+1053	212	en	filename	intro.pdf
 1054	212		fileStage	4
-1055	212		sourceSubmissionFileId	51
+1055	212		sourceSubmissionFileId	50
 1056	212		submissionFileId	59
 1057	212		submissionId	7
 1058	212		username	dbarnes
-1059	213		fileId	29
-1060	213	en	filename	chapter1.pdf
+1059	213		fileId	28
+1060	213	en	filename	intro.pdf
 1061	213		fileStage	4
-1062	213		sourceSubmissionFileId	51
+1062	213		sourceSubmissionFileId	50
 1063	213		submissionFileId	59
 1064	213		submissionId	7
 1065	213		username	dbarnes
@@ -10590,31 +10590,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 1181	238		submissionId	9
 1182	238		username	fperini
 1183	240		editorName	Daniel Barnes
-1184	241		fileId	37
-1185	241	en	filename	chapter4.pdf
+1184	241		fileId	38
+1185	241	en	filename	chapter5.pdf
 1186	241		fileStage	19
-1187	241		sourceSubmissionFileId	64
+1187	241		sourceSubmissionFileId	65
 1188	241		submissionFileId	66
 1189	241		submissionId	9
 1190	241		username	dbarnes
-1191	242		fileId	37
-1192	242	en	filename	chapter4.pdf
+1191	242		fileId	38
+1192	242	en	filename	chapter5.pdf
 1193	242		fileStage	19
-1194	242		sourceSubmissionFileId	64
+1194	242		sourceSubmissionFileId	65
 1195	242		submissionFileId	66
 1196	242		submissionId	9
 1197	242		username	dbarnes
-1198	243		fileId	38
-1199	243	en	filename	chapter5.pdf
+1198	243		fileId	37
+1199	243	en	filename	chapter4.pdf
 1200	243		fileStage	19
-1201	243		sourceSubmissionFileId	65
+1201	243		sourceSubmissionFileId	64
 1202	243		submissionFileId	67
 1203	243		submissionId	9
 1204	243		username	dbarnes
-1205	244		fileId	38
-1206	244	en	filename	chapter5.pdf
+1205	244		fileId	37
+1206	244	en	filename	chapter4.pdf
 1207	244		fileStage	19
-1208	244		sourceSubmissionFileId	65
+1208	244		sourceSubmissionFileId	64
 1209	244		submissionFileId	67
 1210	244		submissionId	9
 1211	244		username	dbarnes
@@ -10632,31 +10632,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 1223	246		submissionFileId	68
 1224	246		submissionId	9
 1225	246		username	dbarnes
-1226	247		fileId	35
-1227	247	en	filename	chapter2.pdf
+1226	247		fileId	34
+1227	247	en	filename	chapter1.pdf
 1228	247		fileStage	19
-1229	247		sourceSubmissionFileId	62
+1229	247		sourceSubmissionFileId	61
 1230	247		submissionFileId	69
 1231	247		submissionId	9
 1232	247		username	dbarnes
-1233	248		fileId	35
-1234	248	en	filename	chapter2.pdf
+1233	248		fileId	34
+1234	248	en	filename	chapter1.pdf
 1235	248		fileStage	19
-1236	248		sourceSubmissionFileId	62
+1236	248		sourceSubmissionFileId	61
 1237	248		submissionFileId	69
 1238	248		submissionId	9
 1239	248		username	dbarnes
-1240	249		fileId	34
-1241	249	en	filename	chapter1.pdf
+1240	249		fileId	35
+1241	249	en	filename	chapter2.pdf
 1242	249		fileStage	19
-1243	249		sourceSubmissionFileId	61
+1243	249		sourceSubmissionFileId	62
 1244	249		submissionFileId	70
 1245	249		submissionId	9
 1246	249		username	dbarnes
-1247	250		fileId	34
-1248	250	en	filename	chapter1.pdf
+1247	250		fileId	35
+1248	250	en	filename	chapter2.pdf
 1249	250		fileStage	19
-1250	250		sourceSubmissionFileId	61
+1250	250		sourceSubmissionFileId	62
 1251	250		submissionFileId	70
 1252	250		submissionId	9
 1253	250		username	dbarnes
@@ -10988,31 +10988,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 1579	319		submissionFileId	87
 1580	319		submissionId	12
 1581	319		username	dbarnes
-1582	320		fileId	50
-1583	320	en	filename	chapter1.pdf
+1582	320		fileId	51
+1583	320	en	filename	chapter2.pdf
 1584	320		fileStage	19
-1585	320		sourceSubmissionFileId	84
+1585	320		sourceSubmissionFileId	85
 1586	320		submissionFileId	88
 1587	320		submissionId	12
 1588	320		username	dbarnes
-1589	321		fileId	50
-1590	321	en	filename	chapter1.pdf
+1589	321		fileId	51
+1590	321	en	filename	chapter2.pdf
 1591	321		fileStage	19
-1592	321		sourceSubmissionFileId	84
+1592	321		sourceSubmissionFileId	85
 1593	321		submissionFileId	88
 1594	321		submissionId	12
 1595	321		username	dbarnes
-1596	322		fileId	51
-1597	322	en	filename	chapter2.pdf
+1596	322		fileId	50
+1597	322	en	filename	chapter1.pdf
 1598	322		fileStage	19
-1599	322		sourceSubmissionFileId	85
+1599	322		sourceSubmissionFileId	84
 1600	322		submissionFileId	89
 1601	322		submissionId	12
 1602	322		username	dbarnes
-1603	323		fileId	51
-1604	323	en	filename	chapter2.pdf
+1603	323		fileId	50
+1604	323	en	filename	chapter1.pdf
 1605	323		fileStage	19
-1606	323		sourceSubmissionFileId	85
+1606	323		sourceSubmissionFileId	84
 1607	323		submissionFileId	89
 1608	323		submissionId	12
 1609	323		username	dbarnes
@@ -11091,31 +11091,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 1682	339		submissionId	13
 1683	339		username	mally
 1684	341		editorName	Daniel Barnes
-1685	342		fileId	55
-1686	342	en	filename	chapter3.pdf
+1685	342		fileId	54
+1686	342	en	filename	chapter2.pdf
 1687	342		fileStage	19
-1688	342		sourceSubmissionFileId	92
+1688	342		sourceSubmissionFileId	91
 1689	342		submissionFileId	93
 1690	342		submissionId	13
 1691	342		username	dbarnes
-1692	343		fileId	55
-1693	343	en	filename	chapter3.pdf
+1692	343		fileId	54
+1693	343	en	filename	chapter2.pdf
 1694	343		fileStage	19
-1695	343		sourceSubmissionFileId	92
+1695	343		sourceSubmissionFileId	91
 1696	343		submissionFileId	93
 1697	343		submissionId	13
 1698	343		username	dbarnes
-1699	344		fileId	54
-1700	344	en	filename	chapter2.pdf
+1699	344		fileId	55
+1700	344	en	filename	chapter3.pdf
 1701	344		fileStage	19
-1702	344		sourceSubmissionFileId	91
+1702	344		sourceSubmissionFileId	92
 1703	344		submissionFileId	94
 1704	344		submissionId	13
 1705	344		username	dbarnes
-1706	345		fileId	54
-1707	345	en	filename	chapter2.pdf
+1706	345		fileId	55
+1707	345	en	filename	chapter3.pdf
 1708	345		fileStage	19
-1709	345		sourceSubmissionFileId	91
+1709	345		sourceSubmissionFileId	92
 1710	345		submissionFileId	94
 1711	345		submissionId	13
 1712	345		username	dbarnes
@@ -11307,45 +11307,45 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 1897	384		submissionFileId	103
 1898	384		submissionId	14
 1899	384		username	dbarnes
-1900	385		fileId	58
-1901	385	en	filename	chapter3.pdf
+1900	385		fileId	59
+1901	385	en	filename	chapter4.pdf
 1902	385		fileStage	19
-1903	385		sourceSubmissionFileId	98
+1903	385		sourceSubmissionFileId	99
 1904	385		submissionFileId	104
 1905	385		submissionId	14
 1906	385		username	dbarnes
-1907	386		fileId	58
-1908	386	en	filename	chapter3.pdf
+1907	386		fileId	59
+1908	386	en	filename	chapter4.pdf
 1909	386		fileStage	19
-1910	386		sourceSubmissionFileId	98
+1910	386		sourceSubmissionFileId	99
 1911	386		submissionFileId	104
 1912	386		submissionId	14
 1913	386		username	dbarnes
-1914	387		fileId	59
-1915	387	en	filename	chapter4.pdf
+1914	387		fileId	57
+1915	387	en	filename	chapter2.pdf
 1916	387		fileStage	19
-1917	387		sourceSubmissionFileId	99
+1917	387		sourceSubmissionFileId	97
 1918	387		submissionFileId	105
 1919	387		submissionId	14
 1920	387		username	dbarnes
-1921	388		fileId	59
-1922	388	en	filename	chapter4.pdf
+1921	388		fileId	57
+1922	388	en	filename	chapter2.pdf
 1923	388		fileStage	19
-1924	388		sourceSubmissionFileId	99
+1924	388		sourceSubmissionFileId	97
 1925	388		submissionFileId	105
 1926	388		submissionId	14
 1927	388		username	dbarnes
-1928	389		fileId	57
-1929	389	en	filename	chapter2.pdf
+1928	389		fileId	58
+1929	389	en	filename	chapter3.pdf
 1930	389		fileStage	19
-1931	389		sourceSubmissionFileId	97
+1931	389		sourceSubmissionFileId	98
 1932	389		submissionFileId	106
 1933	389		submissionId	14
 1934	389		username	dbarnes
-1935	390		fileId	57
-1936	390	en	filename	chapter2.pdf
+1935	390		fileId	58
+1936	390	en	filename	chapter3.pdf
 1937	390		fileStage	19
-1938	390		sourceSubmissionFileId	97
+1938	390		sourceSubmissionFileId	98
 1939	390		submissionFileId	106
 1940	390		submissionId	14
 1941	390		username	dbarnes
@@ -11429,31 +11429,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 2020	407		submissionFileId	110
 2021	407		submissionId	14
 2022	407		username	dbarnes
-2023	408		fileId	58
-2024	408	en	filename	chapter3.pdf
+2023	408		fileId	57
+2024	408	en	filename	chapter2.pdf
 2025	408		fileStage	10
-2026	408		sourceSubmissionFileId	98
+2026	408		sourceSubmissionFileId	97
 2027	408		submissionFileId	111
 2028	408		submissionId	14
 2029	408		username	dbarnes
-2030	409		fileId	58
-2031	409	en	filename	chapter3.pdf
+2030	409		fileId	57
+2031	409	en	filename	chapter2.pdf
 2032	409		fileStage	10
-2033	409		sourceSubmissionFileId	98
+2033	409		sourceSubmissionFileId	97
 2034	409		submissionFileId	111
 2035	409		submissionId	14
 2036	409		username	dbarnes
-2037	410		fileId	57
-2038	410	en	filename	chapter2.pdf
+2037	410		fileId	58
+2038	410	en	filename	chapter3.pdf
 2039	410		fileStage	10
-2040	410		sourceSubmissionFileId	97
+2040	410		sourceSubmissionFileId	98
 2041	410		submissionFileId	112
 2042	410		submissionId	14
 2043	410		username	dbarnes
-2044	411		fileId	57
-2045	411	en	filename	chapter2.pdf
+2044	411		fileId	58
+2045	411	en	filename	chapter3.pdf
 2046	411		fileStage	10
-2047	411		sourceSubmissionFileId	97
+2047	411		sourceSubmissionFileId	98
 2048	411		submissionFileId	112
 2049	411		submissionId	14
 2050	411		username	dbarnes
@@ -11496,7 +11496,7 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 2087	419	en	filename	chapter2.pdf
 2088	419		fileStage	10
 2089	419		sourceSubmissionFileId	97
-2090	419		submissionFileId	112
+2090	419		submissionFileId	111
 2091	419		submissionId	14
 2092	419		username	dbarnes
 2093	420	en	filename	chapter2.pdf
@@ -11506,14 +11506,14 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 2097	421	en	filename	chapter2.pdf
 2098	421		fileStage	10
 2099	421		sourceSubmissionFileId	97
-2100	421		submissionFileId	112
+2100	421		submissionFileId	111
 2101	421		submissionId	14
 2102	421		username	dbarnes
 2103	422		fileId	58
 2104	422	en	filename	chapter3.pdf
 2105	422		fileStage	10
 2106	422		sourceSubmissionFileId	98
-2107	422		submissionFileId	111
+2107	422		submissionFileId	112
 2108	422		submissionId	14
 2109	422		username	dbarnes
 2110	423	en	filename	chapter3.pdf
@@ -11523,7 +11523,7 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 2114	424	en	filename	chapter3.pdf
 2115	424		fileStage	10
 2116	424		sourceSubmissionFileId	98
-2117	424		submissionFileId	111
+2117	424		submissionFileId	112
 2118	424		submissionId	14
 2119	424		username	dbarnes
 2120	425		fileId	59
@@ -11807,31 +11807,31 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 2398	478		submissionFileId	127
 2399	478		submissionId	16
 2400	478		username	dbarnes
-2401	479		fileId	66
-2402	479	en	filename	preface.pdf
+2401	479		fileId	65
+2402	479	en	filename	foreward.pdf
 2403	479		fileStage	4
-2404	479		sourceSubmissionFileId	121
+2404	479		sourceSubmissionFileId	120
 2405	479		submissionFileId	128
 2406	479		submissionId	16
 2407	479		username	dbarnes
-2408	480		fileId	66
-2409	480	en	filename	preface.pdf
+2408	480		fileId	65
+2409	480	en	filename	foreward.pdf
 2410	480		fileStage	4
-2411	480		sourceSubmissionFileId	121
+2411	480		sourceSubmissionFileId	120
 2412	480		submissionFileId	128
 2413	480		submissionId	16
 2414	480		username	dbarnes
-2415	481		fileId	65
-2416	481	en	filename	foreward.pdf
+2415	481		fileId	66
+2416	481	en	filename	preface.pdf
 2417	481		fileStage	4
-2418	481		sourceSubmissionFileId	120
+2418	481		sourceSubmissionFileId	121
 2419	481		submissionFileId	129
 2420	481		submissionId	16
 2421	481		username	dbarnes
-2422	482		fileId	65
-2423	482	en	filename	foreward.pdf
+2422	482		fileId	66
+2423	482	en	filename	preface.pdf
 2424	482		fileStage	4
-2425	482		sourceSubmissionFileId	120
+2425	482		sourceSubmissionFileId	121
 2426	482		submissionFileId	129
 2427	482		submissionId	16
 2428	482		username	dbarnes
@@ -11992,45 +11992,45 @@ COPY public.event_log_settings (event_log_setting_id, log_id, locale, setting_na
 2583	513		submissionFileId	137
 2584	513		submissionId	17
 2585	513		username	dbarnes
-2586	514		fileId	73
-2587	514	en	filename	chapter2.pdf
+2586	514		fileId	72
+2587	514	en	filename	chapter1.pdf
 2588	514		fileStage	19
-2589	514		sourceSubmissionFileId	133
+2589	514		sourceSubmissionFileId	132
 2590	514		submissionFileId	138
 2591	514		submissionId	17
 2592	514		username	dbarnes
-2593	515		fileId	73
-2594	515	en	filename	chapter2.pdf
+2593	515		fileId	72
+2594	515	en	filename	chapter1.pdf
 2595	515		fileStage	19
-2596	515		sourceSubmissionFileId	133
+2596	515		sourceSubmissionFileId	132
 2597	515		submissionFileId	138
 2598	515		submissionId	17
 2599	515		username	dbarnes
-2600	516		fileId	71
-2601	516	en	filename	introduction.pdf
+2600	516		fileId	73
+2601	516	en	filename	chapter2.pdf
 2602	516		fileStage	19
-2603	516		sourceSubmissionFileId	131
+2603	516		sourceSubmissionFileId	133
 2604	516		submissionFileId	139
 2605	516		submissionId	17
 2606	516		username	dbarnes
-2607	517		fileId	71
-2608	517	en	filename	introduction.pdf
+2607	517		fileId	73
+2608	517	en	filename	chapter2.pdf
 2609	517		fileStage	19
-2610	517		sourceSubmissionFileId	131
+2610	517		sourceSubmissionFileId	133
 2611	517		submissionFileId	139
 2612	517		submissionId	17
 2613	517		username	dbarnes
-2614	518		fileId	72
-2615	518	en	filename	chapter1.pdf
+2614	518		fileId	71
+2615	518	en	filename	introduction.pdf
 2616	518		fileStage	19
-2617	518		sourceSubmissionFileId	132
+2617	518		sourceSubmissionFileId	131
 2618	518		submissionFileId	140
 2619	518		submissionId	17
 2620	518		username	dbarnes
-2621	519		fileId	72
-2622	519	en	filename	chapter1.pdf
+2621	519		fileId	71
+2622	519	en	filename	introduction.pdf
 2623	519		fileStage	19
-2624	519		sourceSubmissionFileId	132
+2624	519		sourceSubmissionFileId	131
 2625	519		submissionFileId	140
 2626	519		submissionId	17
 2627	519		username	dbarnes
@@ -12080,80 +12080,80 @@ COPY public.features (feature_id, submission_id, assoc_type, assoc_id, seq) FROM
 --
 
 COPY public.files (file_id, path, mimetype) FROM stdin;
-1	presses/1/monographs/1/6b2e5c0a3fd5c.pdf	application/pdf
-2	presses/1/monographs/1/6b2e5c0b152a2.pdf	application/pdf
-3	presses/1/monographs/1/6b2e5c0bd17b8.pdf	application/pdf
-4	presses/1/monographs/2/6b2e5c389ccb0.pdf	application/pdf
-5	presses/1/monographs/2/6b2e5c396d4b0.pdf	application/pdf
-6	presses/1/monographs/2/6b2e5c3a3573d.pdf	application/pdf
-7	presses/1/monographs/2/6b2e5c3b0145c.pdf	application/pdf
-9	presses/1/monographs/3/6b2e5c8970b74.pdf	application/pdf
-10	presses/1/monographs/3/6b2e5c8a31bf1.pdf	application/pdf
-11	presses/1/monographs/3/6b2e5c8aeab3a.pdf	application/pdf
-12	presses/1/monographs/3/6b2e5c8bb2041.pdf	application/pdf
-13	presses/1/monographs/3/6b2e5c8c7c4d8.pdf	application/pdf
-14	presses/1/monographs/4/6b2e5ca92dbf5.pdf	application/pdf
-15	presses/1/monographs/4/6b2e5ca9e2cc7.pdf	application/pdf
-16	presses/1/monographs/4/6b2e5caaa309a.pdf	application/pdf
-17	presses/1/monographs/4/6b2e5cab66dbe.pdf	application/pdf
-18	presses/1/monographs/5/6b2e5ce9e6f08.pdf	application/pdf
-19	presses/1/monographs/5/6b2e5ceaacfdd.pdf	application/pdf
-20	presses/1/monographs/5/6b2e5ceb69eba.pdf	application/pdf
-21	presses/1/monographs/5/6b2e5cec26ca9.pdf	application/pdf
-22	presses/1/monographs/5/6b2e5cecd7666.pdf	application/pdf
-23	presses/1/monographs/5/6b2e5ced93d99.pdf	application/pdf
-24	presses/1/monographs/6/6b2e5d4995993.pdf	application/pdf
-25	presses/1/monographs/6/6b2e5d4a5ad46.pdf	application/pdf
-26	presses/1/monographs/6/6b2e5d4b1dbe5.pdf	application/pdf
-27	presses/1/monographs/6/6b2e5d4bd9c01.pdf	application/pdf
-28	presses/1/monographs/7/6b2e5d7c167d5.pdf	application/pdf
-29	presses/1/monographs/7/6b2e5d7cdd170.pdf	application/pdf
-30	presses/1/monographs/7/6b2e5d7da1720.pdf	application/pdf
-31	presses/1/monographs/7/6b2e5d7e67cb6.pdf	application/pdf
-32	presses/1/monographs/7/6b2e5d7f2e48d.pdf	application/pdf
-33	presses/1/monographs/8/6b2e5db132915.pdf	application/pdf
-34	presses/1/monographs/9/6b2e5db7d0345.pdf	application/pdf
-35	presses/1/monographs/9/6b2e5db893885.pdf	application/pdf
-36	presses/1/monographs/9/6b2e5db958f8e.pdf	application/pdf
-37	presses/1/monographs/9/6b2e5dba22b0d.pdf	application/pdf
-38	presses/1/monographs/9/6b2e5dbadeaaf.pdf	application/pdf
-39	presses/1/monographs/10/6b2e5de189388.pdf	application/pdf
-40	presses/1/monographs/10/6b2e5de24a54b.pdf	application/pdf
-41	presses/1/monographs/10/6b2e5de313b34.pdf	application/pdf
-42	presses/1/monographs/10/6b2e5de3cd234.pdf	application/pdf
-43	presses/1/monographs/10/6b2e5de49343c.pdf	application/pdf
-44	presses/1/monographs/10/6b2e5de56cd1a.pdf	application/pdf
-45	presses/1/monographs/10/6b2e5de637c51.pdf	application/pdf
-46	presses/1/monographs/10/6b2e5de7078b0.pdf	application/pdf
-47	presses/1/monographs/10/6b2e5de7ced7d.pdf	application/pdf
-48	presses/1/monographs/11/6b2e5e19dc771.pdf	application/pdf
-49	presses/1/monographs/11/6b2e5e1aa00c0.pdf	application/pdf
-50	presses/1/monographs/12/6b2e5e590bd41.pdf	application/pdf
-51	presses/1/monographs/12/6b2e5e59c3def.pdf	application/pdf
-52	presses/1/monographs/12/6b2e5e5a8813b.pdf	application/pdf
-53	presses/1/monographs/13/6b2e5e8dcb9b3.pdf	application/pdf
-54	presses/1/monographs/13/6b2e5e8e8e3b7.pdf	application/pdf
-55	presses/1/monographs/13/6b2e5e8f54f5e.pdf	application/pdf
-56	presses/1/monographs/14/6b2e5edb95215.pdf	application/pdf
-57	presses/1/monographs/14/6b2e5edc56b2d.pdf	application/pdf
-58	presses/1/monographs/14/6b2e5edd19243.pdf	application/pdf
-59	presses/1/monographs/14/6b2e5eddd44be.pdf	application/pdf
-60	presses/1/monographs/14/6b2e5ede998ae.pdf	application/pdf
-61	presses/1/monographs/14/6b2e5edf23dee.pdf	application/pdf
-62	presses/1/monographs/15/6b2e5f3c57f4e.pdf	application/pdf
-63	presses/1/monographs/15/6b2e5f3d1c639.pdf	application/pdf
-64	presses/1/monographs/15/6b2e5f3dd232f.pdf	application/pdf
-65	presses/1/monographs/16/6b2e5f58f1d2d.pdf	application/pdf
-66	presses/1/monographs/16/6b2e5f59b7af8.pdf	application/pdf
-67	presses/1/monographs/16/6b2e5f5a7adda.pdf	application/pdf
-68	presses/1/monographs/16/6b2e5f5b438aa.pdf	application/pdf
-69	presses/1/monographs/16/6b2e5f5c0fa74.pdf	application/pdf
-70	presses/1/monographs/17/6b2e5f994adeb.pdf	application/pdf
-71	presses/1/monographs/17/6b2e5f9a0f2d2.pdf	application/pdf
-72	presses/1/monographs/17/6b2e5f9ac8d18.pdf	application/pdf
-73	presses/1/monographs/17/6b2e5f9b91f0a.pdf	application/pdf
-74	presses/1/monographs/17/6b2e5f9c56398.pdf	application/pdf
-75	presses/1/monographs/17/6b2e5f9d2b13e.pdf	application/pdf
+1	presses/1/monographs/1/6b2fa6c48a360.pdf	application/pdf
+2	presses/1/monographs/1/6b2fa6c55e85a.pdf	application/pdf
+3	presses/1/monographs/1/6b2fa6c623680.pdf	application/pdf
+4	presses/1/monographs/2/6b2fa6f3162b5.pdf	application/pdf
+5	presses/1/monographs/2/6b2fa6f3d234d.pdf	application/pdf
+6	presses/1/monographs/2/6b2fa6f49af18.pdf	application/pdf
+7	presses/1/monographs/2/6b2fa6f5675c8.pdf	application/pdf
+9	presses/1/monographs/3/6b2fa74648863.pdf	application/pdf
+10	presses/1/monographs/3/6b2fa7470b837.pdf	application/pdf
+11	presses/1/monographs/3/6b2fa747c5145.pdf	application/pdf
+12	presses/1/monographs/3/6b2fa7488c739.pdf	application/pdf
+13	presses/1/monographs/3/6b2fa74957dca.pdf	application/pdf
+14	presses/1/monographs/4/6b2fa7668c401.pdf	application/pdf
+15	presses/1/monographs/4/6b2fa76751a0e.pdf	application/pdf
+16	presses/1/monographs/4/6b2fa768165f7.pdf	application/pdf
+17	presses/1/monographs/4/6b2fa768d1f6b.pdf	application/pdf
+18	presses/1/monographs/5/6b2fa7a90419a.pdf	application/pdf
+19	presses/1/monographs/5/6b2fa7a9b63f3.pdf	application/pdf
+20	presses/1/monographs/5/6b2fa7aa74139.pdf	application/pdf
+21	presses/1/monographs/5/6b2fa7ab31169.pdf	application/pdf
+22	presses/1/monographs/5/6b2fa7abe1a80.pdf	application/pdf
+23	presses/1/monographs/5/6b2fa7aca06b2.pdf	application/pdf
+24	presses/1/monographs/6/6b2fa807f1291.pdf	application/pdf
+25	presses/1/monographs/6/6b2fa808b2b87.pdf	application/pdf
+26	presses/1/monographs/6/6b2fa80975904.pdf	application/pdf
+27	presses/1/monographs/6/6b2fa80a3bb36.pdf	application/pdf
+28	presses/1/monographs/7/6b2fa83acf349.pdf	application/pdf
+29	presses/1/monographs/7/6b2fa83b94b1d.pdf	application/pdf
+30	presses/1/monographs/7/6b2fa83c57875.pdf	application/pdf
+31	presses/1/monographs/7/6b2fa83d2119a.pdf	application/pdf
+32	presses/1/monographs/7/6b2fa83de02cf.pdf	application/pdf
+33	presses/1/monographs/8/6b2fa8715377e.pdf	application/pdf
+34	presses/1/monographs/9/6b2fa8780c6f8.pdf	application/pdf
+35	presses/1/monographs/9/6b2fa878c5e9d.pdf	application/pdf
+36	presses/1/monographs/9/6b2fa8798b2cb.pdf	application/pdf
+37	presses/1/monographs/9/6b2fa87a56bab.pdf	application/pdf
+38	presses/1/monographs/9/6b2fa87b1f219.pdf	application/pdf
+39	presses/1/monographs/10/6b2fa8a181a6e.pdf	application/pdf
+40	presses/1/monographs/10/6b2fa8a247c5c.pdf	application/pdf
+41	presses/1/monographs/10/6b2fa8a30c8f1.pdf	application/pdf
+42	presses/1/monographs/10/6b2fa8a3c8d1e.pdf	application/pdf
+43	presses/1/monographs/10/6b2fa8a4949d9.pdf	application/pdf
+44	presses/1/monographs/10/6b2fa8a569f5b.pdf	application/pdf
+45	presses/1/monographs/10/6b2fa8a63193a.pdf	application/pdf
+46	presses/1/monographs/10/6b2fa8a7021d3.pdf	application/pdf
+47	presses/1/monographs/10/6b2fa8a7c91bb.pdf	application/pdf
+48	presses/1/monographs/11/6b2fa8da3f381.pdf	application/pdf
+49	presses/1/monographs/11/6b2fa8db0528b.pdf	application/pdf
+50	presses/1/monographs/12/6b2fa91cf1490.pdf	application/pdf
+51	presses/1/monographs/12/6b2fa91db8a2f.pdf	application/pdf
+52	presses/1/monographs/12/6b2fa91e8d9e7.pdf	application/pdf
+53	presses/1/monographs/13/6b2fa95461adf.pdf	application/pdf
+54	presses/1/monographs/13/6b2fa95528d3b.pdf	application/pdf
+55	presses/1/monographs/13/6b2fa955e5582.pdf	application/pdf
+56	presses/1/monographs/14/6b2fa9a566f63.pdf	application/pdf
+57	presses/1/monographs/14/6b2fa9a62c9f8.pdf	application/pdf
+58	presses/1/monographs/14/6b2fa9a6e8173.pdf	application/pdf
+59	presses/1/monographs/14/6b2fa9a7b1e89.pdf	application/pdf
+60	presses/1/monographs/14/6b2fa9a87f084.pdf	application/pdf
+61	presses/1/monographs/14/6b2fa9a9172ad.pdf	application/pdf
+62	presses/1/monographs/15/6b2faa0654e02.pdf	application/pdf
+63	presses/1/monographs/15/6b2faa07199c2.pdf	application/pdf
+64	presses/1/monographs/15/6b2faa07d1999.pdf	application/pdf
+65	presses/1/monographs/16/6b2faa232a546.pdf	application/pdf
+66	presses/1/monographs/16/6b2faa23e1dc4.pdf	application/pdf
+67	presses/1/monographs/16/6b2faa24a8f26.pdf	application/pdf
+68	presses/1/monographs/16/6b2faa2570d8c.pdf	application/pdf
+69	presses/1/monographs/16/6b2faa263b7a5.pdf	application/pdf
+70	presses/1/monographs/17/6b2faa62b233b.pdf	application/pdf
+71	presses/1/monographs/17/6b2faa637462e.pdf	application/pdf
+72	presses/1/monographs/17/6b2faa643767e.pdf	application/pdf
+73	presses/1/monographs/17/6b2faa64f125e.pdf	application/pdf
+74	presses/1/monographs/17/6b2faa65d3b5e.pdf	application/pdf
+75	presses/1/monographs/17/6b2faa66a6b79.pdf	application/pdf
 \.
 
 
@@ -12319,7 +12319,7 @@ COPY public.institutions (institution_id, context_id, ror, deleted_at) FROM stdi
 --
 
 COPY public.job_batches (id, name, total_jobs, pending_jobs, failed_jobs, failed_job_ids, options, cancelled_at, created_at, finished_at) FROM stdin;
-a38b9c23-3356-44b0-b50f-2bcc3bc1614d		0	0	0	[]	YTowOnt9	\N	1798200153	\N
+a38d94c0-0cc5-4a37-aa9f-61ba215e008e		0	0	0	[]	YTowOnt9	\N	1798284813	\N
 \.
 
 
@@ -12551,7 +12551,7 @@ COPY public.new_releases (new_release_id, submission_id, assoc_type, assoc_id) F
 --
 
 COPY public.notes (note_id, assoc_type, assoc_id, user_id, date_created, date_modified, title, contents) FROM stdin;
-1	1048586	1	6	2026-12-25 12:11:29	2026-12-25 12:11:29	Editor Recommendation	<p>Dear Daniel Barnes, David Buskins,</p><p>After considering the reviewers' feedback, I would like to make the following recommendation regarding the submission The Information Literacy User’s Guide.</p><p>My recommendation is: Accept Submission.</p><p>Please visit the submission's <a href="http://localhost/index.php/publicknowledge/workflow/access/6">editorial workflow</a> to act on this recommendation.</p><p>Please feel free to contact me with any questions.</p><p>Kind regards,</p><p>Minoti Inoue</p>
+1	1048586	1	6	2026-12-26 11:42:39	2026-12-26 11:42:39	Editor Recommendation	<p>Dear Daniel Barnes, David Buskins,</p><p>After considering the reviewers' feedback, I would like to make the following recommendation regarding the submission The Information Literacy User’s Guide.</p><p>My recommendation is: Accept Submission.</p><p>Please visit the submission's <a href="http://localhost/index.php/publicknowledge/workflow/access/6">editorial workflow</a> to act on this recommendation.</p><p>Please feel free to contact me with any questions.</p><p>Kind regards,</p><p>Minoti Inoue</p>
 \.
 
 
@@ -12592,172 +12592,172 @@ COPY public.notification_subscription_settings (setting_id, setting_name, settin
 --
 
 COPY public.notifications (notification_id, context_id, user_id, level, type, date_created, date_read, assoc_type, assoc_id) FROM stdin;
-133	1	\N	2	16777243	2026-12-25 12:11:10	\N	1048585	6
-134	1	\N	2	16777245	2026-12-25 12:11:10	\N	1048585	6
-123	1	\N	2	16777246	2026-12-25 12:10:34	2026-12-25 12:10:38	1048585	5
-136	1	24	2	16777229	2026-12-25 12:11:16	\N	1048585	6
-135	1	\N	2	16777236	2026-12-25 12:11:16	2026-12-25 12:11:18	523	7
-86	1	22	2	16777235	2026-12-25 12:09:00	\N	1048585	4
-87	1	3	2	16777254	2026-12-25 12:09:00	\N	1048585	4
-74	1	\N	2	16777245	2026-12-25 12:08:30	2026-12-25 12:09:02	1048585	4
-14	1	4	2	16777217	2026-12-25 12:05:44	\N	1048585	1
-15	1	\N	2	16777243	2026-12-25 12:05:44	\N	1048585	1
-16	1	\N	2	16777245	2026-12-25 12:05:44	\N	1048585	1
-17	1	\N	2	16777236	2026-12-25 12:05:50	2026-12-25 12:05:52	523	1
-18	1	12	3	16777227	2026-12-25 12:05:56	\N	517	1
-55	1	\N	3	16777220	2026-12-25 12:08:02	\N	1048585	3
-20	1	19	2	16777230	2026-12-25 12:05:59	\N	1048585	1
-21	1	4	2	16777251	2026-12-25 12:05:59	\N	1048585	1
-132	1	4	2	16777217	2026-12-25 12:11:10	\N	1048585	6
-56	1	\N	3	16777222	2026-12-25 12:08:02	\N	1048585	3
-139	1	3	3	16777249	2026-12-25 12:11:29	\N	1048586	1
-57	1	\N	3	16777223	2026-12-25 12:08:02	\N	1048585	3
-140	1	4	3	16777249	2026-12-25 12:11:29	\N	1048586	1
-58	1	\N	3	16777224	2026-12-25 12:08:02	\N	1048585	3
-59	1	1	3	16777247	2026-12-25 12:08:03	\N	1048585	3
-157	1	25	2	16777230	2026-12-25 12:12:23	\N	1048585	7
-60	1	2	3	16777247	2026-12-25 12:08:03	\N	1048585	3
-61	1	3	3	16777247	2026-12-25 12:08:03	\N	1048585	3
-62	1	\N	2	16777243	2026-12-25 12:08:03	\N	1048585	3
-63	1	\N	2	16777245	2026-12-25 12:08:03	\N	1048585	3
-31	1	\N	3	16777220	2026-12-25 12:07:08	\N	1048585	2
-32	1	\N	3	16777222	2026-12-25 12:07:08	\N	1048585	2
-33	1	\N	3	16777223	2026-12-25 12:07:08	\N	1048585	2
-34	1	\N	3	16777224	2026-12-25 12:07:08	\N	1048585	2
-35	1	1	3	16777247	2026-12-25 12:07:08	\N	1048585	2
-36	1	2	3	16777247	2026-12-25 12:07:09	\N	1048585	2
-37	1	3	3	16777247	2026-12-25 12:07:09	\N	1048585	2
-38	1	\N	2	16777243	2026-12-25 12:07:09	\N	1048585	2
-39	1	\N	2	16777245	2026-12-25 12:07:09	\N	1048585	2
-40	1	\N	2	16777236	2026-12-25 12:07:18	2026-12-25 12:07:20	523	2
-41	1	11	3	16777227	2026-12-25 12:07:25	\N	517	2
-43	1	12	3	16777227	2026-12-25 12:07:31	\N	517	3
-158	1	3	2	16777251	2026-12-25 12:12:23	2026-12-25 12:12:24	1048585	7
-151	1	3	2	16777217	2026-12-25 12:12:07	\N	1048585	7
-152	1	\N	2	16777243	2026-12-25 12:12:07	\N	1048585	7
-153	1	\N	2	16777245	2026-12-25 12:12:07	\N	1048585	7
-177	1	\N	2	16777245	2026-12-25 12:13:06	\N	1048585	9
-154	1	\N	2	16777236	2026-12-25 12:12:13	2026-12-25 12:12:15	523	8
-155	1	10	3	16777227	2026-12-25 12:12:20	\N	517	8
-160	1	1	3	16777247	2026-12-25 12:12:34	\N	1048585	8
-161	1	2	3	16777247	2026-12-25 12:12:34	\N	1048585	8
-162	1	3	3	16777247	2026-12-25 12:12:34	\N	1048585	8
-110	1	\N	2	16777236	2026-12-25 12:09:51	2026-12-25 12:09:53	523	5
-163	1	\N	2	16777243	2026-12-25 12:12:34	\N	1048585	8
-164	1	\N	2	16777245	2026-12-25 12:12:34	\N	1048585	8
-72	1	3	2	16777217	2026-12-25 12:08:29	\N	1048585	4
-73	1	\N	2	16777243	2026-12-25 12:08:30	\N	1048585	4
-112	1	8	3	16777227	2026-12-25 12:09:58	\N	517	6
-75	1	\N	2	16777236	2026-12-25 12:08:35	2026-12-25 12:08:37	523	3
-77	1	9	3	16777227	2026-12-25 12:08:42	\N	517	4
-79	1	\N	2	16777236	2026-12-25 12:08:45	2026-12-25 12:08:46	523	4
-81	1	11	3	16777227	2026-12-25 12:08:51	\N	517	5
-175	1	4	2	16777217	2026-12-25 12:13:06	\N	1048585	9
-176	1	\N	2	16777243	2026-12-25 12:13:06	\N	1048585	9
-179	1	26	2	16777229	2026-12-25 12:13:13	\N	1048585	9
-178	1	\N	2	16777236	2026-12-25 12:13:13	2026-12-25 12:13:15	523	9
-114	1	\N	2	16777236	2026-12-25 12:10:00	2026-12-25 12:10:02	523	6
-116	1	12	3	16777227	2026-12-25 12:10:07	\N	517	7
-101	1	\N	3	16777220	2026-12-25 12:09:44	\N	1048585	5
-102	1	\N	3	16777222	2026-12-25 12:09:44	\N	1048585	5
-103	1	\N	3	16777223	2026-12-25 12:09:44	\N	1048585	5
-104	1	\N	3	16777224	2026-12-25 12:09:44	\N	1048585	5
-105	1	1	3	16777247	2026-12-25 12:09:44	\N	1048585	5
-106	1	2	3	16777247	2026-12-25 12:09:44	\N	1048585	5
-107	1	3	3	16777247	2026-12-25 12:09:44	\N	1048585	5
-120	1	23	2	16777235	2026-12-25 12:10:16	\N	1048585	5
-198	1	\N	3	16777220	2026-12-25 12:14:11	\N	1048585	10
-199	1	\N	3	16777222	2026-12-25 12:14:11	\N	1048585	10
-200	1	\N	3	16777223	2026-12-25 12:14:11	\N	1048585	10
-201	1	\N	3	16777224	2026-12-25 12:14:11	\N	1048585	10
-202	1	1	3	16777247	2026-12-25 12:14:11	\N	1048585	10
-203	1	2	3	16777247	2026-12-25 12:14:11	\N	1048585	10
-204	1	3	3	16777247	2026-12-25 12:14:11	\N	1048585	10
-205	1	\N	2	16777243	2026-12-25 12:14:11	\N	1048585	10
-206	1	\N	2	16777245	2026-12-25 12:14:11	\N	1048585	10
-374	1	34	2	16777229	2026-12-25 12:21:23	\N	1048585	17
-237	1	\N	3	16777220	2026-12-25 12:15:37	\N	1048585	12
-238	1	\N	3	16777222	2026-12-25 12:15:37	\N	1048585	12
-239	1	\N	3	16777223	2026-12-25 12:15:37	\N	1048585	12
-211	1	\N	3	16777220	2026-12-25 12:14:27	\N	1048585	11
-212	1	\N	3	16777222	2026-12-25 12:14:27	\N	1048585	11
-213	1	\N	3	16777223	2026-12-25 12:14:27	\N	1048585	11
-214	1	\N	3	16777224	2026-12-25 12:14:27	\N	1048585	11
-215	1	1	3	16777247	2026-12-25 12:14:27	\N	1048585	11
-216	1	2	3	16777247	2026-12-25 12:14:27	\N	1048585	11
-217	1	3	3	16777247	2026-12-25 12:14:27	\N	1048585	11
-218	1	\N	2	16777243	2026-12-25 12:14:27	\N	1048585	11
-219	1	\N	2	16777245	2026-12-25 12:14:27	\N	1048585	11
-240	1	\N	3	16777224	2026-12-25 12:15:37	\N	1048585	12
-241	1	1	3	16777247	2026-12-25 12:15:37	\N	1048585	12
-220	1	\N	2	16777236	2026-12-25 12:14:33	2026-12-25 12:14:35	523	10
-222	1	9	3	16777227	2026-12-25 12:14:39	\N	517	9
-242	1	2	3	16777247	2026-12-25 12:15:37	\N	1048585	12
-243	1	3	3	16777247	2026-12-25 12:15:37	\N	1048585	12
-244	1	\N	2	16777243	2026-12-25 12:15:37	\N	1048585	12
-224	1	\N	2	16777236	2026-12-25 12:14:42	2026-12-25 12:14:43	523	11
-245	1	\N	2	16777245	2026-12-25 12:15:37	\N	1048585	12
-247	1	29	2	16777229	2026-12-25 12:15:44	\N	1048585	12
-246	1	\N	2	16777236	2026-12-25 12:15:44	2026-12-25 12:15:45	523	12
-248	1	7	3	16777227	2026-12-25 12:15:50	\N	517	12
-230	1	28	2	16777230	2026-12-25 12:15:14	\N	1048585	11
-252	1	9	3	16777227	2026-12-25 12:16:01	\N	517	14
-281	1	30	2	16777230	2026-12-25 12:17:24	\N	1048585	13
-260	1	\N	3	16777220	2026-12-25 12:16:29	\N	1048585	13
-261	1	\N	3	16777222	2026-12-25 12:16:29	\N	1048585	13
-262	1	\N	3	16777223	2026-12-25 12:16:29	\N	1048585	13
-263	1	\N	3	16777224	2026-12-25 12:16:29	\N	1048585	13
-264	1	1	3	16777247	2026-12-25 12:16:29	\N	1048585	13
-265	1	2	3	16777247	2026-12-25 12:16:29	\N	1048585	13
-266	1	3	3	16777247	2026-12-25 12:16:29	\N	1048585	13
-267	1	\N	2	16777243	2026-12-25 12:16:29	\N	1048585	13
-268	1	\N	2	16777245	2026-12-25 12:16:29	\N	1048585	13
-298	1	\N	2	16777236	2026-12-25 12:18:12	2026-12-25 12:18:13	523	16
-269	1	\N	2	16777236	2026-12-25 12:16:35	2026-12-25 12:16:37	523	13
-271	1	8	3	16777227	2026-12-25 12:16:41	\N	517	15
-273	1	\N	2	16777236	2026-12-25 12:16:44	2026-12-25 12:16:45	523	14
-300	1	11	3	16777227	2026-12-25 12:18:18	\N	517	20
-277	1	11	3	16777227	2026-12-25 12:16:55	\N	517	17
-291	1	3	2	16777217	2026-12-25 12:17:55	\N	1048585	14
-294	1	\N	2	16777236	2026-12-25 12:18:02	2026-12-25 12:18:04	523	15
-296	1	7	3	16777227	2026-12-25 12:18:09	\N	517	19
-305	1	31	2	16777235	2026-12-25 12:18:28	\N	1048585	14
-306	1	3	2	16777254	2026-12-25 12:18:28	\N	1048585	14
-316	1	\N	3	16777220	2026-12-25 12:19:23	\N	1048585	15
-309	1	\N	2	16777246	2026-12-25 12:19:02	\N	1048585	14
-317	1	\N	3	16777222	2026-12-25 12:19:23	\N	1048585	15
-318	1	\N	3	16777223	2026-12-25 12:19:23	\N	1048585	15
-319	1	\N	3	16777224	2026-12-25 12:19:23	\N	1048585	15
-320	1	1	3	16777247	2026-12-25 12:19:23	\N	1048585	15
-321	1	2	3	16777247	2026-12-25 12:19:23	\N	1048585	15
-322	1	3	3	16777247	2026-12-25 12:19:23	\N	1048585	15
-323	1	\N	2	16777243	2026-12-25 12:19:23	\N	1048585	15
-324	1	\N	2	16777245	2026-12-25 12:19:23	\N	1048585	15
-325	1	\N	2	16777236	2026-12-25 12:19:29	2026-12-25 12:19:31	523	17
-336	1	\N	3	16777220	2026-12-25 12:20:02	\N	1048585	16
-337	1	\N	3	16777222	2026-12-25 12:20:02	\N	1048585	16
-338	1	\N	3	16777223	2026-12-25 12:20:02	\N	1048585	16
-339	1	\N	3	16777224	2026-12-25 12:20:02	\N	1048585	16
-340	1	1	3	16777247	2026-12-25 12:20:02	\N	1048585	16
-341	1	2	3	16777247	2026-12-25 12:20:02	\N	1048585	16
-342	1	3	3	16777247	2026-12-25 12:20:02	\N	1048585	16
-343	1	\N	2	16777243	2026-12-25 12:20:02	\N	1048585	16
-344	1	\N	2	16777245	2026-12-25 12:20:02	\N	1048585	16
-350	1	12	3	16777227	2026-12-25 12:20:27	\N	517	23
-345	1	\N	2	16777236	2026-12-25 12:20:09	2026-12-25 12:20:11	523	18
-348	1	11	3	16777227	2026-12-25 12:20:22	\N	517	22
-364	1	\N	3	16777220	2026-12-25 12:21:15	\N	1048585	17
-365	1	\N	3	16777222	2026-12-25 12:21:15	\N	1048585	17
-366	1	\N	3	16777223	2026-12-25 12:21:15	\N	1048585	17
-367	1	\N	3	16777224	2026-12-25 12:21:15	\N	1048585	17
-368	1	1	3	16777247	2026-12-25 12:21:15	\N	1048585	17
-369	1	2	3	16777247	2026-12-25 12:21:15	\N	1048585	17
-370	1	3	3	16777247	2026-12-25 12:21:15	\N	1048585	17
-371	1	\N	2	16777243	2026-12-25 12:21:15	\N	1048585	17
-372	1	\N	2	16777245	2026-12-25 12:21:15	\N	1048585	17
-373	1	\N	2	16777236	2026-12-25 12:21:23	2026-12-25 12:21:25	523	19
-375	1	7	3	16777227	2026-12-25 12:21:30	\N	517	24
-377	1	8	3	16777227	2026-12-25 12:21:36	\N	517	25
+120	1	23	2	16777235	2026-12-26 11:41:28	\N	1048585	5
+132	1	4	2	16777217	2026-12-26 11:42:20	\N	1048585	6
+230	1	28	2	16777230	2026-12-26 11:46:29	\N	1048585	11
+133	1	\N	2	16777243	2026-12-26 11:42:20	\N	1048585	6
+134	1	\N	2	16777245	2026-12-26 11:42:20	\N	1048585	6
+123	1	\N	2	16777246	2026-12-26 11:41:45	2026-12-26 11:41:48	1048585	5
+86	1	22	2	16777235	2026-12-26 11:40:10	\N	1048585	4
+136	1	24	2	16777229	2026-12-26 11:42:27	\N	1048585	6
+135	1	\N	2	16777236	2026-12-26 11:42:26	2026-12-26 11:42:28	523	7
+87	1	3	2	16777254	2026-12-26 11:40:11	\N	1048585	4
+74	1	\N	2	16777245	2026-12-26 11:39:39	2026-12-26 11:40:12	1048585	4
+14	1	4	2	16777217	2026-12-26 11:36:51	\N	1048585	1
+15	1	\N	2	16777243	2026-12-26 11:36:51	\N	1048585	1
+16	1	\N	2	16777245	2026-12-26 11:36:51	\N	1048585	1
+17	1	\N	2	16777236	2026-12-26 11:36:56	2026-12-26 11:36:58	523	1
+18	1	12	3	16777227	2026-12-26 11:37:02	\N	517	1
+55	1	\N	3	16777220	2026-12-26 11:39:12	\N	1048585	3
+20	1	19	2	16777230	2026-12-26 11:37:05	\N	1048585	1
+21	1	4	2	16777251	2026-12-26 11:37:05	\N	1048585	1
+56	1	\N	3	16777222	2026-12-26 11:39:12	\N	1048585	3
+57	1	\N	3	16777223	2026-12-26 11:39:12	\N	1048585	3
+139	1	3	3	16777249	2026-12-26 11:42:39	\N	1048586	1
+58	1	\N	3	16777224	2026-12-26 11:39:12	\N	1048585	3
+140	1	4	3	16777249	2026-12-26 11:42:39	\N	1048586	1
+59	1	1	3	16777247	2026-12-26 11:39:12	\N	1048585	3
+60	1	2	3	16777247	2026-12-26 11:39:12	\N	1048585	3
+157	1	25	2	16777230	2026-12-26 11:43:35	\N	1048585	7
+61	1	3	3	16777247	2026-12-26 11:39:12	\N	1048585	3
+62	1	\N	2	16777243	2026-12-26 11:39:12	\N	1048585	3
+63	1	\N	2	16777245	2026-12-26 11:39:12	\N	1048585	3
+31	1	\N	3	16777220	2026-12-26 11:38:16	\N	1048585	2
+32	1	\N	3	16777222	2026-12-26 11:38:16	\N	1048585	2
+33	1	\N	3	16777223	2026-12-26 11:38:16	\N	1048585	2
+34	1	\N	3	16777224	2026-12-26 11:38:16	\N	1048585	2
+35	1	1	3	16777247	2026-12-26 11:38:16	\N	1048585	2
+36	1	2	3	16777247	2026-12-26 11:38:16	\N	1048585	2
+37	1	3	3	16777247	2026-12-26 11:38:16	\N	1048585	2
+38	1	\N	2	16777243	2026-12-26 11:38:16	\N	1048585	2
+39	1	\N	2	16777245	2026-12-26 11:38:16	\N	1048585	2
+40	1	\N	2	16777236	2026-12-26 11:38:25	2026-12-26 11:38:27	523	2
+41	1	11	3	16777227	2026-12-26 11:38:33	\N	517	2
+43	1	12	3	16777227	2026-12-26 11:38:39	\N	517	3
+158	1	3	2	16777251	2026-12-26 11:43:35	2026-12-26 11:43:36	1048585	7
+151	1	3	2	16777217	2026-12-26 11:43:18	\N	1048585	7
+152	1	\N	2	16777243	2026-12-26 11:43:18	\N	1048585	7
+153	1	\N	2	16777245	2026-12-26 11:43:18	\N	1048585	7
+177	1	\N	2	16777245	2026-12-26 11:44:19	\N	1048585	9
+154	1	\N	2	16777236	2026-12-26 11:43:25	2026-12-26 11:43:27	523	8
+155	1	10	3	16777227	2026-12-26 11:43:32	\N	517	8
+160	1	1	3	16777247	2026-12-26 11:43:46	\N	1048585	8
+161	1	2	3	16777247	2026-12-26 11:43:46	\N	1048585	8
+110	1	\N	2	16777236	2026-12-26 11:41:02	2026-12-26 11:41:04	523	5
+162	1	3	3	16777247	2026-12-26 11:43:46	\N	1048585	8
+163	1	\N	2	16777243	2026-12-26 11:43:46	\N	1048585	8
+164	1	\N	2	16777245	2026-12-26 11:43:46	\N	1048585	8
+72	1	3	2	16777217	2026-12-26 11:39:39	\N	1048585	4
+73	1	\N	2	16777243	2026-12-26 11:39:39	\N	1048585	4
+112	1	8	3	16777227	2026-12-26 11:41:09	\N	517	6
+75	1	\N	2	16777236	2026-12-26 11:39:45	2026-12-26 11:39:47	523	3
+77	1	9	3	16777227	2026-12-26 11:39:52	\N	517	4
+79	1	\N	2	16777236	2026-12-26 11:39:54	2026-12-26 11:39:56	523	4
+81	1	11	3	16777227	2026-12-26 11:40:01	\N	517	5
+175	1	4	2	16777217	2026-12-26 11:44:18	\N	1048585	9
+176	1	\N	2	16777243	2026-12-26 11:44:19	\N	1048585	9
+179	1	26	2	16777229	2026-12-26 11:44:26	\N	1048585	9
+178	1	\N	2	16777236	2026-12-26 11:44:25	2026-12-26 11:44:27	523	9
+114	1	\N	2	16777236	2026-12-26 11:41:12	2026-12-26 11:41:13	523	6
+116	1	12	3	16777227	2026-12-26 11:41:18	\N	517	7
+101	1	\N	3	16777220	2026-12-26 11:40:56	\N	1048585	5
+102	1	\N	3	16777222	2026-12-26 11:40:56	\N	1048585	5
+103	1	\N	3	16777223	2026-12-26 11:40:56	\N	1048585	5
+104	1	\N	3	16777224	2026-12-26 11:40:56	\N	1048585	5
+105	1	1	3	16777247	2026-12-26 11:40:56	\N	1048585	5
+106	1	2	3	16777247	2026-12-26 11:40:56	\N	1048585	5
+107	1	3	3	16777247	2026-12-26 11:40:56	\N	1048585	5
+198	1	\N	3	16777220	2026-12-26 11:45:23	\N	1048585	10
+199	1	\N	3	16777222	2026-12-26 11:45:23	\N	1048585	10
+200	1	\N	3	16777223	2026-12-26 11:45:23	\N	1048585	10
+201	1	\N	3	16777224	2026-12-26 11:45:23	\N	1048585	10
+202	1	1	3	16777247	2026-12-26 11:45:23	\N	1048585	10
+203	1	2	3	16777247	2026-12-26 11:45:23	\N	1048585	10
+204	1	3	3	16777247	2026-12-26 11:45:23	\N	1048585	10
+205	1	\N	2	16777243	2026-12-26 11:45:23	\N	1048585	10
+206	1	\N	2	16777245	2026-12-26 11:45:23	\N	1048585	10
+273	1	\N	2	16777236	2026-12-26 11:48:04	2026-12-26 11:48:05	523	14
+211	1	\N	3	16777220	2026-12-26 11:45:39	\N	1048585	11
+212	1	\N	3	16777222	2026-12-26 11:45:39	\N	1048585	11
+213	1	\N	3	16777223	2026-12-26 11:45:39	\N	1048585	11
+214	1	\N	3	16777224	2026-12-26 11:45:39	\N	1048585	11
+215	1	1	3	16777247	2026-12-26 11:45:39	\N	1048585	11
+216	1	2	3	16777247	2026-12-26 11:45:39	\N	1048585	11
+217	1	3	3	16777247	2026-12-26 11:45:39	\N	1048585	11
+218	1	\N	2	16777243	2026-12-26 11:45:39	\N	1048585	11
+219	1	\N	2	16777245	2026-12-26 11:45:39	\N	1048585	11
+294	1	\N	2	16777236	2026-12-26 11:49:24	2026-12-26 11:49:26	523	15
+220	1	\N	2	16777236	2026-12-26 11:45:46	2026-12-26 11:45:47	523	10
+222	1	9	3	16777227	2026-12-26 11:45:52	\N	517	9
+237	1	\N	3	16777220	2026-12-26 11:46:53	\N	1048585	12
+224	1	\N	2	16777236	2026-12-26 11:45:54	2026-12-26 11:45:56	523	11
+238	1	\N	3	16777222	2026-12-26 11:46:53	\N	1048585	12
+239	1	\N	3	16777223	2026-12-26 11:46:53	\N	1048585	12
+240	1	\N	3	16777224	2026-12-26 11:46:53	\N	1048585	12
+241	1	1	3	16777247	2026-12-26 11:46:53	\N	1048585	12
+242	1	2	3	16777247	2026-12-26 11:46:53	\N	1048585	12
+243	1	3	3	16777247	2026-12-26 11:46:53	\N	1048585	12
+244	1	\N	2	16777243	2026-12-26 11:46:54	\N	1048585	12
+245	1	\N	2	16777245	2026-12-26 11:46:54	\N	1048585	12
+277	1	11	3	16777227	2026-12-26 11:48:16	\N	517	17
+247	1	29	2	16777229	2026-12-26 11:47:01	\N	1048585	12
+246	1	\N	2	16777236	2026-12-26 11:47:00	2026-12-26 11:47:02	523	12
+248	1	7	3	16777227	2026-12-26 11:47:07	\N	517	12
+296	1	7	3	16777227	2026-12-26 11:49:31	\N	517	19
+252	1	9	3	16777227	2026-12-26 11:47:19	\N	517	14
+281	1	30	2	16777230	2026-12-26 11:48:45	\N	1048585	13
+260	1	\N	3	16777220	2026-12-26 11:47:48	\N	1048585	13
+261	1	\N	3	16777222	2026-12-26 11:47:48	\N	1048585	13
+262	1	\N	3	16777223	2026-12-26 11:47:48	\N	1048585	13
+263	1	\N	3	16777224	2026-12-26 11:47:48	\N	1048585	13
+264	1	1	3	16777247	2026-12-26 11:47:48	\N	1048585	13
+265	1	2	3	16777247	2026-12-26 11:47:48	\N	1048585	13
+266	1	3	3	16777247	2026-12-26 11:47:48	\N	1048585	13
+267	1	\N	2	16777243	2026-12-26 11:47:48	\N	1048585	13
+268	1	\N	2	16777245	2026-12-26 11:47:48	\N	1048585	13
+269	1	\N	2	16777236	2026-12-26 11:47:55	2026-12-26 11:47:56	523	13
+271	1	8	3	16777227	2026-12-26 11:48:01	\N	517	15
+298	1	\N	2	16777236	2026-12-26 11:49:34	2026-12-26 11:49:35	523	16
+300	1	11	3	16777227	2026-12-26 11:49:40	\N	517	20
+291	1	3	2	16777217	2026-12-26 11:49:17	\N	1048585	14
+336	1	\N	3	16777220	2026-12-26 11:51:24	\N	1048585	16
+305	1	31	2	16777235	2026-12-26 11:49:51	\N	1048585	14
+306	1	3	2	16777254	2026-12-26 11:49:51	\N	1048585	14
+316	1	\N	3	16777220	2026-12-26 11:50:44	\N	1048585	15
+309	1	\N	2	16777246	2026-12-26 11:50:24	\N	1048585	14
+317	1	\N	3	16777222	2026-12-26 11:50:44	\N	1048585	15
+318	1	\N	3	16777223	2026-12-26 11:50:44	\N	1048585	15
+319	1	\N	3	16777224	2026-12-26 11:50:44	\N	1048585	15
+320	1	1	3	16777247	2026-12-26 11:50:44	\N	1048585	15
+321	1	2	3	16777247	2026-12-26 11:50:45	\N	1048585	15
+322	1	3	3	16777247	2026-12-26 11:50:45	\N	1048585	15
+323	1	\N	2	16777243	2026-12-26 11:50:45	\N	1048585	15
+324	1	\N	2	16777245	2026-12-26 11:50:45	\N	1048585	15
+337	1	\N	3	16777222	2026-12-26 11:51:24	\N	1048585	16
+325	1	\N	2	16777236	2026-12-26 11:50:51	2026-12-26 11:50:53	523	17
+338	1	\N	3	16777223	2026-12-26 11:51:24	\N	1048585	16
+339	1	\N	3	16777224	2026-12-26 11:51:24	\N	1048585	16
+340	1	1	3	16777247	2026-12-26 11:51:24	\N	1048585	16
+341	1	2	3	16777247	2026-12-26 11:51:24	\N	1048585	16
+342	1	3	3	16777247	2026-12-26 11:51:24	\N	1048585	16
+343	1	\N	2	16777243	2026-12-26 11:51:24	\N	1048585	16
+344	1	\N	2	16777245	2026-12-26 11:51:24	\N	1048585	16
+345	1	\N	2	16777236	2026-12-26 11:51:32	2026-12-26 11:51:33	523	18
+348	1	11	3	16777227	2026-12-26 11:51:43	\N	517	22
+350	1	12	3	16777227	2026-12-26 11:51:49	\N	517	23
+364	1	\N	3	16777220	2026-12-26 11:52:36	\N	1048585	17
+365	1	\N	3	16777222	2026-12-26 11:52:36	\N	1048585	17
+366	1	\N	3	16777223	2026-12-26 11:52:36	\N	1048585	17
+367	1	\N	3	16777224	2026-12-26 11:52:36	\N	1048585	17
+368	1	1	3	16777247	2026-12-26 11:52:36	\N	1048585	17
+369	1	2	3	16777247	2026-12-26 11:52:36	\N	1048585	17
+370	1	3	3	16777247	2026-12-26 11:52:36	\N	1048585	17
+371	1	\N	2	16777243	2026-12-26 11:52:36	\N	1048585	17
+372	1	\N	2	16777245	2026-12-26 11:52:36	\N	1048585	17
+374	1	34	2	16777229	2026-12-26 11:52:44	\N	1048585	17
+373	1	\N	2	16777236	2026-12-26 11:52:44	2026-12-26 11:52:46	523	19
+375	1	7	3	16777227	2026-12-26 11:52:51	\N	517	24
+377	1	8	3	16777227	2026-12-26 11:52:57	\N	517	25
 \.
 
 
@@ -13015,23 +13015,23 @@ COPY public.publication_settings (publication_setting_id, publication_id, locale
 --
 
 COPY public.publications (publication_id, date_published, last_modified, primary_contact_id, publication_date_type, publication_type, seq, series_id, series_position, submission_id, status, url_path, version, doi_id) FROM stdin;
-1	\N	2026-12-25 12:05:29	1	pub	publication	0	1	\N	1	1	\N	1	\N
-2	\N	2026-12-25 12:06:16	2	pub	publication	0	\N	\N	2	1	\N	1	\N
-3	\N	2026-12-25 12:07:36	11	pub	publication	0	\N	\N	3	1	\N	1	\N
-4	\N	2026-12-25 12:08:08	12	pub	publication	0	3	\N	4	1	\N	1	\N
-5	2026-12-25	2026-12-25 12:10:43	16	pub	publication	0	\N	\N	5	3	\N	1	\N
-6	\N	2026-12-25 12:10:48	17	pub	publication	0	1	\N	6	1	\N	1	\N
-7	\N	2026-12-25 12:11:39	21	pub	publication	0	4	\N	7	1	\N	1	\N
-8	\N	2026-12-25 12:12:32	\N	pub	publication	0	\N	\N	8	1	\N	1	\N
-9	\N	2026-12-25 12:12:38	26	pub	publication	0	1	\N	9	1	\N	1	\N
-10	\N	2026-12-25 12:13:20	31	pub	publication	0	\N	\N	10	1	\N	1	\N
-11	\N	2026-12-25 12:14:16	32	pub	publication	0	\N	\N	11	1	\N	1	\N
-12	\N	2026-12-25 12:15:20	33	pub	publication	0	\N	\N	12	1	\N	1	\N
-13	\N	2026-12-25 12:16:12	41	pub	publication	0	\N	\N	13	1	\N	1	\N
-14	2026-12-25	2026-12-25 12:19:02	45	pub	publication	0	5	\N	14	3	\N	1	\N
-15	\N	2026-12-25 12:19:07	48	pub	publication	0	\N	\N	15	1	\N	1	\N
-16	\N	2026-12-25 12:19:36	49	pub	publication	0	\N	\N	16	1	\N	1	\N
-17	\N	2026-12-25 12:20:40	50	pub	publication	0	\N	\N	17	1	\N	1	\N
+1	\N	2026-12-26 11:36:35	1	pub	publication	0	1	\N	1	1	\N	1	\N
+2	\N	2026-12-26 11:37:22	2	pub	publication	0	\N	\N	2	1	\N	1	\N
+3	\N	2026-12-26 11:38:45	11	pub	publication	0	\N	\N	3	1	\N	1	\N
+4	\N	2026-12-26 11:39:17	12	pub	publication	0	3	\N	4	1	\N	1	\N
+5	2026-12-26	2026-12-26 11:41:53	16	pub	publication	0	\N	\N	5	3	\N	1	\N
+6	\N	2026-12-26 11:41:59	17	pub	publication	0	1	\N	6	1	\N	1	\N
+7	\N	2026-12-26 11:42:49	21	pub	publication	0	4	\N	7	1	\N	1	\N
+8	\N	2026-12-26 11:43:44	\N	pub	publication	0	\N	\N	8	1	\N	1	\N
+9	\N	2026-12-26 11:43:51	26	pub	publication	0	1	\N	9	1	\N	1	\N
+10	\N	2026-12-26 11:44:32	31	pub	publication	0	\N	\N	10	1	\N	1	\N
+11	\N	2026-12-26 11:45:29	32	pub	publication	0	\N	\N	11	1	\N	1	\N
+12	\N	2026-12-26 11:46:35	33	pub	publication	0	\N	\N	12	1	\N	1	\N
+13	\N	2026-12-26 11:47:31	41	pub	publication	0	\N	\N	13	1	\N	1	\N
+14	2026-12-26	2026-12-26 11:50:24	45	pub	publication	0	5	\N	14	3	\N	1	\N
+15	\N	2026-12-26 11:50:29	48	pub	publication	0	\N	\N	15	1	\N	1	\N
+16	\N	2026-12-26 11:50:58	49	pub	publication	0	\N	\N	16	1	\N	1	\N
+17	\N	2026-12-26 11:52:01	50	pub	publication	0	\N	\N	17	1	\N	1	\N
 \.
 
 
@@ -13075,31 +13075,31 @@ COPY public.representatives (representative_id, submission_id, role, representat
 --
 
 COPY public.review_assignments (review_id, submission_id, reviewer_id, competing_interests, recommendation, date_assigned, date_notified, date_confirmed, date_completed, date_acknowledged, date_due, date_response_due, last_modified, reminder_was_automatic, declined, cancelled, date_rated, date_reminded, quality, review_round_id, stage_id, review_method, round, step, review_form_id, considered, request_resent) FROM stdin;
-1	1	12	\N	\N	2026-12-25 12:05:56	2026-12-25 12:05:56	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:05:56	0	0	0	\N	\N	\N	1	3	2	1	0	\N	0	0
-2	2	11	\N	\N	2026-12-25 12:07:25	2026-12-25 12:07:25	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:07:25	0	0	0	\N	\N	\N	2	3	1	1	0	\N	0	0
-15	13	8	\N	\N	2026-12-25 12:16:41	2026-12-25 12:16:42	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:16:42	0	0	0	\N	\N	\N	13	2	2	1	0	\N	0	0
-3	2	12	\N	\N	2026-12-25 12:07:31	2026-12-25 12:07:31	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:07:31	0	0	0	\N	\N	\N	2	3	2	1	0	\N	0	0
-4	4	9	\N	\N	2026-12-25 12:08:42	2026-12-25 12:08:42	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:08:42	0	0	0	\N	\N	\N	3	2	2	1	0	\N	0	0
-21	16	10	\N	0	2026-12-25 12:20:16	2026-12-25 12:20:16	2026-12-25 12:20:31	2026-12-25 12:20:35	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:20:35	0	0	0	\N	\N	\N	18	3	2	1	4	\N	0	0
-5	4	11	\N	\N	2026-12-25 12:08:51	2026-12-25 12:08:51	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:08:51	0	0	0	\N	\N	\N	4	3	2	1	0	\N	0	0
-6	5	8	\N	\N	2026-12-25 12:09:58	2026-12-25 12:09:58	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:09:58	0	0	0	\N	\N	\N	5	2	2	1	0	\N	0	0
-7	5	12	\N	\N	2026-12-25 12:10:07	2026-12-25 12:10:07	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:10:07	0	0	0	\N	\N	\N	6	3	2	1	0	\N	0	0
-8	7	10	\N	\N	2026-12-25 12:12:20	2026-12-25 12:12:20	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:12:20	0	0	0	\N	\N	\N	8	3	2	1	0	\N	0	0
-17	13	11	\N	\N	2026-12-25 12:16:55	2026-12-25 12:16:56	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:16:56	0	0	0	\N	\N	\N	14	3	2	1	0	\N	0	0
-9	11	9	\N	\N	2026-12-25 12:14:39	2026-12-25 12:14:39	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:14:39	0	0	0	\N	\N	\N	10	2	2	1	0	\N	0	0
-24	17	7	\N	\N	2026-12-25 12:21:30	2026-12-25 12:21:30	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:21:30	0	0	0	\N	\N	\N	19	2	2	1	0	\N	0	0
-25	17	8	\N	\N	2026-12-25 12:21:36	2026-12-25 12:21:36	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:21:36	0	0	0	\N	\N	\N	19	2	2	1	0	\N	0	0
-16	13	10	\N	0	2026-12-25 12:16:50	2026-12-25 12:16:50	2026-12-25 12:17:04	2026-12-25 12:17:08	2026-12-25 12:17:24	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:17:24	0	0	0	\N	\N	\N	14	3	2	1	4	\N	0	0
-10	11	10	\N	0	2026-12-25 12:14:48	2026-12-25 12:14:48	2026-12-25 12:14:56	2026-12-25 12:14:59	2026-12-25 12:15:14	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:15:14	0	0	0	\N	\N	\N	11	3	2	1	4	\N	0	0
-11	11	12	\N	0	2026-12-25 12:14:53	2026-12-25 12:14:53	2026-12-25 12:15:03	2026-12-25 12:15:06	2026-12-25 12:15:14	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:15:14	0	0	0	\N	\N	\N	11	3	2	1	4	\N	0	0
-18	13	12	\N	0	2026-12-25 12:17:01	2026-12-25 12:17:01	2026-12-25 12:17:11	2026-12-25 12:17:15	2026-12-25 12:17:24	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:17:24	0	0	0	\N	\N	\N	14	3	2	1	4	\N	0	0
-12	12	7	\N	\N	2026-12-25 12:15:50	2026-12-25 12:15:50	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:15:50	0	0	0	\N	\N	\N	12	2	2	1	0	\N	0	0
-19	14	7	\N	\N	2026-12-25 12:18:09	2026-12-25 12:18:09	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:18:09	0	0	0	\N	\N	\N	15	2	2	1	0	\N	0	0
-14	12	9	\N	\N	2026-12-25 12:16:01	2026-12-25 12:16:01	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:16:01	0	0	0	\N	\N	\N	12	2	2	1	0	\N	0	0
-20	14	11	\N	\N	2026-12-25 12:18:18	2026-12-25 12:18:18	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:18:18	0	0	0	\N	\N	\N	16	3	2	1	0	\N	0	0
-13	12	8	\N	0	2026-12-25 12:15:55	2026-12-25 12:15:56	2026-12-25 12:16:04	2026-12-25 12:16:07	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:16:07	0	0	0	\N	\N	\N	12	2	2	1	4	\N	0	0
-22	16	11	\N	\N	2026-12-25 12:20:22	2026-12-25 12:20:22	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:20:22	0	0	0	\N	\N	\N	18	3	2	1	0	\N	0	0
-23	16	12	\N	\N	2026-12-25 12:20:27	2026-12-25 12:20:27	\N	\N	\N	2027-01-22 00:00:00	2027-01-22 00:00:00	2026-12-25 12:20:27	0	0	0	\N	\N	\N	18	3	2	1	0	\N	0	0
+1	1	12	\N	\N	2026-12-26 11:37:02	2026-12-26 11:37:02	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:37:02	0	0	0	\N	\N	\N	1	3	2	1	0	\N	0	0
+2	2	11	\N	\N	2026-12-26 11:38:33	2026-12-26 11:38:33	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:38:33	0	0	0	\N	\N	\N	2	3	1	1	0	\N	0	0
+15	13	8	\N	\N	2026-12-26 11:48:01	2026-12-26 11:48:01	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:48:01	0	0	0	\N	\N	\N	13	2	2	1	0	\N	0	0
+3	2	12	\N	\N	2026-12-26 11:38:39	2026-12-26 11:38:39	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:38:39	0	0	0	\N	\N	\N	2	3	2	1	0	\N	0	0
+4	4	9	\N	\N	2026-12-26 11:39:52	2026-12-26 11:39:52	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:39:52	0	0	0	\N	\N	\N	3	2	2	1	0	\N	0	0
+21	16	10	\N	0	2026-12-26 11:51:38	2026-12-26 11:51:38	2026-12-26 11:51:52	2026-12-26 11:51:56	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:51:56	0	0	0	\N	\N	\N	18	3	2	1	4	\N	0	0
+5	4	11	\N	\N	2026-12-26 11:40:01	2026-12-26 11:40:01	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:40:01	0	0	0	\N	\N	\N	4	3	2	1	0	\N	0	0
+6	5	8	\N	\N	2026-12-26 11:41:09	2026-12-26 11:41:09	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:41:09	0	0	0	\N	\N	\N	5	2	2	1	0	\N	0	0
+7	5	12	\N	\N	2026-12-26 11:41:18	2026-12-26 11:41:18	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:41:18	0	0	0	\N	\N	\N	6	3	2	1	0	\N	0	0
+8	7	10	\N	\N	2026-12-26 11:43:32	2026-12-26 11:43:32	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:43:32	0	0	0	\N	\N	\N	8	3	2	1	0	\N	0	0
+17	13	11	\N	\N	2026-12-26 11:48:16	2026-12-26 11:48:16	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:48:16	0	0	0	\N	\N	\N	14	3	2	1	0	\N	0	0
+9	11	9	\N	\N	2026-12-26 11:45:52	2026-12-26 11:45:52	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:45:52	0	0	0	\N	\N	\N	10	2	2	1	0	\N	0	0
+24	17	7	\N	\N	2026-12-26 11:52:51	2026-12-26 11:52:51	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:52:51	0	0	0	\N	\N	\N	19	2	2	1	0	\N	0	0
+25	17	8	\N	\N	2026-12-26 11:52:57	2026-12-26 11:52:57	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:52:57	0	0	0	\N	\N	\N	19	2	2	1	0	\N	0	0
+16	13	10	\N	0	2026-12-26 11:48:10	2026-12-26 11:48:10	2026-12-26 11:48:25	2026-12-26 11:48:29	2026-12-26 11:48:45	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:48:45	0	0	0	\N	\N	\N	14	3	2	1	4	\N	0	0
+10	11	10	\N	0	2026-12-26 11:46:00	2026-12-26 11:46:00	2026-12-26 11:46:10	2026-12-26 11:46:13	2026-12-26 11:46:29	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:46:29	0	0	0	\N	\N	\N	11	3	2	1	4	\N	0	0
+11	11	12	\N	0	2026-12-26 11:46:06	2026-12-26 11:46:06	2026-12-26 11:46:17	2026-12-26 11:46:20	2026-12-26 11:46:29	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:46:29	0	0	0	\N	\N	\N	11	3	2	1	4	\N	0	0
+18	13	12	\N	0	2026-12-26 11:48:21	2026-12-26 11:48:22	2026-12-26 11:48:32	2026-12-26 11:48:36	2026-12-26 11:48:45	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:48:45	0	0	0	\N	\N	\N	14	3	2	1	4	\N	0	0
+12	12	7	\N	\N	2026-12-26 11:47:07	2026-12-26 11:47:07	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:47:07	0	0	0	\N	\N	\N	12	2	2	1	0	\N	0	0
+19	14	7	\N	\N	2026-12-26 11:49:31	2026-12-26 11:49:31	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:49:31	0	0	0	\N	\N	\N	15	2	2	1	0	\N	0	0
+14	12	9	\N	\N	2026-12-26 11:47:19	2026-12-26 11:47:19	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:47:19	0	0	0	\N	\N	\N	12	2	2	1	0	\N	0	0
+20	14	11	\N	\N	2026-12-26 11:49:40	2026-12-26 11:49:40	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:49:40	0	0	0	\N	\N	\N	16	3	2	1	0	\N	0	0
+13	12	8	\N	0	2026-12-26 11:47:13	2026-12-26 11:47:13	2026-12-26 11:47:22	2026-12-26 11:47:26	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:47:26	0	0	0	\N	\N	\N	12	2	2	1	4	\N	0	0
+22	16	11	\N	\N	2026-12-26 11:51:43	2026-12-26 11:51:43	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:51:43	0	0	0	\N	\N	\N	18	3	2	1	0	\N	0	0
+23	16	12	\N	\N	2026-12-26 11:51:49	2026-12-26 11:51:49	\N	\N	\N	2027-01-23 00:00:00	2027-01-23 00:00:00	2026-12-26 11:51:49	0	0	0	\N	\N	\N	18	3	2	1	0	\N	0	0
 \.
 
 
@@ -13123,17 +13123,17 @@ COPY public.review_files (review_file_id, review_id, submission_file_id) FROM st
 13	4	26
 14	4	27
 15	4	28
-16	6	35
-17	6	36
-18	6	37
-19	6	38
-20	6	39
-21	6	40
-22	8	55
-23	8	56
-24	8	57
-25	8	58
-26	8	59
+16	6	39
+17	6	40
+18	6	35
+19	6	36
+20	6	37
+21	6	38
+22	8	58
+23	8	59
+24	8	55
+25	8	56
+26	8	57
 27	9	82
 28	9	83
 29	12	87
@@ -13146,38 +13146,38 @@ COPY public.review_files (review_file_id, review_id, submission_file_id) FROM st
 36	14	88
 37	14	89
 38	15	95
-39	15	94
-40	15	93
+39	15	93
+40	15	94
 41	19	107
-42	19	106
-43	19	105
+42	19	105
+43	19	106
 44	19	104
 45	19	103
 46	19	102
-47	21	129
-48	21	128
+47	21	128
+48	21	129
 49	21	127
 50	21	126
 51	21	125
-52	22	129
-53	22	128
+52	22	128
+53	22	129
 54	22	127
 55	22	126
 56	22	125
-57	23	129
-58	23	128
+57	23	128
+58	23	129
 59	23	127
 60	23	126
 61	23	125
 62	24	141
-63	24	139
-64	24	140
+63	24	140
+64	24	139
 65	24	138
 66	24	137
 67	24	136
 68	25	141
-69	25	139
-70	25	140
+69	25	140
+70	25	139
 71	25	138
 72	25	137
 73	25	136
@@ -13296,25 +13296,25 @@ COPY public.review_round_files (review_round_file_id, submission_id, review_roun
 --
 
 COPY public.review_rounds (review_round_id, submission_id, stage_id, round, review_revision, status) FROM stdin;
-1	1	3	1	\N	4
-16	14	3	1	\N	4
 17	15	3	1	\N	6
+1	1	3	1	\N	4
 2	2	3	1	\N	7
 3	4	2	1	\N	4
+18	16	3	1	\N	8
 4	4	3	1	\N	4
 5	5	2	1	\N	4
-18	16	3	1	\N	8
 6	5	3	1	\N	4
 7	6	2	1	\N	14
+19	17	2	1	\N	7
 8	7	3	1	\N	4
 9	9	2	1	\N	6
-19	17	2	1	\N	7
 10	11	2	1	\N	4
 11	11	3	1	\N	4
 12	12	2	1	\N	8
 13	13	2	1	\N	4
 14	13	3	1	\N	4
 15	14	2	1	\N	4
+16	14	3	1	\N	4
 \.
 
 
@@ -13331,15 +13331,15 @@ COPY public.sales_rights (sales_rights_id, publication_format_id, type, row_sett
 --
 
 COPY public.scheduled_tasks (scheduled_task_id, class_name, last_run) FROM stdin;
-1	PKP\\task\\ReviewReminder	2026-12-25 12:02:33
-2	PKP\\task\\PublishSubmissions	2026-12-25 12:02:33
-3	PKP\\task\\StatisticsReport	2026-12-25 12:02:33
-4	PKP\\task\\RemoveUnvalidatedExpiredUsers	2026-12-25 12:02:33
-5	PKP\\task\\UpdateIPGeoDB	2026-12-25 12:02:33
-6	APP\\tasks\\UsageStatsLoader	2026-12-25 12:02:34
-7	PKP\\task\\EditorialReminders	2026-12-25 12:02:34
-8	PKP\\task\\ProcessQueueJobs	2026-12-25 12:02:34
-9	PKP\\task\\RemoveFailedJobs	2026-12-25 12:02:34
+1	PKP\\task\\ReviewReminder	2026-12-26 11:33:33
+2	PKP\\task\\PublishSubmissions	2026-12-26 11:33:33
+3	PKP\\task\\StatisticsReport	2026-12-26 11:33:33
+4	PKP\\task\\RemoveUnvalidatedExpiredUsers	2026-12-26 11:33:33
+5	PKP\\task\\UpdateIPGeoDB	2026-12-26 11:33:33
+6	APP\\tasks\\UsageStatsLoader	2026-12-26 11:33:34
+7	PKP\\task\\EditorialReminders	2026-12-26 11:33:34
+8	PKP\\task\\ProcessQueueJobs	2026-12-26 11:33:34
+9	PKP\\task\\RemoveFailedJobs	2026-12-26 11:33:34
 \.
 
 
@@ -13432,58 +13432,58 @@ COPY public.series_settings (series_setting_id, series_id, locale, setting_name,
 --
 
 COPY public.sessions (session_id, user_id, ip_address, user_agent, created, last_used, remember, data, domain) FROM stdin;
-sm59bsi511avgtr7qdrai45phc	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200671	1798200683	0	csrf|a:2:{s:9:"timestamp";i:1798200683;s:5:"token";s:32:"09a034fc68a066bb84f577c36e0b5fc7";}username|s:7:"dbarnes";	localhost
-i0kjgqrjcb0785j81k23r4ic43	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200345	1798200362	1	csrf|a:2:{s:9:"timestamp";i:1798200362;s:5:"token";s:32:"474959af2a493537147059ff4f339b09";}userId|i:3;username|s:7:"dbarnes";	localhost
-8ck9mgd3vqd8pn1hnqgm1scu84	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200168	1798200175	1	csrf|a:2:{s:9:"timestamp";i:1798200175;s:5:"token";s:32:"e4fcd34def63ddf7b354282c7623f88b";}userId|i:1;username|s:5:"admin";	localhost
-fd2g2hrlj869oev99h0hj3mrha	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200176	1798200180	1	csrf|a:2:{s:9:"timestamp";i:1798200180;s:5:"token";s:32:"3e99b62a53982f4fddfab2e12ab3f0eb";}userId|i:1;username|s:5:"admin";	localhost
-i9ecjj0cvo2almntf8rhil30p4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200190	1798200288	0	csrf|a:2:{s:9:"timestamp";i:1798200288;s:5:"token";s:32:"90f873ba2622a4f5ba9c61ef5e2833f2";}username|s:5:"admin";	localhost
-lipncc7s98rnu17soaq5jcg23t	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200180	1798200184	1	csrf|a:2:{s:9:"timestamp";i:1798200184;s:5:"token";s:32:"ee21559ae6388759dfc0984733898b4c";}userId|i:1;username|s:5:"admin";	localhost
-gguh7mpgbdvrv4gv11qnuidcpm	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200153	1798200168	1	csrf|a:2:{s:9:"timestamp";i:1798200168;s:5:"token";s:32:"7d964b3050d459356820919887c376cf";}userId|i:1;username|s:5:"admin";	localhost
-rdb4rv5rqqdi1j3ffqv9m6fqvo	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200311	1798200324	1	csrf|a:2:{s:9:"timestamp";i:1798200324;s:5:"token";s:32:"2919686a68f068933503c6f24bce4b5e";}userId|i:1;username|s:5:"admin";	localhost
-2383cs86jvn91c535qa34vjgk4	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200185	1798200188	1	csrf|a:2:{s:9:"timestamp";i:1798200188;s:5:"token";s:32:"02f803fa9182e9befa27e4cce532a73d";}userId|i:1;username|s:5:"admin";	localhost
-bjmviqtos9sknmtj3r56m5k4us	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200288	1798200292	0	csrf|a:2:{s:9:"timestamp";i:1798200292;s:5:"token";s:32:"6f1757283b0977d597d5ec00177b246b";}username|s:5:"rvaca";	localhost
-8rceegtq321b64v91mg39dkci6	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200326	1798200345	0	csrf|a:2:{s:9:"timestamp";i:1798200345;s:5:"token";s:32:"b44fea4c29ab5874cb6a50748e1af71a";}username|s:6:"aclark";	localhost
-jsrml7ifosb224541o5asmugk6	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200485	1798200510	0	csrf|a:2:{s:9:"timestamp";i:1798200510;s:5:"token";s:32:"5b1defae250c6f60168b70cbcc425873";}username|s:6:"bbeaty";	localhost
-quh56fkc61lmdgd11ktgkvg22g	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200364	1798200431	0	csrf|a:2:{s:9:"timestamp";i:1798200431;s:5:"token";s:32:"8492f98f575a8b11fe00a61711e90028";}username|s:7:"afinkel";	localhost
-vtccgtqk49n1l3lrn6p5kin3pd	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200294	1798200309	1	csrf|a:2:{s:9:"timestamp";i:1798200309;s:5:"token";s:32:"91ab104768f09f1f3965f6b1cd49554e";}userId|i:1;username|s:5:"admin";	localhost
-vg7eqru88peob839o4gc3g9mf8	21	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200453	1798200483	0	csrf|a:2:{s:9:"timestamp";i:1798200483;s:5:"token";s:32:"6a2c1c31506aa330b52e4c5b662524bd";}username|s:10:"bbarnetson";userId|i:21;	localhost
-o73ppglauknh55qhq97lrp1pbd	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200431	1798200451	1	csrf|a:2:{s:9:"timestamp";i:1798200451;s:5:"token";s:32:"f1c9075c305f86ed440a8827061b9770";}userId|i:3;username|s:7:"dbarnes";	localhost
-8p8gfrg93101hhfccto3guv7pt	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200510	1798200548	0	csrf|a:2:{s:9:"timestamp";i:1798200547;s:5:"token";s:32:"7e8581f4ec438ddcc92314e542c3ae87";}username|s:7:"dbarnes";	localhost
-63219vdrlr446k3qt888q2oukb	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200550	1798200585	0	csrf|a:2:{s:9:"timestamp";i:1798200585;s:5:"token";s:32:"cd4cc6120989abfc2572142b814ca9cc";}username|s:6:"callan";	localhost
-7dgjjaq7rhiv5f194g6su7er4q	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200585	1798200634	0	csrf|a:2:{s:9:"timestamp";i:1798200634;s:5:"token";s:32:"ec00c0491441d7e3aeaff322160af7fa";}username|s:7:"dbarnes";	localhost
-5e2n3h722pm58olkomjotl566g	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200635	1798200639	0	csrf|a:2:{s:9:"timestamp";i:1798200639;s:5:"token";s:32:"5ff43dd6eb725da9bcc02c87903fcb7c";}username|s:7:"dbarnes";	localhost
-9i556tl1aovqfdls63pqdq8eai	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200640	1798200643	0	csrf|a:2:{s:9:"timestamp";i:1798200643;s:5:"token";s:32:"41d51a591a46d94bf53a92a12c272da6";}username|s:7:"dbarnes";	localhost
-0tm9habca2gmtsqqdrnkt6ime8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200645	1798200671	0	csrf|a:2:{s:9:"timestamp";i:1798200671;s:5:"token";s:32:"0c8ec089092e6c1920f30e6e1c0aa0ec";}username|s:9:"dbernnard";	localhost
-7cfjalaa3oti2d9c12m8ielanv	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201035	1798201046	1	csrf|a:2:{s:9:"timestamp";i:1798201046;s:5:"token";s:32:"0c67a9c39844861be268a1cde97bdc19";}userId|i:3;username|s:7:"dbarnes";	localhost
-ntpj0gpi096h3o44pbqs2tj7ko	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200696	1798200727	0	csrf|a:2:{s:9:"timestamp";i:1798200727;s:5:"token";s:32:"ff99d1c953aad0de58f09f53cdb1ddec";}username|s:10:"dkennepohl";	localhost
-dqq64524fklii3vfq84a74v461	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201047	1798201075	0	csrf|a:2:{s:9:"timestamp";i:1798201075;s:5:"token";s:32:"8550d9159221c23b1528134cebe6edee";}username|s:7:"mdawson";	localhost
-n0ecg3elanqpm6cdtkmn1s1lo8	27	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200797	1798200851	0	csrf|a:2:{s:9:"timestamp";i:1798200852;s:5:"token";s:32:"221ca4b08997fec8460fd1f0082ae044";}username|s:7:"jbrower";userId|i:27;	localhost
-3ejun96cpp2afc0ekuhtr3hs2t	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200684	1798200690	0	csrf|a:2:{s:9:"timestamp";i:1798200690;s:5:"token";s:32:"947fbac9c908905ee3348161b4dfb67e";}username|s:6:"minoue";	localhost
-q529eaem1361gg7pnr2olgetmi	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200690	1798200694	1	csrf|a:2:{s:9:"timestamp";i:1798200694;s:5:"token";s:32:"69003308d8d9063a4b0cae14def178e5";}userId|i:3;username|s:7:"dbarnes";	localhost
-ctlj8gb7gqn6pua99ibc06v633	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200728	1798200747	1	csrf|a:2:{s:9:"timestamp";i:1798200747;s:5:"token";s:32:"d03b8e586e6fb004ade621ca563a1d1d";}userId|i:3;username|s:7:"dbarnes";	localhost
-mpuq0o8sm8t2r4vigracnbvrma	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200749	1798200753	1	csrf|a:2:{s:9:"timestamp";i:1798200754;s:5:"token";s:32:"e9141a686fe4e638c17a0eb1eaaf5437";}userId|i:3;username|s:7:"dbarnes";	localhost
-acv30grh06pu3jc6lqe6namsb7	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200894	1798200900	0	csrf|a:2:{s:9:"timestamp";i:1798200900;s:5:"token";s:32:"212a3906a834e3d78692ea91b185388b";}username|s:8:"agallego";	localhost
-a73f81j4p9p231qhdff9veu3jb	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200755	1798200787	0	csrf|a:2:{s:9:"timestamp";i:1798200787;s:5:"token";s:32:"0ac910df5ef77a64662f37796838caa2";}username|s:7:"fperini";	localhost
-6ne8548kgifr0ecdqnf671ck5p	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200787	1798200796	1	csrf|a:2:{s:9:"timestamp";i:1798200796;s:5:"token";s:32:"6384673f3e721405e691b04fb0ee24a3";}userId|i:3;username|s:7:"dbarnes";	localhost
-86eeodo88s59tohkm0fvku8107	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200900	1798200906	0	csrf|a:2:{s:9:"timestamp";i:1798200906;s:5:"token";s:32:"2e45c454f3c199bdea400a63f9511de6";}username|s:6:"gfavio";	localhost
-kpg6u5p2kpm2ae2jlpjcuamd4a	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200868	1798200893	0	csrf|a:2:{s:9:"timestamp";i:1798200893;s:5:"token";s:32:"17ea3b8ff8330f8affbe9d655a1b20e3";}username|s:7:"dbarnes";	localhost
-kvh83ikcd6dviuj3j524vspuc0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200853	1798200868	0	csrf|a:2:{s:9:"timestamp";i:1798200868;s:5:"token";s:32:"e6e0ed45a0fb7020a9ba72cb6474c5ec";}username|s:10:"jlockehart";	localhost
-7keptsgaf7ukm5pur2pspm9sop	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200907	1798200915	1	csrf|a:2:{s:9:"timestamp";i:1798200915;s:5:"token";s:32:"5146317ecd1f4a2a38b53934735dacf5";}userId|i:3;username|s:7:"dbarnes";	localhost
-vr1c5f1t0g9c404n04s8qdjp8l	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200938	1798200961	0	csrf|a:2:{s:9:"timestamp";i:1798200961;s:5:"token";s:32:"418c84c46994811fd255874e6d989a62";}username|s:7:"dbarnes";	localhost
-731ddh31j2qd6sglqso9u01i6o	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200917	1798200938	0	csrf|a:2:{s:9:"timestamp";i:1798200938;s:5:"token";s:32:"91dbdfab3fec2c0faa0b8d3bb9bb0cd4";}username|s:6:"lelder";	localhost
-5o8ke4nq9c0relhdirth93jd01	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200961	1798200967	0	csrf|a:2:{s:9:"timestamp";i:1798200967;s:5:"token";s:32:"84b64d312ba0f56784c0cfa72af6ea94";}username|s:7:"phudson";	localhost
-abq7efapvuscimltkf59d3a2bb	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200969	1798200989	0	csrf|a:2:{s:9:"timestamp";i:1798200989;s:5:"token";s:32:"d612a528f1c5b1fdc2fe41e62d4b3141";}username|s:5:"mally";	localhost
-ick3cr1ma86c5tdmv0iqemnt6s	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798200990	1798201021	0	csrf|a:2:{s:9:"timestamp";i:1798201021;s:5:"token";s:32:"4bcd99da0ba399a572a984734cb88282";}username|s:7:"dbarnes";	localhost
-1n1gs9dkacsstqcgqg2rrn5tqs	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201022	1798201028	0	csrf|a:2:{s:9:"timestamp";i:1798201028;s:5:"token";s:32:"b7aca215d9e6c499d5188f0307535b36";}username|s:8:"agallego";	localhost
-jgm912f9bjqrgn5loi5bmm82ik	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201028	1798201035	0	csrf|a:2:{s:9:"timestamp";i:1798201035;s:5:"token";s:32:"6dbf98f697bea0fb87a75b74f91e3170";}username|s:6:"gfavio";	localhost
-mvch4po0haqnabuur8cj73hb50	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201076	1798201143	1	csrf|a:2:{s:9:"timestamp";i:1798201143;s:5:"token";s:32:"530ebf00a8a4c11c0b354801f99d3252";}userId|i:3;username|s:7:"dbarnes";	localhost
-lpn0t4s5hpe51vl1hqbb9eurlq	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201276	1798201296	1	csrf|a:2:{s:9:"timestamp";i:1798201296;s:5:"token";s:32:"2f4a53f8ec1eb761442d94eca861d693";}userId|i:3;username|s:7:"dbarnes";	localhost
-lemoijjh3mf6q0gnid978eo048	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201173	1798201203	0	csrf|a:2:{s:9:"timestamp";i:1798201203;s:5:"token";s:32:"5a5dd6ee087c7c984e5efcd3fead09b7";}username|s:6:"mpower";	localhost
-0ccfhpgf5d5rkqtfiu26c8lkc1	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201144	1798201163	0	csrf|a:2:{s:9:"timestamp";i:1798201163;s:5:"token";s:32:"f52e43308366db15c31f5fa58432dbf7";}username|s:6:"mforan";	localhost
-k7ns2v6ej0qoa5gn0baovk2n10	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201228	1798201235	0	csrf|a:2:{s:9:"timestamp";i:1798201235;s:5:"token";s:32:"d600f7e3c37464cf02053f68ddfe5740";}username|s:8:"agallego";	localhost
-am2v0onil7qpnov71q3j2jupn5	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201164	1798201171	1	csrf|a:2:{s:9:"timestamp";i:1798201171;s:5:"token";s:32:"b168a51294a635a2bec14b3a5ff82bd5";}userId|i:3;username|s:7:"dbarnes";	localhost
-3nfl1gh5vsdrq8j585lto270l8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201203	1798201228	0	csrf|a:2:{s:9:"timestamp";i:1798201228;s:5:"token";s:32:"6d2b0aa4e50b6a76e198c5e0d7688483";}username|s:7:"dbarnes";	localhost
-o353ihidkil16f7daasqej83cp	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798201237	1798201276	0	csrf|a:2:{s:9:"timestamp";i:1798201276;s:5:"token";s:32:"a48326c90594cf1f6ab80f3d2772b2a0";}username|s:6:"msmith";	localhost
+3o3vgju5unt763lvc8c00bn2lq	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285341	1798285354	0	csrf|a:2:{s:9:"timestamp";i:1798285354;s:5:"token";s:32:"04164a9607347816b2df4b2f4beed082";}username|s:7:"dbarnes";	localhost
+12arl54a1u3imtekhcq1u53fpp	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285012	1798285028	1	csrf|a:2:{s:9:"timestamp";i:1798285029;s:5:"token";s:32:"12553fcca6aad20521af0ea2ebd1aa03";}userId|i:3;username|s:7:"dbarnes";	localhost
+l40snkkih331q111kivek0fu8c	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284829	1798284837	1	csrf|a:2:{s:9:"timestamp";i:1798284837;s:5:"token";s:32:"3c5f2214fa8f56480e438e3aade69111";}userId|i:1;username|s:5:"admin";	localhost
+c78ke94811nsa1tk3td4fh36vl	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284838	1798284842	1	csrf|a:2:{s:9:"timestamp";i:1798284842;s:5:"token";s:32:"bef3efe497bcf743892d5ce67eb7737d";}userId|i:1;username|s:5:"admin";	localhost
+50ec64u4vjdbjeconrvc6i1gpj	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284852	1798284953	0	csrf|a:2:{s:9:"timestamp";i:1798284953;s:5:"token";s:32:"c4e1cacc5f86eff199af8624b3d33eba";}username|s:5:"admin";	localhost
+mrjn82iisl0hpbesrkpep93ks2	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284842	1798284847	1	csrf|a:2:{s:9:"timestamp";i:1798284847;s:5:"token";s:32:"94ab6b42a935c678ba5dc0997a6b44f6";}userId|i:1;username|s:5:"admin";	localhost
+geuv7m7krgtmd1aulgktio6j20	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284813	1798284829	1	csrf|a:2:{s:9:"timestamp";i:1798284829;s:5:"token";s:32:"09212ced83fabd0cdf64e220ee9c66c6";}userId|i:1;username|s:5:"admin";	localhost
+5g5oetrqsr7omte8i5m9ragqs7	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284976	1798284990	1	csrf|a:2:{s:9:"timestamp";i:1798284990;s:5:"token";s:32:"d88ece7fcf8c7ea731373fffe761d864";}userId|i:1;username|s:5:"admin";	localhost
+dgk26qvh4q13el10nrsiudcues	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284847	1798284850	1	csrf|a:2:{s:9:"timestamp";i:1798284850;s:5:"token";s:32:"b8c665a043c6afcd55f52d6e8fa73d06";}userId|i:1;username|s:5:"admin";	localhost
+38hj18o7cak7m5drr00b9b0ql6	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284953	1798284957	0	csrf|a:2:{s:9:"timestamp";i:1798284957;s:5:"token";s:32:"43e92b0f050ede89e561e57239f10e2e";}username|s:5:"rvaca";	localhost
+c6f3g9f3nphq0fe561lfmj03g0	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284992	1798285011	0	csrf|a:2:{s:9:"timestamp";i:1798285011;s:5:"token";s:32:"d0abef1f6aeeaa998dedd5e914b209e4";}username|s:6:"aclark";	localhost
+or3mmimnhnks6t2akhjo4e65mc	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285154	1798285180	0	csrf|a:2:{s:9:"timestamp";i:1798285180;s:5:"token";s:32:"f1f3c7fc35accd1f13f783784274c0be";}username|s:6:"bbeaty";	localhost
+5cmvj43o11472gln0tp58s3spg	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285030	1798285098	0	csrf|a:2:{s:9:"timestamp";i:1798285098;s:5:"token";s:32:"4d214b76c97e1c08a228907a2a65addf";}username|s:7:"afinkel";	localhost
+88tmrppjccc17dql1la1eb1h0m	1	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798284959	1798284975	1	csrf|a:2:{s:9:"timestamp";i:1798284975;s:5:"token";s:32:"9cbc118c6c42167f8d987994becb9a2b";}userId|i:1;username|s:5:"admin";	localhost
+58s0u9vj16me9lm08ucrao5kd9	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285098	1798285120	1	csrf|a:2:{s:9:"timestamp";i:1798285119;s:5:"token";s:32:"dbcddb053b6b6bf4d3b273bf38078cef";}userId|i:3;username|s:7:"dbarnes";	localhost
+5fj3unfetmp393eov4r9vgqr12	21	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285122	1798285152	0	csrf|a:2:{s:9:"timestamp";i:1798285152;s:5:"token";s:32:"a08bf3a5ca51fe8ff6b7c91af44975f9";}username|s:10:"bbarnetson";userId|i:21;	localhost
+4l822506gmubkdgf5b6l86ij8u	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285180	1798285219	0	csrf|a:2:{s:9:"timestamp";i:1798285218;s:5:"token";s:32:"c167027cc5535fbae956db8dfc8dac99";}username|s:7:"dbarnes";	localhost
+imng6lm8d6gesvro0vql5dom0f	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285221	1798285256	0	csrf|a:2:{s:9:"timestamp";i:1798285256;s:5:"token";s:32:"4b07505262d15a3a8534a990bbf5aa8a";}username|s:6:"callan";	localhost
+lvipr7a2nnbgvlo2v4dfbpas8r	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285257	1798285305	0	csrf|a:2:{s:9:"timestamp";i:1798285305;s:5:"token";s:32:"ced3d0811d7f343999455cf28c20e504";}username|s:7:"dbarnes";	localhost
+0ch1sa48dabjqeatufj1kuj22p	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285306	1798285310	0	csrf|a:2:{s:9:"timestamp";i:1798285310;s:5:"token";s:32:"91176796a0e997b4afdcce6848d6ec71";}username|s:7:"dbarnes";	localhost
+h2rd1s4so1ns66dnl87nli3far	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285310	1798285314	0	csrf|a:2:{s:9:"timestamp";i:1798285314;s:5:"token";s:32:"4e9bfdee7553a08a5c8beb1f7ed9feb8";}username|s:7:"dbarnes";	localhost
+8aeadup96jk43hpdcku38b9l1b	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285316	1798285341	0	csrf|a:2:{s:9:"timestamp";i:1798285341;s:5:"token";s:32:"2cd7c84463e7b6705f9687394b34a8dd";}username|s:9:"dbernnard";	localhost
+vl0d2j1ul1ks91f55kdh6j2v66	27	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285469	1798285524	0	csrf|a:2:{s:9:"timestamp";i:1798285524;s:5:"token";s:32:"5ef0b06274a4cc6e06f67b5677ca10f8";}username|s:7:"jbrower";userId|i:27;	localhost
+0kkaf1h8f04mb7imu83ga37lr7	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285366	1798285399	0	csrf|a:2:{s:9:"timestamp";i:1798285399;s:5:"token";s:32:"b3dbc759e0b411570811f0cf7139faf8";}username|s:10:"dkennepohl";	localhost
+49uhuun09h0pb1tpqa3opi0eat	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285354	1798285360	0	csrf|a:2:{s:9:"timestamp";i:1798285360;s:5:"token";s:32:"e60f86ec4914cd54027c106a62d726cc";}username|s:6:"minoue";	localhost
+5jdmo1ngfu3l8up9d764l31vas	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285361	1798285365	1	csrf|a:2:{s:9:"timestamp";i:1798285365;s:5:"token";s:32:"8a3b8d0963c0743035283f10e23e3cca";}userId|i:3;username|s:7:"dbarnes";	localhost
+t0ebsj2hmqjuniml98p5pj0nn9	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285399	1798285419	1	csrf|a:2:{s:9:"timestamp";i:1798285419;s:5:"token";s:32:"d910a6e84c447f322070f7b7f00f31cb";}userId|i:3;username|s:7:"dbarnes";	localhost
+asm2ouqgulpfkf7eh7v1di77q2	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285574	1798285581	0	csrf|a:2:{s:9:"timestamp";i:1798285581;s:5:"token";s:32:"cd35d9378282cfa0a58facbc3b57b8e9";}username|s:6:"gfavio";	localhost
+ekaoeao4h70rbklj0rdj4d2hoi	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285421	1798285426	1	csrf|a:2:{s:9:"timestamp";i:1798285426;s:5:"token";s:32:"4c4362c71628f6eaec01743d2b03f57e";}userId|i:3;username|s:7:"dbarnes";	localhost
+gfe5q8ch41jn2vjkpdsho2dan8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285567	1798285573	0	csrf|a:2:{s:9:"timestamp";i:1798285573;s:5:"token";s:32:"3a81ddfca71cb5f4a5eb557057b328a2";}username|s:8:"agallego";	localhost
+n1qkmbno3vcgjfa89jbqc8asnd	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285459	1798285468	1	csrf|a:2:{s:9:"timestamp";i:1798285468;s:5:"token";s:32:"01c49aeb1a39c51c96d320403b5cf3fd";}userId|i:3;username|s:7:"dbarnes";	localhost
+jfnje46iajiu4i3or9c1c2qppv	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285428	1798285459	0	csrf|a:2:{s:9:"timestamp";i:1798285459;s:5:"token";s:32:"01431ea3135ac878c7b7ada302b071bb";}username|s:7:"fperini";	localhost
+2611t0b8l9fl9gbbo2ou2gotmv	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285540	1798285566	0	csrf|a:2:{s:9:"timestamp";i:1798285566;s:5:"token";s:32:"7b6c7129b2d157dcf4d7a83267e2b91e";}username|s:7:"dbarnes";	localhost
+7475kn33aea4ul1dne9smls85i	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285526	1798285540	0	csrf|a:2:{s:9:"timestamp";i:1798285540;s:5:"token";s:32:"f6283e5aa5e967bb26dfe1ddbb1e8f83";}username|s:10:"jlockehart";	localhost
+n828tfr8q4et3ju4r8td7c2m27	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285592	1798285614	0	csrf|a:2:{s:9:"timestamp";i:1798285614;s:5:"token";s:32:"0ecff6c2edb95544285fd426d9fa5430";}username|s:6:"lelder";	localhost
+0o0bntlcac0s2bt04bhamrt05i	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285581	1798285591	1	csrf|a:2:{s:9:"timestamp";i:1798285591;s:5:"token";s:32:"a834ba6775ad34982b3ebae92ef1e4d2";}userId|i:3;username|s:7:"dbarnes";	localhost
+ci8c7m5drr862qs9r4ct5f2i3f	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285614	1798285639	0	csrf|a:2:{s:9:"timestamp";i:1798285639;s:5:"token";s:32:"422b8e138036f1c3ab400f7a417525e6";}username|s:7:"dbarnes";	localhost
+nsspoponpsjmqampokaepf6d0r	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285639	1798285646	0	csrf|a:2:{s:9:"timestamp";i:1798285646;s:5:"token";s:32:"7cfc65d940a61c25f9f73f1b169ce716";}username|s:7:"phudson";	localhost
+6irca0ve601rcbvthdfgbpqa07	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285648	1798285669	0	csrf|a:2:{s:9:"timestamp";i:1798285668;s:5:"token";s:32:"9d1c9eb183fd9a0033c1d71d684d7ace";}username|s:5:"mally";	localhost
+tlg9uchk26jlrf7ecm05pj43b4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285669	1798285702	0	csrf|a:2:{s:9:"timestamp";i:1798285702;s:5:"token";s:32:"5039a2e7c9124179fcc0ce2aaca0a2be";}username|s:7:"dbarnes";	localhost
+uhfjpaiks54o9ulcpl3fkbqbl8	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285702	1798285709	0	csrf|a:2:{s:9:"timestamp";i:1798285709;s:5:"token";s:32:"6bd538eb61cd55ab24ad5a536277b011";}username|s:8:"agallego";	localhost
+508gb7gkr6sedefe0bhjavdfj4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285709	1798285716	0	csrf|a:2:{s:9:"timestamp";i:1798285716;s:5:"token";s:32:"073badd96ee01707d5cb277896f65880";}username|s:6:"gfavio";	localhost
+kgl2rbukmdt067vp01leh4fdet	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285717	1798285727	1	csrf|a:2:{s:9:"timestamp";i:1798285727;s:5:"token";s:32:"d1f2e207b3e51d67b6a0e169791e2a77";}userId|i:3;username|s:7:"dbarnes";	localhost
+knggjfauhvevsksu5epmeceupl	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285729	1798285757	0	csrf|a:2:{s:9:"timestamp";i:1798285757;s:5:"token";s:32:"02ebe9aca48db17540a4bf1a544bfee6";}username|s:7:"mdawson";	localhost
+ui2rj188en72dvpsg1nujj8pbo	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285826	1798285845	0	csrf|a:2:{s:9:"timestamp";i:1798285845;s:5:"token";s:32:"d199b2a34dcd80f5412b229c411012cf";}username|s:6:"mforan";	localhost
+5o3ii6gqad1cdki4jnurg40cn1	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285758	1798285825	1	csrf|a:2:{s:9:"timestamp";i:1798285825;s:5:"token";s:32:"fc10c40db8b699f8c78e0721f098b8ed";}userId|i:3;username|s:7:"dbarnes";	localhost
+hli77khlnsel1hf2dlk1pgmdn9	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285846	1798285853	1	csrf|a:2:{s:9:"timestamp";i:1798285853;s:5:"token";s:32:"0ac02e2235565f5f1e69c2c97d3a70ca";}userId|i:3;username|s:7:"dbarnes";	localhost
+ikmia3jqnmddri8cec3sf0qh3g	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285918	1798285957	0	csrf|a:2:{s:9:"timestamp";i:1798285957;s:5:"token";s:32:"f7c70f76e8e0ae556522253f60d0926b";}username|s:6:"msmith";	localhost
+rtce85dei983g9n2v43fga5ldr	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285855	1798285885	0	csrf|a:2:{s:9:"timestamp";i:1798285885;s:5:"token";s:32:"6316d008d3fbeedc2f464376678d2584";}username|s:6:"mpower";	localhost
+8gs1rje1j671gegr5ne0j4juqu	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285910	1798285916	0	csrf|a:2:{s:9:"timestamp";i:1798285916;s:5:"token";s:32:"da331439241210985e7fe8d14e016218";}username|s:8:"agallego";	localhost
+4bg362l9v5m6bjr13tipqs1cr4	\N	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285885	1798285910	0	csrf|a:2:{s:9:"timestamp";i:1798285910;s:5:"token";s:32:"24be46b3742f4a08b7e6dd26458c95b2";}username|s:7:"dbarnes";	localhost
+oos9jj3atjjikeeh366e9qdb8n	3	127.0.0.1	Mozilla/5.0 (X11; Linux x86_64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/157.0.0.0 Safari/537.36	1798285957	1798285977	1	csrf|a:2:{s:9:"timestamp";i:1798285977;s:5:"token";s:32:"e3e13c2b5280d8afd781eee22fa0248b";}userId|i:3;username|s:7:"dbarnes";	localhost
 \.
 
 
@@ -13512,7 +13512,7 @@ COPY public.site_settings (site_setting_id, setting_name, locale, setting_value)
 9	isSushiApiPublic		1
 10	disableSharedReviewerStatistics		0
 11	themePluginPath		default
-12	uniqueSiteId		B110C291-2F37-483A-80D8-086B51C72514
+12	uniqueSiteId		E3E0E091-7AA4-4EF2-92CF-AAD3611493D7
 \.
 
 
@@ -13537,41 +13537,41 @@ COPY public.spotlights (spotlight_id, assoc_type, assoc_id, press_id) FROM stdin
 --
 
 COPY public.stage_assignments (stage_assignment_id, submission_id, user_group_id, user_id, date_assigned, recommend_only, can_change_metadata) FROM stdin;
-2	1	5	4	2026-12-25 12:05:44	0	1
-1	1	13	19	2026-12-25 12:05:44	0	0
-3	1	6	14	2026-12-25 12:06:02	0	0
-25	11	13	28	2026-12-25 12:14:27	0	0
-4	2	13	20	2026-12-25 12:07:09	0	0
-26	12	13	29	2026-12-25 12:15:37	0	0
-5	3	13	21	2026-12-25 12:08:03	0	0
-7	4	3	3	2026-12-25 12:08:29	0	1
-27	13	13	30	2026-12-25 12:16:29	0	0
-6	4	13	22	2026-12-25 12:08:29	0	0
-8	4	6	13	2026-12-25 12:08:57	0	0
-9	4	10	15	2026-12-25 12:09:04	0	0
-29	14	3	3	2026-12-25 12:17:55	0	1
-10	5	13	23	2026-12-25 12:09:44	0	0
-11	5	6	14	2026-12-25 12:10:13	0	0
-12	5	10	16	2026-12-25 12:10:20	0	0
-13	5	12	17	2026-12-25 12:10:23	0	0
-15	6	5	4	2026-12-25 12:11:10	0	1
-28	14	13	31	2026-12-25 12:17:55	0	0
-30	14	6	13	2026-12-25 12:18:25	0	0
-31	14	10	15	2026-12-25 12:18:32	0	0
-14	6	13	24	2026-12-25 12:11:10	0	0
-16	6	3	3	2026-12-25 12:11:20	0	1
-17	6	5	6	2026-12-25 12:11:22	1	1
-19	7	3	3	2026-12-25 12:12:07	0	1
-32	14	12	18	2026-12-25 12:18:35	0	0
-18	7	13	25	2026-12-25 12:12:07	0	0
-20	7	6	13	2026-12-25 12:12:27	0	0
-21	8	3	3	2026-12-25 12:12:32	0	1
-23	9	5	4	2026-12-25 12:13:06	0	1
-33	15	13	32	2026-12-25 12:19:23	0	0
-22	9	13	26	2026-12-25 12:13:06	0	0
-34	16	13	33	2026-12-25 12:20:02	0	0
-24	10	13	27	2026-12-25 12:14:11	0	0
-35	17	13	34	2026-12-25 12:21:15	0	0
+2	1	5	4	2026-12-26 11:36:51	0	1
+1	1	13	19	2026-12-26 11:36:51	0	0
+3	1	6	14	2026-12-26 11:37:08	0	0
+25	11	13	28	2026-12-26 11:45:39	0	0
+4	2	13	20	2026-12-26 11:38:16	0	0
+26	12	13	29	2026-12-26 11:46:53	0	0
+5	3	13	21	2026-12-26 11:39:12	0	0
+7	4	3	3	2026-12-26 11:39:39	0	1
+6	4	13	22	2026-12-26 11:39:39	0	0
+8	4	6	13	2026-12-26 11:40:07	0	0
+9	4	10	15	2026-12-26 11:40:14	0	0
+27	13	13	30	2026-12-26 11:47:48	0	0
+29	14	3	3	2026-12-26 11:49:17	0	1
+10	5	13	23	2026-12-26 11:40:56	0	0
+11	5	6	14	2026-12-26 11:41:25	0	0
+12	5	10	16	2026-12-26 11:41:31	0	0
+13	5	12	17	2026-12-26 11:41:34	0	0
+15	6	5	4	2026-12-26 11:42:20	0	1
+28	14	13	31	2026-12-26 11:49:17	0	0
+30	14	6	13	2026-12-26 11:49:47	0	0
+14	6	13	24	2026-12-26 11:42:20	0	0
+16	6	3	3	2026-12-26 11:42:30	0	1
+17	6	5	6	2026-12-26 11:42:33	1	1
+19	7	3	3	2026-12-26 11:43:18	0	1
+31	14	10	15	2026-12-26 11:49:54	0	0
+32	14	12	18	2026-12-26 11:49:58	0	0
+18	7	13	25	2026-12-26 11:43:18	0	0
+20	7	6	13	2026-12-26 11:43:39	0	0
+21	8	3	3	2026-12-26 11:43:44	0	1
+23	9	5	4	2026-12-26 11:44:18	0	1
+33	15	13	32	2026-12-26 11:50:45	0	0
+22	9	13	26	2026-12-26 11:44:18	0	0
+24	10	13	27	2026-12-26 11:45:23	0	0
+34	16	13	33	2026-12-26 11:51:24	0	0
+35	17	13	34	2026-12-26 11:52:36	0	0
 \.
 
 
@@ -14493,12 +14493,12 @@ COPY public.submission_chapters (chapter_id, primary_contact_id, publication_id,
 --
 
 COPY public.submission_comments (comment_id, comment_type, role_id, submission_id, assoc_id, author_id, comment_title, comments, date_posted, date_modified, viewable) FROM stdin;
-1	1	4096	11	10	10		<p>I recommend that the author revise this submission.</p>	2026-12-25 12:14:59	\N	1
-2	1	4096	11	11	12		<p>I recommend that the author resubmit this submission.</p>	2026-12-25 12:15:06	\N	1
-3	1	4096	12	13	8		<p>I recommend declining this submission.</p>	2026-12-25 12:16:07	\N	1
-4	1	4096	13	16	10		<p>I recommend requiring revisions.</p>	2026-12-25 12:17:08	\N	1
-5	1	4096	13	18	12		<p>I recommend resubmitting.</p>	2026-12-25 12:17:15	\N	1
-6	1	4096	16	21	10		<p>I recommend that the author revise this submission.</p>	2026-12-25 12:20:35	\N	1
+1	1	4096	11	10	10		<p>I recommend that the author revise this submission.</p>	2026-12-26 11:46:13	\N	1
+2	1	4096	11	11	12		<p>I recommend that the author resubmit this submission.</p>	2026-12-26 11:46:20	\N	1
+3	1	4096	12	13	8		<p>I recommend declining this submission.</p>	2026-12-26 11:47:26	\N	1
+4	1	4096	13	16	10		<p>I recommend requiring revisions.</p>	2026-12-26 11:48:29	\N	1
+5	1	4096	13	18	12		<p>I recommend resubmitting.</p>	2026-12-26 11:48:36	\N	1
+6	1	4096	16	21	10		<p>I recommend that the author revise this submission.</p>	2026-12-26 11:51:56	\N	1
 \.
 
 
@@ -14510,8 +14510,8 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 1	1	1
 2	2	2
 3	3	3
-4	4	2
-5	5	3
+4	4	3
+5	5	2
 6	6	1
 7	7	4
 8	8	5
@@ -14519,8 +14519,8 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 10	10	7
 12	12	7
 13	13	6
-14	14	5
-15	15	4
+14	14	4
+15	15	5
 16	16	9
 17	17	10
 18	18	11
@@ -14530,10 +14530,10 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 22	22	15
 23	23	16
 24	24	17
-25	25	17
-26	26	16
-27	27	14
-28	28	15
+25	25	16
+26	26	17
+27	27	15
+28	28	14
 29	29	18
 30	30	19
 31	31	20
@@ -14544,15 +14544,15 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 36	36	21
 37	37	22
 38	38	20
-39	39	19
-40	40	18
+39	39	18
+40	40	19
 41	41	23
 42	42	24
 43	43	25
 44	44	26
 45	45	27
-46	46	26
-47	47	27
+46	46	27
+47	47	26
 48	48	25
 49	49	24
 50	50	28
@@ -14560,22 +14560,22 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 52	52	30
 53	53	31
 54	54	32
-55	55	32
-56	56	31
+55	55	31
+56	56	32
 57	57	30
-58	58	28
-59	59	29
+58	58	29
+59	59	28
 60	60	33
 61	61	34
 62	62	35
 63	63	36
 64	64	37
 65	65	38
-66	66	37
-67	67	38
+66	66	38
+67	67	37
 68	68	36
-69	69	35
-70	70	34
+69	69	34
+70	70	35
 71	71	39
 72	72	40
 73	73	41
@@ -14593,13 +14593,13 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 85	85	51
 86	86	52
 87	87	52
-88	88	50
-89	89	51
+88	88	51
+89	89	50
 90	90	53
 91	91	54
 92	92	55
-93	93	55
-94	94	54
+93	93	54
+94	94	55
 95	95	53
 96	96	56
 97	97	57
@@ -14609,15 +14609,15 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 101	101	61
 102	102	61
 103	103	60
-104	104	58
-105	105	59
-106	106	57
+104	104	59
+105	105	57
+106	106	58
 107	107	56
 108	108	61
 109	109	60
 110	110	59
-111	111	58
-112	112	57
+111	111	57
+112	112	58
 113	113	56
 114	114	62
 115	115	63
@@ -14633,8 +14633,8 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 125	125	69
 126	126	68
 127	127	67
-128	128	66
-129	129	65
+128	128	65
+129	129	66
 130	130	70
 131	131	71
 132	132	72
@@ -14643,9 +14643,9 @@ COPY public.submission_file_revisions (revision_id, submission_file_id, file_id)
 135	135	75
 136	136	75
 137	137	74
-138	138	73
-139	139	71
-140	140	72
+138	138	72
+139	139	73
+140	140	71
 141	141	70
 \.
 
@@ -14661,10 +14661,10 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 4	1		chapterId	1
 5	2		chapterId	2
 6	3		chapterId	3
-7	4	en	name	chapter2.pdf
-8	4		chapterId	2
-9	5	en	name	chapter3.pdf
-10	5		chapterId	3
+7	4	en	name	chapter3.pdf
+8	4		chapterId	3
+9	5	en	name	chapter2.pdf
+10	5		chapterId	2
 11	6	en	name	chapter1.pdf
 12	6		chapterId	1
 13	7	en	name	chapter1.pdf
@@ -14680,10 +14680,10 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 23	12		chapterId	7
 24	13	en	name	chapter3.pdf
 25	13		chapterId	6
-26	14	en	name	chapter2.pdf
-27	14		chapterId	5
-28	15	en	name	chapter1.pdf
-29	15		chapterId	4
+26	14	en	name	chapter1.pdf
+27	14		chapterId	4
+28	15	en	name	chapter2.pdf
+29	15		chapterId	5
 30	16	en	name	chapter1.pdf
 31	17	en	name	chapter2.pdf
 32	18	en	name	chapter3.pdf
@@ -14702,14 +14702,14 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 45	21		chapterId	14
 46	22		chapterId	15
 47	23		chapterId	16
-48	25	en	name	intro.pdf
-49	25		chapterId	13
-50	26	en	name	chapter3.pdf
-51	26		chapterId	16
-52	27	en	name	chapter1.pdf
-53	27		chapterId	14
-54	28	en	name	chapter2.pdf
-55	28		chapterId	15
+48	25	en	name	chapter3.pdf
+49	25		chapterId	16
+50	26	en	name	intro.pdf
+51	26		chapterId	13
+52	27	en	name	chapter2.pdf
+53	27		chapterId	15
+54	28	en	name	chapter1.pdf
+55	28		chapterId	14
 56	29	en	name	prologue.pdf
 57	30	en	name	chapter1.pdf
 58	31	en	name	chapter2.pdf
@@ -14730,10 +14730,10 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 73	37		chapterId	21
 74	38	en	name	chapter2.pdf
 75	38		chapterId	19
-76	39	en	name	chapter1.pdf
-77	39		chapterId	18
-78	40	en	name	prologue.pdf
-79	40		chapterId	17
+76	39	en	name	prologue.pdf
+77	39		chapterId	17
+78	40	en	name	chapter1.pdf
+79	40		chapterId	18
 85	45	en	name	chapter4.pdf
 80	41	en	name	epilogue.pdf
 81	41		chapterId	22
@@ -14743,10 +14743,10 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 87	43		chapterId	24
 88	44		chapterId	25
 89	45		chapterId	26
-90	46	en	name	chapter3.pdf
-91	46		chapterId	25
-92	47	en	name	chapter4.pdf
-93	47		chapterId	26
+90	46	en	name	chapter4.pdf
+91	46		chapterId	26
+92	47	en	name	chapter3.pdf
+93	47		chapterId	25
 94	48	en	name	chapter2.pdf
 95	48		chapterId	24
 96	49	en	name	chapter1.pdf
@@ -14761,16 +14761,16 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 105	52		chapterId	29
 106	53		chapterId	30
 107	54		chapterId	31
-108	55	en	name	chapter4.pdf
-109	55		chapterId	31
-110	56	en	name	chapter3.pdf
-111	56		chapterId	30
+108	55	en	name	chapter3.pdf
+109	55		chapterId	30
+110	56	en	name	chapter4.pdf
+111	56		chapterId	31
 112	57	en	name	chapter2.pdf
 113	57		chapterId	29
-114	58	en	name	intro.pdf
-115	58		chapterId	27
-116	59	en	name	chapter1.pdf
-117	59		chapterId	28
+114	58	en	name	chapter1.pdf
+115	58		chapterId	28
+116	59	en	name	intro.pdf
+117	59		chapterId	27
 118	60	en	name	note.pdf
 119	61	en	name	chapter1.pdf
 120	62	en	name	chapter2.pdf
@@ -14782,16 +14782,16 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 126	63		chapterId	34
 127	64		chapterId	35
 128	65		chapterId	36
-129	66	en	name	chapter4.pdf
-130	66		chapterId	35
-131	67	en	name	chapter5.pdf
-132	67		chapterId	36
+129	66	en	name	chapter5.pdf
+130	66		chapterId	36
+131	67	en	name	chapter4.pdf
+132	67		chapterId	35
 133	68	en	name	chapter3.pdf
 134	68		chapterId	34
-135	69	en	name	chapter2.pdf
-136	69		chapterId	33
-137	70	en	name	chapter1.pdf
-138	70		chapterId	32
+135	69	en	name	chapter1.pdf
+136	69		chapterId	32
+137	70	en	name	chapter2.pdf
+138	70		chapterId	33
 139	71	en	name	intro.pdf
 140	72	en	name	chapter1.pdf
 141	73	en	name	chapter2.pdf
@@ -14826,20 +14826,20 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 170	86		chapterId	50
 171	87	en	name	chapter3.pdf
 172	87		chapterId	50
-173	88	en	name	chapter1.pdf
-174	88		chapterId	48
-175	89	en	name	chapter2.pdf
-176	89		chapterId	49
+173	88	en	name	chapter2.pdf
+174	88		chapterId	49
+175	89	en	name	chapter1.pdf
+176	89		chapterId	48
 177	90	en	name	chapter1.pdf
 178	91	en	name	chapter2.pdf
 179	92	en	name	chapter3.pdf
 180	90		chapterId	51
 181	91		chapterId	52
 182	92		chapterId	53
-183	93	en	name	chapter3.pdf
-184	93		chapterId	53
-185	94	en	name	chapter2.pdf
-186	94		chapterId	52
+183	93	en	name	chapter2.pdf
+184	93		chapterId	52
+185	94	en	name	chapter3.pdf
+186	94		chapterId	53
 187	95	en	name	chapter1.pdf
 188	95		chapterId	51
 189	96	en	name	chapter1.pdf
@@ -14854,12 +14854,12 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 199	99		chapterId	57
 200	102	en	name	The Canadian Nutrient File: Nutrient Val.pdf
 201	103	en	name	Segmentation of Vascular Ultrasound Imag.pdf
-202	104	en	name	chapter3.pdf
-203	104		chapterId	56
-204	105	en	name	chapter4.pdf
-205	105		chapterId	57
-206	106	en	name	chapter2.pdf
-207	106		chapterId	55
+202	104	en	name	chapter4.pdf
+203	104		chapterId	57
+204	105	en	name	chapter2.pdf
+205	105		chapterId	55
+206	106	en	name	chapter3.pdf
+207	106		chapterId	56
 208	107	en	name	chapter1.pdf
 209	107		chapterId	54
 211	109	en	name	Segmentation of Vascular Ultrasound Imag.pdf
@@ -14867,11 +14867,11 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 218	113	en	name	chapter1.pdf
 219	113		chapterId	54
 210	108	en	name	The Canadian Nutrient File: Nutrient Val.pdf
-216	112	en	name	chapter2.pdf
-217	112		chapterId	55
+214	111	en	name	chapter2.pdf
+215	111		chapterId	55
 220	114	en	name	chapter1.pdf
-214	111	en	name	chapter3.pdf
-215	111		chapterId	56
+216	112	en	name	chapter3.pdf
+217	112		chapterId	56
 221	115	en	name	chapter2.pdf
 212	110	en	name	chapter4.pdf
 213	110		chapterId	57
@@ -14900,10 +14900,10 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 245	126		chapterId	64
 246	127	en	name	cases.pdf
 247	127		chapterId	63
-248	128	en	name	preface.pdf
-249	128		chapterId	62
-250	129	en	name	foreward.pdf
-251	129		chapterId	61
+248	128	en	name	foreward.pdf
+249	128		chapterId	61
+250	129	en	name	preface.pdf
+251	129		chapterId	62
 252	130	en	name	preface.pdf
 253	131	en	name	introduction.pdf
 254	132	en	name	chapter1.pdf
@@ -14920,12 +14920,12 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 265	136		chapterId	71
 266	137	en	name	chapter3.pdf
 267	137		chapterId	70
-268	138	en	name	chapter2.pdf
-269	138		chapterId	69
-270	139	en	name	introduction.pdf
-271	139		chapterId	67
-272	140	en	name	chapter1.pdf
-273	140		chapterId	68
+268	138	en	name	chapter1.pdf
+269	138		chapterId	68
+270	139	en	name	chapter2.pdf
+271	139		chapterId	69
+272	140	en	name	introduction.pdf
+273	140		chapterId	67
 274	141	en	name	preface.pdf
 275	141		chapterId	66
 \.
@@ -14936,146 +14936,146 @@ COPY public.submission_file_settings (submission_file_setting_id, submission_fil
 --
 
 COPY public.submission_files (submission_file_id, submission_id, file_id, source_submission_file_id, genre_id, file_stage, direct_sales_price, sales_type, viewable, created_at, updated_at, uploader_user_id, assoc_type, assoc_id, doi_id) FROM stdin;
-1	1	1	\N	3	2	\N	\N	\N	2026-12-25 12:05:30	2026-12-25 12:05:30	19	\N	\N	\N
-2	1	2	\N	3	2	\N	\N	\N	2026-12-25 12:05:31	2026-12-25 12:05:31	19	\N	\N	\N
-3	1	3	\N	3	2	\N	\N	\N	2026-12-25 12:05:31	2026-12-25 12:05:32	19	\N	\N	\N
-4	1	2	2	3	4	\N	\N	\N	2026-12-25 12:05:50	2026-12-25 12:05:50	19	523	1	\N
-5	1	3	3	3	4	\N	\N	\N	2026-12-25 12:05:50	2026-12-25 12:05:50	19	523	1	\N
-6	1	1	1	3	4	\N	\N	\N	2026-12-25 12:05:50	2026-12-25 12:05:50	19	523	1	\N
-7	2	4	\N	3	2	\N	\N	\N	2026-12-25 12:06:16	2026-12-25 12:06:16	20	\N	\N	\N
-8	2	5	\N	3	2	\N	\N	\N	2026-12-25 12:06:17	2026-12-25 12:06:17	20	\N	\N	\N
-9	2	6	\N	3	2	\N	\N	\N	2026-12-25 12:06:18	2026-12-25 12:06:18	20	\N	\N	\N
-10	2	7	\N	3	2	\N	\N	\N	2026-12-25 12:06:19	2026-12-25 12:06:19	20	\N	\N	\N
-12	2	7	10	3	4	\N	\N	\N	2026-12-25 12:07:18	2026-12-25 12:07:18	20	523	2	\N
-13	2	6	9	3	4	\N	\N	\N	2026-12-25 12:07:18	2026-12-25 12:07:18	20	523	2	\N
-14	2	5	8	3	4	\N	\N	\N	2026-12-25 12:07:18	2026-12-25 12:07:18	20	523	2	\N
-15	2	4	7	3	4	\N	\N	\N	2026-12-25 12:07:18	2026-12-25 12:07:18	20	523	2	\N
-16	3	9	\N	3	2	\N	\N	\N	2026-12-25 12:07:37	2026-12-25 12:07:37	21	\N	\N	\N
-17	3	10	\N	3	2	\N	\N	\N	2026-12-25 12:07:38	2026-12-25 12:07:38	21	\N	\N	\N
-18	3	11	\N	3	2	\N	\N	\N	2026-12-25 12:07:38	2026-12-25 12:07:39	21	\N	\N	\N
-19	3	12	\N	3	2	\N	\N	\N	2026-12-25 12:07:39	2026-12-25 12:07:39	21	\N	\N	\N
-20	3	13	\N	3	2	\N	\N	\N	2026-12-25 12:07:40	2026-12-25 12:07:40	21	\N	\N	\N
-21	4	14	\N	3	2	\N	\N	\N	2026-12-25 12:08:09	2026-12-25 12:08:09	22	\N	\N	\N
-22	4	15	\N	3	2	\N	\N	\N	2026-12-25 12:08:09	2026-12-25 12:08:10	22	\N	\N	\N
-23	4	16	\N	3	2	\N	\N	\N	2026-12-25 12:08:10	2026-12-25 12:08:10	22	\N	\N	\N
-24	4	17	\N	3	2	\N	\N	\N	2026-12-25 12:08:11	2026-12-25 12:08:11	22	\N	\N	\N
-25	4	17	24	3	19	\N	\N	\N	2026-12-25 12:08:36	2026-12-25 12:08:36	22	523	3	\N
-26	4	16	23	3	19	\N	\N	\N	2026-12-25 12:08:36	2026-12-25 12:08:36	22	523	3	\N
-27	4	14	21	3	19	\N	\N	\N	2026-12-25 12:08:36	2026-12-25 12:08:36	22	523	3	\N
-28	4	15	22	3	19	\N	\N	\N	2026-12-25 12:08:36	2026-12-25 12:08:36	22	523	3	\N
-29	5	18	\N	3	2	\N	\N	\N	2026-12-25 12:09:13	2026-12-25 12:09:14	23	\N	\N	\N
-30	5	19	\N	3	2	\N	\N	\N	2026-12-25 12:09:14	2026-12-25 12:09:14	23	\N	\N	\N
-31	5	20	\N	3	2	\N	\N	\N	2026-12-25 12:09:15	2026-12-25 12:09:15	23	\N	\N	\N
-32	5	21	\N	3	2	\N	\N	\N	2026-12-25 12:09:16	2026-12-25 12:09:16	23	\N	\N	\N
-33	5	22	\N	3	2	\N	\N	\N	2026-12-25 12:09:16	2026-12-25 12:09:16	23	\N	\N	\N
-34	5	23	\N	3	2	\N	\N	\N	2026-12-25 12:09:17	2026-12-25 12:09:17	23	\N	\N	\N
-35	5	23	34	3	19	\N	\N	\N	2026-12-25 12:09:51	2026-12-25 12:09:51	23	523	5	\N
-36	5	21	32	3	19	\N	\N	\N	2026-12-25 12:09:51	2026-12-25 12:09:51	23	523	5	\N
-37	5	22	33	3	19	\N	\N	\N	2026-12-25 12:09:51	2026-12-25 12:09:51	23	523	5	\N
-38	5	20	31	3	19	\N	\N	\N	2026-12-25 12:09:51	2026-12-25 12:09:51	23	523	5	\N
-39	5	19	30	3	19	\N	\N	\N	2026-12-25 12:09:51	2026-12-25 12:09:51	23	523	5	\N
-40	5	18	29	3	19	\N	\N	\N	2026-12-25 12:09:51	2026-12-25 12:09:51	23	523	5	\N
-44	6	26	\N	3	2	\N	\N	\N	2026-12-25 12:10:51	2026-12-25 12:10:51	24	\N	\N	\N
-41	5	23	34	3	10	0	openAccess	1	2026-12-25 12:10:28	2026-12-25 12:10:33	23	521	2	\N
-42	6	24	\N	3	2	\N	\N	\N	2026-12-25 12:10:49	2026-12-25 12:10:49	24	\N	\N	\N
-43	6	25	\N	3	2	\N	\N	\N	2026-12-25 12:10:50	2026-12-25 12:10:50	24	\N	\N	\N
-45	6	27	\N	3	2	\N	\N	\N	2026-12-25 12:10:51	2026-12-25 12:10:52	24	\N	\N	\N
-46	6	26	44	3	19	\N	\N	\N	2026-12-25 12:11:16	2026-12-25 12:11:16	24	523	7	\N
-47	6	27	45	3	19	\N	\N	\N	2026-12-25 12:11:16	2026-12-25 12:11:16	24	523	7	\N
-48	6	25	43	3	19	\N	\N	\N	2026-12-25 12:11:16	2026-12-25 12:11:16	24	523	7	\N
-49	6	24	42	3	19	\N	\N	\N	2026-12-25 12:11:16	2026-12-25 12:11:16	24	523	7	\N
-50	7	28	\N	3	2	\N	\N	\N	2026-12-25 12:11:40	2026-12-25 12:11:40	25	\N	\N	\N
-51	7	29	\N	3	2	\N	\N	\N	2026-12-25 12:11:40	2026-12-25 12:11:41	25	\N	\N	\N
-52	7	30	\N	3	2	\N	\N	\N	2026-12-25 12:11:41	2026-12-25 12:11:41	25	\N	\N	\N
-53	7	31	\N	3	2	\N	\N	\N	2026-12-25 12:11:42	2026-12-25 12:11:42	25	\N	\N	\N
-54	7	32	\N	3	2	\N	\N	\N	2026-12-25 12:11:43	2026-12-25 12:11:43	25	\N	\N	\N
-55	7	32	54	3	4	\N	\N	\N	2026-12-25 12:12:14	2026-12-25 12:12:14	25	523	8	\N
-56	7	31	53	3	4	\N	\N	\N	2026-12-25 12:12:14	2026-12-25 12:12:14	25	523	8	\N
-57	7	30	52	3	4	\N	\N	\N	2026-12-25 12:12:14	2026-12-25 12:12:14	25	523	8	\N
-58	7	28	50	3	4	\N	\N	\N	2026-12-25 12:12:14	2026-12-25 12:12:14	25	523	8	\N
-59	7	29	51	3	4	\N	\N	\N	2026-12-25 12:12:14	2026-12-25 12:12:14	25	523	8	\N
-60	8	33	\N	3	2	\N	\N	\N	2026-12-25 12:12:33	2026-12-25 12:12:33	3	\N	\N	\N
-61	9	34	\N	3	2	\N	\N	\N	2026-12-25 12:12:39	2026-12-25 12:12:39	26	\N	\N	\N
-62	9	35	\N	3	2	\N	\N	\N	2026-12-25 12:12:40	2026-12-25 12:12:40	26	\N	\N	\N
-63	9	36	\N	3	2	\N	\N	\N	2026-12-25 12:12:41	2026-12-25 12:12:41	26	\N	\N	\N
-64	9	37	\N	3	2	\N	\N	\N	2026-12-25 12:12:42	2026-12-25 12:12:42	26	\N	\N	\N
-65	9	38	\N	3	2	\N	\N	\N	2026-12-25 12:12:42	2026-12-25 12:12:43	26	\N	\N	\N
-66	9	37	64	3	19	\N	\N	\N	2026-12-25 12:13:14	2026-12-25 12:13:14	26	523	9	\N
-67	9	38	65	3	19	\N	\N	\N	2026-12-25 12:13:14	2026-12-25 12:13:14	26	523	9	\N
-68	9	36	63	3	19	\N	\N	\N	2026-12-25 12:13:14	2026-12-25 12:13:14	26	523	9	\N
-69	9	35	62	3	19	\N	\N	\N	2026-12-25 12:13:14	2026-12-25 12:13:14	26	523	9	\N
-70	9	34	61	3	19	\N	\N	\N	2026-12-25 12:13:14	2026-12-25 12:13:14	26	523	9	\N
-71	10	39	\N	3	2	\N	\N	\N	2026-12-25 12:13:21	2026-12-25 12:13:21	27	\N	\N	\N
-72	10	40	\N	3	2	\N	\N	\N	2026-12-25 12:13:22	2026-12-25 12:13:22	27	\N	\N	\N
-73	10	41	\N	3	2	\N	\N	\N	2026-12-25 12:13:23	2026-12-25 12:13:23	27	\N	\N	\N
-136	17	75	135	3	19	\N	\N	\N	2026-12-25 12:21:23	2026-12-25 12:21:23	34	523	19	\N
-74	10	42	\N	3	2	\N	\N	\N	2026-12-25 12:13:23	2026-12-25 12:13:23	27	\N	\N	\N
-137	17	74	134	3	19	\N	\N	\N	2026-12-25 12:21:23	2026-12-25 12:21:23	34	523	19	\N
-75	10	43	\N	3	2	\N	\N	\N	2026-12-25 12:13:24	2026-12-25 12:13:24	27	\N	\N	\N
-138	17	73	133	3	19	\N	\N	\N	2026-12-25 12:21:23	2026-12-25 12:21:23	34	523	19	\N
-76	10	44	\N	3	2	\N	\N	\N	2026-12-25 12:13:25	2026-12-25 12:13:25	27	\N	\N	\N
-139	17	71	131	3	19	\N	\N	\N	2026-12-25 12:21:23	2026-12-25 12:21:23	34	523	19	\N
-77	10	45	\N	3	2	\N	\N	\N	2026-12-25 12:13:26	2026-12-25 12:13:26	27	\N	\N	\N
-140	17	72	132	3	19	\N	\N	\N	2026-12-25 12:21:23	2026-12-25 12:21:23	34	523	19	\N
-78	10	46	\N	3	2	\N	\N	\N	2026-12-25 12:13:27	2026-12-25 12:13:27	27	\N	\N	\N
-141	17	70	130	3	19	\N	\N	\N	2026-12-25 12:21:23	2026-12-25 12:21:23	34	523	19	\N
-79	10	47	\N	3	2	\N	\N	\N	2026-12-25 12:13:27	2026-12-25 12:13:28	27	\N	\N	\N
-80	11	48	\N	3	2	\N	\N	\N	2026-12-25 12:14:17	2026-12-25 12:14:18	28	\N	\N	\N
-81	11	49	\N	3	2	\N	\N	\N	2026-12-25 12:14:18	2026-12-25 12:14:18	28	\N	\N	\N
-82	11	49	81	3	19	\N	\N	\N	2026-12-25 12:14:33	2026-12-25 12:14:33	28	523	10	\N
-83	11	48	80	3	19	\N	\N	\N	2026-12-25 12:14:33	2026-12-25 12:14:33	28	523	10	\N
-84	12	50	\N	3	2	\N	\N	\N	2026-12-25 12:15:21	2026-12-25 12:15:21	29	\N	\N	\N
-85	12	51	\N	3	2	\N	\N	\N	2026-12-25 12:15:21	2026-12-25 12:15:21	29	\N	\N	\N
-86	12	52	\N	3	2	\N	\N	\N	2026-12-25 12:15:22	2026-12-25 12:15:22	29	\N	\N	\N
-87	12	52	86	3	19	\N	\N	\N	2026-12-25 12:15:44	2026-12-25 12:15:44	29	523	12	\N
-88	12	50	84	3	19	\N	\N	\N	2026-12-25 12:15:44	2026-12-25 12:15:44	29	523	12	\N
-89	12	51	85	3	19	\N	\N	\N	2026-12-25 12:15:44	2026-12-25 12:15:44	29	523	12	\N
-90	13	53	\N	3	2	\N	\N	\N	2026-12-25 12:16:13	2026-12-25 12:16:13	30	\N	\N	\N
-91	13	54	\N	3	2	\N	\N	\N	2026-12-25 12:16:14	2026-12-25 12:16:14	30	\N	\N	\N
-92	13	55	\N	3	2	\N	\N	\N	2026-12-25 12:16:15	2026-12-25 12:16:15	30	\N	\N	\N
-93	13	55	92	3	19	\N	\N	\N	2026-12-25 12:16:35	2026-12-25 12:16:35	30	523	13	\N
-94	13	54	91	3	19	\N	\N	\N	2026-12-25 12:16:36	2026-12-25 12:16:36	30	523	13	\N
-95	13	53	90	3	19	\N	\N	\N	2026-12-25 12:16:36	2026-12-25 12:16:36	30	523	13	\N
-96	14	56	\N	3	2	\N	\N	\N	2026-12-25 12:17:31	2026-12-25 12:17:31	31	\N	\N	\N
-97	14	57	\N	3	2	\N	\N	\N	2026-12-25 12:17:32	2026-12-25 12:17:32	31	\N	\N	\N
-98	14	58	\N	3	2	\N	\N	\N	2026-12-25 12:17:33	2026-12-25 12:17:33	31	\N	\N	\N
-99	14	59	\N	3	2	\N	\N	\N	2026-12-25 12:17:33	2026-12-25 12:17:34	31	\N	\N	\N
-100	14	60	\N	13	2	\N	\N	\N	2026-12-25 12:17:34	2026-12-25 12:17:35	31	\N	\N	\N
-101	14	61	\N	9	2	\N	\N	\N	2026-12-25 12:17:35	2026-12-25 12:17:35	31	\N	\N	\N
-102	14	61	101	9	19	\N	\N	\N	2026-12-25 12:18:02	2026-12-25 12:18:02	31	523	15	\N
-103	14	60	100	13	19	\N	\N	\N	2026-12-25 12:18:02	2026-12-25 12:18:02	31	523	15	\N
-104	14	58	98	3	19	\N	\N	\N	2026-12-25 12:18:02	2026-12-25 12:18:02	31	523	15	\N
-105	14	59	99	3	19	\N	\N	\N	2026-12-25 12:18:03	2026-12-25 12:18:03	31	523	15	\N
-106	14	57	97	3	19	\N	\N	\N	2026-12-25 12:18:03	2026-12-25 12:18:03	31	523	15	\N
-107	14	56	96	3	19	\N	\N	\N	2026-12-25 12:18:03	2026-12-25 12:18:03	31	523	15	\N
-110	14	59	99	3	10	0	openAccess	1	2026-12-25 12:18:42	2026-12-25 12:18:54	31	521	3	\N
-113	14	56	96	3	10	0	openAccess	1	2026-12-25 12:18:42	2026-12-25 12:18:46	31	521	3	\N
-126	16	68	123	3	4	\N	\N	\N	2026-12-25 12:20:09	2026-12-25 12:20:09	33	523	18	\N
-112	14	57	97	3	10	0	openAccess	1	2026-12-25 12:18:42	2026-12-25 12:18:49	31	521	3	\N
-109	14	60	100	13	10	0	openAccess	1	2026-12-25 12:18:42	2026-12-25 12:18:57	31	521	3	\N
-111	14	58	98	3	10	0	openAccess	1	2026-12-25 12:18:42	2026-12-25 12:18:52	31	521	3	\N
-127	16	67	122	3	4	\N	\N	\N	2026-12-25 12:20:09	2026-12-25 12:20:09	33	523	18	\N
-128	16	66	121	3	4	\N	\N	\N	2026-12-25 12:20:09	2026-12-25 12:20:09	33	523	18	\N
-108	14	61	101	9	10	0	openAccess	1	2026-12-25 12:18:42	2026-12-25 12:19:01	31	521	3	\N
-114	15	62	\N	3	2	\N	\N	\N	2026-12-25 12:19:08	2026-12-25 12:19:08	32	\N	\N	\N
-115	15	63	\N	3	2	\N	\N	\N	2026-12-25 12:19:09	2026-12-25 12:19:09	32	\N	\N	\N
-116	15	64	\N	3	2	\N	\N	\N	2026-12-25 12:19:09	2026-12-25 12:19:09	32	\N	\N	\N
-117	15	63	115	3	4	\N	\N	\N	2026-12-25 12:19:30	2026-12-25 12:19:30	32	523	17	\N
-118	15	64	116	3	4	\N	\N	\N	2026-12-25 12:19:30	2026-12-25 12:19:30	32	523	17	\N
-119	15	62	114	3	4	\N	\N	\N	2026-12-25 12:19:30	2026-12-25 12:19:30	32	523	17	\N
-120	16	65	\N	3	2	\N	\N	\N	2026-12-25 12:19:36	2026-12-25 12:19:37	33	\N	\N	\N
-121	16	66	\N	3	2	\N	\N	\N	2026-12-25 12:19:37	2026-12-25 12:19:37	33	\N	\N	\N
-122	16	67	\N	3	2	\N	\N	\N	2026-12-25 12:19:38	2026-12-25 12:19:38	33	\N	\N	\N
-123	16	68	\N	3	2	\N	\N	\N	2026-12-25 12:19:39	2026-12-25 12:19:39	33	\N	\N	\N
-124	16	69	\N	3	2	\N	\N	\N	2026-12-25 12:19:40	2026-12-25 12:19:40	33	\N	\N	\N
-125	16	69	124	3	4	\N	\N	\N	2026-12-25 12:20:09	2026-12-25 12:20:09	33	523	18	\N
-129	16	65	120	3	4	\N	\N	\N	2026-12-25 12:20:10	2026-12-25 12:20:10	33	523	18	\N
-130	17	70	\N	3	2	\N	\N	\N	2026-12-25 12:20:41	2026-12-25 12:20:41	34	\N	\N	\N
-131	17	71	\N	3	2	\N	\N	\N	2026-12-25 12:20:42	2026-12-25 12:20:42	34	\N	\N	\N
-132	17	72	\N	3	2	\N	\N	\N	2026-12-25 12:20:42	2026-12-25 12:20:42	34	\N	\N	\N
-133	17	73	\N	3	2	\N	\N	\N	2026-12-25 12:20:43	2026-12-25 12:20:43	34	\N	\N	\N
-134	17	74	\N	3	2	\N	\N	\N	2026-12-25 12:20:44	2026-12-25 12:20:44	34	\N	\N	\N
-135	17	75	\N	3	2	\N	\N	\N	2026-12-25 12:20:45	2026-12-25 12:20:45	34	\N	\N	\N
+1	1	1	\N	3	2	\N	\N	\N	2026-12-26 11:36:36	2026-12-26 11:36:36	19	\N	\N	\N
+2	1	2	\N	3	2	\N	\N	\N	2026-12-26 11:36:37	2026-12-26 11:36:37	19	\N	\N	\N
+3	1	3	\N	3	2	\N	\N	\N	2026-12-26 11:36:38	2026-12-26 11:36:38	19	\N	\N	\N
+4	1	3	3	3	4	\N	\N	\N	2026-12-26 11:36:56	2026-12-26 11:36:56	19	523	1	\N
+5	1	2	2	3	4	\N	\N	\N	2026-12-26 11:36:56	2026-12-26 11:36:56	19	523	1	\N
+6	1	1	1	3	4	\N	\N	\N	2026-12-26 11:36:56	2026-12-26 11:36:56	19	523	1	\N
+7	2	4	\N	3	2	\N	\N	\N	2026-12-26 11:37:23	2026-12-26 11:37:23	20	\N	\N	\N
+8	2	5	\N	3	2	\N	\N	\N	2026-12-26 11:37:23	2026-12-26 11:37:24	20	\N	\N	\N
+9	2	6	\N	3	2	\N	\N	\N	2026-12-26 11:37:24	2026-12-26 11:37:24	20	\N	\N	\N
+10	2	7	\N	3	2	\N	\N	\N	2026-12-26 11:37:25	2026-12-26 11:37:25	20	\N	\N	\N
+12	2	7	10	3	4	\N	\N	\N	2026-12-26 11:38:25	2026-12-26 11:38:25	20	523	2	\N
+13	2	6	9	3	4	\N	\N	\N	2026-12-26 11:38:25	2026-12-26 11:38:25	20	523	2	\N
+14	2	4	7	3	4	\N	\N	\N	2026-12-26 11:38:25	2026-12-26 11:38:25	20	523	2	\N
+15	2	5	8	3	4	\N	\N	\N	2026-12-26 11:38:25	2026-12-26 11:38:25	20	523	2	\N
+16	3	9	\N	3	2	\N	\N	\N	2026-12-26 11:38:46	2026-12-26 11:38:46	21	\N	\N	\N
+17	3	10	\N	3	2	\N	\N	\N	2026-12-26 11:38:47	2026-12-26 11:38:47	21	\N	\N	\N
+18	3	11	\N	3	2	\N	\N	\N	2026-12-26 11:38:47	2026-12-26 11:38:47	21	\N	\N	\N
+19	3	12	\N	3	2	\N	\N	\N	2026-12-26 11:38:48	2026-12-26 11:38:48	21	\N	\N	\N
+20	3	13	\N	3	2	\N	\N	\N	2026-12-26 11:38:49	2026-12-26 11:38:49	21	\N	\N	\N
+21	4	14	\N	3	2	\N	\N	\N	2026-12-26 11:39:18	2026-12-26 11:39:18	22	\N	\N	\N
+22	4	15	\N	3	2	\N	\N	\N	2026-12-26 11:39:19	2026-12-26 11:39:19	22	\N	\N	\N
+23	4	16	\N	3	2	\N	\N	\N	2026-12-26 11:39:20	2026-12-26 11:39:20	22	\N	\N	\N
+24	4	17	\N	3	2	\N	\N	\N	2026-12-26 11:39:20	2026-12-26 11:39:21	22	\N	\N	\N
+25	4	16	23	3	19	\N	\N	\N	2026-12-26 11:39:46	2026-12-26 11:39:46	22	523	3	\N
+26	4	17	24	3	19	\N	\N	\N	2026-12-26 11:39:46	2026-12-26 11:39:46	22	523	3	\N
+27	4	15	22	3	19	\N	\N	\N	2026-12-26 11:39:46	2026-12-26 11:39:46	22	523	3	\N
+28	4	14	21	3	19	\N	\N	\N	2026-12-26 11:39:46	2026-12-26 11:39:46	22	523	3	\N
+29	5	18	\N	3	2	\N	\N	\N	2026-12-26 11:40:25	2026-12-26 11:40:25	23	\N	\N	\N
+30	5	19	\N	3	2	\N	\N	\N	2026-12-26 11:40:25	2026-12-26 11:40:25	23	\N	\N	\N
+31	5	20	\N	3	2	\N	\N	\N	2026-12-26 11:40:26	2026-12-26 11:40:26	23	\N	\N	\N
+32	5	21	\N	3	2	\N	\N	\N	2026-12-26 11:40:27	2026-12-26 11:40:27	23	\N	\N	\N
+33	5	22	\N	3	2	\N	\N	\N	2026-12-26 11:40:27	2026-12-26 11:40:28	23	\N	\N	\N
+34	5	23	\N	3	2	\N	\N	\N	2026-12-26 11:40:28	2026-12-26 11:40:28	23	\N	\N	\N
+35	5	23	34	3	19	\N	\N	\N	2026-12-26 11:41:02	2026-12-26 11:41:02	23	523	5	\N
+36	5	21	32	3	19	\N	\N	\N	2026-12-26 11:41:02	2026-12-26 11:41:02	23	523	5	\N
+37	5	22	33	3	19	\N	\N	\N	2026-12-26 11:41:02	2026-12-26 11:41:02	23	523	5	\N
+38	5	20	31	3	19	\N	\N	\N	2026-12-26 11:41:02	2026-12-26 11:41:02	23	523	5	\N
+39	5	18	29	3	19	\N	\N	\N	2026-12-26 11:41:03	2026-12-26 11:41:03	23	523	5	\N
+40	5	19	30	3	19	\N	\N	\N	2026-12-26 11:41:03	2026-12-26 11:41:03	23	523	5	\N
+44	6	26	\N	3	2	\N	\N	\N	2026-12-26 11:42:01	2026-12-26 11:42:01	24	\N	\N	\N
+41	5	23	34	3	10	0	openAccess	1	2026-12-26 11:41:39	2026-12-26 11:41:44	23	521	2	\N
+42	6	24	\N	3	2	\N	\N	\N	2026-12-26 11:41:59	2026-12-26 11:42:00	24	\N	\N	\N
+43	6	25	\N	3	2	\N	\N	\N	2026-12-26 11:42:00	2026-12-26 11:42:00	24	\N	\N	\N
+45	6	27	\N	3	2	\N	\N	\N	2026-12-26 11:42:02	2026-12-26 11:42:02	24	\N	\N	\N
+46	6	27	45	3	19	\N	\N	\N	2026-12-26 11:42:27	2026-12-26 11:42:27	24	523	7	\N
+47	6	26	44	3	19	\N	\N	\N	2026-12-26 11:42:27	2026-12-26 11:42:27	24	523	7	\N
+48	6	25	43	3	19	\N	\N	\N	2026-12-26 11:42:27	2026-12-26 11:42:27	24	523	7	\N
+49	6	24	42	3	19	\N	\N	\N	2026-12-26 11:42:27	2026-12-26 11:42:27	24	523	7	\N
+50	7	28	\N	3	2	\N	\N	\N	2026-12-26 11:42:50	2026-12-26 11:42:50	25	\N	\N	\N
+51	7	29	\N	3	2	\N	\N	\N	2026-12-26 11:42:51	2026-12-26 11:42:51	25	\N	\N	\N
+52	7	30	\N	3	2	\N	\N	\N	2026-12-26 11:42:52	2026-12-26 11:42:52	25	\N	\N	\N
+53	7	31	\N	3	2	\N	\N	\N	2026-12-26 11:42:53	2026-12-26 11:42:53	25	\N	\N	\N
+54	7	32	\N	3	2	\N	\N	\N	2026-12-26 11:42:53	2026-12-26 11:42:54	25	\N	\N	\N
+55	7	31	53	3	4	\N	\N	\N	2026-12-26 11:43:25	2026-12-26 11:43:25	25	523	8	\N
+56	7	32	54	3	4	\N	\N	\N	2026-12-26 11:43:25	2026-12-26 11:43:25	25	523	8	\N
+57	7	30	52	3	4	\N	\N	\N	2026-12-26 11:43:25	2026-12-26 11:43:25	25	523	8	\N
+58	7	29	51	3	4	\N	\N	\N	2026-12-26 11:43:26	2026-12-26 11:43:26	25	523	8	\N
+59	7	28	50	3	4	\N	\N	\N	2026-12-26 11:43:26	2026-12-26 11:43:26	25	523	8	\N
+60	8	33	\N	3	2	\N	\N	\N	2026-12-26 11:43:45	2026-12-26 11:43:45	3	\N	\N	\N
+61	9	34	\N	3	2	\N	\N	\N	2026-12-26 11:43:52	2026-12-26 11:43:52	26	\N	\N	\N
+62	9	35	\N	3	2	\N	\N	\N	2026-12-26 11:43:52	2026-12-26 11:43:52	26	\N	\N	\N
+63	9	36	\N	3	2	\N	\N	\N	2026-12-26 11:43:53	2026-12-26 11:43:53	26	\N	\N	\N
+64	9	37	\N	3	2	\N	\N	\N	2026-12-26 11:43:54	2026-12-26 11:43:54	26	\N	\N	\N
+65	9	38	\N	3	2	\N	\N	\N	2026-12-26 11:43:55	2026-12-26 11:43:55	26	\N	\N	\N
+66	9	38	65	3	19	\N	\N	\N	2026-12-26 11:44:26	2026-12-26 11:44:26	26	523	9	\N
+67	9	37	64	3	19	\N	\N	\N	2026-12-26 11:44:26	2026-12-26 11:44:26	26	523	9	\N
+68	9	36	63	3	19	\N	\N	\N	2026-12-26 11:44:26	2026-12-26 11:44:26	26	523	9	\N
+69	9	34	61	3	19	\N	\N	\N	2026-12-26 11:44:26	2026-12-26 11:44:26	26	523	9	\N
+70	9	35	62	3	19	\N	\N	\N	2026-12-26 11:44:26	2026-12-26 11:44:26	26	523	9	\N
+71	10	39	\N	3	2	\N	\N	\N	2026-12-26 11:44:33	2026-12-26 11:44:33	27	\N	\N	\N
+72	10	40	\N	3	2	\N	\N	\N	2026-12-26 11:44:34	2026-12-26 11:44:34	27	\N	\N	\N
+73	10	41	\N	3	2	\N	\N	\N	2026-12-26 11:44:35	2026-12-26 11:44:35	27	\N	\N	\N
+114	15	62	\N	3	2	\N	\N	\N	2026-12-26 11:50:30	2026-12-26 11:50:30	32	\N	\N	\N
+74	10	42	\N	3	2	\N	\N	\N	2026-12-26 11:44:35	2026-12-26 11:44:35	27	\N	\N	\N
+115	15	63	\N	3	2	\N	\N	\N	2026-12-26 11:50:31	2026-12-26 11:50:31	32	\N	\N	\N
+75	10	43	\N	3	2	\N	\N	\N	2026-12-26 11:44:36	2026-12-26 11:44:36	27	\N	\N	\N
+116	15	64	\N	3	2	\N	\N	\N	2026-12-26 11:50:31	2026-12-26 11:50:32	32	\N	\N	\N
+76	10	44	\N	3	2	\N	\N	\N	2026-12-26 11:44:37	2026-12-26 11:44:37	27	\N	\N	\N
+117	15	63	115	3	4	\N	\N	\N	2026-12-26 11:50:51	2026-12-26 11:50:51	32	523	17	\N
+77	10	45	\N	3	2	\N	\N	\N	2026-12-26 11:44:38	2026-12-26 11:44:38	27	\N	\N	\N
+118	15	64	116	3	4	\N	\N	\N	2026-12-26 11:50:52	2026-12-26 11:50:52	32	523	17	\N
+78	10	46	\N	3	2	\N	\N	\N	2026-12-26 11:44:39	2026-12-26 11:44:39	27	\N	\N	\N
+119	15	62	114	3	4	\N	\N	\N	2026-12-26 11:50:52	2026-12-26 11:50:52	32	523	17	\N
+79	10	47	\N	3	2	\N	\N	\N	2026-12-26 11:44:39	2026-12-26 11:44:39	27	\N	\N	\N
+120	16	65	\N	3	2	\N	\N	\N	2026-12-26 11:50:59	2026-12-26 11:50:59	33	\N	\N	\N
+80	11	48	\N	3	2	\N	\N	\N	2026-12-26 11:45:30	2026-12-26 11:45:30	28	\N	\N	\N
+121	16	66	\N	3	2	\N	\N	\N	2026-12-26 11:50:59	2026-12-26 11:51:00	33	\N	\N	\N
+81	11	49	\N	3	2	\N	\N	\N	2026-12-26 11:45:31	2026-12-26 11:45:31	28	\N	\N	\N
+82	11	49	81	3	19	\N	\N	\N	2026-12-26 11:45:46	2026-12-26 11:45:46	28	523	10	\N
+83	11	48	80	3	19	\N	\N	\N	2026-12-26 11:45:46	2026-12-26 11:45:46	28	523	10	\N
+122	16	67	\N	3	2	\N	\N	\N	2026-12-26 11:51:00	2026-12-26 11:51:00	33	\N	\N	\N
+84	12	50	\N	3	2	\N	\N	\N	2026-12-26 11:46:36	2026-12-26 11:46:37	29	\N	\N	\N
+123	16	68	\N	3	2	\N	\N	\N	2026-12-26 11:51:01	2026-12-26 11:51:01	33	\N	\N	\N
+85	12	51	\N	3	2	\N	\N	\N	2026-12-26 11:46:37	2026-12-26 11:46:37	29	\N	\N	\N
+124	16	69	\N	3	2	\N	\N	\N	2026-12-26 11:51:02	2026-12-26 11:51:02	33	\N	\N	\N
+86	12	52	\N	3	2	\N	\N	\N	2026-12-26 11:46:38	2026-12-26 11:46:38	29	\N	\N	\N
+87	12	52	86	3	19	\N	\N	\N	2026-12-26 11:47:01	2026-12-26 11:47:01	29	523	12	\N
+88	12	51	85	3	19	\N	\N	\N	2026-12-26 11:47:01	2026-12-26 11:47:01	29	523	12	\N
+89	12	50	84	3	19	\N	\N	\N	2026-12-26 11:47:01	2026-12-26 11:47:01	29	523	12	\N
+125	16	69	124	3	4	\N	\N	\N	2026-12-26 11:51:32	2026-12-26 11:51:32	33	523	18	\N
+90	13	53	\N	3	2	\N	\N	\N	2026-12-26 11:47:32	2026-12-26 11:47:32	30	\N	\N	\N
+126	16	68	123	3	4	\N	\N	\N	2026-12-26 11:51:32	2026-12-26 11:51:32	33	523	18	\N
+91	13	54	\N	3	2	\N	\N	\N	2026-12-26 11:47:33	2026-12-26 11:47:33	30	\N	\N	\N
+127	16	67	122	3	4	\N	\N	\N	2026-12-26 11:51:32	2026-12-26 11:51:32	33	523	18	\N
+92	13	55	\N	3	2	\N	\N	\N	2026-12-26 11:47:33	2026-12-26 11:47:34	30	\N	\N	\N
+93	13	54	91	3	19	\N	\N	\N	2026-12-26 11:47:55	2026-12-26 11:47:55	30	523	13	\N
+94	13	55	92	3	19	\N	\N	\N	2026-12-26 11:47:55	2026-12-26 11:47:55	30	523	13	\N
+95	13	53	90	3	19	\N	\N	\N	2026-12-26 11:47:55	2026-12-26 11:47:55	30	523	13	\N
+128	16	65	120	3	4	\N	\N	\N	2026-12-26 11:51:32	2026-12-26 11:51:32	33	523	18	\N
+96	14	56	\N	3	2	\N	\N	\N	2026-12-26 11:48:53	2026-12-26 11:48:53	31	\N	\N	\N
+129	16	66	121	3	4	\N	\N	\N	2026-12-26 11:51:32	2026-12-26 11:51:32	33	523	18	\N
+97	14	57	\N	3	2	\N	\N	\N	2026-12-26 11:48:54	2026-12-26 11:48:54	31	\N	\N	\N
+130	17	70	\N	3	2	\N	\N	\N	2026-12-26 11:52:02	2026-12-26 11:52:02	34	\N	\N	\N
+98	14	58	\N	3	2	\N	\N	\N	2026-12-26 11:48:54	2026-12-26 11:48:55	31	\N	\N	\N
+131	17	71	\N	3	2	\N	\N	\N	2026-12-26 11:52:03	2026-12-26 11:52:03	34	\N	\N	\N
+99	14	59	\N	3	2	\N	\N	\N	2026-12-26 11:48:55	2026-12-26 11:48:55	31	\N	\N	\N
+132	17	72	\N	3	2	\N	\N	\N	2026-12-26 11:52:04	2026-12-26 11:52:04	34	\N	\N	\N
+100	14	60	\N	13	2	\N	\N	\N	2026-12-26 11:48:56	2026-12-26 11:48:56	31	\N	\N	\N
+133	17	73	\N	3	2	\N	\N	\N	2026-12-26 11:52:04	2026-12-26 11:52:05	34	\N	\N	\N
+101	14	61	\N	9	2	\N	\N	\N	2026-12-26 11:48:57	2026-12-26 11:48:57	31	\N	\N	\N
+102	14	61	101	9	19	\N	\N	\N	2026-12-26 11:49:24	2026-12-26 11:49:24	31	523	15	\N
+103	14	60	100	13	19	\N	\N	\N	2026-12-26 11:49:24	2026-12-26 11:49:24	31	523	15	\N
+104	14	59	99	3	19	\N	\N	\N	2026-12-26 11:49:25	2026-12-26 11:49:25	31	523	15	\N
+105	14	57	97	3	19	\N	\N	\N	2026-12-26 11:49:25	2026-12-26 11:49:25	31	523	15	\N
+106	14	58	98	3	19	\N	\N	\N	2026-12-26 11:49:25	2026-12-26 11:49:25	31	523	15	\N
+107	14	56	96	3	19	\N	\N	\N	2026-12-26 11:49:25	2026-12-26 11:49:25	31	523	15	\N
+110	14	59	99	3	10	0	openAccess	1	2026-12-26 11:50:05	2026-12-26 11:50:17	31	521	3	\N
+113	14	56	96	3	10	0	openAccess	1	2026-12-26 11:50:05	2026-12-26 11:50:09	31	521	3	\N
+134	17	74	\N	3	2	\N	\N	\N	2026-12-26 11:52:05	2026-12-26 11:52:06	34	\N	\N	\N
+111	14	57	97	3	10	0	openAccess	1	2026-12-26 11:50:05	2026-12-26 11:50:12	31	521	3	\N
+109	14	60	100	13	10	0	openAccess	1	2026-12-26 11:50:05	2026-12-26 11:50:20	31	521	3	\N
+112	14	58	98	3	10	0	openAccess	1	2026-12-26 11:50:05	2026-12-26 11:50:14	31	521	3	\N
+135	17	75	\N	3	2	\N	\N	\N	2026-12-26 11:52:06	2026-12-26 11:52:06	34	\N	\N	\N
+136	17	75	135	3	19	\N	\N	\N	2026-12-26 11:52:44	2026-12-26 11:52:44	34	523	19	\N
+108	14	61	101	9	10	0	openAccess	1	2026-12-26 11:50:05	2026-12-26 11:50:23	31	521	3	\N
+137	17	74	134	3	19	\N	\N	\N	2026-12-26 11:52:44	2026-12-26 11:52:44	34	523	19	\N
+138	17	72	132	3	19	\N	\N	\N	2026-12-26 11:52:44	2026-12-26 11:52:44	34	523	19	\N
+139	17	73	133	3	19	\N	\N	\N	2026-12-26 11:52:45	2026-12-26 11:52:45	34	523	19	\N
+140	17	71	131	3	19	\N	\N	\N	2026-12-26 11:52:45	2026-12-26 11:52:45	34	523	19	\N
+141	17	70	130	3	19	\N	\N	\N	2026-12-26 11:52:45	2026-12-26 11:52:45	34	523	19	\N
 \.
 
 
@@ -15391,23 +15391,23 @@ COPY public.submission_settings (submission_setting_id, submission_id, locale, s
 --
 
 COPY public.submissions (submission_id, context_id, current_publication_id, date_last_activity, date_submitted, last_modified, stage_id, locale, status, submission_progress, work_type) FROM stdin;
-14	1	14	2026-12-25 12:19:02	2026-12-25 12:17:55	2026-12-25 12:17:55	5	en	3		0
-6	1	6	2026-12-25 12:11:29	2026-12-25 12:11:10	2026-12-25 12:11:10	2	en	1		0
-17	1	17	2026-12-25 12:21:36	2026-12-25 12:21:15	2026-12-25 12:21:15	2	en	1		0
-1	1	1	2026-12-25 12:06:02	2026-12-25 12:05:44	2026-12-25 12:05:44	4	en	1		0
-10	1	10	2026-12-25 12:14:11	2026-12-25 12:14:11	2026-12-25 12:14:11	1	en	1		0
-4	1	4	2026-12-25 12:09:07	2026-12-25 12:08:29	2026-12-25 12:08:29	5	en	1		0
-15	1	15	2026-12-25 12:19:30	2026-12-25 12:19:23	2026-12-25 12:19:23	3	en	1		0
-13	1	13	2026-12-25 12:17:24	2026-12-25 12:16:29	2026-12-25 12:16:29	4	en	1		0
-7	1	7	2026-12-25 12:12:27	2026-12-25 12:12:07	2026-12-25 12:12:07	4	en	1		0
-2	1	2	2026-12-25 12:07:31	2026-12-25 12:07:08	2026-12-25 12:07:08	3	en	1		1
-8	1	8	2026-12-25 12:12:34	2026-12-25 12:12:34	2026-12-25 12:12:34	1	en	1		0
-3	1	3	2026-12-25 12:08:03	2026-12-25 12:08:02	2026-12-25 12:08:02	1	en	1		0
-11	1	11	2026-12-25 12:15:14	2026-12-25 12:14:27	2026-12-25 12:14:27	4	en	1		0
-16	1	16	2026-12-25 12:20:35	2026-12-25 12:20:02	2026-12-25 12:20:02	3	en	1		0
-5	1	5	2026-12-25 12:10:43	2026-12-25 12:09:44	2026-12-25 12:09:44	5	en	3		0
-9	1	9	2026-12-25 12:13:14	2026-12-25 12:13:06	2026-12-25 12:13:06	2	en	1		0
-12	1	12	2026-12-25 12:16:07	2026-12-25 12:15:37	2026-12-25 12:15:37	2	en	1		0
+6	1	6	2026-12-26 11:42:39	2026-12-26 11:42:20	2026-12-26 11:42:20	2	en	1		0
+14	1	14	2026-12-26 11:50:24	2026-12-26 11:49:17	2026-12-26 11:49:17	5	en	3		0
+1	1	1	2026-12-26 11:37:08	2026-12-26 11:36:51	2026-12-26 11:36:51	4	en	1		0
+10	1	10	2026-12-26 11:45:23	2026-12-26 11:45:23	2026-12-26 11:45:23	1	en	1		0
+4	1	4	2026-12-26 11:40:18	2026-12-26 11:39:39	2026-12-26 11:39:39	5	en	1		0
+17	1	17	2026-12-26 11:52:57	2026-12-26 11:52:36	2026-12-26 11:52:36	2	en	1		0
+15	1	15	2026-12-26 11:50:52	2026-12-26 11:50:44	2026-12-26 11:50:44	3	en	1		0
+13	1	13	2026-12-26 11:48:45	2026-12-26 11:47:48	2026-12-26 11:47:48	4	en	1		0
+7	1	7	2026-12-26 11:43:39	2026-12-26 11:43:18	2026-12-26 11:43:18	4	en	1		0
+2	1	2	2026-12-26 11:38:39	2026-12-26 11:38:16	2026-12-26 11:38:16	3	en	1		1
+8	1	8	2026-12-26 11:43:46	2026-12-26 11:43:46	2026-12-26 11:43:46	1	en	1		0
+3	1	3	2026-12-26 11:39:12	2026-12-26 11:39:12	2026-12-26 11:39:12	1	en	1		0
+11	1	11	2026-12-26 11:46:29	2026-12-26 11:45:39	2026-12-26 11:45:39	4	en	1		0
+5	1	5	2026-12-26 11:41:53	2026-12-26 11:40:55	2026-12-26 11:40:55	5	en	3		0
+9	1	9	2026-12-26 11:44:26	2026-12-26 11:44:18	2026-12-26 11:44:18	2	en	1		0
+16	1	16	2026-12-26 11:51:56	2026-12-26 11:51:24	2026-12-26 11:51:24	3	en	1		0
+12	1	12	2026-12-26 11:47:26	2026-12-26 11:46:53	2026-12-26 11:46:53	2	en	1		0
 \.
 
 
@@ -16012,40 +16012,40 @@ COPY public.user_user_groups (user_user_group_id, user_group_id, user_id) FROM s
 --
 
 COPY public.users (user_id, username, password, email, url, phone, mailing_address, billing_address, country, locales, gossip, date_last_email, date_registered, date_validated, date_last_login, must_change_password, auth_id, auth_str, disabled, disabled_reason, inline_help) FROM stdin;
-24	dbernnard	$2y$10$oCCaml9TEA7rOR4H1RvzhOdCbb4lRlTszS8R1FuLfY4u.qvmR3lEK	dbernnard@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-25 12:10:47	\N	2026-12-25 12:10:47	\N	\N	\N	0	\N	1
-29	lelder	$2y$10$jITeVqbs3UzKBj8nibVA3O961W4DNaVQNscqqLlKhtO8qZQf7R8HK	lelder@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:15:18	\N	2026-12-25 12:15:18	\N	\N	\N	0	\N	1
-6	minoue	$2y$10$XxLdrUP5tOspQVEWksfBCeR4pG/7hAdJVSWv4dPbCERxq4mgPUAoe	minoue@mailinator.com				\N	JP	[]	\N	\N	2026-12-25 12:03:35	\N	2026-12-25 12:11:25	0	\N	\N	0	\N	1
-4	dbuskins	$2y$10$INYJinhIMK4ZPqbUzCKLe.hn2s5MAUM6r2lZ6MMC.0gHNxZYqLKZy	dbuskins@mailinator.com				\N	US	[]	\N	\N	2026-12-25 12:03:25	\N	\N	0	\N	\N	0	\N	1
-5	sberardo	$2y$10$yRYVLyJx/7Q6SIfRmyGhpeEsWfY3hIHs6XW0akaB86T5TN6j4WyN6	sberardo@mailinator.com				\N	CA	[]	\N	\N	2026-12-25 12:03:31	\N	\N	0	\N	\N	0	\N	1
-7	jjanssen	$2y$10$IqADNrkUxaNCYcV/HfqGVuUVPdCVqgtyRtLleEXh93xHmHNZAeXXq	jjanssen@mailinator.com				\N	NL	[]	\N	\N	2026-12-25 12:03:41	\N	\N	0	\N	\N	0	\N	1
-9	amccrae	$2y$10$UCaXVoa148xCFjwQc0Pe5.A62DI6uk8BWoBn4p8cG7lyJwxVzVVTa	amccrae@mailinator.com				\N	CA	[]	\N	\N	2026-12-25 12:03:51	\N	\N	0	\N	\N	0	\N	1
-11	alzacharia	$2y$10$eqFr9eOmHxLFnWfRY/ySvOYFO4lCRhof/1W0Kq50gYMZT8BHQdsYy	alzacharia@mailinator.com				\N	GH	[]	\N	\N	2026-12-25 12:04:03	\N	\N	0	\N	\N	0	\N	1
-13	mfritz	$2y$10$YGXY3tIJsbW0ZVAnWA9Ww.uIouweHm.AFe5EdWksJJ7fMxoD1lu6K	mfritz@mailinator.com				\N	BE	[]	\N	\N	2026-12-25 12:04:15	\N	\N	0	\N	\N	0	\N	1
-14	svogt	$2y$10$aKIlJIlPomhigh6Xe/o.O.yJT.Ku3ayV6C3uchkLG6vcCXnYK2Wjy	svogt@mailinator.com				\N	CL	[]	\N	\N	2026-12-25 12:04:21	\N	\N	0	\N	\N	0	\N	1
-15	gcox	$2y$10$KkEpRw9k1A1hOpiA6TUnpu8LEsAs8bE4ptDRRnEzMTQ8TU5eqh5hS	gcox@mailinator.com				\N	US	[]	\N	\N	2026-12-25 12:04:27	\N	\N	0	\N	\N	0	\N	1
-16	shellier	$2y$10$v0rDieR0ln9Aw2YFyag/4OfXN27aPwYdnLlkjdozbJk4finjRo5Ry	shellier@mailinator.com				\N	ZA	[]	\N	\N	2026-12-25 12:04:34	\N	\N	0	\N	\N	0	\N	1
-17	cturner	$2y$10$/8U4I0Yy22SCKsXsjdJE2eUm.sLIbq8DJw6pqk0A3FvtMrSStX35K	cturner@mailinator.com				\N	GB	[]	\N	\N	2026-12-25 12:04:40	\N	\N	0	\N	\N	0	\N	1
-18	skumar	$2y$10$gISCiG3ZsZKusQtwNOqpc.PhG8EvCbpXRZdktdC73SpDl8mbwQN.C	skumar@mailinator.com				\N	SG	[]	\N	\N	2026-12-25 12:04:47	\N	\N	0	\N	\N	0	\N	1
-25	dkennepohl	$2y$10$41mHEqXYmNLyyGEjdj90ce7thQmGHryOkA5S6jx0LhpZaBbOE7IAm	dkennepohl@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:11:37	\N	2026-12-25 12:11:37	\N	\N	\N	0	\N	1
-8	phudson	$2y$10$5Jr3dxzDUQv59bO04yqGBeJihz3pH67.lV1mN/Wt4pBoKwMlqKMbG	phudson@mailinator.com				\N	CA	[]	\N	\N	2026-12-25 12:03:46	\N	2026-12-25 12:16:02	0	\N	\N	0	\N	1
-2	rvaca	$2y$10$ixBxtGRNsoaRUAVuXvIvKeO48libSYd6PeJ7sPh6QIExej7Eyxg.W	rvaca@mailinator.com				\N	MX	[]	\N	\N	2026-12-25 12:03:16	\N	2026-12-25 12:04:52	0	\N	\N	0	\N	1
-1	admin	$2y$10$ZjIIO/xwhpezQZue/F7LKOb7yiLjPFZlcqixyt/.Blfo1BIM4l11C	pkpadmin@mailinator.com	\N	\N	\N	\N	\N	[]	\N	\N	2026-12-25 12:02:30	\N	2026-12-25 12:05:12	\N	\N	\N	0	\N	1
-19	aclark	$2y$10$icehE0vhsE7yz8O7MmTQjewqoN/ed0Ec/8Dm4KtbHwU0SR.VEma5a	aclark@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:05:27	\N	2026-12-25 12:05:28	\N	\N	\N	0	\N	1
-20	afinkel	$2y$10$nsqm1z6SFyKQOqa8ApthhOPQex1f9QHTeCd4zf8mP6jLNATIIGrqm	afinkel@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:06:06	\N	2026-12-25 12:06:06	\N	\N	\N	0	\N	1
-26	fperini	$2y$10$LxCWhBYjswYQUBaqq/DV0u1L7ALAUwy1UbZkeUzKLyVKngVtF8EEG	fperini@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:12:37	\N	2026-12-25 12:12:37	\N	\N	\N	0	\N	1
-21	bbarnetson	$2y$10$21nKLNRGHmOY1B2rc3D6AuuVYp.DnF/geGf2wkaVbekayFSpJVAhW	bbarnetson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:07:35	\N	2026-12-25 12:07:35	\N	\N	\N	0	\N	1
-22	bbeaty	$2y$10$oljfGlg8YcUPyf/vCWWgMOGd4j7YMZa7y/BekPOf831CDb2umDN5G	bbeaty@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:08:06	\N	2026-12-25 12:08:07	\N	\N	\N	0	\N	1
-30	mally	$2y$10$OhPY.XQhvFqLM94LIfIcb.W7oAb4yTq3gosYeP3QMXbNDw1iBK30q	mally@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:16:11	\N	2026-12-25 12:16:11	\N	\N	\N	0	\N	1
-23	callan	$2y$10$Euvk.WSQVCMH2vOkYQw6suIw8HY3p5DFY5eLt2QkTGWUYFRe/vUUG	callan@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:09:11	\N	2026-12-25 12:09:11	\N	\N	\N	0	\N	1
-27	jbrower	$2y$10$e8BmlAxwpxxdw80oFN5lL.gkj96xU1iL/xtsbaZVpnEbeJhCX/ETO	jbrower@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:13:19	\N	2026-12-25 12:13:19	\N	\N	\N	0	\N	1
-33	mpower	$2y$10$NwlHbgMhcyymfN6vLEfi0OBa5lbn6GZrvbCDVX46Q9f64VGMJHYw.	mpower@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:19:34	\N	2026-12-25 12:19:34	\N	\N	\N	0	\N	1
-28	jlockehart	$2y$10$wp6Hmc./Cb7mXFCL5D02C.rM.1KNZFQTn.THDCZoy9WyVKD5pGlu.	jlockehart@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:14:15	\N	2026-12-25 12:14:15	\N	\N	\N	0	\N	1
-10	agallego	$2y$10$rgvPYW9W9skvcmEl1nTfiujp3wn8v2Ag8vHp3eZiR0kLk3RWeKrr.	agallego@mailinator.com				\N	US	[]	\N	\N	2026-12-25 12:03:57	\N	2026-12-25 12:20:29	0	\N	\N	0	\N	1
-12	gfavio	$2y$10$FZlcoiB2Cfwt6ePnJ/43H.ET2hyA9cwSlknpW1FiGhchYhRdTW46S	gfavio@mailinator.com				\N	ES	[]	\N	\N	2026-12-25 12:04:09	\N	2026-12-25 12:17:09	0	\N	\N	0	\N	1
-34	msmith	$2y$10$vrKIomQgkzcMXXuRhv2YFO5mC6MhMZxkT8eUWiWtbhT6ZzsCgX8xu	msmith@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:20:39	\N	2026-12-25 12:20:39	\N	\N	\N	0	\N	1
-31	mdawson	$2y$10$eRbNhar5krTuRijtj54hm.HiPoPle.WhimcsNEC0ROA8Szv5581XS	mdawson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:17:29	\N	2026-12-25 12:17:29	\N	\N	\N	0	\N	1
-3	dbarnes	$2y$10$Cq2IytAQvpQ1OnnpfCytGupxD6iHZSQk.O.De5/KyuScPLiaW2Pyi	dbarnes@mailinator.com				\N	AU	[]	\N	\N	2026-12-25 12:03:21	\N	2026-12-25 12:21:17	0	\N	\N	0	\N	1
-32	mforan	$2y$10$RtP27FiOpinWRP/IthnLVeyIE3fmSNEj0aeztdwv8gc.gPtvEUK56	mforan@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-25 12:19:06	\N	2026-12-25 12:19:06	\N	\N	\N	0	\N	1
+24	dbernnard	$2y$10$kwoYGcG1zaUN25hwrz/1KOExgMqL49L01mDG9O3.n/GvPesvopMN.	dbernnard@mailinator.com	\N	\N	\N	\N	US	[]	\N	\N	2026-12-26 11:41:57	\N	2026-12-26 11:41:57	\N	\N	\N	0	\N	1
+29	lelder	$2y$10$ikxozmJ9Eu9cGEjIlIyvHejK.c4fPQYOwlfpkx4PAaQjBIfCC/RIG	lelder@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:46:34	\N	2026-12-26 11:46:34	\N	\N	\N	0	\N	1
+6	minoue	$2y$10$F1DwXw3SUWUfr5SfkssD0.NlsdMWj6559IslkK/YS/lyGbVDuvbUS	minoue@mailinator.com				\N	JP	[]	\N	\N	2026-12-26 11:34:38	\N	2026-12-26 11:42:35	0	\N	\N	0	\N	1
+4	dbuskins	$2y$10$XavIOk7bjXW1oBiOBpEZNuMLioDrtgjWVH3a.uAfmcbbTxzyvjTc2	dbuskins@mailinator.com				\N	US	[]	\N	\N	2026-12-26 11:34:28	\N	\N	0	\N	\N	0	\N	1
+5	sberardo	$2y$10$eGxIm1otwOs1w5gYmgs6ru2GOwbyP0J.hxL0z.2F45MdfU6rlKeIS	sberardo@mailinator.com				\N	CA	[]	\N	\N	2026-12-26 11:34:33	\N	\N	0	\N	\N	0	\N	1
+7	jjanssen	$2y$10$afDHzKIOot7g9ECaeqTESOguZrtMaoU0BNW2tnkdenJriX..nh996	jjanssen@mailinator.com				\N	NL	[]	\N	\N	2026-12-26 11:34:43	\N	\N	0	\N	\N	0	\N	1
+9	amccrae	$2y$10$lT7uC4.iAKhNXmmojNiwYuqFlLz/po/JuthpiMMKcNRXlhExZA8FC	amccrae@mailinator.com				\N	CA	[]	\N	\N	2026-12-26 11:34:54	\N	\N	0	\N	\N	0	\N	1
+11	alzacharia	$2y$10$WxZfso94K8dEaaQYi7r/uuM8Q1imNwxyP6t7S5NF.lMkqm2Q34qqC	alzacharia@mailinator.com				\N	GH	[]	\N	\N	2026-12-26 11:35:06	\N	\N	0	\N	\N	0	\N	1
+13	mfritz	$2y$10$LxHfg3qbhGtWAP5Uy29A0u106nrmFo476tToo.qIAEwnxrpKLEtlW	mfritz@mailinator.com				\N	BE	[]	\N	\N	2026-12-26 11:35:18	\N	\N	0	\N	\N	0	\N	1
+14	svogt	$2y$10$vLiDK2exx2K9QQTZ6cSxfOZ4nSV71rYpmdAf0fyYZUk2a/YfxeuaO	svogt@mailinator.com				\N	CL	[]	\N	\N	2026-12-26 11:35:24	\N	\N	0	\N	\N	0	\N	1
+15	gcox	$2y$10$dI/SzHmKrcuZe9N.1ikqceMS/UD1n9kdjcvvaDP2VWHHgwLT2RCH6	gcox@mailinator.com				\N	US	[]	\N	\N	2026-12-26 11:35:31	\N	\N	0	\N	\N	0	\N	1
+16	shellier	$2y$10$XyvNU6s5iX1BOLASRRu1VuBPd2GPCP77sig.FIyOJ7ZrGvB/jcski	shellier@mailinator.com				\N	ZA	[]	\N	\N	2026-12-26 11:35:37	\N	\N	0	\N	\N	0	\N	1
+17	cturner	$2y$10$kegV8Ry9E/npzc/TN69mReW1RpROVzlgv59.lSwAReg9/4vkGuFbW	cturner@mailinator.com				\N	GB	[]	\N	\N	2026-12-26 11:35:44	\N	\N	0	\N	\N	0	\N	1
+18	skumar	$2y$10$d3Bin4HmUbQcCXXyqXWmzO3SAbV2aqC269RW0oYFceqT4nOKDITPy	skumar@mailinator.com				\N	SG	[]	\N	\N	2026-12-26 11:35:52	\N	\N	0	\N	\N	0	\N	1
+25	dkennepohl	$2y$10$PKdtBlRFyGN9mP11gkQkfuw2pZgP4eTS2wr9W787iAZl3zyLzkjf.	dkennepohl@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:42:48	\N	2026-12-26 11:42:48	\N	\N	\N	0	\N	1
+8	phudson	$2y$10$nYBFyWETeBCgxLtb6t4RCuQMXC484ra/V0fPrektUP0IQCI8jaf6K	phudson@mailinator.com				\N	CA	[]	\N	\N	2026-12-26 11:34:48	\N	2026-12-26 11:47:20	0	\N	\N	0	\N	1
+2	rvaca	$2y$10$RH5kZjKv5tDb6ouIpGSun.jOx1UXldfwPzILwTlsVeiaYf0dsZif6	rvaca@mailinator.com				\N	MX	[]	\N	\N	2026-12-26 11:34:18	\N	2026-12-26 11:35:57	0	\N	\N	0	\N	1
+1	admin	$2y$10$qblC0ZCXE2NDYRIi80ylCucAC2cx2r2mzb7aR7mQtHXEKwqwASnCy	pkpadmin@mailinator.com	\N	\N	\N	\N	\N	[]	\N	\N	2026-12-26 11:33:30	\N	2026-12-26 11:36:17	\N	\N	\N	0	\N	1
+19	aclark	$2y$10$OEiCKS6/q.FatncMepBM0OcrFqCQXh/YBJsLWWId4N9B5gnwnUxX2	aclark@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:36:34	\N	2026-12-26 11:36:34	\N	\N	\N	0	\N	1
+20	afinkel	$2y$10$bfPRtCjo.jw0lSp74oPsX.SgYVG0SDybVmE.SRDE.oTM4SHsStsUa	afinkel@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:37:12	\N	2026-12-26 11:37:12	\N	\N	\N	0	\N	1
+26	fperini	$2y$10$sBP8IIbGycxwaap38qoHdeJoH8v8uBuCw.D0UA0hICv4iWf/ivqXC	fperini@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:43:49	\N	2026-12-26 11:43:49	\N	\N	\N	0	\N	1
+21	bbarnetson	$2y$10$ZlldYHmiQDwCLIAgP2CkrOEi4MKDEH93uzBTTMTTiiJpBNdA0E.Oy	bbarnetson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:38:44	\N	2026-12-26 11:38:44	\N	\N	\N	0	\N	1
+22	bbeaty	$2y$10$GHJRHcWbyHwtwJYJ1TyI1.d6URpTV2gMYj/bYWISSHa9QMzhA/EVi	bbeaty@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:39:16	\N	2026-12-26 11:39:16	\N	\N	\N	0	\N	1
+30	mally	$2y$10$2ndzdKbfY9h3.KgADXWK9ehxUlEjzTST3tQmOGZXpBpkSP5bb2RNW	mally@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:47:30	\N	2026-12-26 11:47:30	\N	\N	\N	0	\N	1
+23	callan	$2y$10$eqGaNNygnhJ0c34jHM08oOSk6tqz1vB3FnAS8PA/o/GkPfgNyUlTy	callan@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:40:22	\N	2026-12-26 11:40:22	\N	\N	\N	0	\N	1
+27	jbrower	$2y$10$/9dLPU0B.e3VM/IhI81jyerG5ngPgtrl5.EvQorAKQJ8rMduiua6O	jbrower@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:44:31	\N	2026-12-26 11:44:31	\N	\N	\N	0	\N	1
+33	mpower	$2y$10$fUqVy2m6WRHfJgpKZxibn.w6A7wST9t/iZmsYMr0qPTAONrlQj04a	mpower@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:50:56	\N	2026-12-26 11:50:56	\N	\N	\N	0	\N	1
+28	jlockehart	$2y$10$drp74IxGNvvpZc0SBtxVleJ9wTmccFyZl8V20kb0MFFsGu18NevQi	jlockehart@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:45:27	\N	2026-12-26 11:45:28	\N	\N	\N	0	\N	1
+10	agallego	$2y$10$IMh.ws0kBp/.LEWYU6iKJ.N6QIMYN6a5r/QiEoUaW.mK0GoGwkvWW	agallego@mailinator.com				\N	US	[]	\N	\N	2026-12-26 11:35:00	\N	2026-12-26 11:51:51	0	\N	\N	0	\N	1
+12	gfavio	$2y$10$rww1D8tf5HFmZRlBjOgX9.J2mvEjwe8HSlCyAIYXph6la9F3h3u1S	gfavio@mailinator.com				\N	ES	[]	\N	\N	2026-12-26 11:35:12	\N	2026-12-26 11:48:30	0	\N	\N	0	\N	1
+34	msmith	$2y$10$wJZBUFExsE6vxluyMWFlCewBb/Fkeay3jsZf.VP68Nt1XFOquATUe	msmith@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:52:00	\N	2026-12-26 11:52:00	\N	\N	\N	0	\N	1
+31	mdawson	$2y$10$HZpQdjvLAsYEtjSPpkDXBOotG/I8BtNeFSB0YxGi7kScGdQ8iS2Qm	mdawson@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:48:51	\N	2026-12-26 11:48:51	\N	\N	\N	0	\N	1
+3	dbarnes	$2y$10$UeLGOXsLRbARq1m8xr0wXuCSLudeQizjkhPPn9sT1k9YA0vPknGoC	dbarnes@mailinator.com				\N	AU	[]	\N	\N	2026-12-26 11:34:23	\N	2026-12-26 11:52:38	0	\N	\N	0	\N	1
+32	mforan	$2y$10$h89G2StE7/0TYTzBzAUQj.WemPAKOipyexBpmmvNVYHRI/46/Rgsq	mforan@mailinator.com	\N	\N	\N	\N	CA	[]	\N	\N	2026-12-26 11:50:28	\N	2026-12-26 11:50:28	\N	\N	\N	0	\N	1
 \.
 
 
@@ -16054,36 +16054,36 @@ COPY public.users (user_id, username, password, email, url, phone, mailing_addre
 --
 
 COPY public.versions (version_id, major, minor, revision, build, date_installed, current, product_type, product, product_class_name, lazy_load, sitewide) FROM stdin;
-1	1	0	0	0	2026-12-25 12:02:30	1	plugins.metadata	dc11		0	0
-2	1	0	0	0	2026-12-25 12:02:30	1	plugins.pubIds	urn	\\APP\\plugins\\pubIds\\urn\\URNPubIdPlugin	0	0
-3	1	0	0	0	2026-12-25 12:02:30	1	plugins.blocks	information	InformationBlockPlugin	1	0
-4	1	0	0	0	2026-12-25 12:02:30	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
-5	1	0	0	0	2026-12-25 12:02:30	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
-6	1	0	0	0	2026-12-25 12:02:30	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
-7	1	0	0	0	2026-12-25 12:02:30	1	plugins.blocks	makeSubmission	MakeSubmissionBlockPlugin	1	0
-8	1	2	0	0	2026-12-25 12:02:30	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
-9	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	webFeed	WebFeedPlugin	1	0
-10	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
-11	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	usageEvent		0	1
-12	1	2	0	0	2026-12-25 12:02:30	1	plugins.generic	staticPages	StaticPagesPlugin	1	0
-13	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
-14	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
-15	0	1	0	0	2026-12-25 12:02:30	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
-16	1	3	0	0	2026-12-25 12:02:30	1	plugins.generic	acron	AcronPlugin	1	1
-17	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	htmlMonographFile	HtmlMonographFilePlugin	1	0
-18	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
-19	1	0	0	0	2026-12-25 12:02:30	1	plugins.generic	dublinCoreMeta	DublinCoreMetaPlugin	1	0
-20	1	0	0	0	2026-12-25 12:02:30	1	plugins.themes	default	DefaultThemePlugin	1	0
-21	1	0	0	0	2026-12-25 12:02:30	1	plugins.importexport	native		0	0
-22	1	0	0	0	2026-12-25 12:02:30	1	plugins.importexport	csv		0	0
-23	1	0	0	0	2026-12-25 12:02:30	1	plugins.importexport	onix30		0	0
-24	1	0	0	0	2026-12-25 12:02:30	1	plugins.importexport	users		0	0
-25	1	0	0	0	2026-12-25 12:02:30	1	plugins.oaiMetadataFormats	dc		0	0
-26	1	0	0	0	2026-12-25 12:02:30	1	plugins.paymethod	paypal		0	0
-27	1	0	0	0	2026-12-25 12:02:30	1	plugins.paymethod	manual		0	0
-28	2	0	1	0	2026-12-25 12:02:30	1	plugins.reports	reviewReport		0	0
-29	1	0	0	0	2026-12-25 12:02:30	1	plugins.reports	monographReport		0	0
-30	3	4	0	13	2026-12-25 12:02:30	1	core	omp		0	1
+1	1	0	0	0	2026-12-26 11:33:30	1	plugins.metadata	dc11		0	0
+2	1	0	0	0	2026-12-26 11:33:30	1	plugins.pubIds	urn	\\APP\\plugins\\pubIds\\urn\\URNPubIdPlugin	0	0
+3	1	0	0	0	2026-12-26 11:33:30	1	plugins.blocks	information	InformationBlockPlugin	1	0
+4	1	0	0	0	2026-12-26 11:33:30	1	plugins.blocks	browse	BrowseBlockPlugin	1	0
+5	1	0	0	0	2026-12-26 11:33:30	1	plugins.blocks	developedBy	DevelopedByBlockPlugin	1	0
+6	1	0	0	0	2026-12-26 11:33:30	1	plugins.blocks	languageToggle	LanguageToggleBlockPlugin	1	0
+7	1	0	0	0	2026-12-26 11:33:30	1	plugins.blocks	makeSubmission	MakeSubmissionBlockPlugin	1	0
+8	1	2	0	0	2026-12-26 11:33:30	1	plugins.generic	customBlockManager	CustomBlockManagerPlugin	1	0
+9	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	webFeed	WebFeedPlugin	1	0
+10	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	googleAnalytics	GoogleAnalyticsPlugin	1	0
+11	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	usageEvent		0	1
+12	1	2	0	0	2026-12-26 11:33:30	1	plugins.generic	staticPages	StaticPagesPlugin	1	0
+13	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	googleScholar	GoogleScholarPlugin	1	0
+14	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	pdfJsViewer	PdfJsViewerPlugin	1	0
+15	0	1	0	0	2026-12-26 11:33:30	1	plugins.generic	citationStyleLanguage	CitationStyleLanguagePlugin	1	0
+16	1	3	0	0	2026-12-26 11:33:30	1	plugins.generic	acron	AcronPlugin	1	1
+17	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	htmlMonographFile	HtmlMonographFilePlugin	1	0
+18	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	tinymce	TinyMCEPlugin	1	0
+19	1	0	0	0	2026-12-26 11:33:30	1	plugins.generic	dublinCoreMeta	DublinCoreMetaPlugin	1	0
+20	1	0	0	0	2026-12-26 11:33:30	1	plugins.themes	default	DefaultThemePlugin	1	0
+21	1	0	0	0	2026-12-26 11:33:30	1	plugins.importexport	native		0	0
+22	1	0	0	0	2026-12-26 11:33:30	1	plugins.importexport	csv		0	0
+23	1	0	0	0	2026-12-26 11:33:30	1	plugins.importexport	onix30		0	0
+24	1	0	0	0	2026-12-26 11:33:30	1	plugins.importexport	users		0	0
+25	1	0	0	0	2026-12-26 11:33:30	1	plugins.oaiMetadataFormats	dc		0	0
+26	1	0	0	0	2026-12-26 11:33:30	1	plugins.paymethod	paypal		0	0
+27	1	0	0	0	2026-12-26 11:33:30	1	plugins.paymethod	manual		0	0
+28	2	0	1	0	2026-12-26 11:33:30	1	plugins.reports	reviewReport		0	0
+29	1	0	0	0	2026-12-26 11:33:30	1	plugins.reports	monographReport		0	0
+30	3	4	0	13	2026-12-26 11:33:29	1	core	omp		0	1
 \.
 
 
@@ -21604,5 +21604,5 @@ ALTER TABLE ONLY public.usage_stats_unique_title_requests_temporary_records
 -- PostgreSQL database dump complete
 --
 
-\unrestrict Pp8OFKeZJKvP30SiSwgSLedmTAdrYzIUCUp0D3gj6Jcan61I1eJLnnWtC5aiACX
+\unrestrict GrKRfAvPT6fhqx0uarOhCd4AaJH4ObPqdJTixWQ5PO4AN3aHA40GDLtbVwlxDKo
 
