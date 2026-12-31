@@ -26,7 +26,7 @@
 
 ; An application-specific key that is required for the app to run
 ; Internally this is used for any encryption (specifically cookie encryption if enabled)
-app_key = "base64:stw13izaQIXCn2IM5KTExQg9PnlCe+AOvZI33vn4fVs="
+app_key = "base64:fljatfE3DeRPTgh8aA0KWBPf/9q1Epkz2SZBn7pam4Q="
 
 ; Set this to On once the system has been installed
 ; (This is generally done automatically by the installer)
