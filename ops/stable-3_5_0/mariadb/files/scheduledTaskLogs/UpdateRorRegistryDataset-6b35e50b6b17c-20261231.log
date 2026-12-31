@@ -1,0 +1,6 @@
+[2026-12-31 05:15:55] http://localhost
+[2026-12-31 05:15:55] [Notice] Task process started.
+[2026-12-31 05:16:34] [Error] Server error: `GET https://zenodo.org/api/records/25205091/files/v2.17-2026-12-14-ror-data.zip/content` resulted in a `500 INTERNAL SERVER ERROR` response:
+{"error_id":"9616c8896b8e4106981c5f0a27718991","message":"The server encountered an internal error and was unable to com (truncated...)
+
+[2026-12-31 05:16:34] [Notice] Task process stopped.
