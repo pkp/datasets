@@ -1,6 +1,0 @@
-[2026-12-31 05:16:33] production.INFO: http://localhost  
-[2026-12-31 05:16:33] production.NOTICE: Task process started.  
-[2026-12-31 05:16:34] production.ERROR: Server error: `GET https://zenodo.org/api/records/6347574` resulted in a `500 INTERNAL SERVER ERROR` response:
-{"error_id":"ca65ad741db9476896a76ed2a0dc5777","message":"The server encountered an internal error and was unable to com (truncated...)
-  
-[2026-12-31 05:16:34] production.NOTICE: Task process stopped.  
